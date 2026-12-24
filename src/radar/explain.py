@@ -8,7 +8,7 @@ from . import store
 from .gemini import CHECKER, WRITER, Gemini, GeminiError
 from .models import Story
 from .page import ENOUGH_TEXT, Page, PageReader
-from .rank import rank
+from .rank import join_repeats, rank
 
 STORIES_PER_RUN = 12
 MIN_SCORE = 5.0
@@ -242,7 +242,7 @@ def run(
     data: Path, gemini: Gemini, reader: PageReader, now: datetime, limit: int = STORIES_PER_RUN
 ) -> dict:
     stories = store.load_recent(data, now)
-    result = {"ranked": 0, "explained": 0, "checked": 0, "corrections": [], "problems": []}
+    result = {"ranked": 0, "explained": 0, "checked": 0, "joined": 0, "corrections": [], "problems": []}
 
     try:
         result["ranked"] = rank(stories, gemini)
@@ -274,5 +274,12 @@ def run(
         except GeminiError as error:
             # Unchecked stories are picked up again by the next run.
             result["problems"].append(f"checking: {error}")
+
+    explained = [s for s in stories if s.explanation and now - s.first_seen <= MAX_AGE]
+    if ready and len(explained) > 1:
+        try:
+            result["joined"] = join_repeats(stories, explained, gemini)
+        except GeminiError as error:
+            result["problems"].append(f"finding repeats: {error}")
     store.save(data, stories)
     return result

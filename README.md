@@ -116,7 +116,7 @@ was shared, not when it was written, so the website says "Shared" there.
 **6. Duplicates are found in four ways:** the same address without tracking codes,
 similar headlines (shared words divided by all words, called *Jaccard similarity*), at
 least three shared rare words, and finally the AI, which is believed only if the
-headlines share at least two words.
+headlines share two words or both stories are about the same organisation.
 
 **7. Every step can fail safely.** A broken source is noted and skipped. A busy AI is
 asked again after a longer and longer pause. Files are written to a temporary name

@@ -16,7 +16,7 @@ from radar.models import Article, Story
 from radar.page import PageReader
 from radar.publish import publish
 from radar.questions import load_bank, pick
-from radar.rank import rank
+from radar.rank import join_repeats, rank
 
 NOW = datetime(2026, 12, 24, 3, 0, tzinfo=UTC)
 LIMIT_PER_DAY = {"error": {"details": [
@@ -122,6 +122,19 @@ def test_two_stories_pointing_at_each_other_leave_one():
     stories = [story("a"), story("b")]
     rank(stories, FakeGemini({"stories": [ranked("a", "b"), ranked("b", "a")]}))
     assert len(stories) == 1
+
+
+def test_explained_repeats_are_joined_only_for_the_same_organisation():
+    sarvam = {"organisation": "Sarvam AI"}
+    stories = [
+        story("a", "Sarvam posts results", "business", 5, explanation=explanation(**sarvam)),
+        story("b", "Steep compute bill", "business", 4, explanation=explanation(**sarvam)),
+        story("c", "Other news", "business", explanation=explanation(organisation="Bounce")),
+    ]
+    pairs = [{"id": "a", "same_as": "b"}, {"id": "b", "same_as": "a"}, {"id": "c", "same_as": "a"}]
+    assert join_repeats(stories, list(stories), FakeGemini({"repeats": pairs})) == 1
+    assert [s.id for s in stories] == ["a", "c"]
+    assert len(stories[0].articles) == 2
 
 
 def test_sorted_stories_are_not_asked_about_again():

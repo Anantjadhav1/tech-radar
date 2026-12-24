@@ -41,7 +41,7 @@ def main() -> None:
         try:
             gemini = Gemini(data)
             result = explain.run(data, gemini, PageReader(client), started)
-            run |= {name: result[name] for name in ("ranked", "explained", "checked")}
+            run |= {name: result[name] for name in ("ranked", "explained", "checked", "joined")}
             run["corrections"] = len(result["corrections"])
             run["problems"] += result["problems"]
             for fix in result["corrections"]:
