@@ -58,12 +58,28 @@ def search_list(data: Path) -> list[dict]:
     return lines
 
 
-def publish(data: Path, bank: dict, run: dict, now: datetime) -> None:
+def topic_list(topics: list[dict], editions: list[dict]) -> list[dict]:
+    """Every topic, with the latest day it was the topic of the day."""
+    days = {e["learning"]["topic"]["id"]: e["date"] for e in editions if e["learning"]}
+    return [{**topic, "day": days.get(topic["id"], "")} for topic in topics]
+
+
+def project_list(editions: list[dict]) -> list[dict]:
+    """Every chosen project once, newest first."""
+    projects = {p["name"]: {**p, "day": e["date"]} for e in editions for p in e["projects"]}
+    return sorted(projects.values(), key=lambda p: p["day"], reverse=True)
+
+
+def publish(data: Path, topics: list[dict], bank: dict, run: dict, now: datetime) -> None:
     trim(data, now)
     runs = [run, *read(data / "runs.json", [])][:RUNS_KEPT]
     store.write_json(data / "runs.json", runs)
     store.write_json(data / "live.json", live_stories(data, now))
     store.write_json(data / "search.json", search_list(data))
     store.write_json(data / "questions.json", [q for track in bank.values() for q in track])
-    editions = sorted((p.stem for p in (data / "editions").glob("????-??-??.json")), reverse=True)
-    store.write_json(data / "index.json", {"updated": now.isoformat(), "editions": editions})
+    editions = [read(p, {}) for p in sorted((data / "editions").glob("????-??-??.json"))]
+    store.write_json(data / "topics.json", topic_list(topics, editions))
+    store.write_json(data / "chosen-projects.json", project_list(editions))
+    # Last, because open pages load the other files as soon as this one changes.
+    days = [e["date"] for e in reversed(editions)]
+    store.write_json(data / "index.json", {"updated": now.isoformat(), "editions": days})

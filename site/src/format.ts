@@ -19,6 +19,16 @@ export const TRACKS: Record<string, string> = {
   engineering: "Software engineering",
 };
 
+export const SHORT_TRACKS: Record<string, string> = {
+  dsa: "Data structures",
+  python: "Python",
+  oop: "OOP and C++",
+  databases: "Databases",
+  systems: "OS and networks",
+  ml: "AI and ML",
+  engineering: "Engineering",
+};
+
 export const SUPPORT: Record<Story["support"], string> = {
   official: "Official announcement",
   multiple: "Several sources",

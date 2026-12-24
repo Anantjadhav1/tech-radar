@@ -1,0 +1,275 @@
+[
+  {
+    "id": "docker",
+    "name": "Containers with Docker",
+    "subject": "Cloud and DevOps",
+    "url": "https://docs.docker.com/get-started/introduction/",
+    "day": ""
+  },
+  {
+    "id": "kubernetes",
+    "name": "Kubernetes basics",
+    "subject": "Cloud and DevOps",
+    "url": "https://kubernetes.io/docs/tutorials/kubernetes-basics/",
+    "day": "2026-12-24"
+  },
+  {
+    "id": "github-actions",
+    "name": "CI/CD with GitHub Actions",
+    "subject": "Cloud and DevOps",
+    "url": "https://docs.github.com/en/actions/get-started/quickstart",
+    "day": ""
+  },
+  {
+    "id": "terraform",
+    "name": "Infrastructure as code with Terraform",
+    "subject": "Cloud and DevOps",
+    "url": "https://developer.hashicorp.com/terraform/tutorials/docker-get-started",
+    "day": ""
+  },
+  {
+    "id": "prometheus",
+    "name": "Monitoring with Prometheus",
+    "subject": "Cloud and DevOps",
+    "url": "https://prometheus.io/docs/prometheus/latest/getting_started/",
+    "day": ""
+  },
+  {
+    "id": "git-branching",
+    "name": "Git branching and merging",
+    "subject": "Software Engineering",
+    "url": "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+    "day": ""
+  },
+  {
+    "id": "pytest",
+    "name": "Automated testing with pytest",
+    "subject": "Software Engineering",
+    "url": "https://docs.pytest.org/en/stable/getting-started.html",
+    "day": ""
+  },
+  {
+    "id": "fastapi",
+    "name": "Building APIs with FastAPI",
+    "subject": "Web Development",
+    "url": "https://fastapi.tiangolo.com/tutorial/",
+    "day": ""
+  },
+  {
+    "id": "react",
+    "name": "React components and state",
+    "subject": "Web Development",
+    "url": "https://react.dev/learn",
+    "day": ""
+  },
+  {
+    "id": "nextjs",
+    "name": "Next.js",
+    "subject": "Web Development",
+    "url": "https://nextjs.org/docs/app/getting-started",
+    "day": ""
+  },
+  {
+    "id": "typescript",
+    "name": "TypeScript",
+    "subject": "Web Development",
+    "url": "https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html",
+    "day": ""
+  },
+  {
+    "id": "http",
+    "name": "How HTTP works",
+    "subject": "Computer Networks",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview",
+    "day": ""
+  },
+  {
+    "id": "cors",
+    "name": "Cross-origin requests (CORS)",
+    "subject": "Web Development",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS",
+    "day": ""
+  },
+  {
+    "id": "dns",
+    "name": "How DNS works",
+    "subject": "Computer Networks",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_domain_name",
+    "day": ""
+  },
+  {
+    "id": "tls",
+    "name": "The TLS handshake",
+    "subject": "Computer Networks",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Transport_Layer_Security",
+    "day": ""
+  },
+  {
+    "id": "sql-joins",
+    "name": "SQL joins",
+    "subject": "Databases",
+    "url": "https://www.postgresql.org/docs/current/tutorial-join.html",
+    "day": ""
+  },
+  {
+    "id": "indexes",
+    "name": "Database indexes",
+    "subject": "Databases",
+    "url": "https://www.postgresql.org/docs/current/indexes-intro.html",
+    "day": ""
+  },
+  {
+    "id": "transactions",
+    "name": "Database transactions",
+    "subject": "Databases",
+    "url": "https://www.postgresql.org/docs/current/tutorial-transactions.html",
+    "day": ""
+  },
+  {
+    "id": "redis",
+    "name": "Caching with Redis",
+    "subject": "Databases",
+    "url": "https://redis.io/docs/latest/develop/get-started/",
+    "day": ""
+  },
+  {
+    "id": "vector-search",
+    "name": "Vector search with pgvector",
+    "subject": "Databases",
+    "url": "https://github.com/pgvector/pgvector",
+    "day": ""
+  },
+  {
+    "id": "asyncio",
+    "name": "Asynchronous Python",
+    "subject": "Operating Systems",
+    "url": "https://docs.python.org/3/library/asyncio-task.html",
+    "day": ""
+  },
+  {
+    "id": "threads",
+    "name": "Threads and locks in Python",
+    "subject": "Operating Systems",
+    "url": "https://docs.python.org/3/library/threading.html",
+    "day": ""
+  },
+  {
+    "id": "linux-shell",
+    "name": "The Linux command line",
+    "subject": "Operating Systems",
+    "url": "https://ubuntu.com/tutorials/command-line-for-beginners",
+    "day": ""
+  },
+  {
+    "id": "operating-systems",
+    "name": "Processes, memory and files",
+    "subject": "Operating Systems",
+    "url": "https://pages.cs.wisc.edu/~remzi/OSTEP/",
+    "day": ""
+  },
+  {
+    "id": "cpp-smart-pointers",
+    "name": "C++ smart pointers and move semantics",
+    "subject": "Object-Oriented Programming",
+    "url": "https://www.learncpp.com/cpp-tutorial/introduction-to-smart-pointers-move-semantics/",
+    "day": ""
+  },
+  {
+    "id": "python-classes",
+    "name": "Classes in Python",
+    "subject": "Object-Oriented Programming",
+    "url": "https://docs.python.org/3/tutorial/classes.html",
+    "day": ""
+  },
+  {
+    "id": "system-design",
+    "name": "System design basics",
+    "subject": "System Design",
+    "url": "https://github.com/donnemartin/system-design-primer",
+    "day": ""
+  },
+  {
+    "id": "pandas",
+    "name": "Data analysis with pandas",
+    "subject": "Machine Learning",
+    "url": "https://pandas.pydata.org/docs/user_guide/10min.html",
+    "day": ""
+  },
+  {
+    "id": "scikit-learn",
+    "name": "Machine learning with scikit-learn",
+    "subject": "Machine Learning",
+    "url": "https://scikit-learn.org/stable/getting_started.html",
+    "day": ""
+  },
+  {
+    "id": "pytorch",
+    "name": "Neural networks with PyTorch",
+    "subject": "Machine Learning",
+    "url": "https://docs.pytorch.org/tutorials/beginner/basics/intro.html",
+    "day": ""
+  },
+  {
+    "id": "transformers",
+    "name": "Using transformer models",
+    "subject": "Machine Learning",
+    "url": "https://huggingface.co/docs/transformers/quicktour",
+    "day": ""
+  },
+  {
+    "id": "llm-course",
+    "name": "How large language models work",
+    "subject": "Machine Learning",
+    "url": "https://huggingface.co/learn/llm-course/chapter1/1",
+    "day": ""
+  },
+  {
+    "id": "ai-agents",
+    "name": "Building AI agents",
+    "subject": "Machine Learning",
+    "url": "https://huggingface.co/learn/agents-course/unit0/introduction",
+    "day": ""
+  },
+  {
+    "id": "mcp",
+    "name": "Model Context Protocol",
+    "subject": "Machine Learning",
+    "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+    "day": ""
+  },
+  {
+    "id": "local-models",
+    "name": "Running models on your laptop with Ollama",
+    "subject": "Machine Learning",
+    "url": "https://github.com/ollama/ollama",
+    "day": ""
+  },
+  {
+    "id": "quantization",
+    "name": "Making models smaller with quantization",
+    "subject": "Machine Learning",
+    "url": "https://huggingface.co/docs/transformers/quantization/overview",
+    "day": ""
+  },
+  {
+    "id": "owasp",
+    "name": "The OWASP Top 10",
+    "subject": "Cybersecurity",
+    "url": "https://owasp.org/projects/top-ten",
+    "day": ""
+  },
+  {
+    "id": "sql-injection",
+    "name": "SQL injection",
+    "subject": "Cybersecurity",
+    "url": "https://portswigger.net/web-security/sql-injection",
+    "day": ""
+  },
+  {
+    "id": "authentication",
+    "name": "Authentication weaknesses",
+    "subject": "Cybersecurity",
+    "url": "https://portswigger.net/web-security/authentication",
+    "day": ""
+  }
+]

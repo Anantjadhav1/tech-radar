@@ -17,10 +17,20 @@ export interface Progress {
   opened: string[];
   // Subjects you chose not to practise.
   skipped: string[];
+  // Learning topics you marked as finished.
+  finished: string[];
 }
 
 const KEY = "tech-radar";
-const EMPTY: Progress = { read: {}, saved: {}, practice: {}, activeDays: [], opened: [], skipped: [] };
+const EMPTY: Progress = {
+  read: {},
+  saved: {},
+  practice: {},
+  activeDays: [],
+  opened: [],
+  skipped: [],
+  finished: [],
+};
 
 /** Days until the next revision. Each correct answer moves one step along. */
 export const INTERVALS = [1, 3, 7, 16, 35];
@@ -60,6 +70,7 @@ export function parseProgress(text: string): Progress {
     activeDays: Array.isArray(raw.activeDays) ? raw.activeDays : [],
     opened: Array.isArray(raw.opened) ? raw.opened : [],
     skipped: Array.isArray(raw.skipped) ? raw.skipped : [],
+    finished: Array.isArray(raw.finished) ? raw.finished : [],
   };
 }
 
@@ -125,11 +136,15 @@ export function markOpened(day: string) {
   if (!current.opened.includes(day)) set({ ...current, opened: [...current.opened, day] });
 }
 
+const toggled = (list: string[], item: string) =>
+  list.includes(item) ? list.filter((other) => other !== item) : [...list, item];
+
 export function toggleTrack(track: string) {
-  const skipped = current.skipped.includes(track)
-    ? current.skipped.filter((t) => t !== track)
-    : [...current.skipped, track];
-  set({ ...current, skipped });
+  set({ ...current, skipped: toggled(current.skipped, track) });
+}
+
+export function toggleFinished(topic: string) {
+  set({ ...current, finished: toggled(current.finished, topic) }, true);
 }
 
 export function toggleSaved(id: string, day: string, headline: string) {

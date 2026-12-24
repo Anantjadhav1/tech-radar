@@ -45,8 +45,21 @@ export interface Project {
   how_to_try: string;
 }
 
+/** A project from an earlier day, in the list of all chosen projects. */
+export type DatedProject = Project & { day: string };
+
+export interface Topic {
+  id: string;
+  name: string;
+  subject: string;
+  url: string;
+}
+
+/** `day` is empty until the topic has been the topic of the day. */
+export type DatedTopic = Topic & { day: string };
+
 export interface Learning {
-  topic: { id: string; name: string; subject: string; url: string };
+  topic: Topic;
   why_learn: string;
   prerequisites: string;
   task: string;
@@ -134,6 +147,9 @@ export interface Loaded<T> {
   failed: boolean;
 }
 
+// Files already loaded, so that changing the page does not show "Loading" again.
+const loadedFiles = new Map<string, unknown>();
+
 /** Load one data file, and load it again when `version` changes. */
 export function useData<T>(path: string | null, version: string): Loaded<T> {
   const [state, setState] = useState<Loaded<T> & { path: string | null }>({
@@ -141,22 +157,28 @@ export function useData<T>(path: string | null, version: string): Loaded<T> {
     failed: false,
     path: null,
   });
+  const known = () => ((path && loadedFiles.get(path)) as T | undefined) ?? null;
   useEffect(() => {
     if (!path || !version) return;
     let current = true;
     load<T>(path, version)
-      .then((data) => current && setState({ data, failed: false, path }))
-      .catch(
-        () =>
-          current &&
-          // While offline, keep showing what is already on the screen.
-          setState((old) => (old.path === path && old.data ? old : { data: null, failed: true, path })),
-      );
+      .then((data) => {
+        loadedFiles.set(path, data);
+        if (current) setState({ data, failed: false, path });
+      })
+      // While offline, keep showing what was loaded before.
+      .catch(() => current && setState({ data: known(), failed: true, path }));
     return () => {
       current = false;
     };
   }, [path, version]);
-  return state.path === path ? state : { data: null, failed: false };
+  if (state.path === path) return state;
+  return { data: known(), failed: false };
+}
+
+/** The edition of one day, or the newest one. */
+export function useEdition(index: Index, day = index.editions[0]): Loaded<Edition> {
+  return useData<Edition>(day ? `editions/${day}.json` : null, index.updated);
 }
 
 const CHECK_EVERY = 3 * 60 * 1000;

@@ -45,6 +45,7 @@ test("a damaged copy cannot break the page", () => {
     activeDays: [],
     opened: [],
     skipped: [],
+    finished: [],
   });
   expect(() => parseProgress("null")).toThrow();
 });

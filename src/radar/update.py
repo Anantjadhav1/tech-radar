@@ -59,7 +59,7 @@ def main() -> None:
     finished = datetime.now(UTC)
     run["problems"] += serious
     run |= {"seconds": round((finished - started).total_seconds()), "ok": not serious}
-    publish(data, bank, run, finished)
+    publish(data, topics, bank, run, finished)
 
     print("\n".join(f"{name}: {value}" for name, value in run.items()))
     if serious:

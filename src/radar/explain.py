@@ -281,5 +281,9 @@ def run(
             result["joined"] = join_repeats(stories, explained, gemini)
         except GeminiError as error:
             result["problems"].append(f"finding repeats: {error}")
+    # Joining can bring an older article to the front. An event cannot be newer than it.
+    for story in explained:
+        if story.explanation["event_date"] >= f"{story.lead.date:%Y-%m-%d}":
+            story.explanation["event_date"] = ""
     store.save(data, stories)
     return result

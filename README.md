@@ -30,6 +30,21 @@ This happens about every two hours from 6:17 AM to 10:17 PM Indian time. The fir
 after 8 AM builds the daily edition. The website checks for new data every three
 minutes, so an open page updates by itself.
 
+## The pages
+
+| Page | What it holds | Its file in `site/src/pages/` |
+|---|---|---|
+| Home | Today at a glance, with the radar | `Home.tsx` |
+| News | Top stories, then AI, inventions, developer, security, startups and latest, each on its own page | `News.tsx` |
+| Learn | Topic of the day, quick revision, all topics | `Learn.tsx` |
+| Interview | Today's questions, one page for each subject, your progress | `Interview.tsx` |
+| Projects | Open-source projects gaining stars | `Projects.tsx` |
+| Library | Search, saved stories, old editions | `Library.tsx`, `EditionPage.tsx` |
+| Status | The last updates and every news source | `Status.tsx` |
+
+The menu is in `site/src/App.tsx`. The colour of each page is near the top of
+`site/src/styles.css`, in the lines that start with `.tone-`.
+
 ## Where things are
 
 | File or folder | Job |

@@ -26,7 +26,7 @@ function place(story: Story, stories: Story[]): [number, number] {
   return point((SECTION_IDS.indexOf(story.section) + position) * SLICE, distance);
 }
 
-export function Radar({ stories, onPick }: { stories: Story[]; onPick: (id: string) => void }) {
+export function Radar({ stories }: { stories: Story[] }) {
   return (
     <figure className="radar">
       <svg viewBox="-280 -218 560 440" role="group" aria-label="Today's top stories by section and importance">
@@ -47,32 +47,24 @@ export function Radar({ stories, onPick }: { stories: Story[]; onPick: (id: stri
         {stories.map((story, i) => {
           const [x, y] = place(story, stories);
           return (
-            <g
-              key={story.id}
-              className="blip"
-              transform={`translate(${x} ${y})`}
-              role="button"
-              tabIndex={0}
-              aria-label={`Story ${i + 1}: ${headline(story)}`}
-              onClick={() => onPick(story.id)}
-              onKeyDown={(event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                  event.preventDefault();
-                  onPick(story.id);
-                }
-              }}
-            >
-              <title>{headline(story)}</title>
-              <circle r="22" className="target" />
-              <circle r="15" />
-              <text textAnchor="middle" y="5.5">
-                {i + 1}
-              </text>
+            <g key={story.id} transform={`translate(${x} ${y})`}>
+              <a
+                className="blip"
+                href={`#/news/top/${story.id}`}
+                aria-label={`Story ${i + 1}: ${headline(story)}`}
+              >
+                <title>{headline(story)}</title>
+                <circle r="22" className="target" />
+                <circle r="15" />
+                <text textAnchor="middle" y="5.5">
+                  {i + 1}
+                </text>
+              </a>
             </g>
           );
         })}
       </svg>
-      <figcaption>The closer to the middle, the more important. Tap a number to read.</figcaption>
+      <figcaption>Closer to the middle is more important.</figcaption>
     </figure>
   );
 }

@@ -1,5 +1,5 @@
 // Small pieces that several pages share.
-import { useState, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
 import { explained, headline, type Question, type Section, type Story } from "./data";
 import { indianDate, plainDay, SECTIONS, shortDate, SUPPORT, time, TRACKS } from "./format";
 import { answer, markRead, toggleSaved, useProgress } from "./progress";
@@ -9,6 +9,57 @@ export function Notice({ failed }: { failed: boolean }) {
     <p className="notice" role="status">
       {failed ? "This could not be loaded. Check your connection and open the page again." : "Loading"}
     </p>
+  );
+}
+
+/** The coloured top of a page. Each part of the website has its own colour. */
+export function PageHead({ tone, title, children }: { tone: string; title: string; children?: ReactNode }) {
+  return (
+    <div className={`head tone-${tone}`}>
+      <h1>{title}</h1>
+      {children}
+    </div>
+  );
+}
+
+export function Figures({ items }: { items: [value: number | string, label: string][] }) {
+  return (
+    <dl className="figures">
+      {items.map(([value, label]) => (
+        <div key={label}>
+          <dd>{value}</dd>
+          <dt>{label}</dt>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+interface TabsProps {
+  label: string;
+  // The address all tabs share, such as "news".
+  base: string;
+  tabs: Record<string, string>;
+  active: string;
+}
+
+/** Links to the separate pages inside one part of the website. */
+export function Tabs({ label, base, tabs, active }: TabsProps) {
+  const nav = useRef<HTMLElement>(null);
+  useEffect(() => {
+    // On a phone the row is wider than the screen, so bring the open tab into view.
+    const row = nav.current;
+    const tab = row?.querySelector<HTMLElement>("[aria-current]");
+    if (row && tab) row.scrollLeft = tab.offsetLeft - (row.clientWidth - tab.clientWidth) / 2;
+  }, [active]);
+  return (
+    <nav className="tabs" aria-label={label} ref={nav}>
+      {Object.entries(tabs).map(([id, name]) => (
+        <a key={id} href={`#/${base}/${id}`} aria-current={id === active ? "page" : undefined}>
+          {name}
+        </a>
+      ))}
+    </nav>
   );
 }
 

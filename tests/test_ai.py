@@ -1,6 +1,7 @@
 """Tests for the AI steps, using a pretend Gemini that costs no requests."""
 
 import json
+from dataclasses import replace
 from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
@@ -203,6 +204,18 @@ def test_event_date_never_trusts_a_guessed_year(claimed, text, expected):
     assert event_date(claimed, header + text, date(2026, 12, 23)) == expected
 
 
+def test_event_date_is_dropped_when_an_older_article_joins(tmp_path):
+    late, good = (
+        story(id, section="ai", explanation=explanation(event_date=day), checked_by="x")
+        for id, day in (("late", "2026-12-24"), ("good", "2026-12-20"))
+    )
+    late.articles.append(replace(late.lead, date=NOW - timedelta(days=1)))
+    store.save(tmp_path, [late, good])
+    run(tmp_path, FakeGemini(), None, NOW)
+    dates = {s.id: s.explanation["event_date"] for s in store.load_recent(tmp_path, NOW)}
+    assert dates == {"late": "", "good": "2026-12-20"}
+
+
 def website(pages):
     def answer(request):
         page = pages.get(request.url.path)
@@ -327,7 +340,7 @@ def test_publish_trims_old_days_but_keeps_explained_stories(tmp_path):
         s.first_seen = NOW - timedelta(days=9)
     store.save(tmp_path, old)
     store.save(tmp_path, [story("new", section="ai"), story("noise", section="other")])
-    publish(tmp_path, BANK, {"ok": True}, NOW)
+    publish(tmp_path, [], BANK, {"ok": True}, NOW)
 
     def ids(name):
         return [s["id"] for s in json.loads((tmp_path / name).read_text())]
@@ -335,6 +348,23 @@ def test_publish_trims_old_days_but_keeps_explained_stories(tmp_path):
     assert ids("live.json") == ["new"]
     assert ids("search.json") == ["kept"]
     assert ids("stories/2026-12-15.json") == ["kept"]
+
+
+def test_topics_and_projects_remember_their_latest_day(tmp_path):
+    topics = [{"id": "dns", "name": "DNS"}, {"id": "tls", "name": "TLS"}]
+    (tmp_path / "editions").mkdir()
+    for day, stars in (("2026-12-23", 10), ("2026-12-24", 20)):
+        edition = {"date": day, "learning": {"topic": topics[0]} if stars == 10 else {},
+                   "projects": [{"name": "a/b", "stars": stars}]}
+        (tmp_path / "editions" / f"{day}.json").write_text(json.dumps(edition))
+    publish(tmp_path, topics, BANK, {"ok": True}, NOW)
+
+    def read(name):
+        return json.loads((tmp_path / name).read_text())
+
+    assert [t["day"] for t in read("topics.json")] == ["2026-12-23", ""]
+    assert read("chosen-projects.json") == [{"name": "a/b", "stars": 20, "day": "2026-12-24"}]
+    assert read("index.json")["editions"] == ["2026-12-24", "2026-12-23"]
 
 
 def test_question_bank_is_complete():
