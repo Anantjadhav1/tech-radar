@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-24T14:51:28.168209+00:00",
+  "finished": "2026-12-24T17:22:29.462238+00:00",
   "window_hours": 24,
-  "recent_articles": 165,
-  "new_stories": 1,
+  "recent_articles": 164,
+  "new_stories": 16,
   "projects": {
     "ok": true,
     "error": "",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 6
+      "recent": 9
     },
     {
       "id": "the-verge",
@@ -119,7 +119,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 12
+      "recent": 8
     },
     {
       "id": "mit-tech-review",
@@ -127,7 +127,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 4
+      "recent": 1
     },
     {
       "id": "ieee-spectrum",
@@ -143,7 +143,7 @@
       "ok": true,
       "error": "",
       "found": 15,
-      "recent": 9
+      "recent": 8
     },
     {
       "id": "inc42",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 19
+      "recent": 20
     },
     {
       "id": "yourstory",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 16
+      "recent": 18
     },
     {
       "id": "entrackr",
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 57,
-      "recent": 26
+      "found": 58,
+      "recent": 27
     },
     {
       "id": "hf-papers",

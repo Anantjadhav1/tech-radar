@@ -1,5 +1,33 @@
 [
   {
+    "id": "8dd7c6bd49ee",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Beyond drones and warehouses: where India’s physical AI opportunity lies",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "75444e3586b9",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Roblox to pay 75 million dollars to settle Texas child safety lawsuit",
+    "organisation": "Roblox"
+  },
+  {
+    "id": "a3b87378260d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "MeitY proposes rules for AI agents making payments, sharing data",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "6ae1e3f36123",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Rust 1.101.0",
+    "organisation": "Rust"
+  },
+  {
     "id": "5f0b7fea199c",
     "day": "2026-12-24",
     "section": "security",

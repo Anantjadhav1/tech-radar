@@ -1,5 +1,341 @@
 [
   {
+    "id": "a3b87378260d",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+    "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+    "date": "2026-12-24T15:28:40+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "MeitY proposes rules for AI agents making payments, sharing data",
+      "what_happened": "MeitY has flagged liability gaps around AI agents that can initiate payments and share personal data. The ministry released a consultation paper to seek stakeholder views on how to assign responsibility for AI actions. It also explores safeguards like verifiable agent identities and human approval for consequential actions.",
+      "why_it_matters": "It matters because it addresses security and accountability concerns as Indian fintech companies build infrastructure for agentic commerce. The rules could shape compliance responsibilities for businesses integrating third-party AI models.",
+      "how_it_works": "The proposed framework examines safeguards such as restricted permissions, action logs and verifiable agent identities. It suggests that responsibility across the AI value chain should depend on an actor's role, control and ability to prevent harm.",
+      "real_use": "This is used in agentic commerce where AI assistants discover products, build shopping carts and initiate transactions on behalf of users.",
+      "industry_impact": "This may bring additional compliance responsibilities for businesses integrating third-party AI models into their products.",
+      "for_you": "You can read the consultation paper and submit your comments or views to the ministry until January 31, 2027.",
+      "organisation": "MeitY",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "An artificial intelligence system that can initiate payments, share data and exercise consent on behalf of users."
+        },
+        {
+          "term": "Agentic commerce",
+          "meaning": "A system where AI assistants discover products, build shopping carts and initiate transactions on behalf of users."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+        "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+        "date": "2026-12-24T15:28:40+00:00",
+        "date_kind": "published",
+        "summary": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6ae1e3f36123",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "Rust 1.101.0",
+    "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+    "date": "2026-12-24T14:10:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 123,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 9,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Rust 1.101.0",
+      "what_happened": "The Rust team released version 1.101.0 of the programming language. This update brings new configuration options, per-function optimizations, and privacy features to Cargo.",
+      "why_it_matters": "It gives developers more control over code size, speed, privacy, and multi-threaded data sharing without extra runtime costs.",
+      "how_it_works": "Rust introduces a SyncView wrapper that lets you share types with interior mutability across threads safely. It disables access to non-Sync fields unless you have unique access, verified at compile time.",
+      "real_use": "It is used for building reliable and efficient software, helping developers manage compilation profiles and optimize specific functions for size or speed.",
+      "industry_impact": "This release continues to improve Rust for performance-sensitive and privacy-conscious software development.",
+      "for_you": "You can try the new release by running rustup update stable in your terminal.",
+      "organisation": "Rust",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Cargo",
+          "meaning": "Cargo is the package manager for Rust that handles building code and managing dependencies."
+        },
+        {
+          "term": "SyncView",
+          "meaning": "SyncView is a wrapper that helps share interior-mutable values across threads safely at compile time without runtime costs."
+        }
+      ],
+      "resources": [
+        "https://github.com/rust-lang/rust",
+        "https://github.com/rust-lang/cargo",
+        "https://github.com/rust-lang/rust-clippy"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Rust 1.101.0",
+        "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+        "date": "2026-12-24T14:10:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 123
+      }
+    ]
+  },
+  {
+    "id": "8dd7c6bd49ee",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+    "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+    "date": "2026-12-24T16:19:02+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Beyond drones and warehouses: where India’s physical AI opportunity lies",
+      "what_happened": "India's physical AI opportunity could reach $8.8 Bn by 2030, but startup funding remains concentrated in drones and warehouse robotics. Of the $837 Mn raised between 2020 and September 2026, just 0.4% went into AI models, simulation, and chips.",
+      "why_it_matters": "Funding is concentrated in finished machines while core technologies like AI models, simulation, and chips receive very little capital, creating technology gaps for startups.",
+      "how_it_works": "Physical AI allows machines to sense their surroundings and respond through physical actions. It uses sensors to capture information and actuators to move reliably based on software responses.",
+      "real_use": "Physical AI is used in warehouse robots sorting parcels, drones spraying crops, robotic arms picking objects, and robotic beds adjusting to the human body.",
+      "industry_impact": "The total addressable market could expand from $720 Mn in 2025, taking physical AI's share of India's overall AI opportunity from 3% to 7% by the end of the decade.",
+      "for_you": "As a student, you can note that India's factories, warehouses, and engineering talent provide opportunities to work on robotics, simulation tools, and data collection.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "physical AI",
+          "meaning": "Technology that allows machines to sense their surroundings and respond through physical actions."
+        },
+        {
+          "term": "simulation",
+          "meaning": "Testing tasks virtually to help robots learn before deploying them in the physical world."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Beyond Drones And Warehouses: Where India’s Physical AI Opportunity Lies",
+        "url": "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+        "date": "2026-12-24T16:19:02+00:00",
+        "date_kind": "published",
+        "summary": "India’s physical AI opportunity could reach $8.8 Bn by 2030, but startup funding remains concentrated in drones and warehouse robotics.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e9ad45b9c74b",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "New technology can diagnose four deadly diseases in an hour with little blood",
+    "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+    "date": "2026-12-24T10:20:46+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 142,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 4,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "New technology can diagnose four deadly diseases in an hour with little blood",
+        "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+        "date": "2026-12-24T10:20:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 142
+      }
+    ]
+  },
+  {
+    "id": "74049cd3f658",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "Popular to-do app Things now works with ChatGPT and Claude",
+    "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "date": "2026-12-24T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Popular to-do app Things now works with ChatGPT and Claude",
+        "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+        "date": "2026-12-24T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "75444e3586b9",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "Roblox to pay $75M to settle Texas child safety lawsuit",
+    "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+    "date": "2026-12-24T15:40:17+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {
+      "headline": "Roblox to pay 75 million dollars to settle Texas child safety lawsuit",
+      "what_happened": "Roblox agreed to pay 75 million dollars to settle a lawsuit from Texas. The lawsuit accused the company of failing to protect children from online predators and inappropriate content.",
+      "why_it_matters": "This settlement forces the company to change its platform rules and add stronger child safety protections.",
+      "how_it_works": "",
+      "real_use": "The platform is used by children to play games and interact online, where these new safety measures will apply.",
+      "industry_impact": "This case highlights the growing legal pressure on tech platforms regarding child safety and age-verification standards.",
+      "for_you": "As a computer engineering student, you can study how age-verification and parental control systems are implemented in large online platforms.",
+      "organisation": "Roblox",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Lawsuit",
+          "meaning": "A claim brought to a court of law by one party against another to be settled."
+        },
+        {
+          "term": "Age-verification",
+          "meaning": "A system used to confirm the age of a user before granting access to a platform."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+        "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+        "date": "2026-12-24T15:40:17+00:00",
+        "date_kind": "published",
+        "summary": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "09e6486243f5",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "Will Instant Househelp Get Its House In Order In 2027?",
+    "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
+    "date": "2026-12-24T14:48:07+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Will Instant Househelp Get Its House In Order In 2027?",
+        "url": "https://inc42.com/features/indias-10-min-househelp-race-the-profitability-test-for-2027/",
+        "date": "2026-12-24T14:48:07+00:00",
+        "date_kind": "published",
+        "summary": "India’s app-driven instant home-services market has spent 2026 establishing something that the broader home services industry has struggled to achieve…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "074c952df2c3",
+    "first_seen": "2026-12-24T17:22:29.462238+00:00",
+    "headline": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+    "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+    "date": "2026-12-24T15:00:23+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+        "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+        "date": "2026-12-24T15:00:23+00:00",
+        "date_kind": "published",
+        "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "3cddf2155443",
     "first_seen": "2026-12-24T14:46:16.516416+00:00",
     "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
@@ -7,7 +343,7 @@
     "date": "2026-12-24T11:33:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 443,
+    "popularity": 735,
     "section": "business",
     "importance": 8,
     "relevance": 7,
@@ -47,7 +383,70 @@
         "date": "2026-12-24T11:33:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 443
+        "popularity": 735
+      }
+    ]
+  },
+  {
+    "id": "3b32fbbdaf2d",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+    "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+    "date": "2026-12-24T13:13:53+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 8,
+    "score": 7.3,
+    "explanation": {
+      "headline": "Centre commits Rs 1,214 Cr to 23 deeptech companies",
+      "what_happened": "The Centre has committed ₹1,214.3 Cr to 23 tech companies under the second cohort of its RDI Scheme. The announcement was made by the Technology Development Board today. These projects cover areas like AI, robotics, quantum tech, and biotech.",
+      "why_it_matters": "This funding helps develop local technology capabilities and reduces import dependence. It also moves research-led innovations toward commercialisation.",
+      "how_it_works": "",
+      "real_use": "The funds are used for projects focused on indigenous AI infrastructure, humanoid robotics, quantum technologies, and advanced medical diagnostics.",
+      "industry_impact": "The RDI Scheme aims to encourage private-sector investment in research and development in strategic technology sectors.",
+      "for_you": "As a computer engineering student, you can look at these 23 selected deeptech companies for future job and skill opportunities in emerging fields.",
+      "organisation": "Technology Development Board",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Deeptech",
+          "meaning": "Technology based on substantial scientific research and high engineering innovation."
+        },
+        {
+          "term": "RDI Scheme",
+          "meaning": "A government scheme that provides research, development, and innovation support to tech companies."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+        "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+        "date": "2026-12-24T13:13:53+00:00",
+        "date_kind": "published",
+        "summary": "The Centre has committed ₹1,214.3 Cr in research, development and innovation (RDI) support to 23 tech companies under the second…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+        "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
+        "date": "2026-12-24T14:54:05+00:00",
+        "date_kind": "published",
+        "summary": "India’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects. Here’s how fresh funding could boost AI, robotics and indigenous technology.",
+        "popularity": 0
       }
     ]
   },
@@ -151,58 +550,6 @@
         "date": "2026-12-24T13:33:06+00:00",
         "date_kind": "published",
         "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "3b32fbbdaf2d",
-    "first_seen": "2026-12-24T14:46:16.516416+00:00",
-    "headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
-    "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
-    "date": "2026-12-24T13:13:53+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 6,
-    "relevance": 8,
-    "score": 6.8,
-    "explanation": {
-      "headline": "Centre commits Rs 1,214 Cr to 23 deeptech companies",
-      "what_happened": "The Centre has committed ₹1,214.3 Cr to 23 tech companies under the second cohort of its RDI Scheme. The announcement was made by the Technology Development Board today. These projects cover areas like AI, robotics, quantum tech, and biotech.",
-      "why_it_matters": "This funding helps develop local technology capabilities and reduces import dependence. It also moves research-led innovations toward commercialisation.",
-      "how_it_works": "",
-      "real_use": "The funds are used for projects focused on indigenous AI infrastructure, humanoid robotics, quantum technologies, and advanced medical diagnostics.",
-      "industry_impact": "The RDI Scheme aims to encourage private-sector investment in research and development in strategic technology sectors.",
-      "for_you": "As a computer engineering student, you can look at these 23 selected deeptech companies for future job and skill opportunities in emerging fields.",
-      "organisation": "Technology Development Board",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Deeptech",
-          "meaning": "Technology based on substantial scientific research and high engineering innovation."
-        },
-        {
-          "term": "RDI Scheme",
-          "meaning": "A government scheme that provides research, development, and innovation support to tech companies."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
-        "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
-        "date": "2026-12-24T13:13:53+00:00",
-        "date_kind": "published",
-        "summary": "The Centre has committed ₹1,214.3 Cr in research, development and innovation (RDI) support to 23 tech companies under the second…",
         "popularity": 0
       }
     ]
@@ -319,7 +666,7 @@
     "date": "2026-12-24T12:34:55+00:00",
     "date_kind": "published",
     "support": "multiple",
-    "popularity": 697,
+    "popularity": 1166,
     "section": "business",
     "importance": 6,
     "relevance": 4,
@@ -381,7 +728,7 @@
         "date": "2026-12-24T11:45:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 387
+        "popularity": 562
       },
       {
         "source_id": "hacker-news",
@@ -392,7 +739,7 @@
         "date": "2026-12-24T11:35:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 697
+        "popularity": 1166
       },
       {
         "source_id": "hacker-news",
@@ -403,7 +750,7 @@
         "date": "2026-12-24T11:28:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 127
+        "popularity": 213
       },
       {
         "source_id": "hacker-news",
@@ -414,7 +761,7 @@
         "date": "2026-12-24T11:23:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 231
+        "popularity": 295
       }
     ]
   },
@@ -738,7 +1085,7 @@
     "date": "2026-12-24T08:12:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 165,
+    "popularity": 223,
     "section": "developer",
     "importance": 5,
     "relevance": 5,
@@ -778,7 +1125,7 @@
         "date": "2026-12-24T08:12:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 165
+        "popularity": 223
       }
     ]
   },
@@ -977,7 +1324,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 10,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -996,7 +1343,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.…",
-        "popularity": 10
+        "popularity": 14
       }
     ]
   },
@@ -1220,7 +1567,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 415,
+    "popularity": 425,
     "section": "ai",
     "importance": 7,
     "relevance": 8,
@@ -1284,7 +1631,7 @@
         "date": "2026-12-24T02:13:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 415
+        "popularity": 425
       }
     ]
   },
@@ -1622,7 +1969,7 @@
     "date": "2026-12-24T06:01:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 524,
+    "popularity": 608,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
@@ -1666,7 +2013,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 524
+        "popularity": 608
       }
     ]
   },
@@ -2507,7 +2854,7 @@
     "date": "2026-12-23T19:56:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 194,
+    "popularity": 201,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -2552,7 +2899,7 @@
         "date": "2026-12-23T19:56:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 194
+        "popularity": 201
       }
     ]
   },
@@ -3048,7 +3395,7 @@
     "date": "2026-12-23T20:57:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 286,
+    "popularity": 306,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -3067,7 +3414,7 @@
         "date": "2026-12-23T20:57:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 286
+        "popularity": 306
       }
     ]
   },
@@ -3079,7 +3426,7 @@
     "date": "2026-12-23T20:45:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 124,
+    "popularity": 128,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -3121,7 +3468,7 @@
         "date": "2026-12-23T20:45:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 124
+        "popularity": 128
       }
     ]
   },
@@ -3297,7 +3644,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 79,
+    "popularity": 134,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -3341,7 +3688,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight…",
-        "popularity": 79
+        "popularity": 134
       }
     ]
   },
@@ -3853,7 +4200,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 33,
+    "popularity": 34,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -3872,7 +4219,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived…",
-        "popularity": 33
+        "popularity": 34
       }
     ]
   },
@@ -3977,7 +4324,7 @@
     "date": "2026-12-23T22:12:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 150,
+    "popularity": 159,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -3996,7 +4343,7 @@
         "date": "2026-12-23T22:12:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 150
+        "popularity": 159
       }
     ]
   },
@@ -4008,7 +4355,7 @@
     "date": "2026-12-23T17:46:50+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 467,
+    "popularity": 477,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -4027,7 +4374,7 @@
         "date": "2026-12-23T17:46:50+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 467
+        "popularity": 477
       }
     ]
   },
@@ -4466,7 +4813,7 @@
     "date": "2026-12-24T05:23:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 155,
+    "popularity": 183,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4485,7 +4832,7 @@
         "date": "2026-12-24T05:23:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 155
+        "popularity": 183
       }
     ]
   },
@@ -4582,7 +4929,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 81,
+    "popularity": 91,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4601,7 +4948,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass.…",
-        "popularity": 81
+        "popularity": 91
       }
     ]
   },
@@ -4737,7 +5084,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4756,7 +5103,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain.…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -4892,7 +5239,7 @@
     "date": "2026-12-23T23:10:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 236,
+    "popularity": 241,
     "section": "business",
     "importance": 5,
     "relevance": 3,
@@ -4934,7 +5281,7 @@
         "date": "2026-12-23T23:10:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 236
+        "popularity": 241
       }
     ]
   },
@@ -5215,7 +5562,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 31,
+    "popularity": 32,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -5234,7 +5581,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses,…",
-        "popularity": 31
+        "popularity": 32
       }
     ]
   },
@@ -5370,7 +5717,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -5389,7 +5736,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from 3D points and camera rays to language and noisy tokens for generation. The same weights build the memory offline over all views or online as views arrive. Memor keeps improving…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -5494,7 +5841,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 59,
+    "popularity": 62,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -5513,7 +5860,7 @@
         "date": "2026-12-23T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through…",
-        "popularity": 59
+        "popularity": 62
       }
     ]
   },

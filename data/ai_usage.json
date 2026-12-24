@@ -1,8 +1,8 @@
 {
   "day": "2026-12-24",
   "requests": {
-    "gemini-3.5-flash-lite": 91,
-    "gemini-3.6-flash": 7
+    "gemini-3.5-flash-lite": 97,
+    "gemini-3.6-flash": 8
   },
-  "tokens": 369540
+  "tokens": 398006
 }
