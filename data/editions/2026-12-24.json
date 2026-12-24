@@ -259,7 +259,7 @@
       "date": "2026-12-23T16:29:20+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 374,
+      "popularity": 375,
       "section": "developer",
       "importance": 6,
       "relevance": 9,
@@ -301,7 +301,7 @@
           "date": "2026-12-23T16:29:20+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 374
+          "popularity": 375
         }
       ]
     },
@@ -698,7 +698,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 399,
+        "popularity": 403,
         "section": "ai",
         "importance": 6,
         "relevance": 8,
@@ -742,7 +742,7 @@
             "date": "2026-12-24T06:01:58+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 399
+            "popularity": 403
           }
         ]
       },
@@ -1097,7 +1097,7 @@
         "date": "2026-12-23T19:56:25+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 179,
+        "popularity": 182,
         "section": "developer",
         "importance": 5,
         "relevance": 7,
@@ -1142,7 +1142,7 @@
             "date": "2026-12-23T19:56:25+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 179
+            "popularity": 182
           }
         ]
       },
@@ -1593,6 +1593,11 @@
     {
       "headline": "Anthropic removed criticism of the company from Claude's pretraining data [pdf]",
       "url": "https://assets.claude.com/7996e9381a207d0a7254bfc3aa6d8a39cb4f5fa9.pdf#page=149",
+      "source": "Hacker News"
+    },
+    {
+      "headline": "Paged Out Issue #10 [pdf]",
+      "url": "https://pagedout.institute/download/PagedOut_010.pdf",
       "source": "Hacker News"
     }
   ]

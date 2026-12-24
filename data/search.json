@@ -28,6 +28,13 @@
     "organisation": "MongoDB"
   },
   {
+    "id": "1a0466c9116c",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "India data centre capacity grows to 1800 megawatts",
+    "organisation": "Ministry of Electronics and Information Technology"
+  },
+  {
     "id": "2dccc8215358",
     "day": "2026-12-24",
     "section": "business",
@@ -61,6 +68,48 @@
     "section": "business",
     "headline": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
     "organisation": "Sarvam AI"
+  },
+  {
+    "id": "62111a515ee8",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Websitebench tests if ai agents can rebuild websites through browser exploration",
+    "organisation": ""
+  },
+  {
+    "id": "7221b91479e8",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "See2work benchmarks working agents in realistic visual workspaces",
+    "organisation": ""
+  },
+  {
+    "id": "2afce11c2a98",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Agent-Venus improves safety and capability in efficient AI agents",
+    "organisation": ""
+  },
+  {
+    "id": "fdb07cdf1323",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Dedicated memory writers for long term artificial intelligence agents",
+    "organisation": ""
+  },
+  {
+    "id": "42cba7d10b8b",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Sam Altman proposes a new federal agency for artificial intelligence safety",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "968d9432460e",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Casio confirms data breach at third-party provider Yotpo",
+    "organisation": "Casio"
   },
   {
     "id": "59498d7a74b6",
@@ -147,6 +196,13 @@
     "organisation": "Anthropic"
   },
   {
+    "id": "8691ea405c60",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Crypto wallets linked to Trump and family money transfers uncovered",
+    "organisation": "World Liberty Financial"
+  },
+  {
     "id": "be00dbf51196",
     "day": "2026-12-24",
     "section": "ai",
@@ -159,6 +215,13 @@
     "section": "security",
     "headline": "InfraTrust warns of exploited network device flaws and AI attacks",
     "organisation": "Eclypsium"
+  },
+  {
+    "id": "f6c17660a528",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Ride hailing startup Shoffr halts services amid financial trouble",
+    "organisation": "Shoffr"
   },
   {
     "id": "a56373268140",
@@ -196,6 +259,13 @@
     "organisation": ""
   },
   {
+    "id": "b19ba3d4f7a2",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "How skills-based hiring is changing recruitment in India",
+    "organisation": ""
+  },
+  {
     "id": "9bb66e19fe0d",
     "day": "2026-12-24",
     "section": "business",
@@ -221,6 +291,13 @@
     "day": "2026-12-24",
     "section": "ai",
     "headline": "OpenAI resumes testing its experimental EIM-1 model",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "2d8922f8f7ae",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "OpenAI previews AI model for editable 3D animations and worlds",
     "organisation": "OpenAI"
   }
 ]
