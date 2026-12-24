@@ -10,14 +10,14 @@ jobs:
     timeout-minutes: 5
     steps:
       - run: |
-          for page in today live learn archive status; do
-            echo "== $page"
-            google-chrome --headless=new --no-sandbox --virtual-time-budget=15000 --enable-logging=stderr --dump-dom "https://anantjadhav1.github.io/tech-radar/#/$page" 2>err.txt > out.html || true
-            grep -oE '<h1>[^<]*' out.html; grep -oE 'class="(story|question|blip)[ "]' out.html | sort | uniq -c
-            grep -iE "console|refused|error:.*(js|css)" err.txt | head -5 || true
+          look() {
+            google-chrome --headless=new --no-sandbox --user-data-dir=$(mktemp -d) --virtual-time-budget=15000 --enable-logging=stderr --dump-dom "https://anantjadhav1.github.io/tech-radar/#/$1" 2>err-$2.txt > out-$2.html || true
+            echo "== $1 | $(grep -oE '<h1>[^<]*' out-$2.html) | $(grep -oE 'class="(story|question|blip|tile|sheet project)[ "]' out-$2.html | sort | uniq -c | tr '\n' ' ') | $(grep -iE 'console|refused|error:.*(js|css)' err-$2.txt | head -3)"
+          }
+          i=0
+          for page in home news news/ai news/inventions news/developer news/security news/business news/latest learn learn/revision learn/topics interview interview/dsa projects library library/editions status; do
+            i=$((i+1)); look $page $i &
+            [ $((i % 6)) = 0 ] && wait
           done
-          echo "== newest"
-          grep -c "Untick a subject" <(google-chrome --headless=new --no-sandbox --virtual-time-budget=15000 --dump-dom "https://anantjadhav1.github.io/tech-radar/#/learn" 2>/dev/null)
-          curl -s https://anantjadhav1.github.io/tech-radar/data/index.json | head -c 400
-          echo; echo "== links"
-          curl -sL https://raw.githubusercontent.com/Anantjadhav1/tech-radar/main/learning.toml | grep -oP '^url = "\K[^"]+' | sort -u | xargs -P 10 -I{} sh -c 'echo "$(curl -sLo /dev/null -m 15 -A "Mozilla/5.0" -w "%{http_code}" "{}") {}"' | grep -v ^200 || echo "all links open"
+          wait
+          curl -s https://anantjadhav1.github.io/tech-radar/data/index.json | head -c 200
