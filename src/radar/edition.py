@@ -1,25 +1,24 @@
 """Builds the morning edition: the day's best stories, projects and one thing to learn."""
 
-import argparse
 import json
 import os
-import tomllib
-from datetime import UTC, datetime, timedelta
+from datetime import datetime, timedelta
 from pathlib import Path
 
 import httpx
 
 from . import store
-from .fetch import make_client
 from .gemini import WRITER, Gemini, GeminiError
 from .models import Story
-from .preview import to_markdown
+from .questions import pick
 from .rank import as_lines
 
+READY_FROM_HOUR = 8  # Indian time, so the edition is out well before 10 AM
 TOP_STORIES = 10
-TOP_PER_SECTION = 4
+# The most places each section can take in the top ten.
+TOP_PER_SECTION = {"ai": 4, "inventions": 3, "developer": 3, "security": 2, "business": 2}
+SECTIONS = list(TOP_PER_SECTION)
 PER_SECTION = 3
-SECTIONS = ["ai", "inventions", "developer", "security", "business"]
 MAX_WINDOW = timedelta(hours=48)
 PROJECTS_ASKED = 12
 PROJECTS_SHOWN = 4
@@ -130,7 +129,7 @@ def pick_stories(stories: list[Story]) -> tuple[list[Story], dict[str, list[Stor
     top, count = [], dict.fromkeys(SECTIONS, 0)
     for story in best_first:
         # The limit keeps one busy section from filling the whole top ten.
-        if len(top) < TOP_STORIES and count[story.section] < TOP_PER_SECTION:
+        if len(top) < TOP_STORIES and count[story.section] < TOP_PER_SECTION[story.section]:
             top.append(story)
             count[story.section] += 1
     rest = [s for s in best_first if s not in top]
@@ -199,65 +198,65 @@ def pick_learning(
     return {"topic": topic, **answer, "terms": terms[:3]}
 
 
-def build(data: Path, topics: list[dict], client, gemini: Gemini, now: datetime) -> dict:
-    today = f"{now.astimezone(store.IST):%Y-%m-%d}"
-    editions = [e for e in recent_editions(data) if e["date"] != today]
-    start = window_start(editions, now)
-    in_window = [s for s in store.load_recent(data, now) if start < s.first_seen <= now]
-    explained = [s for s in in_window if s.explanation and s.section in SECTIONS]
-    top, more = pick_stories(explained)
+def is_due(now: datetime) -> bool:
+    return now.astimezone(store.IST).hour >= READY_FROM_HOUR
 
-    # Important news we could not read is still worth a link.
-    unread = [s for s in in_window if s.basis == "none" and s.section in SECTIONS]
-    unread.sort(key=lambda s: s.score, reverse=True)
+
+def update(
+    data: Path, topics: list[dict], bank: dict, client, gemini: Gemini, now: datetime
+) -> dict:
+    """Create today's edition, or complete and refresh the one that exists.
+
+    Every run calls this, so a missed or failed morning run repairs itself.
+    """
+    day = now.astimezone(store.IST).date()
+    path = data / "editions" / f"{day}.json"
+    editions = [e for e in recent_editions(data) if e["date"] != str(day)]
+    stories = store.load_recent(data, now)
+    if path.exists():
+        edition = json.loads(path.read_text(encoding="utf-8"))
+    else:
+        edition = {"date": str(day), "built": now.isoformat(), "top": [], "projects": [],
+                   "learning": {}, "questions": pick(bank, day)}
+
+    if len(edition["top"]) < TOP_STORIES:
+        start = window_start(editions, now)
+        in_window = [
+            s for s in stories if start < s.first_seen <= now and s.section in SECTIONS
+        ]
+        top, more = pick_stories([s for s in in_window if s.explanation])
+        # Important news we could not read is still worth a link.
+        unread = sorted(
+            (s for s in in_window if s.basis == "none"), key=lambda s: s.score, reverse=True
+        )
+        edition |= {
+            "window_start": start.isoformat(),
+            "window_end": now.isoformat(),
+            "top": [s.to_dict() for s in top],
+            "sections": {name: [s.to_dict() for s in group] for name, group in more.items()},
+            "links_only": [
+                {"headline": s.lead.title, "url": s.lead.url, "source": s.lead.source_name}
+                for s in unread[:5]
+            ],
+        }
+    else:
+        # Bring in corrections and new sources that arrived since it was built.
+        latest = {s.id: s.to_dict() for s in stories}
+        for group in (edition["top"], *edition["sections"].values()):
+            group[:] = [latest.get(s["id"], s) for s in group]
 
     problems = []
-    projects, learning = [], {}
-    try:
-        projects = pick_projects(data, editions, client, gemini)
-    except GeminiError as error:
-        problems.append(f"projects: {error}")
-    try:
-        if top:
-            learning = pick_learning(topics, editions, top, gemini)
-    except GeminiError as error:
-        problems.append(f"learning: {error}")
+    if not edition["projects"]:
+        try:
+            edition["projects"] = pick_projects(data, editions, client, gemini)
+        except GeminiError as error:
+            problems.append(f"projects: {error}")
+    if not edition["learning"] and edition["top"]:
+        chosen = [Story.from_dict(s) for s in edition["top"]]
+        try:
+            edition["learning"] = pick_learning(topics, editions, chosen, gemini)
+        except GeminiError as error:
+            problems.append(f"learning: {error}")
 
-    edition = {
-        "date": today,
-        "built": now.isoformat(),
-        "window_start": start.isoformat(),
-        "window_end": now.isoformat(),
-        "top": [s.to_dict() for s in top],
-        "sections": {name: [s.to_dict() for s in group] for name, group in more.items()},
-        "links_only": [
-            {"headline": s.lead.title, "url": s.lead.url, "source": s.lead.source_name}
-            for s in unread[:5]
-        ],
-        "projects": projects,
-        "learning": learning,
-        "problems": problems,
-    }
-    store.write_json(data / "editions" / f"{today}.json", edition)
-    return edition
-
-
-def main() -> None:
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--data", type=Path, default=Path("data"))
-    parser.add_argument("--topics", type=Path, default=Path("learning.toml"))
-    parser.add_argument("--preview", type=Path, help="also write a readable copy here")
-    options = parser.parse_args()
-
-    topics = tomllib.loads(options.topics.read_text(encoding="utf-8"))["topic"]
-    gemini = Gemini(options.data)
-    with make_client() as client:
-        edition = build(options.data, topics, client, gemini, datetime.now(UTC))
-    if options.preview:
-        options.preview.write_text(to_markdown(edition), encoding="utf-8")
-
-    more = sum(len(group) for group in edition["sections"].values())
-    print(f"Edition {edition['date']}: {len(edition['top'])} top stories, {more} more")
-    for problem in edition["problems"]:
-        print(f"  Problem: {problem}")
-    print(f"AI requests today: {gemini.usage['requests']}")
+    store.write_json(path, edition)
+    return {"top": len(edition["top"]), "problems": problems}

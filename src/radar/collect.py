@@ -87,6 +87,17 @@ def collect(sources, client, data: Path, now: datetime, hours: int = 24) -> dict
     return status
 
 
+def report(status: dict) -> int:
+    """Print what each source gave. Returns how many failed."""
+    for source in status["sources"]:
+        result = f"{source['recent']:>3} of {source['found']:>3}"
+        print(f"{source['name']:<28}{result if source['ok'] else source['error']}")
+    projects = status["projects"]
+    print(f"{'GitHub projects':<28}{projects['error'] or projects['found']}")
+    print(f"{status['recent_articles']} recent articles, {status['new_stories']} new stories")
+    return sum(not s["ok"] for s in status["sources"])
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--sources", type=Path, default=Path("sources.toml"))
@@ -102,14 +113,9 @@ def main() -> None:
             datetime.now(UTC),
             options.hours,
         )
+    if report(status) > len(status["sources"]) / 2:
+        sys.exit("Most sources failed, so this run cannot be trusted")
 
-    for source in status["sources"]:
-        result = f"{source['recent']:>3} of {source['found']:>3}"
-        print(f"{source['name']:<28}{result if source['ok'] else source['error']}")
-    projects = status["projects"]
-    print(f"{'GitHub projects':<28}{projects['error'] or projects['found']}")
-    print(f"{status['recent_articles']} recent articles, {status['new_stories']} new stories")
 
-    failed = sum(not s["ok"] for s in status["sources"])
-    if failed > len(status["sources"]) / 2:
-        sys.exit(f"{failed} sources failed, so this run cannot be trusted")
+if __name__ == "__main__":
+    main()

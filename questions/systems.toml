@@ -1,0 +1,309 @@
+[[question]]
+topic = "Processes"
+level = "Easy"
+question = "What is the difference between a process and a thread?"
+idea = "A process is a house. Threads are people living in it who share the kitchen."
+answer = "A process is a running program with its own memory. Threads run inside a process and share its memory, but each has its own stack and registers. Threads are cheaper to create and to switch, but one faulty thread can crash the whole process."
+example = '''
+A browser may run each site in its own process, so one
+crash does not close everything. Inside a process, several
+threads handle drawing, network and scripts.
+'''
+follow_up = "What do threads of one process share? (Code, global data, heap and open files.)"
+
+[[question]]
+topic = "TCP and UDP"
+level = "Easy"
+question = "What is the difference between TCP and UDP?"
+idea = "TCP is a registered letter. UDP is a postcard."
+answer = "TCP sets up a connection, delivers data in order and sends lost data again. UDP sends separate packets with no such promise, so it has less delay and overhead. Web pages over HTTP/1.1 and HTTP/2, email and file transfer use TCP. Live calls, games and DNS often use UDP."
+example = '''
+Video call: a lost packet is a tiny glitch, but waiting
+for it would freeze the picture. So UDP fits better.
+'''
+follow_up = "What does HTTP/3 run on? (QUIC, which is built on UDP and adds its own reliability.)"
+
+[[question]]
+topic = "Deadlock"
+level = "Medium"
+question = "What is a deadlock, and which four conditions cause it?"
+idea = "Two people each hold one key and wait for the other's key, forever."
+answer = "A deadlock needs four conditions together: mutual exclusion, hold and wait, no preemption, and circular wait. Breaking any one prevents it. In practice I always take locks in the same order, which removes the circular wait."
+example = '''
+Thread 1: lock A, then wants B
+Thread 2: lock B, then wants A      -> deadlock
+Fix: both take A first, then B
+'''
+follow_up = "How do databases deal with deadlocks? (They detect the cycle and cancel one transaction, which can then retry.)"
+
+[[question]]
+topic = "How the web works"
+level = "Medium"
+question = "What happens when you type a web address and press Enter?"
+idea = "Find the address, open a connection, agree on encryption, ask, and draw."
+answer = "The browser finds the IP address using its caches or DNS. It opens a TCP connection and does a TLS handshake for HTTPS. It sends an HTTP request, and the server replies with HTML. The browser reads it, fetches CSS, scripts and images, and draws the page."
+example = '''
+example.com -> DNS -> IP address
+TCP handshake -> TLS handshake
+GET / -> 200 OK + HTML -> more files -> page
+'''
+follow_up = "What makes the second visit faster? (Cached DNS answers and files, and connections that can be reused.)"
+
+[[question]]
+topic = "Virtual memory"
+level = "Medium"
+question = "What is virtual memory?"
+idea = "Every program thinks it has the whole memory. The system quietly maps pages to real places."
+answer = "Each process uses virtual addresses, which the hardware translates to physical ones with page tables. This isolates processes from each other and lets the system use more memory than physically exists, by keeping some pages on disk. A small cache called the TLB makes translation fast."
+example = '''
+Address 0x1000 in program A and 0x1000 in program B
+lead to two different places in real memory.
+'''
+follow_up = "What is a page fault? (The page is not in memory, so the system must load it before continuing.)"
+
+[[question]]
+topic = "TCP handshake"
+level = "Medium"
+question = "Explain the TCP three-way handshake."
+idea = "Can you hear me? Yes, can you hear me? Yes. Now talk."
+answer = "The client sends SYN with its starting sequence number. The server answers SYN-ACK, confirming it and giving its own number. The client sends ACK. Both sides now know that each direction works and where the numbering starts."
+example = '''
+Client -> SYN, seq=100
+Server -> SYN-ACK, seq=300, ack=101
+Client -> ACK, ack=301
+'''
+follow_up = "What is a SYN flood attack? (Many SYNs without the final ACK fill the server's table of half-open connections. SYN cookies help.)"
+
+[[question]]
+topic = "Synchronisation"
+level = "Medium"
+question = "What is a race condition, and how do you prevent it?"
+idea = "Two people edit the same number at once, and one change is lost."
+answer = "A race condition is when the result depends on the timing of threads that share data. I prevent it by protecting the critical section with a lock, by using atomic operations, or by not sharing changeable data."
+example = '''
+count = count + 1 is three steps: read, add, write.
+Thread 1 reads 5, thread 2 reads 5,
+both write 6. One increment is lost.
+'''
+follow_up = "What is the difference between a mutex and a semaphore? (A mutex admits one holder. A semaphore admits up to n.)"
+
+[[question]]
+topic = "HTTP"
+level = "Easy"
+question = "What do the HTTP status code groups 2xx, 3xx, 4xx and 5xx mean?"
+idea = "Success, go elsewhere, you made a mistake, we made a mistake."
+answer = "2xx means success, 3xx means redirect, 4xx means a problem with the client's request, and 5xx means the server failed. This tells you where to look first. For example, 401 means not signed in, and 403 means signed in but not allowed."
+example = '''
+200 OK           201 Created       301 Moved Permanently
+400 Bad Request  404 Not Found     429 Too Many Requests
+500 Server Error 503 Unavailable
+'''
+follow_up = "Which ones is it sensible to retry? (429 and 503, after a wait. Most other 4xx will fail again.)"
+
+[[question]]
+topic = "CPU scheduling"
+level = "Medium"
+question = "Compare First Come First Served, Shortest Job First and Round Robin scheduling."
+idea = "A queue, the quickest first, or a short turn for everyone."
+answer = "First Come First Served is simple, but one long job makes everyone wait. Shortest Job First gives the lowest average waiting time, but long jobs may starve and lengths are hard to know. Round Robin gives each process a small time slice, which feels responsive but costs more switches."
+example = '''
+Jobs of 24, 3 and 3 ms arriving together:
+First come:     waits 0, 24, 27  -> average 17
+Shortest first: waits 0, 3, 6    -> average 3
+'''
+follow_up = "What happens if the Round Robin slice is too small? (The CPU spends much of its time switching.)"
+
+[[question]]
+topic = "HTTPS"
+level = "Medium"
+question = "How does HTTPS keep data safe?"
+idea = "First check identity and agree on a secret, then use the secret to lock everything."
+answer = "HTTPS is HTTP inside TLS. The server proves who it is with a certificate signed by a trusted authority. Both sides then agree on a shared key using public-key methods, and use fast symmetric encryption for the data. This gives secrecy, integrity and proof of the server's identity."
+example = '''
+Public-key methods: slow, used only to agree on the key
+Symmetric encryption, such as AES: fast, used for the data
+'''
+follow_up = "Does HTTPS hide which site you visit? (Not fully. The IP address, and often the site name, can still be seen.)"
+
+[[question]]
+topic = "Memory"
+level = "Medium"
+question = "What is the difference between paging and segmentation?"
+idea = "Paging cuts memory into equal tiles. Segmentation cuts it by meaning."
+answer = "Paging divides memory into fixed-size pages, so any free frame fits. It avoids external fragmentation but wastes a little inside the last page. Segmentation uses variable-size parts such as code and stack, which match the program but leave gaps. Modern systems mainly use paging."
+example = '''
+Page size 4 KB, program 10 KB: 3 pages = 12 KB
+2 KB is unused inside the last page: internal fragmentation
+'''
+follow_up = "Why use huge pages? (Fewer pages mean fewer TLB misses for programs that use much memory.)"
+
+[[question]]
+topic = "DNS"
+level = "Medium"
+question = "How does DNS find the IP address of a website?"
+idea = "Ask a helper, who asks the root, then .com, then the site's own server."
+answer = "The computer checks its cache, then asks a recursive resolver. The resolver asks a root server, which points to the server for .com, which points to the site's authoritative server, which gives the address. The answer is cached for a time called the TTL."
+example = '''
+$ dig +trace example.com
+.             -> root servers
+com.          -> .com servers
+example.com.  -> final answer with its TTL
+'''
+follow_up = "You changed a DNS record, but some users still see the old site. Why? (Resolvers keep the old answer until its TTL ends.)"
+
+[[question]]
+topic = "Page replacement"
+level = "Medium"
+question = "When memory is full, how does the system choose which page to remove?"
+idea = "Remove the page that is least likely to be needed soon. The past is the best clue."
+answer = "The best possible choice is the page used furthest in the future, but that cannot be known. LRU removes the least recently used page and works well, though exact LRU is costly, so systems use approximations such as the clock algorithm. FIFO is simple but may remove a busy page."
+example = '''
+3 frames, pages 1 2 3 1 4
+FIFO removes 1 (oldest), although it was just used
+LRU  removes 2 (not used for the longest time)
+'''
+follow_up = "What is thrashing? (The system spends more time moving pages than doing work, because memory is too small.)"
+
+[[question]]
+topic = "Layers"
+level = "Easy"
+question = "What are the layers of the TCP/IP model, and what does each do?"
+idea = "Each layer puts the data in its own envelope and passes it down."
+answer = "The application layer holds protocols such as HTTP and DNS. The transport layer, TCP or UDP, connects programs using ports. The internet layer, IP, moves packets between networks. The link layer, such as Ethernet or Wi-Fi, moves frames between neighbouring devices."
+example = '''
+HTTP request
+ inside a TCP segment  (ports)
+  inside an IP packet  (IP addresses)
+   inside a Wi-Fi frame (MAC addresses)
+'''
+follow_up = "At which layer does a router work? (The internet layer. A switch works at the link layer.)"
+
+[[question]]
+topic = "Context switching"
+level = "Medium"
+question = "What is a context switch, and why is it expensive?"
+idea = "Putting one book away, with a bookmark, and opening another."
+answer = "The CPU saves the state of the running process or thread, such as its registers, and loads another. The switch itself takes time, and afterwards the caches and the TLB may be cold, which slows the next program. Too many switches waste CPU time."
+example = '''
+1,000 threads on 8 cores: at most 8 run at once,
+and the system keeps switching between the others.
+A pool of about 8 busy threads often does better.
+'''
+follow_up = "Why is switching between threads of one process cheaper? (They share memory, so the address space stays the same.)"
+
+[[question]]
+topic = "IP addressing"
+level = "Medium"
+question = "What does /24 mean in 192.168.1.0/24, and how many devices fit?"
+idea = "The number says how many bits belong to the network. The rest are for devices."
+answer = "The first 24 of the 32 bits identify the network, and 8 bits are left for devices, which gives 256 addresses. Two are reserved, for the network itself and for broadcast, so 254 devices fit."
+example = '''
+/24 -> 2^8 - 2 = 254 devices
+/26 -> 2^6 - 2 = 62 devices
+/30 -> 2^2 - 2 = 2 devices, for a link between two routers
+'''
+follow_up = "What does NAT do? (It lets many private addresses share one public address.)"
+
+[[question]]
+topic = "Linux"
+level = "Easy"
+question = "A Linux server is slow. Which commands do you use first?"
+idea = "Check CPU, memory, disk and logs before guessing."
+answer = "I use top or htop for CPU and memory by process, free -h for memory, df -h for full disks, and ss -tulpn for open ports. Then I read the logs with journalctl or tail -f. This shows which resource is short."
+example = '''
+top                      which process uses the CPU
+free -h                  memory left
+df -h                    disk space left
+journalctl -u nginx -f   live log of one service
+'''
+follow_up = "What is the difference between kill and kill -9? (kill asks the process to end. kill -9 forces it, with no clean-up.)"
+
+[[question]]
+topic = "Load balancing"
+level = "Medium"
+question = "What does a load balancer do?"
+idea = "A person at the entrance who sends each customer to a free counter."
+answer = "It spreads requests over several servers and stops sending to one that fails its health check. It can choose in turn, by the fewest connections, or by hashing the client. It works at the transport layer, or at the application layer, where it can route by path."
+example = '''
+/api/*     -> application servers
+/images/*  -> file servers
+Server 2 fails its check -> removed until it recovers
+'''
+follow_up = "What breaks if sessions are kept in one server's memory? (The next request may go elsewhere. Keep them in Redis or a database.)"
+
+[[question]]
+topic = "System calls"
+level = "Medium"
+question = "What is a system call?"
+idea = "A program asks the kernel to do something it may not do itself."
+answer = "Programs run in user mode and cannot touch hardware directly. A system call switches the CPU into kernel mode, the kernel checks the request and does the work, then returns. Reading files, creating processes and network access all use system calls."
+example = '''
+$ strace -c ls
+shows calls such as openat, read, write, mmap
+Python's open("a.txt") ends in the openat system call
+'''
+follow_up = "Why does reading a file one byte at a time perform badly? (Each read may cost a system call. Buffering groups them.)"
+
+[[question]]
+topic = "Inter-process communication"
+level = "Medium"
+question = "How can two processes exchange data?"
+idea = "They live in separate houses, so they need a letterbox or a shared garden."
+answer = "Through pipes, sockets, message queues, shared memory or files. Shared memory is fastest because nothing is copied, but it needs synchronisation. Sockets also work between different machines."
+example = '''
+cat access.log | grep 404 | wc -l
+Three processes connected by two pipes
+'''
+follow_up = "Why do microservices use HTTP or message queues and not shared memory? (They run on different machines.)"
+
+[[question]]
+topic = "Containers"
+level = "Medium"
+question = "What is the difference between a container and a virtual machine?"
+idea = "A virtual machine is a separate house. A container is a flat in a shared building."
+answer = "A virtual machine includes a whole operating system and runs on virtual hardware. Containers share the host's kernel and are separated with Linux namespaces and cgroups. Containers start faster and use less, while virtual machines give stronger isolation."
+example = '''
+Namespaces: what a container can see (processes, network)
+Cgroups:    how much it can use (CPU, memory)
+'''
+follow_up = "How do Linux containers run on Windows or Mac? (Inside a small Linux virtual machine.)"
+
+[[question]]
+topic = "WebSockets"
+level = "Medium"
+question = "How can a web page show live updates? Compare polling and WebSockets."
+idea = "Keep asking \"anything new?\", or keep the line open."
+answer = "With polling, the page asks at fixed times. It is simple and works everywhere, but updates come late and many requests bring nothing. A WebSocket keeps one two-way connection open, which suits chat and games. Server-sent events are a simple one-way choice."
+example = '''
+News every two hours   -> polling every few minutes is enough
+Live cricket score     -> server-sent events
+Chat or multiplayer    -> WebSocket
+'''
+follow_up = "What is harder about WebSockets on a large scale? (Many open connections, and routing messages between servers.)"
+
+[[question]]
+topic = "File systems"
+level = "Medium"
+question = "What is an inode, and what is the difference between a hard link and a symbolic link?"
+idea = "The inode is the file. A name is only a label that points to it."
+answer = "In Unix file systems an inode stores a file's details and where its data is, but not its name. A hard link is another name for the same inode. A symbolic link is a small file holding a path, so it breaks if the target is removed or moved."
+example = '''
+ln  notes.txt hard.txt      same inode
+ln -s notes.txt soft.txt    stores the path "notes.txt"
+rm notes.txt
+cat hard.txt   works        cat soft.txt   fails
+'''
+follow_up = "Why can a disk be full although df shows free space? (It may have run out of inodes. Check df -i.)"
+
+[[question]]
+topic = "CORS"
+level = "Medium"
+question = "What is CORS, and why does a request work in Postman but fail in the browser?"
+idea = "The browser protects its user by asking the other site for permission."
+answer = "By default a browser does not let scripts on one origin read responses from another. CORS is a set of response headers with which a server allows chosen origins. Postman is not a browser and does not apply this rule, so the request works there."
+example = '''
+Page:   https://app.example.com
+API:    https://api.example.com
+Header: Access-Control-Allow-Origin: https://app.example.com
+'''
+follow_up = "Does CORS protect the API from attackers? (No. It is a browser rule. The API still needs authentication.)"

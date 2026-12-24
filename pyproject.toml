@@ -10,8 +10,7 @@ dev = ["pytest>=8"]
 
 [project.scripts]
 radar-collect = "radar.collect:main"
-radar-explain = "radar.explain:main"
-radar-edition = "radar.edition:main"
+radar-update = "radar.update:main"
 
 [build-system]
 requires = ["setuptools>=75"]

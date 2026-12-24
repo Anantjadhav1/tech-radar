@@ -1,0 +1,384 @@
+[[question]]
+topic = "Data types"
+level = "Easy"
+question = "What is the difference between a list and a tuple?"
+idea = "A list is a shopping list you keep editing. A tuple is a fixed record, such as a date of birth."
+answer = "Lists can be changed after creation and tuples cannot. Because tuples are fixed, they can be dictionary keys if everything inside them is hashable, and they use slightly less memory. I use a tuple for a fixed group of values and a list for a collection that changes."
+example = '''
+point = (3, 4)
+distances = {point: 5.0}     # fine
+distances = {[3, 4]: 5.0}    # TypeError: unhashable type: 'list'
+'''
+follow_up = "Can a tuple contain a list that changes? (Yes. The tuple still holds the same list, but it is then not hashable.)"
+
+[[question]]
+topic = "Functions"
+level = "Medium"
+question = "What does this print, and why? def add(x, items=[]): items.append(x); return items"
+idea = "Default values are created once, when the function is defined, not each time it is called."
+answer = "All calls without a second argument share the same list, so add(1) returns [1] and add(2) returns [1, 2]. The fix is to use None as the default and create the list inside the function."
+example = '''
+def add(x, items=None):
+    if items is None:
+        items = []
+    items.append(x)
+    return items
+'''
+follow_up = "Is a default of 0 or \"\" a problem? (No, because those values cannot be changed in place.)"
+
+[[question]]
+topic = "Identity and equality"
+level = "Easy"
+question = "What is the difference between == and is?"
+idea = "Two identical twins look equal, but they are not the same person."
+answer = "== compares values, and is checks whether both names refer to the same object in memory. I use is only for single objects such as None, and == for values."
+example = '''
+a = [1, 2]
+b = [1, 2]
+a == b      # True, same contents
+a is b      # False, two objects
+'''
+follow_up = "Why can small integers seem equal with is? (CPython reuses some small integers. It is a detail you should not rely on.)"
+
+[[question]]
+topic = "Copying"
+level = "Medium"
+question = "What is the difference between a shallow copy and a deep copy?"
+idea = "A shallow copy makes a new box holding the same things. A deep copy also copies the things."
+answer = "A shallow copy creates a new outer object but keeps references to the same inner objects, so a change to an inner list shows in both. A deep copy, from copy.deepcopy, copies everything inside as well."
+example = '''
+import copy
+a = [[1], [2]]
+b = copy.copy(a)
+c = copy.deepcopy(a)
+a[0].append(9)
+b[0]   # [1, 9]
+c[0]   # [1]
+'''
+follow_up = "Does slicing with a[:] make a deep copy? (No, it is shallow.)"
+
+[[question]]
+topic = "Generators"
+level = "Medium"
+question = "What is a generator, and why would you use one?"
+idea = "A generator hands you one item at a time, instead of preparing the whole pile first."
+answer = "A generator is a function that uses yield. It produces values when asked and remembers where it stopped, so it uses very little memory. It suits large files and streams. It can be used only once."
+example = '''
+def errors(path):
+    with open(path) as f:
+        for line in f:
+            if "ERROR" in line:
+                yield line
+
+for line in errors("app.log"):   # never loads the whole file
+    print(line)
+'''
+follow_up = "What is the difference between [x for x in data] and (x for x in data)? (The first builds a list, the second is a generator.)"
+
+[[question]]
+topic = "Decorators"
+level = "Medium"
+question = "What is a decorator? Write one that measures how long a function takes."
+idea = "A wrapper around a function that adds something before or after, without changing the function."
+answer = "A decorator takes a function and returns a new one that adds behaviour. @timed above a function means func = timed(func). Common uses are logging, access checks, caching and web routes."
+example = '''
+import time
+from functools import wraps
+
+def timed(func):
+    @wraps(func)
+    def wrapper(*args, **kwargs):
+        start = time.perf_counter()
+        result = func(*args, **kwargs)
+        print(func.__name__, time.perf_counter() - start)
+        return result
+    return wrapper
+'''
+follow_up = "What does functools.wraps do? (It keeps the original function's name and documentation.)"
+
+[[question]]
+topic = "Arguments"
+level = "Easy"
+question = "What do *args and **kwargs mean?"
+idea = "They collect any extra arguments: *args into a tuple, **kwargs into a dictionary."
+answer = "*args gathers extra positional arguments into a tuple, and **kwargs gathers extra keyword arguments into a dictionary. The names are only a habit; the stars matter. In a call, the stars do the reverse and unpack a sequence or dictionary."
+example = '''
+def show(*args, **kwargs):
+    print(args, kwargs)
+
+show(1, 2, city="Pune")     # (1, 2) {'city': 'Pune'}
+nums = [1, 2]
+print(*nums)                # same as print(1, 2)
+'''
+follow_up = "What does a single * in def f(a, *, b) mean? (b can be given only by name.)"
+
+[[question]]
+topic = "Concurrency"
+level = "Hard"
+question = "What is the GIL, and how does it affect threads?"
+idea = "In standard CPython, one lock lets only one thread run Python code at a time."
+answer = "The Global Interpreter Lock lets one thread at a time run Python bytecode. Threads still help with waiting tasks such as network calls, because the lock is released while waiting. For heavy calculation I use multiple processes. There is also a separate free-threaded build of Python without the GIL, first offered in version 3.13."
+example = '''
+Downloading 100 pages: threads or asyncio help
+Resizing 100 images in pure Python: use ProcessPoolExecutor
+'''
+follow_up = "Why can NumPy run faster even with the GIL? (Its heavy work runs in C, which can release the lock.)"
+
+[[question]]
+topic = "Comprehensions"
+level = "Easy"
+question = "Count how often each word appears in a sentence, in a Pythonic way."
+idea = "Counting is so common that the standard library has a tool for it."
+answer = "I split the text and use collections.Counter, which is a dictionary made for counting. By hand I would use a dictionary with get(word, 0) + 1. Both take O(n) time."
+example = '''
+from collections import Counter
+words = "to be or not to be".split()
+Counter(words).most_common(2)    # [('to', 2), ('be', 2)]
+
+counts = {}
+for w in words:
+    counts[w] = counts.get(w, 0) + 1
+'''
+follow_up = "How would you ignore case and punctuation? (Lower the text and use re.findall(r\"\\w+\", text).)"
+
+[[question]]
+topic = "Errors"
+level = "Easy"
+question = "Explain try, except, else and finally."
+idea = "Try the risky part, handle failure, do the next step only on success, and always clean up."
+answer = "try holds code that may fail, except handles a specific error, else runs only when there was no error, and finally always runs. I catch specific exceptions, because a bare except also hides real bugs."
+example = '''
+try:
+    value = int(text)
+except ValueError:
+    print("Not a number")
+else:
+    print("Double is", value * 2)
+finally:
+    print("Done")
+'''
+follow_up = "What happens if both try and finally return a value? (The value from finally wins, so avoid returning there.)"
+
+[[question]]
+topic = "Context managers"
+level = "Medium"
+question = "What does the with statement do?"
+idea = "It promises to clean up, even when something goes wrong in the middle."
+answer = "with uses a context manager. It calls __enter__ at the start and __exit__ at the end, even if an exception happens. It is used for files, locks and database connections, so they are always released."
+example = '''
+from contextlib import contextmanager
+
+@contextmanager
+def opened(path):
+    f = open(path)
+    try:
+        yield f
+    finally:
+        f.close()
+'''
+follow_up = "How does __exit__ hide an exception? (By returning True. Do that only on purpose.)"
+
+[[question]]
+topic = "Scope"
+level = "Medium"
+question = "What does [f() for f in [lambda: i for i in range(3)]] give?"
+idea = "A lambda remembers the variable, not the value it had at that moment."
+answer = "It gives [2, 2, 2]. All three functions look up i when they are called, and by then the loop has finished with i equal to 2. A default argument fixes it, because defaults are stored when the function is created."
+example = '''
+[f() for f in [lambda: i for i in range(3)]]       # [2, 2, 2]
+[f() for f in [lambda i=i: i for i in range(3)]]   # [0, 1, 2]
+'''
+follow_up = "What is this behaviour called? (Late binding in closures.)"
+
+[[question]]
+topic = "Dictionaries"
+level = "Easy"
+question = "How do you group a list of students by their branch?"
+idea = "Make one empty list per branch and drop each student into the right one."
+answer = "I use defaultdict(list), which creates an empty list the first time a key is used. One pass through the data gives O(n) time."
+example = '''
+from collections import defaultdict
+students = [("Asha", "CE"), ("Ravi", "IT"), ("Meera", "CE")]
+groups = defaultdict(list)
+for name, branch in students:
+    groups[branch].append(name)
+# {'CE': ['Asha', 'Meera'], 'IT': ['Ravi']}
+'''
+follow_up = "Do Python dictionaries keep their order? (Yes, insertion order, guaranteed since Python 3.7.)"
+
+[[question]]
+topic = "Sorting"
+level = "Easy"
+question = "Sort a list of dictionaries by marks, highest first, and by name when marks are equal."
+idea = "Tell sorted what to compare. A tuple compares its first part, then its second."
+answer = "I pass a key function that returns a tuple. The minus sign on marks makes the order descending, while names stay ascending. Python's sort is stable and takes O(n log n)."
+example = '''
+data = [{"name": "Ravi", "marks": 80},
+        {"name": "Asha", "marks": 91},
+        {"name": "Meera", "marks": 80}]
+sorted(data, key=lambda s: (-s["marks"], s["name"]))
+# Asha, Meera, Ravi
+'''
+follow_up = "What is the difference between sort and sorted? (list.sort changes the list and returns None, sorted returns a new list.)"
+
+[[question]]
+topic = "Memory"
+level = "Medium"
+question = "How does Python manage memory?"
+idea = "Each object counts how many names point to it, and goes away when the count reaches zero."
+answer = "CPython mainly uses reference counting: an object is freed when nothing refers to it. Objects that refer to each other in a cycle never reach zero, so a garbage collector looks for such groups and frees them."
+example = '''
+a = []
+a.append(a)     # the list refers to itself
+del a           # its count is still 1, so only the
+                # garbage collector can free it
+'''
+follow_up = "What is a weak reference for? (Pointing to an object without keeping it alive, for example in a cache.)"
+
+[[question]]
+topic = "Async"
+level = "Hard"
+question = "What do async and await do, and when do they help?"
+idea = "One waiter serves many tables by not standing still while the kitchen cooks."
+answer = "An async function can pause at await and let other tasks run while it waits. One thread can then handle many network requests together. It helps with waiting work, not with heavy calculation, which would block every other task."
+example = '''
+import asyncio
+
+async def fetch(name):
+    await asyncio.sleep(1)      # stands in for a network call
+    return name
+
+async def main():
+    print(await asyncio.gather(fetch("a"), fetch("b"), fetch("c")))
+
+asyncio.run(main())             # about 1 second, not 3
+'''
+follow_up = "What happens if you call time.sleep inside an async function? (The whole event loop stops. Use asyncio.sleep.)"
+
+[[question]]
+topic = "Strings"
+level = "Easy"
+question = "Why is joining strings with += in a long loop a bad idea?"
+idea = "Strings cannot change, so each += may copy everything written so far."
+answer = "Strings are immutable, so repeated += can create a new string every time and take O(n²) work in total. Collecting the parts in a list and calling ''.join(parts) takes O(n)."
+example = '''
+parts = []
+for word in words:
+    parts.append(word.upper())
+text = " ".join(parts)
+'''
+follow_up = "What is an f-string? (Text with values placed inside, such as f\"{name} scored {marks}\".)"
+
+[[question]]
+topic = "Sets"
+level = "Easy"
+question = "Given two lists, find the items that appear in both, quickly."
+idea = "Asking a set \"is this inside?\" takes about the same short time, however big it is."
+answer = "I turn one or both lists into sets and take the intersection, which is O(n + m) on average. Searching one list for each item of the other would be O(n × m)."
+example = '''
+a = [1, 2, 3, 4]
+b = [3, 4, 5]
+set(a) & set(b)                        # {3, 4}
+
+seen = set(b)
+[x for x in a if x in seen]            # [3, 4], keeps the order
+'''
+follow_up = "What must be true of items in a set? (They must be hashable, so lists cannot be members.)"
+
+[[question]]
+topic = "Modules"
+level = "Easy"
+question = "What does if __name__ == \"__main__\": do?"
+idea = "It separates \"run me\" from \"borrow my functions\"."
+answer = "When a file is run directly, Python sets its __name__ to \"__main__\". When it is imported, __name__ is the module's name. So code under this check runs only when the file is started directly, which makes the functions safe to import and test."
+example = '''
+# tools.py
+def double(x):
+    return x * 2
+
+if __name__ == "__main__":
+    print(double(21))     # not run by "import tools"
+'''
+follow_up = "What is a virtual environment for? (Keeping each project's packages and versions separate.)"
+
+[[question]]
+topic = "Type hints"
+level = "Easy"
+question = "What are type hints? Does Python enforce them?"
+idea = "They are labels for people and tools, not locks."
+answer = "Type hints say which types a function expects and returns. Python itself does not check them while running. Tools such as mypy and editors use them to find mistakes early, and libraries such as FastAPI and Pydantic use them to check data."
+example = '''
+def average(marks: list[float]) -> float | None:
+    return sum(marks) / len(marks) if marks else None
+
+average("abc")    # a type checker complains before you run it
+'''
+follow_up = "What does list[int] | None mean? (Either a list of integers or None.)"
+
+[[question]]
+topic = "Dataclasses"
+level = "Medium"
+question = "What does @dataclass give you?"
+idea = "You list the fields, and Python writes the boring methods."
+answer = "@dataclass creates __init__, __repr__ and __eq__ from the fields you declare. frozen=True makes objects read-only and hashable. For a list as a default you need field(default_factory=list), so that objects do not share it."
+example = '''
+from dataclasses import dataclass, field
+
+@dataclass
+class Student:
+    name: str
+    skills: list[str] = field(default_factory=list)
+
+Student("Asha") == Student("Asha")     # True
+'''
+follow_up = "When would you use a dictionary instead? (When the keys are not known in advance.)"
+
+[[question]]
+topic = "Caching"
+level = "Medium"
+question = "Write a fast recursive Fibonacci function in Python."
+idea = "Remember answers you have already worked out."
+answer = "Plain recursion is exponential because it solves the same cases again and again. functools.lru_cache stores each result, so every n is computed once and the time falls to O(n)."
+example = '''
+from functools import lru_cache
+
+@lru_cache(maxsize=None)
+def fib(n):
+    return n if n < 2 else fib(n - 1) + fib(n - 2)
+
+fib(90)     # immediate
+'''
+follow_up = "What happens with fib(5000) on a fresh start? (It can exceed Python's recursion limit. A loop avoids that.)"
+
+[[question]]
+topic = "Files and data"
+level = "Medium"
+question = "How would you find the average of one column in a CSV file that is larger than memory?"
+idea = "You only need a running total and a count, not the whole file."
+answer = "I read the file row by row and keep a sum and a count, so memory stays constant. With pandas I would use read_csv with chunksize and combine the partial sums and counts."
+example = '''
+import csv
+total = count = 0
+with open("sales.csv", newline="") as f:
+    for row in csv.DictReader(f):
+        total += float(row["amount"])
+        count += 1
+print(total / count)
+'''
+follow_up = "Why is averaging the averages of the chunks wrong? (Chunks can have different sizes, so weight them by count.)"
+
+[[question]]
+topic = "Testing"
+level = "Medium"
+question = "How do you test a function that calls an external API?"
+idea = "Replace the real API with a stand-in that always gives a known answer."
+answer = "I separate the network call from the logic, then replace the call with a mock in the test. The test becomes fast and predictable, and I can also test failures such as timeouts. A few separate tests can check the real API."
+example = '''
+def temperature(city, fetch):
+    data = fetch(city)
+    return data["temp"] if data else None
+
+def test_missing_city():
+    assert temperature("Nowhere", fetch=lambda c: None) is None
+'''
+follow_up = "What is the risk of too many mocks? (The tests pass although the real API behaves differently.)"

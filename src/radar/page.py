@@ -61,5 +61,5 @@ class PageReader:
         if reply.status_code != 200 or "html" not in reply.headers.get("content-type", ""):
             return Page()
         text = trafilatura.extract(reply.text, include_comments=False) or ""
-        links = dict.fromkeys(RESOURCE.findall(reply.text))
+        links = dict.fromkeys(link.removesuffix(".git") for link in RESOURCE.findall(reply.text))
         return Page(text=text[:TEXT_LIMIT], links=list(links)[:12])

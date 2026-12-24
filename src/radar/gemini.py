@@ -39,7 +39,7 @@ class Gemini:
     def __init__(self, data: Path, client: httpx.Client | None = None):
         key = os.environ.get("GEMINI_API_KEY", "").strip()
         if not key:
-            raise SystemExit("GEMINI_API_KEY is not set. See the README.")
+            raise GeminiError("GEMINI_API_KEY is not set. See the README.")
         self.client = client or httpx.Client(timeout=90)
         # Sent as a header, because addresses often end up in logs.
         self.headers = {"x-goog-api-key": key}

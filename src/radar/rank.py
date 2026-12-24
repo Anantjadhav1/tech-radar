@@ -29,13 +29,15 @@ importance, from 1 to 10: how much this changes the technology industry
 - 7-8: a major launch by a leading company, a very large acquisition, or a
   serious flaw being exploited in widely used software
 - 5-6: a clear, concrete development that many engineers would discuss
-- 3-4: a small update, or a funding round that matters only locally
+- 3-4: a small update, a routine security advisory or report, or a funding round that
+  matters only locally
 - 1-2: opinion, advice, lists, share prices, company results, promotion
-Most stories deserve 5 or less. A research paper is above 6 only if its result is
-unusually strong and widely useful.
+Most stories deserve 5 or less. Most research papers deserve 3 or 4; give one more
+only if its result is unusually strong and widely useful.
 
 relevance, from 1 to 10: how useful it is to this student for learning computer
-engineering, for interviews, or for choosing skills to learn.
+engineering, for interviews, or for choosing skills to learn. Indian technology
+startups, technology hiring and new job roles are useful to them too.
 
 same_as: the id of another story in <new> or <known> that reports exactly the same
 event, otherwise "". The same company or topic is not enough.
