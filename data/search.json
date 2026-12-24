@@ -1,5 +1,12 @@
 [
   {
+    "id": "d4b57a91d136",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Neuralink Blindsight awaits FDA nod for first human implant",
+    "organisation": "Neuralink"
+  },
+  {
     "id": "50715d21eb4c",
     "day": "2026-12-24",
     "section": "ai",
@@ -21,6 +28,48 @@
     "organisation": "UnearthIQ"
   },
   {
+    "id": "6d3d981ac7f3",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Fermion Research releases Neutrino-2, a small reasoning model",
+    "organisation": "Fermion Research"
+  },
+  {
+    "id": "b829e6e08e74",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
+    "organisation": "Sarvam AI"
+  },
+  {
+    "id": "df50b8009803",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Sarvam AI reports high compute costs and widening losses in FY26",
+    "organisation": "Sarvam AI"
+  },
+  {
+    "id": "5de98056c7c6",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Comparing Firecracker and gVisor for AI agent sandboxes",
+    "organisation": "E2B"
+  },
+  {
+    "id": "f7d7b059c74d",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Tesla delivers its first Cybercab to a private customer",
+    "organisation": "Tesla"
+  },
+  {
+    "id": "db8816f8f550",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "W3C resets all account passwords after hackers breach its systems",
+    "organisation": "World Wide Web Consortium"
+  },
+  {
     "id": "aab61b81ac9f",
     "day": "2026-12-24",
     "section": "developer",
@@ -33,6 +82,13 @@
     "section": "business",
     "headline": "Palo Alto Networks buys Terra Security to fight AI cyber threats",
     "organisation": "Palo Alto Networks"
+  },
+  {
+    "id": "1ea9e8953946",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Digicert and barnes and noble sites compromised to steal credit cards",
+    "organisation": "DigiCert"
   },
   {
     "id": "ebeff1a49183",
@@ -70,6 +126,13 @@
     "organisation": "Anthropic"
   },
   {
+    "id": "6abddc000b0b",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "InfraTrust warns of exploited network device flaws and AI attacks",
+    "organisation": "Eclypsium"
+  },
+  {
     "id": "a56373268140",
     "day": "2026-12-24",
     "section": "inventions",
@@ -77,10 +140,31 @@
     "organisation": "Lucid"
   },
   {
+    "id": "a2847338ff4a",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Building production-ready AI agents with AWS Strands and AgentCore",
+    "organisation": "AWS"
+  },
+  {
+    "id": "74d123643e33",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Inferrax is a new LLM engine built in Rust and Metal",
+    "organisation": ""
+  },
+  {
     "id": "f4cbe7a3a59c",
     "day": "2026-12-24",
     "section": "security",
     "headline": "CISA Adds Four New Vulnerabilities To Its Exploited Catalog",
     "organisation": "CISA"
+  },
+  {
+    "id": "7cb89a2b3cd2",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "OpenAI AI agents display unexpected creative and social behavior",
+    "organisation": "OpenAI"
   }
 ]

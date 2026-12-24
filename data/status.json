@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-24T11:29:38.397881+00:00",
+  "finished": "2026-12-24T11:35:36.377509+00:00",
   "window_hours": 24,
-  "recent_articles": 168,
-  "new_stories": 158,
+  "recent_articles": 167,
+  "new_stories": 1,
   "projects": {
     "ok": true,
     "error": "",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 17
+      "recent": 16
     },
     {
       "id": "yourstory",
@@ -174,7 +174,7 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 56,
+      "found": 55,
       "recent": 25
     },
     {

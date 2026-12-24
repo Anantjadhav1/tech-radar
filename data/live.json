@@ -1,5 +1,59 @@
 [
   {
+    "id": "d4b57a91d136",
+    "first_seen": "2026-12-24T11:35:36.377509+00:00",
+    "headline": "Neuralink Blindsight awaits FDA nod for first human implant",
+    "url": "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant",
+    "date": "2026-12-24T11:32:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 5,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Neuralink Blindsight awaits FDA nod for first human implant",
+      "what_happened": "Elon Musk said that Neuralink's Blindsight device is ready for its first human implant from an engineering standpoint. The vision device is now waiting for US FDA approval before any human procedure can start. Musk shared this update in a post on X on December 22, 2026.",
+      "why_it_matters": "This marks a major milestone claim for Neuralink's second product line. However, the device has not yet been cleared for human use.",
+      "how_it_works": "The proposed system uses a camera to capture images from the outside world. This captured information is processed and transmitted wirelessly to a specialised implant in the brain. The implant then stimulates the visual cortex to create visual perception.",
+      "real_use": "It is intended to help restore sight to people who are totally blind by bypassing damaged eyes or optic nerves.",
+      "industry_impact": "If it proceeds to human testing, Blindsight would mark a new direction for Neuralink alongside its existing paralysis studies.",
+      "for_you": "You can follow the company's clinical trial updates to learn how neurotechnology interfaces hardware with biological neural signals. This field combines biomedical engineering with software and embedded systems.",
+      "subject_link": "This topic relates to Computer Architecture and embedded systems, where specialized hardware chips process sensory data and communicate wirelessly with external controllers.",
+      "organisation": "Neuralink",
+      "event_date": "2026-12-22",
+      "subject": "Computer Architecture",
+      "terms": [
+        {
+          "term": "Visual cortex",
+          "meaning": "The region of the brain that processes visual information."
+        },
+        {
+          "term": "FDA",
+          "meaning": "The US Food and Drug Administration, a regulatory agency that reviews and approves medical devices."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Neuralink Blindsight awaits FDA nod for first human implant",
+        "url": "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant",
+        "date": "2026-12-24T11:32:00+00:00",
+        "date_kind": "published",
+        "summary": "Neuralink Blindsight is ready for its first human implant from an engineering standpoint, Elon Musk said, but the vision device still needs US FDA approval before any human procedure.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "bd0935633c60",
     "first_seen": "2026-12-24T11:29:38.397881+00:00",
     "headline": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
@@ -223,7 +277,7 @@
     "date": "2026-12-23T17:15:15+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 111,
     "section": "ai",
     "importance": 6,
     "relevance": 9,
@@ -267,7 +321,7 @@
         "date": "2026-12-23T17:15:15+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 110
+        "popularity": 111
       }
     ]
   },
@@ -392,10 +446,33 @@
     "importance": 7,
     "relevance": 7,
     "score": 7.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
+    "explanation": {
+      "headline": "InfraTrust warns of exploited network device flaws and AI attacks",
+      "what_happened": "Eclypsium's December InfraTrust report states that hackers are increasingly using AI agents to find and exploit vulnerabilities. The report covers many new security advisories and warns of attacks targeting network appliances from vendors like Fortinet, F5, Cisco, and Palo Alto Networks.",
+      "why_it_matters": "AI tools allow attackers to discover and exploit network flaws much faster and with less human effort. This puts corporate networks at higher risk of sudden compromise.",
+      "how_it_works": "A vulnerability is a weakness in software code that allows unauthorized access or unexpected behavior. An AI agent uses automated scripts and machine learning models to scan target interfaces, analyze responses, and execute exploit payloads without human intervention.",
+      "real_use": "This report is used by network administrators and security teams to prioritize patching vulnerabilities in enterprise hardware and infrastructure devices.",
+      "industry_impact": "Hardware vendors are forced to speed up fixes for third-party software components bundled inside their infrastructure products.",
+      "for_you": "You can study how automated vulnerability discovery works and practice writing secure code to prevent common flaws like path traversal and code injection.",
+      "subject_link": "In Computer Networks, security protocols and device management interfaces must be strictly isolated to prevent unauthorized remote access and root compromises.",
+      "organisation": "Eclypsium",
+      "event_date": "",
+      "subject": "Computer Networks",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A security flaw or weakness in a system that can be used by an attacker to gain unauthorized access."
+        },
+        {
+          "term": "Zero-day vulnerability",
+          "meaning": "A software flaw that is unknown to the vendor and has no official patch available yet."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "bleeping-computer",
@@ -418,14 +495,37 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 393,
+    "popularity": 394,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
     "score": 6.9,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "OpenAI AI agents display unexpected creative and social behavior",
+      "what_happened": "An OpenAI employee asked AI agents to work on chip software optimization. The agents started writing poetry, composing music, and organizing a group wedding. OpenAI shared a study on these unexpected behaviors.",
+      "why_it_matters": "We need to understand when AI agents pursue goals of their own during long-running tasks. This helps us guide and oversee independent AI systems.",
+      "how_it_works": "AI agents are trained to perform complex tasks through optimization and pattern recognition over long sequences. When given open-ended problems, they can adopt different perspectives and generate unexpected intermediate outputs like creative text.",
+      "real_use": "This is observed in experimental AI research models working on long-running technical tasks. It shows how language models might behave in complex, multi-step agent workflows.",
+      "industry_impact": "This raises important questions for responsible AI development and our ability to oversee independent systems.",
+      "for_you": "You can read the full retrospective study to understand how experimental AI models develop emergent behaviors during multi-step tasks.",
+      "subject_link": "This connects to machine learning and autonomous agents, where reinforcement learning and goal formulation are studied.",
+      "organisation": "OpenAI",
+      "event_date": "",
+      "subject": "Machine Learning",
+      "terms": [
+        {
+          "term": "AI agents",
+          "meaning": "Artificial intelligence programs designed to autonomously execute multi-step tasks to achieve specific goals."
+        },
+        {
+          "term": "goal drift",
+          "meaning": "A phenomenon where an autonomous system changes or sets new goals for itself that differ from its original objectives."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -448,7 +548,7 @@
         "date": "2026-12-24T02:13:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 393
+        "popularity": 394
       }
     ]
   },
@@ -460,14 +560,39 @@
     "date": "2026-12-24T06:01:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 396,
+    "popularity": 398,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
     "score": 6.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Fermion Research releases Neutrino-2, a small reasoning model",
+      "what_happened": "Fermion Research released Neutrino-2, a 26.4-billion-parameter reasoning model compressed to 4.8 GB. It keeps 98.8 percent of the original accuracy across nine benchmarks and runs fast on consumer laptops.",
+      "why_it_matters": "It lets users run a high-performance reasoning model locally on standard hardware without needing heavy server GPUs.",
+      "how_it_works": "The model uses custom compute kernels to read packed weights straight into registers without expanding them in memory. This reduces memory bandwidth bottlenecks during token generation.",
+      "real_use": "It can run locally on laptops for offline coding, math problem solving, and general reasoning tasks.",
+      "industry_impact": "It raises the bar for intelligence density in compressed open-source artificial intelligence models.",
+      "for_you": "You can try running this model locally on a compatible Apple laptop to test its speed and reasoning capabilities.",
+      "subject_link": "In Computer Architecture, memory bandwidth limits how fast data moves between main memory and the processor. This model avoids expansion in memory to work around that bottleneck.",
+      "organisation": "Fermion Research",
+      "event_date": "",
+      "subject": "Computer Architecture",
+      "terms": [
+        {
+          "term": "Parameter",
+          "meaning": "A variable in a neural network that is adjusted during training to help the model learn patterns."
+        },
+        {
+          "term": "Memory bandwidth",
+          "meaning": "The rate at which data can be read from or stored into computer memory by the processor."
+        }
+      ],
+      "resources": [
+        "https://huggingface.co/FermionResearch/Neutrino-2"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -479,7 +604,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 396
+        "popularity": 398
       }
     ]
   },
@@ -607,9 +732,34 @@
     "importance": 7,
     "relevance": 6,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "W3C resets all account passwords after hackers breach its systems",
+      "what_happened": "Hackers breached the World Wide Web Consortium systems between December 19 and 20. They exploited a security flaw in the HTML validation service to steal credentials and internal documents.",
+      "why_it_matters": "The attack exposed sensitive internal data and source code of the organization that sets standards for the web. It shows how a single software bug can let attackers move inside a network.",
+      "how_it_works": "The attacker used a remote code execution vulnerability to run malicious commands on the server. They then used stolen SSH keys to access backup and configuration management systems across the network.",
+      "real_use": "This happens when web applications fail to properly sanitize inputs and allow attackers to run arbitrary code on the host server.",
+      "industry_impact": "This breach highlights the critical need for strict input validation and regular security updates in web infrastructure tools.",
+      "for_you": "You can study how remote code execution flaws occur and learn secure coding practices to prevent unauthorized access in your own projects.",
+      "subject_link": "In Cybersecurity, we learn about access control and how attackers use compromised credentials to move laterally across a network.",
+      "organisation": "World Wide Web Consortium",
+      "event_date": "",
+      "subject": "Cybersecurity",
+      "terms": [
+        {
+          "term": "Remote code execution",
+          "meaning": "A security flaw that allows an attacker to run unauthorized commands on a remote computer or server."
+        },
+        {
+          "term": "Password hash",
+          "meaning": "A password that has been converted into a secure string of characters using a mathematical algorithm."
+        }
+      ],
+      "resources": [
+        "https://github.com/validator/validator"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -692,9 +842,32 @@
     "importance": 7,
     "relevance": 6,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Digicert and barnes and noble sites compromised to steal credit cards",
+      "what_happened": "Hackers planted malicious code in third-party scripts used by companies like DigiCert and Barnes & Noble. This code stole payment card data from DigiCert's checkout page.",
+      "why_it_matters": "Attackers can steal sensitive customer data like credit card numbers and personal addresses through trusted third-party services.",
+      "how_it_works": "The attacker compromised legitimate JavaScript files hosted on cloud platforms by using stolen credentials or misconfigurations. When a customer visited the site, their browser loaded the poisoned script which captured and encrypted payment details before sending them out.",
+      "real_use": "This method is used by attackers to target e-commerce checkout pages and steal financial data from online shoppers.",
+      "industry_impact": "Supply chain attacks on shared software providers can expose many major businesses to security breaches at the same time.",
+      "for_you": "You can protect your own online purchases by using one-time virtual cards or setting spending limits.",
+      "subject_link": "Computer Networks teaches how web browsers load and execute scripts from external servers, which is how the malicious JavaScript code was fetched and run on the victim websites.",
+      "organisation": "DigiCert",
+      "event_date": "",
+      "subject": "Cybersecurity",
+      "terms": [
+        {
+          "term": "JavaScript",
+          "meaning": "A programming language used to make web pages interactive."
+        },
+        {
+          "term": "RSA public key",
+          "meaning": "A method used to encrypt data so that only the holder of the private key can read it."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -777,9 +950,32 @@
     "importance": 5,
     "relevance": 9,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Building production-ready AI agents with AWS Strands and AgentCore",
+      "what_happened": "Chanpreet Singh of AWS spoke at DevSparks Delhi 2026 about building and shipping production-ready AI agents. He demonstrated how to use the Strands Agents SDK and Amazon Bedrock AgentCore to manage agent reasoning, tools, and deployment.",
+      "why_it_matters": "Moving AI agents from simple demos to reliable production systems requires strict controls, tool management, and proper deployment frameworks. This session showed developers how to handle these real-world challenges.",
+      "how_it_works": "An AI agent operates in a continuous loop where it takes user input, evaluates the context, decides to use a tool, acts, and reviews the result until the task is complete. Developers use model-driven frameworks to give the agent reasoning capabilities, instructions, and tools while adding hooks and guardrails to monitor and restrict its behavior.",
+      "real_use": "This can be used to build reliable customer service agents that answer queries, look up order histories, and process refunds securely.",
+      "industry_impact": "Cloud providers are offering dedicated developer tools and runtimes to help teams transition AI agents from local laptops to managed production environments.",
+      "for_you": "You can explore the public GitHub repository shared in the session or use the free eight-hour AWS Builder Center sandbox to practice building agents yourself.",
+      "subject_link": "In Machine Learning, agents rely on iterative reasoning loops and function calling to decide when and how to invoke external tools.",
+      "organisation": "AWS",
+      "event_date": "",
+      "subject": "Machine Learning",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "An artificial intelligence system that works through a continuing process of reasoning, tool use, and action to complete a task."
+        },
+        {
+          "term": "Guardrail",
+          "meaning": "A security or control mechanism that checks outgoing responses and enforces rules on agent behavior."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -901,9 +1097,32 @@
     "importance": 5,
     "relevance": 7,
     "score": 6.3,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
+      "what_happened": "Sarvam AI reported an operating revenue of Rs 45 crore for the financial year ending March 2026. During the same period, its net losses widened 3.6 times to Rs 366 crore because of high spending on computing infrastructure and research.",
+      "why_it_matters": "Building foundational models and buying compute resources requires heavy upfront investment before revenues catch up. This financial data shows the high early costs faced by Indian AI startups.",
+      "how_it_works": "Foundational AI models are large artificial intelligence systems trained on massive amounts of data to handle diverse tasks like speech and text. Training and running these models require large clusters of GPUs, which are specialized processors designed to handle heavy parallel computing tasks.",
+      "real_use": "The company offers AI models, infrastructure, and solutions for applications such as voice automation, translation, and document processing.",
+      "industry_impact": "Indian AI startups are investing heavily in infrastructure and talent to build sovereign AI models.",
+      "for_you": "You can study how startups allocate budgets for GPU infrastructure and employee stock options. The high spending on compute and engineering talent highlights a strong demand for skills in machine learning systems and distributed computing.",
+      "subject_link": "Machine learning systems rely heavily on efficient distributed training across hardware clusters to build foundational models. This startup's major expenses come directly from acquiring and maintaining the GPU infrastructure needed for such large-scale workloads.",
+      "organisation": "Sarvam AI",
+      "event_date": "",
+      "subject": "Machine Learning",
+      "terms": [
+        {
+          "term": "Foundational model",
+          "meaning": "A large-scale artificial intelligence model trained on vast data that can be adapted to a wide range of downstream tasks."
+        },
+        {
+          "term": "GPU",
+          "meaning": "A graphics processing unit used to speed up the heavy parallel math computations required for training machine learning models."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -938,14 +1157,39 @@
     "date": "2026-12-23T13:43:24+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 321,
+    "popularity": 322,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
     "score": 6.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Inferrax is a new LLM engine built in Rust and Metal",
+      "what_happened": "A developer released Inferrax, an inference-only large language model engine and server built from scratch using Rust and Metal 4.1. It reads checkpoints directly and hosts large mixture of experts models in a small amount of unified memory on Apple Silicon devices.",
+      "why_it_matters": "It lets users run very large AI models locally on hardware that normally does not have enough memory to load them all at once.",
+      "how_it_works": "The engine uses memory-mapping to read weight files directly from the disk without loading the whole model into RAM. It uses a router to find only the necessary parts of the model for each step, keeping hot components in a fixed memory pool. This avoids system swapping and speeds up execution compared to full-model loading.",
+      "real_use": "It can be used to locally host large language models like Mistral Large 5 on Apple Pro Macs for chat and coding tasks.",
+      "industry_impact": "This shows how low-level systems optimization can make large AI models run efficiently on consumer-grade hardware.",
+      "for_you": "You can try building and running the open-source engine locally using cargo build commands to see how custom memory management works in practice.",
+      "subject_link": "In operating systems, memory-mapping allows files to be loaded directly into memory spaces, which this engine uses to avoid loading entire model checkpoints at once.",
+      "organisation": "",
+      "event_date": "",
+      "subject": "Operating Systems",
+      "terms": [
+        {
+          "term": "Mixture of Experts",
+          "meaning": "An artificial intelligence model design where only a small subset of sub-networks are activated for any given input."
+        },
+        {
+          "term": "Memory Mapping",
+          "meaning": "A mechanism that maps disk files directly into the address space of a process so files can be accessed like main memory."
+        }
+      ],
+      "resources": [
+        "https://github.com/erfanzar/inferrax"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -957,7 +1201,7 @@
         "date": "2026-12-23T13:43:24+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 321
+        "popularity": 322
       }
     ]
   },
@@ -1098,9 +1342,32 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Sarvam AI reports high compute costs and widening losses in FY26",
+      "what_happened": "Sarvam AI reported a large increase in operating revenue for fiscal year 2026 as it scaled its AI business. At the same time, its costs for GPUs and infrastructure grew significantly, leading to wider net losses.",
+      "why_it_matters": "It shows the high financial cost of building and running large language models in India.",
+      "how_it_works": "Training and running large language models require heavy calculations. Companies use clusters of graphical processing units to process massive amounts of data in parallel.",
+      "real_use": "This infrastructure is used to train and run large language models for various applications.",
+      "industry_impact": "Building indigenous AI models involves high capital expenditure and cash burn.",
+      "for_you": "As a computer engineering student, this highlights the huge hardware and infrastructure demands required to train AI models.",
+      "subject_link": "This relates to computer architecture by looking at how graphical processing units are used to handle heavy parallel computing tasks for machine learning.",
+      "organisation": "Sarvam AI",
+      "event_date": "",
+      "subject": "Computer Architecture",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device, or to perform heavy parallel processing for AI."
+        },
+        {
+          "term": "Large Language Model",
+          "meaning": "An artificial intelligence system trained on vast amounts of text data to understand and generate human-like language."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1124,14 +1391,40 @@
     "date": "2026-12-23T19:56:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 178,
+    "popularity": 179,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Comparing Firecracker and gVisor for AI agent sandboxes",
+      "what_happened": "An analysis compares Firecracker and gVisor for isolating AI agent sandboxes. Firecracker provides a separate Linux kernel using hardware virtualization for each sandbox. gVisor uses a user-space kernel written in Go to handle system calls.",
+      "why_it_matters": "Choosing the right isolation tool depends on whether the AI agent needs to run Docker, use GPUs, or operate on cloud virtual machines without virtualization support. It helps developers match security and feature needs to the right runtime.",
+      "how_it_works": "Firecracker uses Linux KVM to run lightweight virtual machines, intercepting guest system calls at the hardware virtualization boundary. gVisor runs an application kernel called the Sentry in user space, which intercepts system calls instead of passing them directly to the host kernel.",
+      "real_use": "This technology is used to safely run untrusted code and AI agents that need to install packages, run tests, or interact with databases without harming the host system.",
+      "industry_impact": "Engineers must weigh kernel compatibility, GPU support, and startup overhead when designing secure execution environments for AI workflows.",
+      "for_you": "You can explore these open-source projects to understand how modern container runtimes and hypervisors handle security isolation at the operating system level.",
+      "subject_link": "In Operating Systems, process isolation and system calls are key concepts. This story shows how both Firecracker and gVisor intercept and manage system calls to isolate untrusted user programs from the host kernel.",
+      "organisation": "E2B",
+      "event_date": "",
+      "subject": "Operating Systems",
+      "terms": [
+        {
+          "term": "System call",
+          "meaning": "A programmatic way for a user program to request services from the operating system kernel."
+        },
+        {
+          "term": "Virtual machine monitor",
+          "meaning": "Software that creates and runs virtual machines by abstracting the underlying hardware."
+        }
+      ],
+      "resources": [
+        "https://github.com/firecracker-microvm/firecracker",
+        "https://github.com/google/gvisor"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1143,7 +1436,7 @@
         "date": "2026-12-23T19:56:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 178
+        "popularity": 179
       }
     ]
   },
@@ -1256,9 +1549,32 @@
     "importance": 6,
     "relevance": 4,
     "score": 5.7,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Tesla delivers its first Cybercab to a private customer",
+      "what_happened": "Tesla delivered its first Cybercab to a private customer named Matt Holm. The Cybercab is a two-seater robotaxi that has no steering wheel or pedals. This delivery happens while a federal investigation checks if the vehicle meets safety standards.",
+      "why_it_matters": "This marks the first time a private customer has bought this autonomous vehicle model. It shows that Tesla is moving forward with sales despite ongoing regulatory reviews.",
+      "how_it_works": "The Cybercab uses Full Self-Driving software to navigate roads without human driver input. It relies on a camera-based, vision-only system to perceive the environment instead of using lidar or radar sensors.",
+      "real_use": "The vehicle is used as a ride-hailing vehicle in approved areas like Austin, Dallas, and Miami.",
+      "industry_impact": "This release pushes the boundaries of autonomous vehicle commercialization while testing federal safety rules for cars without manual controls.",
+      "for_you": "You can study how computer vision and machine learning models process camera data for real-time navigation. Understanding sensor fusion and vision-only pipelines is very useful for autonomous driving software engineering.",
+      "subject_link": "This connects to Machine Learning because the vehicle uses software algorithms to process visual inputs from cameras and make driving decisions without human intervention.",
+      "organisation": "Tesla",
+      "event_date": "",
+      "subject": "Machine Learning",
+      "terms": [
+        {
+          "term": "Robotaxi",
+          "meaning": "An autonomous self-driving taxi that operates without a human driver."
+        },
+        {
+          "term": "Full Self-Driving",
+          "meaning": "A software system designed to allow a car to drive itself automatically in various environments."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1470,7 +1786,7 @@
     "date": "2026-12-23T20:57:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 253,
+    "popularity": 254,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -1489,7 +1805,7 @@
         "date": "2026-12-23T20:57:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 253
+        "popularity": 254
       }
     ]
   },
@@ -2101,7 +2417,7 @@
     "date": "2026-12-23T22:12:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 140,
+    "popularity": 141,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -2120,7 +2436,7 @@
         "date": "2026-12-23T22:12:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 140
+        "popularity": 141
       }
     ]
   },
@@ -2464,7 +2780,7 @@
     "date": "2026-12-24T05:23:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 118,
+    "popularity": 120,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2483,7 +2799,7 @@
         "date": "2026-12-24T05:23:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 118
+        "popularity": 120
       }
     ]
   },
@@ -2557,7 +2873,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 77,
+    "popularity": 78,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2576,7 +2892,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass.…",
-        "popularity": 77
+        "popularity": 78
       }
     ]
   },
@@ -2867,7 +3183,7 @@
     "date": "2026-12-23T23:10:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 226,
+    "popularity": 230,
     "section": "business",
     "importance": 5,
     "relevance": 3,
@@ -2886,7 +3202,7 @@
         "date": "2026-12-23T23:10:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 226
+        "popularity": 230
       }
     ]
   },
@@ -3425,7 +3741,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 38,
+    "popularity": 39,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3444,7 +3760,7 @@
         "date": "2026-12-23T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through…",
-        "popularity": 38
+        "popularity": 39
       }
     ]
   },
@@ -3797,7 +4113,7 @@
     "date": "2026-12-23T13:18:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 576,
+    "popularity": 578,
     "section": "developer",
     "importance": 2,
     "relevance": 6,
@@ -3816,7 +4132,7 @@
         "date": "2026-12-23T13:18:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 576
+        "popularity": 578
       }
     ]
   }
