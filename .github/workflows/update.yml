@@ -6,14 +6,13 @@ on:
   schedule:
     # Every two hours from 6:17 to 22:17 Indian time. The morning edition is made by
     # the 8:17 run. 9:17 is a spare, because GitHub sometimes skips or delays a run.
-    - cron: "17 6-22/2 * * *"
-      timezone: "Asia/Kolkata"
-    - cron: "17 9 * * *"
-      timezone: "Asia/Kolkata"
+    # The times below are in UTC, which is 5 hours 30 minutes behind India.
+    - cron: "47 0-16/2 * * *"
+    - cron: "47 3 * * *"
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["site/**", "src/**", "questions/**", "*.toml", ".github/workflows/update.yml"]
+    paths: ["site/**", "src/**", "*.toml", ".github/workflows/update.yml"]
 
 permissions:
   contents: write

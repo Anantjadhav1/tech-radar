@@ -1,8 +1,9 @@
-// Small pieces that several pages share.
-import { useEffect, useRef, useState, type ReactNode } from "react";
-import { explained, headline, type Question, type Section, type Story } from "./data";
-import { indianDate, plainDay, SECTIONS, shortDate, SUPPORT, time, TRACKS } from "./format";
-import { answer, markRead, toggleSaved, useProgress } from "./progress";
+// Pieces that several pages share: the news box, and the reader that opens from it.
+import { ArrowLeft, ArrowRight, ArrowUpRight, X } from "lucide-react";
+import { useEffect, useLayoutEffect, useRef, useState, type ReactNode } from "react";
+import { explained, headline, type Project, type Story } from "./data";
+import { indianDate, plainDay, SECTIONS, shortDate, shorten, SUPPORT, time } from "./format";
+import { markRead, toggleSaved, useProgress } from "./progress";
 
 export function Notice({ failed }: { failed: boolean }) {
   return (
@@ -12,88 +13,280 @@ export function Notice({ failed }: { failed: boolean }) {
   );
 }
 
-/** The coloured top of a page. Each part of the website has its own colour. */
-export function PageHead({ tone, title, children }: { tone: string; title: string; children?: ReactNode }) {
-  return (
-    <div className={`head tone-${tone}`}>
-      <h1>{title}</h1>
-      {children}
-    </div>
-  );
-}
-
-export function Figures({ items }: { items: [value: number | string, label: string][] }) {
-  return (
-    <dl className="figures">
-      {items.map(([value, label]) => (
-        <div key={label}>
-          <dd>{value}</dd>
-          <dt>{label}</dt>
-        </div>
-      ))}
-    </dl>
-  );
-}
-
-interface TabsProps {
-  label: string;
-  // The address all tabs share, such as "news".
-  base: string;
-  tabs: Record<string, string>;
-  active: string;
-}
-
-/** Links to the separate pages inside one part of the website. */
-export function Tabs({ label, base, tabs, active }: TabsProps) {
-  const nav = useRef<HTMLElement>(null);
-  useEffect(() => {
-    // On a phone the row is wider than the screen, so bring the open tab into view.
-    const row = nav.current;
-    const tab = row?.querySelector<HTMLElement>("[aria-current]");
-    if (row && tab) row.scrollLeft = tab.offsetLeft - (row.clientWidth - tab.clientWidth) / 2;
-  }, [active]);
-  return (
-    <nav className="tabs" aria-label={label} ref={nav}>
-      {Object.entries(tabs).map(([id, name]) => (
-        <a key={id} href={`#/${base}/${id}`} aria-current={id === active ? "page" : undefined}>
-          {name}
-        </a>
-      ))}
-    </nav>
-  );
-}
+const isWebAddress = (href: string) => /^https?:\/\//.test(href);
 
 /** Opens in a new tab. Anything that is not a normal web address stays plain text. */
-export function Out({ href, children }: { href: string; children: ReactNode }) {
-  if (!/^https?:\/\//.test(href)) return <>{children}</>;
+export function Out({ href, className, children }: { href: string; className?: string; children: ReactNode }) {
+  if (!isWebAddress(href)) return <>{children}</>;
   return (
-    <a href={href} target="_blank" rel="noopener noreferrer">
+    <a className={className} href={href} target="_blank" rel="noopener noreferrer">
       {children}
     </a>
   );
 }
 
-export function SectionName({ section }: { section: Section }) {
-  return <span className={`section-name ${section}`}>{SECTIONS[section].short}</span>;
+interface BoxProps {
+  // Chooses the colour: a section, or "project".
+  tone: string;
+  // The topic shown in the top right corner.
+  tag: string;
+  title: string;
+  summary: string;
+  href: string;
+  isRead?: boolean;
+  // Strong colour for the day's chosen stories, a light tint for the rest.
+  strong?: boolean;
+  big?: boolean;
 }
 
-function Part({ label, text }: { label: string; text: string }) {
-  if (!text) return null;
+/** One box: heading, short summary, "Read more", and the topic in the corner. */
+export function Box({ tone, tag, title, summary, href, isRead, strong, big }: BoxProps) {
+  const outside = isWebAddress(href);
+  const Arrow = outside ? ArrowUpRight : ArrowRight;
+  const opens = outside || href.startsWith("#/");
   return (
-    <div>
-      <dt>{label}</dt>
-      <dd>{text}</dd>
-    </div>
+    <article className={`box ${tone}${strong ? " strong" : ""}${big ? " big" : ""}`}>
+      <div>
+        <span className="corner">
+          <span className="tag">{tag}</span>
+        </span>
+        <h3>{title}</h3>
+        {summary && <p>{summary}</p>}
+      </div>
+      {opens && (
+        <a
+          className="more"
+          href={href}
+          aria-label={`Read more: ${title}`}
+          {...(outside && { target: "_blank", rel: "noopener noreferrer" })}
+        >
+          {isRead ? "Read again" : "Read more"} <Arrow aria-hidden size={20} />
+        </a>
+      )}
+    </article>
   );
 }
 
-function Share({ story, day }: { story: Story; day: string }) {
+interface StoryBoxProps {
+  story: Story;
+  // The address of the page the box is on. The story opens on top of it.
+  base: string;
+  strong?: boolean;
+  big?: boolean;
+}
+
+export function StoryBox({ story, base, strong, big }: StoryBoxProps) {
+  const isRead = story.id in useProgress().read;
+  const e = explained(story);
+  return (
+    <Box
+      tone={story.section}
+      tag={SECTIONS[story.section].short}
+      title={headline(story)}
+      summary={shorten(e ? e.what_happened : story.articles[0].summary, big ? 420 : 190)}
+      // Stories the AI has not explained open at their source.
+      href={e ? `#/${base}/${story.id}` : story.articles[0].url}
+      isRead={isRead}
+      strong={strong}
+      big={big}
+    />
+  );
+}
+
+interface ReaderProps {
+  tone: string;
+  // The page behind the reader, and the next thing to read.
+  base: string;
+  next?: string;
+  children: ReactNode;
+}
+
+/** A panel over the page. The address changes with it, so Back closes it and it can be shared. */
+export function Reader({ tone, base, next, children }: ReaderProps) {
+  const dialog = useRef<HTMLDialogElement>(null);
+  useLayoutEffect(() => {
+    const panel = dialog.current;
+    const page = document.documentElement;
+    // The page behind loses its scrollbar. An equal margin keeps it from jumping.
+    page.style.paddingRight = `${innerWidth - page.clientWidth}px`;
+    panel?.showModal();
+    return () => {
+      page.style.paddingRight = "";
+      // Closing it before it disappears gives the keyboard back to the box it came from.
+      panel?.close();
+    };
+  }, []);
+  useEffect(() => {
+    dialog.current?.scrollTo(0, 0);
+  }, [children]);
+  const go = (address: string) => location.replace(`#/${address}`);
+  return (
+    <dialog
+      ref={dialog}
+      className={`reader ${tone}`}
+      aria-label="Story"
+      onCancel={(event) => {
+        event.preventDefault();
+        go(base);
+      }}
+      onClick={(event) => event.target === dialog.current && go(base)}
+    >
+      <div className="reader-bar">
+        <button onClick={() => go(base)}>
+          <X aria-hidden size={20} /> Close
+        </button>
+        {next && (
+          <button className="dark" onClick={() => go(`${base}/${next}`)}>
+            Next story <ArrowRight aria-hidden size={20} />
+          </button>
+        )}
+      </div>
+      {children}
+    </dialog>
+  );
+}
+
+/** Opens the story whose id is in the address, if it is one of these. */
+export function StoryReader({ stories, open, base }: { stories: Story[]; open?: string; base: string }) {
+  const readable = stories.filter(explained);
+  const position = readable.findIndex((s) => s.id === open);
+  if (position < 0) return null;
+  const story = readable[position];
+  return (
+    <Reader tone={story.section} base={base} next={readable[position + 1]?.id}>
+      <StoryText key={story.id} story={story} />
+    </Reader>
+  );
+}
+
+function Part({ title, children }: { title: string; children: string }) {
+  if (!children) return null;
+  return (
+    <>
+      <h3>{title}</h3>
+      <p>{children}</p>
+    </>
+  );
+}
+
+export function StoryText({ story }: { story: Story }) {
+  const saved = story.id in useProgress().saved;
+  const day = indianDate(new Date(story.first_seen));
+  const e = explained(story);
+  useEffect(() => markRead(story.id), [story.id]);
+
+  return (
+    <article className="text">
+      <header>
+        <span className="tag">{SECTIONS[story.section].short}</span>
+        <h2>{headline(story)}</h2>
+        <p>{e?.what_happened ?? story.articles[0].summary}</p>
+      </header>
+      <div className="text-body">
+        {e && (
+          <>
+            <Part title="Why it matters">{e.why_it_matters}</Part>
+            <Part title="How it works">{e.how_it_works}</Part>
+            <Part title="Where it is used">{e.real_use}</Part>
+            <Part title="Effect on the industry">{e.industry_impact}</Part>
+            <Part title="What you can do with it">{e.for_you}</Part>
+            {e.terms.length > 0 && (
+              <>
+                <h3>Words to know</h3>
+                <dl>
+                  {e.terms.map((t) => (
+                    <div key={t.term}>
+                      <dt>{t.term}</dt>
+                      <dd>{t.meaning}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </>
+            )}
+            {e.resources.length > 0 && (
+              <>
+                <h3>Code and papers</h3>
+                <ul>
+                  {e.resources.map((url) => (
+                    <li key={url}>
+                      <Out href={url}>{url.replace(/^https:\/\/(www\.)?/, "")}</Out>
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </>
+        )}
+        <h3>{story.articles.length > 1 ? "Sources" : "Source"}</h3>
+        <ul className="sources">
+          {story.articles.map((a) => (
+            <li key={a.url}>
+              <Out href={a.url}>
+                <strong>{a.source_name}</strong> {a.title}
+              </Out>
+            </li>
+          ))}
+        </ul>
+        <p className="small">
+          {SUPPORT[story.support]}. {story.date_kind === "published" ? "Published" : "Shared"}{" "}
+          {shortDate(story.date)}, {time(story.date)}.{" "}
+          {e?.event_date && `It happened on ${plainDay(e.event_date)}. `}
+          {e &&
+            (story.checked_by
+              ? "Written by AI from the source and checked by a second AI. Mistakes are still possible."
+              : "Written by AI from the source and not checked yet.")}
+        </p>
+        <div className="actions">
+          <button
+            className={saved ? "dark" : undefined}
+            aria-pressed={saved}
+            onClick={() => toggleSaved(story.id, day, headline(story), story.section)}
+          >
+            {saved ? "Saved" : "Save"}
+          </button>
+          <Share title={headline(story)} address={`story/${day}/${story.id}`} />
+        </div>
+      </div>
+    </article>
+  );
+}
+
+export function ProjectText({ project }: { project: Project }) {
+  return (
+    <article className="text">
+      <header>
+        <span className="tag">GitHub</span>
+        <h2>{project.name}</h2>
+        <p>{project.what_it_does}</p>
+      </header>
+      <div className="text-body">
+        <Part title="Why it is interesting">{project.why_interesting}</Part>
+        <Part title="How to try it">{project.how_to_try}</Part>
+        <Part title="Made with">{project.stack}</Part>
+        <h3>Source</h3>
+        <ul className="sources">
+          <li>
+            <Out href={project.url}>
+              <strong>GitHub</strong> {project.name}, {project.stars.toLocaleString("en-IN")} stars
+            </Out>
+          </li>
+        </ul>
+        <p className="small">
+          Written by AI from the project's own page. New and popular does not mean safe, so read the
+          code before you run anything.
+        </p>
+      </div>
+    </article>
+  );
+}
+
+function Share({ title, address }: { title: string; address: string }) {
   const [done, setDone] = useState(false);
   const share = async () => {
-    const url = new URL(`#/story/${day}/${story.id}`, location.href).href;
+    const url = new URL(`#/${address}`, location.href).href;
     try {
       if (navigator.share) {
-        await navigator.share({ title: headline(story), url });
+        await navigator.share({ title, url });
       } else {
         await navigator.clipboard.writeText(url);
         setDone(true);
@@ -105,144 +298,20 @@ function Share({ story, day }: { story: Story; day: string }) {
   return <button onClick={share}>{done ? "Link copied" : "Share"}</button>;
 }
 
-interface StoryViewProps {
-  story: Story;
-  number?: number;
-  startOpen?: boolean;
-  fresh?: boolean;
-}
-
-export function StoryView({ story, number, startOpen = false, fresh = false }: StoryViewProps) {
-  const [open, setOpen] = useState(startOpen);
-  const progress = useProgress();
-  const e = explained(story);
-  const day = indianDate(new Date(story.first_seen));
-  const isSaved = story.id in progress.saved;
-  const isRead = story.id in progress.read;
-
+/** The coloured title of a page. */
+export function Title({ tone, children, note }: { tone: string; children: string; note?: ReactNode }) {
   return (
-    <article className={`story ${story.section}`} id={`story-${story.id}`}>
-      {number && <span className="number">{number}</span>}
-      <div>
-        <p className="meta">
-          <SectionName section={story.section} />
-          {e?.organisation && <span>{e.organisation}</span>}
-          {fresh && <strong>New</strong>}
-          {isRead && !fresh && <span>Read</span>}
-        </p>
-        <h3>{e ? e.headline : <Out href={story.articles[0].url}>{story.headline}</Out>}</h3>
-        {e && <p>{e.what_happened}</p>}
-        {e && open && (
-          <>
-            <dl>
-              <Part label="Why it matters" text={e.why_it_matters} />
-              <Part label="How it works" text={e.how_it_works} />
-              <Part label="Where it is used" text={e.real_use} />
-              <Part label="Impact on the industry" text={e.industry_impact} />
-              <Part label="What you can do with it" text={e.for_you} />
-              <Part label={`In your course: ${e.subject}`} text={e.subject_link} />
-              {e.terms.map((t) => (
-                <Part key={t.term} label={`Term: ${t.term}`} text={t.meaning} />
-              ))}
-            </dl>
-            {e.resources.length > 0 && (
-              <p>
-                Code, models and papers:{" "}
-                {e.resources.map((url, i) => (
-                  <span key={url}>
-                    {i > 0 && ", "}
-                    <Out href={url}>{url.replace(/^https:\/\/(www\.)?/, "")}</Out>
-                  </span>
-                ))}
-              </p>
-            )}
-          </>
-        )}
-        {e && (
-          <div className="actions">
-            <button
-              className="main-action"
-              aria-expanded={open}
-              onClick={() => {
-                setOpen(!open);
-                markRead(story.id);
-              }}
-            >
-              {open ? "Show less" : "Explain it to me"}
-            </button>
-            <button aria-pressed={isSaved} onClick={() => toggleSaved(story.id, day, e.headline)}>
-              {isSaved ? "Saved" : "Save"}
-            </button>
-            <Share story={story} day={day} />
-          </div>
-        )}
-      </div>
-      <aside className="meta">
-        <span>
-          {story.articles.length > 1 ? "Sources: " : "Source: "}
-          {story.articles.map((a, i) => (
-            <span key={a.url}>
-              {i > 0 && ", "}
-              <Out href={a.url}>{a.source_name}</Out>
-            </span>
-          ))}
-        </span>
-        <span>
-          {story.date_kind === "published" ? "Published" : "Shared"} {shortDate(story.date)},{" "}
-          {time(story.date)}
-        </span>
-        {e?.event_date && <span>Happened {plainDay(e.event_date)}</span>}
-        <span>{SUPPORT[story.support]}</span>
-        {e && <span>{story.checked_by ? "Facts checked by a second AI" : "Facts not checked yet"}</span>}
-      </aside>
-    </article>
+    <div className={`title ${tone}`}>
+      <h1>{children}</h1>
+      {note && <p>{note}</p>}
+    </div>
   );
 }
 
-export function QuestionView({ question }: { question: Question }) {
-  const [open, setOpen] = useState(false);
-  const practice = useProgress().practice[question.id];
-  const waiting = practice && practice.due > indianDate();
-
+export function BackLink({ href, children }: { href: string; children: string }) {
   return (
-    <article className="question">
-      <p className="meta">
-        <strong>{TRACKS[question.track]}</strong>
-        <span>{question.topic}</span>
-        <span>{question.level}</span>
-      </p>
-      <h3>{question.question}</h3>
-      {open && (
-        <>
-          <dl>
-            <Part label="The idea in simple words" text={question.idea} />
-            <Part label="Answer for the interview" text={question.answer} />
-            <div>
-              <dt>Example</dt>
-              <dd>
-                <pre>{question.example.trimEnd()}</pre>
-              </dd>
-            </div>
-            <Part label="They may ask next" text={question.follow_up} />
-          </dl>
-          <p className="prompt">Did you know it?</p>
-        </>
-      )}
-      <div className="actions">
-        {open ? (
-          <>
-            <button className="main-action" onClick={() => (answer(question.id, true), setOpen(false))}>
-              I knew it
-            </button>
-            <button onClick={() => (answer(question.id, false), setOpen(false))}>Not yet</button>
-          </>
-        ) : (
-          <button className="main-action" onClick={() => setOpen(true)}>
-            Show the answer
-          </button>
-        )}
-        {waiting && !open && <span className="meta">Practised. Comes back {plainDay(practice.due)}</span>}
-      </div>
-    </article>
+    <a className="back" href={href}>
+      <ArrowLeft aria-hidden size={20} /> {children}
+    </a>
   );
 }

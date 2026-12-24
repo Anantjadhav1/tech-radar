@@ -1,6 +1,6 @@
 import { useData, type Index, type Run, type SourceStatus } from "../data";
 import { ago, shortDate, time } from "../format";
-import { Figures, Notice, PageHead } from "../ui";
+import { Notice, Title } from "../ui";
 
 const LATE_AFTER_HOURS = 11;
 
@@ -17,23 +17,25 @@ export function Status({ index }: { index: Index }) {
 
   return (
     <>
-      <PageHead
-        tone="status"
-        title={late ? "Updates have stopped" : last.ok ? "Everything is working" : "The last update had a problem"}
+      <Title
+        tone="latest"
+        note={`The last update finished ${ago(index.updated)}. Updates run about every two hours from 6:17 AM to 10:17 PM Indian time, on GitHub's computers. GitHub can start them late when it is busy.`}
       >
-        <p>
-          The last update finished {ago(index.updated)}. Updates run about every two hours from 6:17 AM
-          to 10:17 PM Indian time, on GitHub's computers. GitHub can start them late when it is busy.
-        </p>
-        <Figures
-          items={[
-            [`${last.sources_ok}/${last.sources_total}`, "sources working"],
-            [last.new_stories, "new stories last time"],
-            [requests.reduce((sum, [, count]) => sum + count, 0), "free AI requests used today"],
-          ]}
-        />
-      </PageHead>
-      <section className="sheet">
+        {late ? "Updates have stopped" : last.ok ? "Everything is working" : "The last update had a problem"}
+      </Title>
+      <dl className="figures">
+        {[
+          [`${last.sources_ok}/${last.sources_total}`, "sources working"],
+          [last.new_stories, "new stories last time"],
+          [requests.reduce((sum, [, count]) => sum + count, 0), "free AI requests used today"],
+        ].map(([value, label]) => (
+          <div key={label}>
+            <dd>{value}</dd>
+            <dt>{label}</dt>
+          </div>
+        ))}
+      </dl>
+      <section>
         <h2>Recent updates</h2>
         <div className="table">
           <table>
@@ -78,7 +80,7 @@ export function Status({ index }: { index: Index }) {
           </table>
         </div>
       </section>
-      <section className="sheet">
+      <section>
         <h2>
           {broken.length === 0
             ? "All news sources answered"

@@ -9,26 +9,6 @@ export const SECTIONS: Record<Section, { name: string; short: string }> = {
 };
 export const SECTION_IDS = Object.keys(SECTIONS) as Section[];
 
-export const TRACKS: Record<string, string> = {
-  dsa: "Data structures and algorithms",
-  python: "Python",
-  oop: "OOP and C++",
-  databases: "Databases and SQL",
-  systems: "Operating systems and networks",
-  ml: "AI and machine learning",
-  engineering: "Software engineering",
-};
-
-export const SHORT_TRACKS: Record<string, string> = {
-  dsa: "Data structures",
-  python: "Python",
-  oop: "OOP and C++",
-  databases: "Databases",
-  systems: "OS and networks",
-  ml: "AI and ML",
-  engineering: "Engineering",
-};
-
 export const SUPPORT: Record<Story["support"], string> = {
   official: "Official announcement",
   multiple: "Several sources",
@@ -54,12 +34,6 @@ export function indianDate(moment = new Date()): string {
   return new Intl.DateTimeFormat("en-CA", { timeZone: INDIA }).format(moment);
 }
 
-export function addDays(day: string, count: number): string {
-  const date = new Date(`${day}T00:00:00Z`);
-  date.setUTCDate(date.getUTCDate() + count);
-  return date.toISOString().slice(0, 10);
-}
-
 export function ago(moment: string, now = Date.now()): string {
   const minutes = Math.max(0, Math.round((now - Date.parse(moment)) / 60000));
   if (minutes < 1) return "just now";
@@ -68,4 +42,16 @@ export function ago(moment: string, now = Date.now()): string {
   if (hours < 24) return hours === 1 ? "1 hour ago" : `${hours} hours ago`;
   const days = Math.round(hours / 24);
   return days === 1 ? "1 day ago" : `${days} days ago`;
+}
+
+/** The first whole sentences that fit, or one long sentence cut between words. */
+export function shorten(text: string, most = 190): string {
+  let short = "";
+  for (const { segment } of new Intl.Segmenter("en", { granularity: "sentence" }).segment(text)) {
+    if (short && (short + segment).trimEnd().length > most) break;
+    short += segment;
+  }
+  short = short.trim();
+  if (short.length <= most) return short;
+  return `${short.slice(0, short.lastIndexOf(" ", most)).replace(/[,;:.]$/, "")}…`;
 }

@@ -1,70 +1,65 @@
-// The picture on the front page: today's stories on a radar. Each colour is a
-// section, and the closer a story is to the middle, the more important it is.
+// The first box on the front page: today's stories on a radar. The closer a dot is to
+// the bottom middle, the more important the story, and its colour is its topic.
+import { useState, type CSSProperties } from "react";
 import { headline, type Story } from "./data";
-import { SECTION_IDS, SECTIONS } from "./format";
+import { SECTION_IDS } from "./format";
 
-const RADIUS = 190;
-const RINGS = [1, 0.75, 0.5, 0.25];
-const SLICE = 360 / SECTION_IDS.length;
+const WIDEST = 82;
+const SLICE = (2 * WIDEST) / SECTION_IDS.length;
 
-function point(angle: number, distance: number): [number, number] {
-  const radians = ((angle - 90) * Math.PI) / 180;
-  return [Math.cos(radians) * distance, Math.sin(radians) * distance];
-}
-
-function slicePath(index: number, radius: number): string {
-  const [x1, y1] = point(index * SLICE, radius);
-  const [x2, y2] = point((index + 1) * SLICE, radius);
-  return `M0 0 L${x1} ${y1} A${radius} ${radius} 0 0 1 ${x2} ${y2} Z`;
-}
-
-function place(story: Story, stories: Story[]): [number, number] {
+function place(story: Story, stories: Story[]) {
   const neighbours = stories.filter((s) => s.section === story.section);
   const position = (neighbours.indexOf(story) + 1) / (neighbours.length + 1);
+  // From far left over 0 (straight up) to far right.
+  const angle = (SECTION_IDS.indexOf(story.section) + position) * SLICE - WIDEST;
   // Scores of chosen stories usually lie between 5 and 9.
-  const distance = Math.min(166, Math.max(56, 56 + (9 - story.score) * 42));
-  return point((SECTION_IDS.indexOf(story.section) + position) * SLICE, distance);
+  const distance = Math.min(92, Math.max(34, 34 + (9 - story.score) * 19));
+  const radians = (angle * Math.PI) / 180;
+  return { angle, x: Math.sin(radians) * distance, y: Math.cos(radians) * distance };
 }
 
-export function Radar({ stories }: { stories: Story[] }) {
+interface RadarProps {
+  stories: Story[];
+  base: string;
+  title: string;
+  note: string;
+}
+
+export function Radar({ stories, base, title, note }: RadarProps) {
+  const [pointed, setPointed] = useState("");
   return (
-    <figure className="radar">
-      <svg viewBox="-280 -218 560 440" role="group" aria-label="Today's top stories by section and importance">
-        {SECTION_IDS.map((section, i) => {
-          const [x, y] = point((i + 0.5) * SLICE, RADIUS + 14);
+    <section className="radar">
+      <h1>{title.replace(", ", ",\n")}</h1>
+      <p>{pointed || note}</p>
+      <div className="dome">
+        <i />
+        <i />
+        <i />
+        <div className="sweep" />
+        {stories.map((story) => {
+          const { angle, x, y } = place(story, stories);
           return (
-            <g key={section} className={section}>
-              {RINGS.map((ring) => (
-                <path key={ring} className="slice" d={slicePath(i, RADIUS * ring)} />
-              ))}
-              <text x={x} y={y + 5} textAnchor={Math.abs(x) < 30 ? "middle" : x > 0 ? "start" : "end"}>
-                {SECTIONS[section].short}
-              </text>
-            </g>
+            <a
+              key={story.id}
+              className={story.section}
+              href={`#/${base}/${story.id}`}
+              aria-label={headline(story)}
+              onPointerEnter={() => setPointed(headline(story))}
+              onPointerLeave={() => setPointed("")}
+              onFocus={() => setPointed(headline(story))}
+              onBlur={() => setPointed("")}
+              style={
+                {
+                  left: `${50 + x / 2}%`,
+                  bottom: `${y}%`,
+                  // One of the two arms passes every 5 seconds.
+                  "--delay": `${((angle + 180) % 180) / 36 - 5}s`,
+                } as CSSProperties
+              }
+            />
           );
         })}
-        <line className="sweep" x1="0" y1="0" x2="0" y2={-RADIUS} />
-        {stories.map((story, i) => {
-          const [x, y] = place(story, stories);
-          return (
-            <g key={story.id} transform={`translate(${x} ${y})`}>
-              <a
-                className="blip"
-                href={`#/news/top/${story.id}`}
-                aria-label={`Story ${i + 1}: ${headline(story)}`}
-              >
-                <title>{headline(story)}</title>
-                <circle r="22" className="target" />
-                <circle r="15" />
-                <text textAnchor="middle" y="5.5">
-                  {i + 1}
-                </text>
-              </a>
-            </g>
-          );
-        })}
-      </svg>
-      <figcaption>Closer to the middle is more important.</figcaption>
-    </figure>
+      </div>
+    </section>
   );
 }

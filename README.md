@@ -1,7 +1,7 @@
 # Tech Radar
 
-A free website that reads technology news all day, explains the important stories in
-simple words, and gives a computer engineering student interview practice.
+A free website that reads technology news all day and explains the important stories in
+simple words.
 
 **Website: https://anantjadhav1.github.io/tech-radar/**
 
@@ -21,7 +21,7 @@ and nothing costs money.
       |
  4. check      a second, stronger AI compares each explanation with its source
       |
- 5. edition    once a day: top ten, more by section, projects, one thing to learn
+ 5. edition    once a day: top ten, more by section, projects
       |
  6. publish    save JSON files in data/, build the website, put it online
 ```
@@ -32,31 +32,35 @@ minutes, so an open page updates by itself.
 
 ## The pages
 
+Every story is one box: a heading, a short summary and "Read more", with its topic in
+the top right corner. "Read more" opens the full explanation and the link to the source.
+
 | Page | What it holds | Its file in `site/src/pages/` |
 |---|---|---|
-| Home | Today at a glance, with the radar | `Home.tsx` |
-| News | Top stories, then AI, inventions, developer, security, startups and latest, each on its own page | `News.tsx` |
-| Learn | Topic of the day, quick revision, all topics | `Learn.tsx` |
-| Interview | Today's questions, one page for each subject, your progress | `Interview.tsx` |
+| Today | The ten big stories of the day, then more from each topic | `Today.tsx` |
+| AI, Inventions, Developer, Security, Startups | Everything about that topic from the last two days | `SectionPage.tsx` |
 | Projects | Open-source projects gaining stars | `Projects.tsx` |
-| Library | Search, saved stories, old editions | `Library.tsx`, `EditionPage.tsx` |
-| Status | The last updates and every news source | `Status.tsx` |
+| Latest | Every story, newest first | `Latest.tsx` |
+| Search and saved stories | The two icons at the top right | `Search.tsx` |
+| Older days | The front pages of earlier days | `Days.tsx` |
+| Updated ... ago | The last updates and every news source | `Status.tsx` |
 
-The menu is in `site/src/App.tsx`. The colour of each page is near the top of
-`site/src/styles.css`, in the lines that start with `.tone-`.
+The menu is in `site/src/App.tsx`. The box is `Box` in `site/src/ui.tsx`. The colour of
+each topic is near the top of `site/src/styles.css`.
+
+An earlier version also had lessons and interview questions. It is kept in the branch
+`with-learning`.
 
 ## Where things are
 
 | File or folder | Job |
 |---|---|
 | `sources.toml` | The news sources. Set `active = false` to switch one off |
-| `learning.toml` | Topics for "learn today", each with a link to its documentation |
-| `questions/` | The 168 interview questions, 24 for each of 7 subjects |
 | `src/radar/update.py` | One complete run, start here when you read the code |
 | `src/radar/collect.py` | Step 1. Uses `fetch.py`, `readers.py`, `projects.py`, `dedupe.py` |
 | `src/radar/rank.py` | Step 2 |
 | `src/radar/explain.py` | Steps 3 and 4. Uses `page.py` to read one article |
-| `src/radar/edition.py` | Step 5. Uses `questions.py` |
+| `src/radar/edition.py` | Step 5 |
 | `src/radar/publish.py` | Step 6, the files the website reads |
 | `src/radar/gemini.py` | Talks to Google's Gemini AI and stays inside the free limits |
 | `site/` | The website, written in React and TypeScript |
@@ -69,7 +73,6 @@ The menu is in `site/src/App.tsx`. The colour of each page is near the top of
 Open the file on GitHub, press the pencil, edit, and press "Commit changes". The
 website is rebuilt within about ten minutes.
 
-- **Add a question:** copy a block to the end of one of the `questions/` files.
 - **Add a source:** copy a block in `sources.toml` and use the address of an RSS feed.
 - **Start an update now:** Actions, then Update, then "Run workflow".
 
@@ -141,13 +144,13 @@ run if one part failed.
 **8. Running it twice is safe.** It remembers three days of stories, so a second run
 adds only what is new. This is called *idempotence*.
 
-**9. No accounts, no database.** The website is only files. Reading history, saved
-stories, chosen subjects and practice results stay in each visitor's own browser, so
-friends can use the same address and nobody can see anyone else's progress.
+**9. No accounts, no database.** The website is only files. Which stories were
+read or saved stays in each visitor's own browser, so friends can use the same address
+and nobody can see what anyone else reads.
 
 ## When something goes wrong
 
-Open the Status page of the website first. It shows every source and the last runs.
+Press "Updated ... ago" at the bottom of the website first. That page shows every source and the last runs.
 When a whole run fails, GitHub sends an email to the owner of the repository. Details
 are under Actions, in the run's log.
 
@@ -163,4 +166,3 @@ are under Actions, in the run's log.
   public news is sent, never anything about the reader.
 - The free Gemini limits can change. The program counts its own requests and stops
   below the limits it knows, in `gemini.py`.
-- After 168 questions, 24 days, the list starts again as revision.

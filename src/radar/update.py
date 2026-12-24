@@ -2,7 +2,6 @@
 
 import argparse
 import sys
-import tomllib
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -12,7 +11,6 @@ from .fetch import make_client
 from .gemini import Gemini, GeminiError
 from .page import PageReader
 from .publish import publish
-from .questions import load_bank
 
 
 def main() -> None:
@@ -20,8 +18,6 @@ def main() -> None:
     parser.add_argument("--data", type=Path, default=Path("data"))
     data = parser.parse_args().data
 
-    topics = tomllib.loads(Path("learning.toml").read_text(encoding="utf-8"))["topic"]
-    bank = load_bank(Path("questions"))
     started = datetime.now(UTC)
     run = {"started": started.isoformat(), "problems": []}
     serious = []
@@ -48,7 +44,7 @@ def main() -> None:
                 print(f"Corrected {fix['field']}: {fix['reason']}")
 
             if edition.is_due(started):
-                built = edition.update(data, topics, bank, client, gemini, started)
+                built = edition.update(data, client, gemini, started)
                 run["problems"] += built["problems"]
                 if not built["top"]:
                     serious.append("today's edition has no stories")
@@ -59,7 +55,7 @@ def main() -> None:
     finished = datetime.now(UTC)
     run["problems"] += serious
     run |= {"seconds": round((finished - started).total_seconds()), "ok": not serious}
-    publish(data, topics, bank, run, finished)
+    publish(data, run, finished)
 
     print("\n".join(f"{name}: {value}" for name, value in run.items()))
     if serious:

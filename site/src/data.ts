@@ -13,8 +13,6 @@ export interface Explanation {
   real_use: string;
   industry_impact: string;
   for_you: string;
-  subject: string;
-  subject_link: string;
   terms: { term: string; meaning: string }[];
   resources: string[];
 }
@@ -48,29 +46,6 @@ export interface Project {
 /** A project from an earlier day, in the list of all chosen projects. */
 export type DatedProject = Project & { day: string };
 
-export interface Topic {
-  id: string;
-  name: string;
-  subject: string;
-  url: string;
-}
-
-/** `day` is empty until the topic has been the topic of the day. */
-export type DatedTopic = Topic & { day: string };
-
-export interface Learning {
-  topic: Topic;
-  why_learn: string;
-  prerequisites: string;
-  task: string;
-  minutes: number;
-  facts: string[];
-  terms: { term: string; meaning: string }[];
-  question: string;
-  trend: string;
-  closing_line: string;
-}
-
 export interface Edition {
   date: string;
   window_start: string;
@@ -79,20 +54,6 @@ export interface Edition {
   sections: Record<Section, Story[]>;
   links_only: { headline: string; url: string; source: string }[];
   projects: Project[];
-  learning: Learning | Record<string, never>;
-  questions: string[];
-}
-
-export interface Question {
-  id: string;
-  track: string;
-  topic: string;
-  level: "Easy" | "Medium" | "Hard";
-  question: string;
-  idea: string;
-  answer: string;
-  example: string;
-  follow_up: string;
 }
 
 export interface Run {
