@@ -21,7 +21,8 @@ section
   devices, and science with a practical use
 - developer: programming languages, frameworks, databases, cloud, DevOps, tools
 - security: attacks, data breaches, serious vulnerabilities and their fixes
-- business: startups, funding, acquisitions, hiring, jobs, regulation of technology
+- business: startups, funding, acquisitions, hiring, jobs, trade, and laws about
+  technology
 - other: not about technology, or a roundup of several unrelated stories
 
 importance, from 1 to 10: how much this changes the technology industry

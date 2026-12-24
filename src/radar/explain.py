@@ -32,9 +32,11 @@ Facts about the news must come only from <source>. If the source does not say
 something, leave it out; do not guess numbers, dates, prices or reasons.
 
 Fields:
-- headline: a clear headline of at most 14 words
-- organisation: the main company or organisation, or "" if there is none
-- event_date: when it happened as YYYY-MM-DD, only if the source states it, else ""
+- headline: a clear headline of at most 14 words, in sentence case
+- organisation: the company or organisation the news is about, never the website that
+  reports it, or "" if there is none
+- event_date: when it happened as YYYY-MM-DD, only if the text of the source states it,
+  else ""
 - what_happened: 2 or 3 sentences
 - why_it_matters: 1 or 2 sentences
 - how_it_works: 2 to 4 sentences on the main technical idea. Here you may use
@@ -165,7 +167,7 @@ def explain(story: Story, text: str, links: list[str], gemini: Gemini) -> None:
 
 
 def event_date(claimed: str, text: str, published: date) -> str:
-    """Correct the year of an event date, or return "" if the date makes no sense.
+    """Correct the year of an event date, or return "" if the date tells us nothing.
 
     Articles often say only "on December 17", and the AI then guesses the year.
     """
@@ -177,7 +179,8 @@ def event_date(claimed: str, text: str, published: date) -> str:
                 day = day.replace(year=published.year - 1)
     except ValueError:
         return ""
-    return day.isoformat() if day <= published + timedelta(days=1) else ""
+    # The day of the article itself is usually just a copy of the publication date.
+    return day.isoformat() if day < published else ""
 
 
 def check(texts: dict[str, str], stories: list[Story], gemini: Gemini) -> list[dict]:

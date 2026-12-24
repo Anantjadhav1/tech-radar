@@ -123,18 +123,18 @@ def window_start(editions: list[dict], now: datetime) -> datetime:
     return now - timedelta(hours=24)
 
 
-def pick_stories(stories: list[Story]) -> tuple[list[Story], dict[str, list[Story]]]:
-    """The top ten across all sections, then a few more per section. No repeats."""
-    best_first = sorted(stories, key=lambda s: (s.score, s.popularity), reverse=True)
+def best_first(stories: list[Story]) -> list[Story]:
+    return sorted(stories, key=lambda s: (s.score, s.popularity), reverse=True)
+
+
+def pick_top(stories: list[Story]) -> list[Story]:
     top, count = [], dict.fromkeys(SECTIONS, 0)
-    for story in best_first:
+    for story in best_first(stories):
         # The limit keeps one busy section from filling the whole top ten.
         if len(top) < TOP_STORIES and count[story.section] < TOP_PER_SECTION[story.section]:
             top.append(story)
             count[story.section] += 1
-    rest = [s for s in best_first if s not in top]
-    more = {name: [s for s in rest if s.section == name][:PER_SECTION] for name in SECTIONS}
-    return top, more
+    return top
 
 
 def read_readme(client: httpx.Client, name: str) -> str:
@@ -219,31 +219,35 @@ def update(
         edition = {"date": str(day), "built": now.isoformat(), "top": [], "projects": [],
                    "learning": {}, "questions": pick(bank, day)}
 
-    if len(edition["top"]) < TOP_STORIES:
-        start = window_start(editions, now)
-        in_window = [
-            s for s in stories if start < s.first_seen <= now and s.section in SECTIONS
-        ]
-        top, more = pick_stories([s for s in in_window if s.explanation])
-        # Important news we could not read is still worth a link.
-        unread = sorted(
-            (s for s in in_window if s.basis == "none"), key=lambda s: s.score, reverse=True
-        )
-        edition |= {
-            "window_start": start.isoformat(),
-            "window_end": now.isoformat(),
-            "top": [s.to_dict() for s in top],
-            "sections": {name: [s.to_dict() for s in group] for name, group in more.items()},
-            "links_only": [
-                {"headline": s.lead.title, "url": s.lead.url, "source": s.lead.source_name}
-                for s in unread[:5]
-            ],
-        }
-    else:
-        # Bring in corrections and new sources that arrived since it was built.
+    # Until the top ten is full, later news may still join. After that its stories stay,
+    # and only their corrections and new sources are brought in.
+    full = len(edition["top"]) == TOP_STORIES
+    start = datetime.fromisoformat(edition["window_start"]) if full else window_start(editions, now)
+    end = datetime.fromisoformat(edition["window_end"]) if full else now
+    in_window = [s for s in stories if start < s.first_seen <= end and s.section in SECTIONS]
+    explained = [s for s in in_window if s.explanation]
+    if full:
         latest = {s.id: s.to_dict() for s in stories}
-        for group in (edition["top"], *edition["sections"].values()):
-            group[:] = [latest.get(s["id"], s) for s in group]
+        top = [latest.get(s["id"], s) for s in edition["top"]]
+    else:
+        top = [s.to_dict() for s in pick_top(explained)]
+    used = {s["id"] for s in top}
+    rest = best_first([s for s in explained if s.id not in used])
+    # Important news we could not read is still worth a link.
+    unread = best_first([s for s in in_window if s.basis == "none"])
+    edition |= {
+        "window_start": start.isoformat(),
+        "window_end": end.isoformat(),
+        "top": top,
+        "sections": {
+            name: [s.to_dict() for s in rest if s.section == name][:PER_SECTION]
+            for name in SECTIONS
+        },
+        "links_only": [
+            {"headline": s.lead.title, "url": s.lead.url, "source": s.lead.source_name}
+            for s in unread[:5]
+        ],
+    }
 
     problems = []
     if not edition["projects"]:

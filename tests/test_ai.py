@@ -181,6 +181,7 @@ def test_sections_take_turns():
         ("2026-12-30", "On December 30 the team", "2025-12-30"),
         ("2024-12-17", "In December 2024 the team", "2024-12-17"),
         ("2027-03-01", "It ships on 1 March 2027", ""),
+        ("2026-12-23", "Announced today", ""),
         ("last week", "", ""),
     ],
 )
@@ -269,11 +270,14 @@ def test_full_edition_stays_but_takes_corrections(tmp_path):
     make_edition(tmp_path, FakeGemini(dict(LEARN)), NOW)
 
     stories[0].explanation["headline"] = "Corrected"
-    big = story("big", section="security", importance=10, explanation=explanation())
-    store.save(tmp_path, [*stories, big])
+    slow = story("slow", section="security", explanation=explanation())
+    later = story("later", section="security", importance=10, explanation=explanation())
+    later.first_seen = NOW + timedelta(hours=1)
+    store.save(tmp_path, [*stories, slow, later])
     _, edition = make_edition(tmp_path, FakeGemini(), NOW + timedelta(hours=2))
     assert "Corrected" in [s["explanation"]["headline"] for s in edition["top"]]
-    assert "big" not in [s["id"] for s in edition["top"]], "later news waits for tomorrow"
+    more = [s["id"] for s in edition["sections"]["security"]]
+    assert more == ["slow"], "explained late, but from this window. Later news waits."
 
 
 def test_failed_learning_part_is_filled_in_later(tmp_path):

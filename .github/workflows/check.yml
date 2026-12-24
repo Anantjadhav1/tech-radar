@@ -22,6 +22,13 @@ jobs:
           cache-dependency-path: pyproject.toml
       - run: pip install -e ".[dev]"
       - run: pytest
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: site/package-lock.json
+      - run: npm ci && npm test && npx tsc
+        working-directory: site
       - run: radar-collect --data "$RUNNER_TEMP/data"
         env:
           GITHUB_TOKEN: ${{ github.token }}
