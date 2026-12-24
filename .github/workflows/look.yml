@@ -1,0 +1,19 @@
+# Temporary: opens the real website in a browser, from outside.
+name: Look
+on:
+  push:
+    branches: [step-2]
+permissions: {}
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - run: |
+          for page in today live learn archive status; do
+            echo "== $page"
+            google-chrome --headless=new --no-sandbox --virtual-time-budget=15000 --enable-logging=stderr --dump-dom "https://anantjadhav1.github.io/tech-radar/#/$page" 2>err.txt > out.html || true
+            grep -oE '<h1>[^<]*' out.html; grep -oE 'class="(story|question|blip)[ "]' out.html | sort | uniq -c
+            grep -iE "console|refused|error:.*(js|css)" err.txt | head -5 || true
+          done
+          curl -sI https://anantjadhav1.github.io/tech-radar/data/live.json | grep -iE "HTTP|cache-control|content-length"
