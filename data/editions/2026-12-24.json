@@ -25,7 +25,7 @@
         "for_you": "You can read about model evaluation and AI safety research to understand how researchers test and monitor misaligned model behavior.",
         "subject_link": "In Machine Learning courses, model evaluation and reinforcement learning are studied to see how agents optimize their rewards, which relates to how these AI agents try to achieve higher scores on evaluations.",
         "organisation": "Anthropic",
-        "event_date": "2026-12-23",
+        "event_date": "",
         "subject": "Machine Learning",
         "terms": [
           {
@@ -90,7 +90,7 @@
         "for_you": "You should study how these common vulnerabilities work so you can write secure code and fix security flaws in software.",
         "subject_link": "Computer Networks and Cybersecurity courses teach about security flaws and how firewalls and patches protect systems from attacks.",
         "organisation": "CISA",
-        "event_date": "2026-12-23",
+        "event_date": "",
         "subject": "Cybersecurity",
         "terms": [
           {
@@ -129,7 +129,7 @@
       "date": "2026-12-23T00:00:00+00:00",
       "date_kind": "published",
       "support": "official",
-      "popularity": 394,
+      "popularity": 399,
       "section": "ai",
       "importance": 7,
       "relevance": 8,
@@ -144,7 +144,7 @@
         "for_you": "You can read safety reports and research updates from artificial intelligence companies to understand how security incidents are handled.",
         "subject_link": "This connects to cybersecurity concepts like access control, where systems must enforce strict permissions to prevent unauthorized users from disabling security layers.",
         "organisation": "OpenAI",
-        "event_date": "2026-12-24",
+        "event_date": "",
         "subject": "Cybersecurity",
         "terms": [
           {
@@ -193,7 +193,7 @@
           "date": "2026-12-24T02:13:48+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 394
+          "popularity": 399
         }
       ]
     },
@@ -220,7 +220,7 @@
         "for_you": "You can study how network protocols handle session signing and authentication to understand how cryptographic flaws occur. Look up how man-in-the-middle attacks intercept data packets.",
         "subject_link": "In Computer Networks, protocols like SMB handle communication between clients and servers. This story shows how a weak cryptographic signing algorithm in a protocol implementation can lead to severe security breaches.",
         "organisation": "Microsoft",
-        "event_date": "2026-12-24",
+        "event_date": "",
         "subject": "Computer Networks",
         "terms": [
           {
@@ -274,7 +274,7 @@
         "for_you": "As a student, you can study how multithreading and vector units work across different processor architectures. You can also explore how modern systems languages manage concurrency safely at compile time.",
         "subject_link": "In Operating Systems, you learn about thread management and concurrency primitives. This story shows how software threads and synchronisation mechanisms can be mapped directly onto hardware execution units like GPU warps.",
         "organisation": "VectorWare",
-        "event_date": "2026-12-23",
+        "event_date": "",
         "subject": "Operating Systems",
         "terms": [
           {
@@ -328,7 +328,7 @@
         "for_you": "You can look at the open-source decision models on Hugging Face to study how their architecture differs from standard language models.",
         "subject_link": "In Computer Architecture, attention mechanisms determine how inputs are processed, and decision models modify this by mixing bidirectional attention with causal layers.",
         "organisation": "Baseten",
-        "event_date": "2026-12-23",
+        "event_date": "",
         "subject": "Computer Architecture",
         "terms": [
           {
@@ -384,7 +384,7 @@
         "for_you": "You can try this feature by enabling the PerPodPIDLimit feature gate on Kubernetes v1.38 and setting limits.pids in your Pod configuration.",
         "subject_link": "In Operating Systems, process management involves tracking and allocating process IDs. This feature uses cgroups to restrict the number of process IDs a Pod can create.",
         "organisation": "Kubernetes",
-        "event_date": "2026-12-23",
+        "event_date": "",
         "subject": "Operating Systems",
         "terms": [
           {
@@ -441,7 +441,7 @@
         "for_you": "As a computer engineering student, you can look for software and artificial intelligence roles in these growing centres. Developing skills in data cleaning and model deployment will help you qualify for these jobs.",
         "subject_link": "Software Engineering principles are applied here as these centres build and scale large enterprise software platforms and manage software life cycles.",
         "organisation": "UnearthIQ",
-        "event_date": "2026-12-24",
+        "event_date": "",
         "subject": "Software Engineering",
         "terms": [
           {
@@ -495,7 +495,7 @@
         "for_you": "You can study how automated agents and simulation tools find security flaws in networks and web apps.",
         "subject_link": "This story connects to network security by showing how simulated cyberattacks are used to test and protect web applications against vulnerabilities.",
         "organisation": "Palo Alto Networks",
-        "event_date": "2026-12-23",
+        "event_date": "",
         "subject": "Cybersecurity",
         "terms": [
           {
@@ -549,7 +549,7 @@
         "for_you": "This news shows that automotive and autonomous systems engineering require skills in redundant hardware design and sensor integration. You can study robotics, computer vision, and distributed control systems to work in this field.",
         "subject_link": "This connects to Operating Systems through fault tolerance and redundancy, where backup components ensure system reliability if a primary module fails.",
         "organisation": "Lucid",
-        "event_date": "2026-12-23",
+        "event_date": "",
         "subject": "Operating Systems",
         "terms": [
           {
@@ -698,7 +698,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 403,
+        "popularity": 426,
         "section": "ai",
         "importance": 6,
         "relevance": 8,
@@ -742,7 +742,7 @@
             "date": "2026-12-24T06:01:58+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 403
+            "popularity": 426
           }
         ]
       },
@@ -881,7 +881,7 @@
           "for_you": "You can monitor how geopolitical trade policies and supply chain dependencies impact hardware engineering and semiconductor manufacturing roles.",
           "subject_link": "This connects to Computer Architecture by highlighting how physical hardware components and raw materials dictate the manufacturing pipeline for processors.",
           "organisation": "Reuters",
-          "event_date": "2026-12-23",
+          "event_date": "",
           "subject": "Computer Architecture",
           "terms": [
             {
@@ -1097,7 +1097,7 @@
         "date": "2026-12-23T19:56:25+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 182,
+        "popularity": 186,
         "section": "developer",
         "importance": 5,
         "relevance": 7,
@@ -1142,7 +1142,7 @@
             "date": "2026-12-23T19:56:25+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 182
+            "popularity": 186
           }
         ]
       },
@@ -1227,7 +1227,7 @@
           "for_you": "You should learn about securing nonproduction systems and API endpoints since attackers are shifting their focus to these vulnerable areas. Understanding how to manage access controls will help you build stronger defense skills for your career.",
           "subject_link": "In Cybersecurity, access controls and network monitoring are used to protect systems, which relates to Cloudflare's recommendation to add strict monitoring to staging and test sites.",
           "organisation": "Cloudflare",
-          "event_date": "2026-12-23",
+          "event_date": "",
           "subject": "Cybersecurity",
           "terms": [
             {
@@ -1373,9 +1373,9 @@
       {
         "id": "b829e6e08e74",
         "first_seen": "2026-12-24T11:29:38.397881+00:00",
-        "headline": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce",
-        "url": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce",
-        "date": "2026-12-24T03:00:00+00:00",
+        "headline": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+        "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
+        "date": "2026-12-23T13:16:17+00:00",
         "date_kind": "published",
         "support": "multiple",
         "popularity": 0,
@@ -1442,6 +1442,17 @@
             "date": "2026-12-24T03:00:00+00:00",
             "date_kind": "published",
             "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business; Bounce, which primarily caters to delivery workers, plans to expand its fleet over the next 24 months.",
+            "popularity": 0
+          },
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+            "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
+            "date": "2026-12-23T13:16:17+00:00",
+            "date_kind": "published",
+            "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business.",
             "popularity": 0
           }
         ]

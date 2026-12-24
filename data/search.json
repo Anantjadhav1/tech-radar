@@ -56,6 +56,13 @@
     "organisation": "Fermion Research"
   },
   {
+    "id": "65dc48b7391b",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Scripbox files confidential initial public offering papers with regulator",
+    "organisation": "Scripbox"
+  },
+  {
     "id": "cd8c31ed901a",
     "day": "2026-12-24",
     "section": "developer",
@@ -63,11 +70,18 @@
     "organisation": "Decawork"
   },
   {
-    "id": "b829e6e08e74",
+    "id": "5e70f037963b",
     "day": "2026-12-24",
     "section": "business",
-    "headline": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
-    "organisation": "Sarvam AI"
+    "headline": "Ather surges past Ola Electric in 2026",
+    "organisation": "Ather"
+  },
+  {
+    "id": "a616d238864c",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Session Master Kit runs long lived autonomous coding loops",
+    "organisation": ""
   },
   {
     "id": "62111a515ee8",
@@ -98,6 +112,13 @@
     "organisation": ""
   },
   {
+    "id": "f512dd12983a",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Proposed export rules on ASML may harm Western chip advantage",
+    "organisation": "ASML"
+  },
+  {
     "id": "42cba7d10b8b",
     "day": "2026-12-24",
     "section": "business",
@@ -105,11 +126,25 @@
     "organisation": "OpenAI"
   },
   {
+    "id": "725663c4388f",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "SpaceX details Starlink restrictions in Ukraine amid congressional inquiries",
+    "organisation": "SpaceX"
+  },
+  {
     "id": "968d9432460e",
     "day": "2026-12-24",
     "section": "security",
     "headline": "Casio confirms data breach at third-party provider Yotpo",
     "organisation": "Casio"
+  },
+  {
+    "id": "0e302a314c37",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Government defers merchant discount rate rollout on UPI transactions",
+    "organisation": "National Payments Corporation of India"
   },
   {
     "id": "59498d7a74b6",
@@ -189,6 +224,13 @@
     "organisation": "VectorWare"
   },
   {
+    "id": "eddd1d7acd11",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "India ecommerce trends in 2027 shift from mass scale to niches",
+    "organisation": "EasyEcom"
+  },
+  {
     "id": "bd0935633c60",
     "day": "2026-12-24",
     "section": "ai",
@@ -266,6 +308,20 @@
     "organisation": ""
   },
   {
+    "id": "b829e6e08e74",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
+    "organisation": "Sarvam AI"
+  },
+  {
+    "id": "6df039ce756d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Indian AI startups saw record funding in the first nine months of 2026",
+    "organisation": "Inc42"
+  },
+  {
     "id": "9bb66e19fe0d",
     "day": "2026-12-24",
     "section": "business",
@@ -280,11 +336,32 @@
     "organisation": "The Lee Company"
   },
   {
+    "id": "0d4fbd2e7729",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Fewer focused bets and bigger cheques changed Indian angel investing in 2026",
+    "organisation": "LVX"
+  },
+  {
+    "id": "93fdc7cce8c0",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Groww passes five crore demat accounts and holds twenty percent market share",
+    "organisation": "Groww"
+  },
+  {
     "id": "f4cbe7a3a59c",
     "day": "2026-12-24",
     "section": "security",
     "headline": "CISA Adds Four New Vulnerabilities To Its Exploited Catalog",
     "organisation": "CISA"
+  },
+  {
+    "id": "c99a514233d9",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Ai powered lending: improving credit decisions through machine learning",
+    "organisation": "Kissht"
   },
   {
     "id": "50715d21eb4c",

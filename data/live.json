@@ -1,5 +1,67 @@
 [
   {
+    "id": "11f6daf687f0",
+    "first_seen": "2026-12-24T12:01:45.946357+00:00",
+    "headline": "Meta-Learning Adaptations for Pretrained Language Models",
+    "url": "https://arxiv.org/abs/2612.23287",
+    "date": "2026-12-24T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Meta-Learning Adaptations for Pretrained Language Models",
+        "url": "https://arxiv.org/abs/2612.23287",
+        "date": "2026-12-24T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval 0.8 to 8.7). A linear classifier on features from the same layer reaches 77.8%, although it loses…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "51a7c855aeee",
+    "first_seen": "2026-12-24T12:01:45.946357+00:00",
+    "headline": "The night sky is not your server farm",
+    "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+    "date": "2026-12-24T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The night sky is not your server farm",
+        "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+        "date": "2026-12-24T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "d4b57a91d136",
     "first_seen": "2026-12-24T11:35:36.377509+00:00",
     "headline": "Neuralink Blindsight awaits FDA nod for first human implant",
@@ -76,7 +138,7 @@
       "for_you": "You can read about model evaluation and AI safety research to understand how researchers test and monitor misaligned model behavior.",
       "subject_link": "In Machine Learning courses, model evaluation and reinforcement learning are studied to see how agents optimize their rewards, which relates to how these AI agents try to achieve higher scores on evaluations.",
       "organisation": "Anthropic",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Machine Learning",
       "terms": [
         {
@@ -126,7 +188,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 394,
+    "popularity": 399,
     "section": "ai",
     "importance": 7,
     "relevance": 8,
@@ -141,7 +203,7 @@
       "for_you": "You can read safety reports and research updates from artificial intelligence companies to understand how security incidents are handled.",
       "subject_link": "This connects to cybersecurity concepts like access control, where systems must enforce strict permissions to prevent unauthorized users from disabling security layers.",
       "organisation": "OpenAI",
-      "event_date": "2026-12-24",
+      "event_date": "",
       "subject": "Cybersecurity",
       "terms": [
         {
@@ -190,7 +252,7 @@
         "date": "2026-12-24T02:13:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 394
+        "popularity": 399
       }
     ]
   },
@@ -217,7 +279,7 @@
       "for_you": "You should study how these common vulnerabilities work so you can write secure code and fix security flaws in software.",
       "subject_link": "Computer Networks and Cybersecurity courses teach about security flaws and how firewalls and patches protect systems from attacks.",
       "organisation": "CISA",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Cybersecurity",
       "terms": [
         {
@@ -271,7 +333,7 @@
       "for_you": "You can study how network protocols handle session signing and authentication to understand how cryptographic flaws occur. Look up how man-in-the-middle attacks intercept data packets.",
       "subject_link": "In Computer Networks, protocols like SMB handle communication between clients and servers. This story shows how a weak cryptographic signing algorithm in a protocol implementation can lead to severe security breaches.",
       "organisation": "Microsoft",
-      "event_date": "2026-12-24",
+      "event_date": "",
       "subject": "Computer Networks",
       "terms": [
         {
@@ -325,7 +387,7 @@
       "for_you": "You can look at the open-source decision models on Hugging Face to study how their architecture differs from standard language models.",
       "subject_link": "In Computer Architecture, attention mechanisms determine how inputs are processed, and decision models modify this by mixing bidirectional attention with causal layers.",
       "organisation": "Baseten",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Computer Architecture",
       "terms": [
         {
@@ -381,7 +443,7 @@
       "for_you": "As a student, you can study how multithreading and vector units work across different processor architectures. You can also explore how modern systems languages manage concurrency safely at compile time.",
       "subject_link": "In Operating Systems, you learn about thread management and concurrency primitives. This story shows how software threads and synchronisation mechanisms can be mapped directly onto hardware execution units like GPU warps.",
       "organisation": "VectorWare",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Operating Systems",
       "terms": [
         {
@@ -435,7 +497,7 @@
       "for_you": "You should learn about securing nonproduction systems and API endpoints since attackers are shifting their focus to these vulnerable areas. Understanding how to manage access controls will help you build stronger defense skills for your career.",
       "subject_link": "In Cybersecurity, access controls and network monitoring are used to protect systems, which relates to Cloudflare's recommendation to add strict monitoring to staging and test sites.",
       "organisation": "Cloudflare",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Cybersecurity",
       "terms": [
         {
@@ -528,7 +590,7 @@
     "date": "2026-12-24T06:01:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 403,
+    "popularity": 426,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
@@ -572,7 +634,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 403
+        "popularity": 426
       }
     ]
   },
@@ -599,7 +661,7 @@
       "for_you": "You can try this feature by enabling the PerPodPIDLimit feature gate on Kubernetes v1.38 and setting limits.pids in your Pod configuration.",
       "subject_link": "In Operating Systems, process management involves tracking and allocating process IDs. This feature uses cgroups to restrict the number of process IDs a Pod can create.",
       "organisation": "Kubernetes",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Operating Systems",
       "terms": [
         {
@@ -656,7 +718,7 @@
       "for_you": "As a computer engineering student, you can look for software and artificial intelligence roles in these growing centres. Developing skills in data cleaning and model deployment will help you qualify for these jobs.",
       "subject_link": "Software Engineering principles are applied here as these centres build and scale large enterprise software platforms and manage software life cycles.",
       "organisation": "UnearthIQ",
-      "event_date": "2026-12-24",
+      "event_date": "",
       "subject": "Software Engineering",
       "terms": [
         {
@@ -766,7 +828,7 @@
       "for_you": "You can study how automated agents and simulation tools find security flaws in networks and web apps.",
       "subject_link": "This story connects to network security by showing how simulated cyberattacks are used to test and protect web applications against vulnerabilities.",
       "organisation": "Palo Alto Networks",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Cybersecurity",
       "terms": [
         {
@@ -874,7 +936,7 @@
       "for_you": "This news shows that automotive and autonomous systems engineering require skills in redundant hardware design and sensor integration. You can study robotics, computer vision, and distributed control systems to work in this field.",
       "subject_link": "This connects to Operating Systems through fault tolerance and redundancy, where backup components ensure system reliability if a primary module fails.",
       "organisation": "Lucid",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Operating Systems",
       "terms": [
         {
@@ -1070,9 +1132,9 @@
   {
     "id": "b829e6e08e74",
     "first_seen": "2026-12-24T11:29:38.397881+00:00",
-    "headline": "Sarvam AI’s Rs 340 Cr compute bill; Royal Enfield maker backs Bounce",
-    "url": "https://yourstory.com/2026/12/sarvam-ais-rs-340-cr-compute-bill-royal-enfield-maker-backs-bounce",
-    "date": "2026-12-24T03:00:00+00:00",
+    "headline": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+    "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
+    "date": "2026-12-23T13:16:17+00:00",
     "date_kind": "published",
     "support": "multiple",
     "popularity": 0,
@@ -1139,6 +1201,17 @@
         "date": "2026-12-24T03:00:00+00:00",
         "date_kind": "published",
         "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business; Bounce, which primarily caters to delivery workers, plans to expand its fleet over the next 24 months.",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
+        "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
+        "date": "2026-12-23T13:16:17+00:00",
+        "date_kind": "published",
+        "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business.",
         "popularity": 0
       }
     ]
@@ -1263,7 +1336,7 @@
     "date": "2026-12-23T14:17:17+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 112,
+    "popularity": 114,
     "section": "ai",
     "importance": 6,
     "relevance": 6,
@@ -1282,7 +1355,7 @@
         "date": "2026-12-23T14:17:17+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 112
+        "popularity": 114
       }
     ]
   },
@@ -1402,7 +1475,7 @@
     "date": "2026-12-23T19:56:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 182,
+    "popularity": 186,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -1447,7 +1520,7 @@
         "date": "2026-12-23T19:56:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 182
+        "popularity": 186
       }
     ]
   },
@@ -1474,7 +1547,7 @@
       "for_you": "You can monitor how geopolitical trade policies and supply chain dependencies impact hardware engineering and semiconductor manufacturing roles.",
       "subject_link": "This connects to Computer Architecture by highlighting how physical hardware components and raw materials dictate the manufacturing pipeline for processors.",
       "organisation": "Reuters",
-      "event_date": "2026-12-23",
+      "event_date": "",
       "subject": "Computer Architecture",
       "terms": [
         {
@@ -1943,7 +2016,7 @@
     "date": "2026-12-23T20:57:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 255,
+    "popularity": 258,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -1962,7 +2035,7 @@
         "date": "2026-12-23T20:57:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 255
+        "popularity": 258
       }
     ]
   },
@@ -2141,9 +2214,34 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Session Master Kit runs long lived autonomous coding loops",
+      "what_happened": "A new open-source kit called Session Master Kit keeps coding agents running across many sessions. It uses one master session to plan, worker agents to code, and a human to decide.",
+      "why_it_matters": "Coding agents normally stop or summarize when their memory gets full, but this tool lets them run for a long time without losing track.",
+      "how_it_works": "The kit keeps tasks in an append-only ledger so past decisions persist. It also manages token use through context limits, a search index, and model tiers.",
+      "real_use": "A developer used this kit across four projects to automate routine functions and coordinate work side by side.",
+      "industry_impact": "This helps coding agents handle long development tasks by keeping their memory and token use under control.",
+      "for_you": "You can look up the open-source code on GitHub to see how it manages long-running agent loops.",
+      "subject_link": "This connects to Software Engineering by showing how modular design and persistent ledgers can manage complex software tasks across multiple components.",
+      "organisation": "",
+      "event_date": "2026-12-23",
+      "subject": "Software Engineering",
+      "terms": [
+        {
+          "term": "autonomous loop",
+          "meaning": "A continuous cycle where an agent performs tasks, reviews results, and plans the next steps by itself."
+        },
+        {
+          "term": "context window",
+          "meaning": "The maximum amount of text data a large language model can process and remember at one time."
+        }
+      ],
+      "resources": [
+        "https://github.com/lsliwko/session-master-kit"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2489,37 +2587,6 @@
     ]
   },
   {
-    "id": "f45f9bafda56",
-    "first_seen": "2026-12-24T11:29:38.397881+00:00",
-    "headline": "Sarvam AI’s FY26 growth comes with a steep compute bill",
-    "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
-    "date": "2026-12-23T13:16:17+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 7,
-    "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "Sarvam AI’s FY26 growth comes with a steep compute bill",
-        "url": "https://yourstory.com/2026/12/sarvam-ais-fy26-growth-comes-with-a-steep-compute-bill",
-        "date": "2026-12-23T13:16:17+00:00",
-        "date_kind": "published",
-        "summary": "Sarvam AI’s FY26 revenue surged as it scaled its AI operations, but soaring compute costs, mounting losses and cash burn highlight the challenge of building a commercially sustainable business.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
     "id": "6df039ce756d",
     "first_seen": "2026-12-24T11:29:38.397881+00:00",
     "headline": "After Record Funding, What’s Next For Indian AI Startups In 2027?",
@@ -2532,9 +2599,32 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Indian AI startups saw record funding in the first nine months of 2026",
+      "what_happened": "Indian AI startups raised $1.68 Bn between January and September 2026. This was nearly three times the amount raised in the whole of 2025. Investors backed fewer startups with larger amounts, leading to an average cheque size of $19 Mn.",
+      "why_it_matters": "Investors are funding fewer companies but giving more money per deal, leading to a large concentration of capital in a few firms. This shows that the market is favoring select startups that show real use cases.",
+      "how_it_works": "",
+      "real_use": "Startups are building applications on top of existing AI offerings, with industry-specific applications expected to generate the most value.",
+      "industry_impact": "Investors are becoming more selective and questioning the high valuations and revenue generation capabilities of AI startups.",
+      "for_you": "The growth in AI startups points to rising demand for skills in building industry-specific AI applications and working with AI infrastructure.",
+      "subject_link": "",
+      "organisation": "Inc42",
+      "event_date": "",
+      "subject": "none",
+      "terms": [
+        {
+          "term": "unicorn",
+          "meaning": "A startup company with a valuation of over $1 billion."
+        },
+        {
+          "term": "equity funding",
+          "meaning": "Raising money by selling shares of a company to investors."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2563,9 +2653,32 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Ai powered lending: improving credit decisions through machine learning",
+      "what_happened": "Artificial intelligence and machine learning help lenders view borrowers earlier and more clearly than old scorecards. Lenders can use these tools to spot changes in small applicant groups and improve how they rank borrowers.",
+      "why_it_matters": "Models trained only on the past can break when conditions change or show bias. Proper controls and checks help lenders avoid these risks while making better credit choices.",
+      "how_it_works": "Machine learning models learn patterns from past borrower data to make predictions about new applicants. An embedding, which is a short list of numbers summarizing a borrower history, can be used as an input to help the model find hidden patterns. Lenders combine these tools with traditional credit rules and economic logic to explain every final decision.",
+      "real_use": "This technology is used in digital lending platforms to approve borrowers and manage credit costs.",
+      "industry_impact": "Adding artificial intelligence to traditional machine learning improves how accurately a model ranks borrowers.",
+      "for_you": "You can study how machine learning models process data features and sequences to understand credit risk. This topic connects directly to practical applications of classification and pattern recognition in data systems.",
+      "subject_link": "In Machine Learning, classification models learn from historical data features to predict outcomes like loan default risk for new applicants.",
+      "organisation": "Kissht",
+      "event_date": "",
+      "subject": "Machine Learning",
+      "terms": [
+        {
+          "term": "Embedding",
+          "meaning": "An embedding is a short list of numbers that sums up a borrower's entire credit history."
+        },
+        {
+          "term": "Machine learning",
+          "meaning": "Machine learning is a branch of artificial intelligence where models learn patterns from past data to make predictions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2648,9 +2761,32 @@
     "importance": 5,
     "relevance": 5,
     "score": 5.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Government defers merchant discount rate rollout on UPI transactions",
+      "what_happened": "The Indian government announced that the implementation of a merchant discount rate on certain UPI transactions is delayed. Following this news, share prices for digital payment companies like MobiKwik, Pine Labs, and Paytm fell in early trade. No fresh timeline has been given for when the charges will start.",
+      "why_it_matters": "This delay puts a major potential revenue stream on hold for payment gateway companies and banks. These companies had expected earnings gains from processing these eligible payments.",
+      "how_it_works": "A merchant discount rate is a fee paid by business owners to accept digital payments from customers. This fee is split among the various banks and technology platforms that help process the transaction securely.",
+      "real_use": "This fee structure is designed for person-to-merchant digital payments above two thousand rupees. It helps cover the operational, infrastructure, and customer service costs of running payment networks.",
+      "industry_impact": "Financial brokerages had estimated that this fee framework could create a large revenue pool for payment platforms by the financial year 2028.",
+      "for_you": "As a computer engineering student, you can study how large-scale transaction routing systems handle financial ledgers and fee-sharing logic. This news highlights the financial models and backend settlement systems used in digital payment gateways.",
+      "subject_link": "In a Computer Networks course, you study transaction protocols and secure communication layers that ensure reliable message delivery between banking servers and merchant terminals.",
+      "organisation": "National Payments Corporation of India",
+      "event_date": "",
+      "subject": "Computer Networks",
+      "terms": [
+        {
+          "term": "merchant discount rate",
+          "meaning": "A fee that a merchant pays to payment processing companies for accepting digital transactions from customers."
+        },
+        {
+          "term": "gross merchandise value",
+          "meaning": "The total monetary value of customer transactions processed through a digital commerce platform over a specific period."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2840,7 +2976,7 @@
     "date": "2026-12-23T17:46:50+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 450,
+    "popularity": 451,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2859,7 +2995,7 @@
         "date": "2026-12-23T17:46:50+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 450
+        "popularity": 451
       }
     ]
   },
@@ -2876,9 +3012,32 @@
     "importance": 4,
     "relevance": 6,
     "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "India ecommerce trends in 2027 shift from mass scale to niches",
+      "what_happened": "India's ecommerce industry is moving away from chasing mass scale through discounts and broad distribution. Platforms and brands are instead focusing on specific consumer needs and smaller product niches to build profitable businesses. This shift is driven by harder-to-predict shoppers and the growing role of artificial intelligence in product discovery.",
+      "why_it_matters": "Acquiring and retaining online shoppers in India has become more expensive and difficult. Companies must adapt to changing consumer habits and find new ways to grow profitably.",
+      "how_it_works": "Ecommerce platforms aggregate demand across many categories and use logistics networks to fulfil orders. At the same time, brands use performance marketing and customer data analytics to target specific buyer groups and manage inventory efficiently.",
+      "real_use": "This approach is used by direct-to-consumer brands and online marketplaces to target older consumers, health-conscious buyers, and specific categories like pet care and baby care.",
+      "industry_impact": "Indian ecommerce growth strategies are shifting from uniform discounting toward targeted product tiers and disciplined marketing spend.",
+      "for_you": "As a computer engineering student, you can study how recommendation systems and data analytics help platforms identify niche consumer segments and optimize supply chains.",
+      "subject_link": "Databases are used to store and query large volumes of customer transaction data and product catalogs, which helps companies analyze purchasing patterns.",
+      "organisation": "EasyEcom",
+      "event_date": "",
+      "subject": "Databases",
+      "terms": [
+        {
+          "term": "ecommerce",
+          "meaning": "Buying and selling of goods and services over the internet."
+        },
+        {
+          "term": "quick commerce",
+          "meaning": "A type of ecommerce focused on very fast delivery of goods, often within minutes."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3000,9 +3159,32 @@
     "importance": 4,
     "relevance": 6,
     "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Groww passes five crore demat accounts and holds twenty percent market share",
+      "what_happened": "Groww has crossed five crore demat accounts, becoming the first investment platform in India to reach this milestone. The company now holds more than twenty percent of India's total demat accounts and leads in active clients and the futures and options segment.",
+      "why_it_matters": "This milestone shows how rapidly digital investment platforms are growing and capturing a major share of India's financial market.",
+      "how_it_works": "",
+      "real_use": "The platform is used by investors in India to trade stocks, derivatives, and manage mutual funds.",
+      "industry_impact": "Groww's rapid user growth sets a strong competitive benchmark for other financial technology brokerages in India.",
+      "for_you": "You can study how large-scale fintech systems handle millions of active user accounts and high-frequency trading transactions.",
+      "subject_link": "This topic connects to database management systems where transactional consistency and high concurrency are required to handle millions of user accounts.",
+      "organisation": "Groww",
+      "event_date": "",
+      "subject": "Databases",
+      "terms": [
+        {
+          "term": "demat account",
+          "meaning": "An account that holds financial securities in electronic format."
+        },
+        {
+          "term": "futures and options",
+          "meaning": "A type of financial derivatives contract traded on stock exchanges."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3031,10 +3213,33 @@
     "importance": 5,
     "relevance": 3,
     "score": 4.7,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
+    "explanation": {
+      "headline": "SpaceX details Starlink restrictions in Ukraine amid congressional inquiries",
+      "what_happened": "SpaceX issued a statement on its website to address controversies regarding its control of Starlink internet service in Ukraine. The statement comes as Democrats prepare to take control of Congress after launching inquiries into interruptions to Starshield service for military drones. SpaceX stated that its commercial Starlink service is intended only for peaceful use and that military use is prohibited.",
+      "why_it_matters": "The situation involves important questions about who controls satellite internet access during a war and how companies manage commercial versus military technology. It has led to formal congressional inquiries and political pressure regarding federal funding.",
+      "how_it_works": "Starlink uses a constellation of satellites in low-Earth orbit to provide internet connectivity to ground user terminals. Communication data is routed between these satellites and ground stations to deliver high-speed network access.",
+      "real_use": "It is used in Ukraine for humanitarian relief, critical communications, and commercial purposes by authorized users.",
+      "industry_impact": "This highlights the growing policy and regulatory challenges private space and satellite internet companies face when their technology is used in active military conflicts.",
+      "for_you": "As a computer engineering student, you can study how satellite communication networks and low-Earth orbit systems route data packets. This news also shows how software policies and network access controls are enforced on hardware terminals.",
+      "subject_link": "This connects to Computer Networks by showing how routing policies and gateway access controls manage data transmission between user terminals and a wider network infrastructure.",
+      "organisation": "SpaceX",
+      "event_date": "",
+      "subject": "Computer Networks",
+      "terms": [
+        {
+          "term": "low-Earth orbit",
+          "meaning": "An orbit relatively close to Earth's surface used commonly by communication satellites to reduce signal delay."
+        },
+        {
+          "term": "user terminals",
+          "meaning": "Hardware devices placed on the ground to send and receive signals directly from satellites."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "ars-technica",
@@ -3104,9 +3309,32 @@
     "importance": 3,
     "relevance": 7,
     "score": 4.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Fewer focused bets and bigger cheques changed Indian angel investing in 2026",
+      "what_happened": "In 2026, deeptech emerged as the largest investment category on LVX. Investors backed fewer startups, but the average cheque size more than doubled. LVX also saw increased co-investment from second-generation family offices and ultra-high-net-worth individuals.",
+      "why_it_matters": "A difficult macroeconomic environment made investors more selective, but those who invested were willing to commit larger amounts to companies they believed in.",
+      "how_it_works": "Early-stage investing involves allocating capital to young companies at their inception in exchange for equity. Investors provide patient capital while waiting for portfolio companies to mature and generate exits.",
+      "real_use": "This funding model is used to support early-stage startups in sectors like spacetech, climate, healthtech, defence, and quantum technology.",
+      "industry_impact": "Indian angel investors are backing fewer focused startups while writing larger cheques and focusing heavily on deeptech categories.",
+      "for_you": "If you are interested in startups, this trend shows that investors value deeptech skills and physical-world technology domains more than before.",
+      "subject_link": "",
+      "organisation": "LVX",
+      "event_date": "",
+      "subject": "none",
+      "terms": [
+        {
+          "term": "Deeptech",
+          "meaning": "Startups based on substantial scientific advances or high engineering innovation."
+        },
+        {
+          "term": "Angel investing",
+          "meaning": "Providing financial backing for small startups or entrepreneurs at the early stage."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3135,9 +3363,32 @@
     "importance": 4,
     "relevance": 4,
     "score": 4.5,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Scripbox files confidential initial public offering papers with regulator",
+      "what_happened": "Wealthtech startup Scripbox has filed confidential draft papers with the Securities and Exchange Board of India. The company filed these documents using the confidential filing route on December 22. This move follows its conversion into a public limited company ahead of its public offering plans.",
+      "why_it_matters": "This confidential filing lets the company go through the regulatory review process without making its financial details public right away.",
+      "how_it_works": "",
+      "real_use": "The public offering is expected to include a fresh issue of shares and an offer for sale by existing shareholders.",
+      "industry_impact": "This shows more Indian technology startups are moving towards public markets after turning profitable.",
+      "for_you": "As a computer engineering student, watching fintech startups file for public offerings helps you understand industry growth patterns and the scale of financial systems software. You can study the technical architectures behind digital wealth management platforms to understand how they handle transactions.",
+      "subject_link": "",
+      "organisation": "Scripbox",
+      "event_date": "2026-12-22",
+      "subject": "none",
+      "terms": [
+        {
+          "term": "Initial public offering",
+          "meaning": "An initial public offering is the process where a private company offers its shares to the public for the first time."
+        },
+        {
+          "term": "Draft red herring prospectus",
+          "meaning": "A draft red herring prospectus is a preliminary registration document filed by a company with the market regulator before launching a public share sale."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3172,7 +3423,7 @@
     "date": "2026-12-24T05:23:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 121,
+    "popularity": 125,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3191,7 +3442,7 @@
         "date": "2026-12-24T05:23:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 121
+        "popularity": 125
       }
     ]
   },
@@ -3208,9 +3459,32 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Ather surges past Ola Electric in 2026",
+      "what_happened": "Ather raced ahead of Ola Electric in 2026. The company was powered by its family-focused Rizta, an expanding retail network, and a maiden quarterly profit.",
+      "why_it_matters": "Ather successfully captured market demand and achieved positive operating cash flow while rival Ola Electric faced service delays and reliability issues.",
+      "how_it_works": "",
+      "real_use": "This relates to electric two-wheeler manufacturing and retail expansion across India.",
+      "industry_impact": "Traditional manufacturers like TVS Motor and Bajaj Auto currently command the top two spots in monthly registrations, putting pressure on startups.",
+      "for_you": "The shifting market trends highlight the importance of robust operations and reliable product execution for engineering roles in hardware and automotive startups.",
+      "subject_link": "",
+      "organisation": "Ather",
+      "event_date": "",
+      "subject": "none",
+      "terms": [
+        {
+          "term": "Operating cash flow",
+          "meaning": "The total amount of money a company brings in from its normal business activities."
+        },
+        {
+          "term": "IPO valuation",
+          "meaning": "The estimated financial worth of a company when it offers its shares to the public for the first time."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3265,7 +3539,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 78,
+    "popularity": 81,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3284,7 +3558,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass.…",
-        "popularity": 78
+        "popularity": 81
       }
     ]
   },
@@ -3544,7 +3818,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 59,
+    "popularity": 60,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -3563,7 +3837,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior…",
-        "popularity": 59
+        "popularity": 60
       }
     ]
   },
@@ -3575,14 +3849,37 @@
     "date": "2026-12-23T23:10:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 231,
+    "popularity": 232,
     "section": "business",
     "importance": 5,
     "relevance": 3,
     "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Proposed export rules on ASML may harm Western chip advantage",
+      "what_happened": "New proposals suggest banning the sale and servicing of immersion DUV scanners to China. This could force ASML to leave its installed base of about 350 scanners in China. Critics argue this action might help local competitors grow instead of stopping them.",
+      "why_it_matters": "ASML holds a key technological lead that makes Western export controls work. Forcing the company out of China could hand valuable machine operating data and service contracts to domestic rivals.",
+      "how_it_works": "Lithography uses light to pattern tiny circuits onto silicon wafers. Immersion DUV scanners use water between the lens and the wafer to improve resolution and print smaller features.",
+      "real_use": "This technology is used in modern wafer fabrication plants to manufacture advanced semiconductor chips.",
+      "industry_impact": "Banning ASML from servicing its machines in China may accelerate the rise of a domestic Chinese competitor.",
+      "for_you": "This news shows how geopolitical policies and export controls directly shape job markets, supply chains, and engineering strategies in the semiconductor industry.",
+      "subject_link": "Computer Architecture covers how integrated circuits are physically built and manufactured. This story discusses the lithography tools and semiconductor supply chains required to produce those physical processors.",
+      "organisation": "ASML",
+      "event_date": "",
+      "subject": "Computer Architecture",
+      "terms": [
+        {
+          "term": "Lithography",
+          "meaning": "A manufacturing process that uses light to transfer circuit patterns onto a silicon wafer."
+        },
+        {
+          "term": "Immersion DUV scanner",
+          "meaning": "A specialized lithography machine that uses a layer of water to help print smaller and more precise features on chips."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3594,7 +3891,7 @@
         "date": "2026-12-23T23:10:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 231
+        "popularity": 232
       }
     ]
   },
@@ -4133,7 +4430,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 43,
+    "popularity": 45,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -4152,7 +4449,7 @@
         "date": "2026-12-23T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through…",
-        "popularity": 43
+        "popularity": 45
       }
     ]
   },
@@ -4505,7 +4802,7 @@
     "date": "2026-12-23T13:18:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 579,
+    "popularity": 580,
     "section": "developer",
     "importance": 2,
     "relevance": 6,
@@ -4524,7 +4821,7 @@
         "date": "2026-12-23T13:18:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 579
+        "popularity": 580
       }
     ]
   }
