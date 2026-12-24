@@ -16,4 +16,8 @@ jobs:
             grep -oE '<h1>[^<]*' out.html; grep -oE 'class="(story|question|blip)[ "]' out.html | sort | uniq -c
             grep -iE "console|refused|error:.*(js|css)" err.txt | head -5 || true
           done
-          curl -sI https://anantjadhav1.github.io/tech-radar/data/live.json | grep -iE "HTTP|cache-control|content-length"
+          echo "== newest"
+          grep -c "Untick a subject" <(google-chrome --headless=new --no-sandbox --virtual-time-budget=15000 --dump-dom "https://anantjadhav1.github.io/tech-radar/#/learn" 2>/dev/null)
+          curl -s https://anantjadhav1.github.io/tech-radar/data/index.json | head -c 400
+          echo; echo "== links"
+          curl -sL https://raw.githubusercontent.com/Anantjadhav1/tech-radar/main/learning.toml | grep -oP '^url = "\K[^"]+' | sort -u | xargs -P 10 -I{} sh -c 'echo "$(curl -sLo /dev/null -m 15 -A "Mozilla/5.0" -w "%{http_code}" "{}") {}"' | grep -v ^200 || echo "all links open"
