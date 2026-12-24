@@ -1,0 +1,160 @@
+# Every place the collector reads from. Add, remove or switch off a source here.
+#
+# kind:  rss | hackernews | hf_papers
+# trust: official  - the organisation announcing its own news
+#        media     - independent reporting
+#        signal    - shows what developers find interesting; never counts as confirmation
+
+[[source]]
+id = "openai"
+name = "OpenAI"
+kind = "rss"
+trust = "official"
+url = "https://openai.com/news/rss.xml"
+
+[[source]]
+id = "google-ai"
+name = "Google AI Blog"
+kind = "rss"
+trust = "official"
+url = "https://blog.google/technology/ai/rss/"
+
+[[source]]
+id = "deepmind"
+name = "Google DeepMind"
+kind = "rss"
+trust = "official"
+url = "https://deepmind.google/blog/rss.xml"
+
+[[source]]
+id = "microsoft-research"
+name = "Microsoft Research"
+kind = "rss"
+trust = "official"
+url = "https://www.microsoft.com/en-us/research/feed/"
+
+[[source]]
+id = "nvidia"
+name = "NVIDIA Blog"
+kind = "rss"
+trust = "official"
+url = "https://blogs.nvidia.com/feed/"
+
+[[source]]
+id = "aws"
+name = "AWS News Blog"
+kind = "rss"
+trust = "official"
+url = "https://aws.amazon.com/blogs/aws/feed/"
+
+[[source]]
+id = "huggingface"
+name = "Hugging Face Blog"
+kind = "rss"
+trust = "official"
+url = "https://huggingface.co/blog/feed.xml"
+
+[[source]]
+id = "github-blog"
+name = "GitHub Blog"
+kind = "rss"
+trust = "official"
+url = "https://blog.github.com/feed/"
+
+[[source]]
+id = "python"
+name = "Python Insider"
+kind = "rss"
+trust = "official"
+url = "https://blog.python.org/feeds/posts/default?alt=rss"
+
+[[source]]
+id = "kubernetes"
+name = "Kubernetes Blog"
+kind = "rss"
+trust = "official"
+url = "https://kubernetes.io/feed.xml"
+
+[[source]]
+id = "cisa"
+name = "CISA Advisories"
+kind = "rss"
+trust = "official"
+url = "https://www.cisa.gov/cybersecurity-advisories/all.xml"
+
+[[source]]
+id = "techcrunch"
+name = "TechCrunch"
+kind = "rss"
+trust = "media"
+url = "https://techcrunch.com/feed/"
+
+[[source]]
+id = "the-verge"
+name = "The Verge"
+kind = "rss"
+trust = "media"
+url = "https://www.theverge.com/rss/index.xml"
+
+[[source]]
+id = "ars-technica"
+name = "Ars Technica"
+kind = "rss"
+trust = "media"
+url = "https://feeds.arstechnica.com/arstechnica/index"
+
+[[source]]
+id = "mit-tech-review"
+name = "MIT Technology Review"
+kind = "rss"
+trust = "media"
+url = "https://www.technologyreview.com/feed/"
+
+[[source]]
+id = "ieee-spectrum"
+name = "IEEE Spectrum"
+kind = "rss"
+trust = "media"
+url = "https://spectrum.ieee.org/feeds/feed.rss"
+
+[[source]]
+id = "bleeping-computer"
+name = "BleepingComputer"
+kind = "rss"
+trust = "media"
+url = "https://www.bleepingcomputer.com/feed/"
+
+[[source]]
+id = "inc42"
+name = "Inc42"
+kind = "rss"
+trust = "media"
+url = "https://inc42.com/feed/"
+
+[[source]]
+id = "yourstory"
+name = "YourStory"
+kind = "rss"
+trust = "media"
+url = "https://yourstory.com/feed"
+
+[[source]]
+id = "entrackr"
+name = "Entrackr"
+kind = "rss"
+trust = "media"
+url = "https://entrackr.com/rss"
+
+[[source]]
+id = "hacker-news"
+name = "Hacker News"
+kind = "hackernews"
+trust = "signal"
+url = "https://hacker-news.firebaseio.com/v0"
+
+[[source]]
+id = "hf-papers"
+name = "Hugging Face Daily Papers"
+kind = "hf_papers"
+trust = "signal"
+url = "https://huggingface.co/api/daily_papers"
