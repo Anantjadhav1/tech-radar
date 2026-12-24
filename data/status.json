@@ -1,0 +1,189 @@
+{
+  "finished": "2026-12-24T11:29:38.397881+00:00",
+  "window_hours": 24,
+  "recent_articles": 168,
+  "new_stories": 158,
+  "projects": {
+    "ok": true,
+    "error": "",
+    "found": 50
+  },
+  "sources": [
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "ok": true,
+      "error": "",
+      "found": 1492,
+      "recent": 2
+    },
+    {
+      "id": "google-ai",
+      "name": "Google AI Blog",
+      "ok": true,
+      "error": "",
+      "found": 20,
+      "recent": 0
+    },
+    {
+      "id": "deepmind",
+      "name": "Google DeepMind",
+      "ok": true,
+      "error": "",
+      "found": 100,
+      "recent": 0
+    },
+    {
+      "id": "microsoft-research",
+      "name": "Microsoft Research",
+      "ok": true,
+      "error": "",
+      "found": 10,
+      "recent": 0
+    },
+    {
+      "id": "nvidia",
+      "name": "NVIDIA Blog",
+      "ok": true,
+      "error": "",
+      "found": 18,
+      "recent": 0
+    },
+    {
+      "id": "aws",
+      "name": "AWS News Blog",
+      "ok": true,
+      "error": "",
+      "found": 20,
+      "recent": 0
+    },
+    {
+      "id": "huggingface",
+      "name": "Hugging Face Blog",
+      "ok": true,
+      "error": "",
+      "found": 100,
+      "recent": 0
+    },
+    {
+      "id": "github-blog",
+      "name": "GitHub Blog",
+      "ok": true,
+      "error": "",
+      "found": 10,
+      "recent": 0
+    },
+    {
+      "id": "python",
+      "name": "Python Insider",
+      "ok": true,
+      "error": "",
+      "found": 50,
+      "recent": 0
+    },
+    {
+      "id": "kubernetes",
+      "name": "Kubernetes Blog",
+      "ok": true,
+      "error": "",
+      "found": 50,
+      "recent": 1
+    },
+    {
+      "id": "cisa",
+      "name": "CISA Advisories",
+      "ok": true,
+      "error": "",
+      "found": 30,
+      "recent": 1
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "ok": true,
+      "error": "",
+      "found": 20,
+      "recent": 6
+    },
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "ok": true,
+      "error": "",
+      "found": 10,
+      "recent": 10
+    },
+    {
+      "id": "ars-technica",
+      "name": "Ars Technica",
+      "ok": true,
+      "error": "",
+      "found": 20,
+      "recent": 13
+    },
+    {
+      "id": "mit-tech-review",
+      "name": "MIT Technology Review",
+      "ok": true,
+      "error": "",
+      "found": 10,
+      "recent": 5
+    },
+    {
+      "id": "ieee-spectrum",
+      "name": "IEEE Spectrum",
+      "ok": true,
+      "error": "",
+      "found": 30,
+      "recent": 2
+    },
+    {
+      "id": "bleeping-computer",
+      "name": "BleepingComputer",
+      "ok": true,
+      "error": "",
+      "found": 15,
+      "recent": 8
+    },
+    {
+      "id": "inc42",
+      "name": "Inc42",
+      "ok": true,
+      "error": "",
+      "found": 24,
+      "recent": 17
+    },
+    {
+      "id": "yourstory",
+      "name": "YourStory",
+      "ok": true,
+      "error": "",
+      "found": 20,
+      "recent": 18
+    },
+    {
+      "id": "entrackr",
+      "name": "Entrackr",
+      "ok": true,
+      "error": "",
+      "found": 50,
+      "recent": 10
+    },
+    {
+      "id": "hacker-news",
+      "name": "Hacker News",
+      "ok": true,
+      "error": "",
+      "found": 56,
+      "recent": 25
+    },
+    {
+      "id": "hf-papers",
+      "name": "Hugging Face Daily Papers",
+      "ok": true,
+      "error": "",
+      "found": 50,
+      "recent": 50
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "50715d21eb4c",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "OpenAI resumes testing its experimental EIM-1 model",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "b3bb255afba9",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Microsoft shares security steps for an unpatched Windows SMB flaw",
+    "organisation": "Microsoft"
+  },
+  {
+    "id": "1ecfa8a8eebc",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Major trends driving the Global Capability Centre boom in India",
+    "organisation": "UnearthIQ"
+  },
+  {
+    "id": "aab61b81ac9f",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Kubernetes v1.38 Adds Alpha Feature for Per-Pod PID Limits",
+    "organisation": "Kubernetes"
+  },
+  {
+    "id": "8a67612dec9e",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Palo Alto Networks buys Terra Security to fight AI cyber threats",
+    "organisation": "Palo Alto Networks"
+  },
+  {
+    "id": "ebeff1a49183",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Chip Crunch Expected to Worsen in 2027 Amid Trade War Warnings",
+    "organisation": "Reuters"
+  },
+  {
+    "id": "7104c884d39f",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Baseten Shares Inference Engineering Work for Decision Models",
+    "organisation": "Baseten"
+  },
+  {
+    "id": "f03cb618a8d7",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Cloudflare Reports Huge Jump in Cyberattacks as AI Hacking Grows",
+    "organisation": "Cloudflare"
+  },
+  {
+    "id": "bdb71d5ddfe1",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "VectorWare runs ordinary CPU-focused Rust code fast on GPUs",
+    "organisation": "VectorWare"
+  },
+  {
+    "id": "bd0935633c60",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Anthropic AI Models Might Evade Oversight and Safety Safeguards, Researchers Warn",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "a56373268140",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Lucid builds consumer EVs and Uber robotaxis side by side",
+    "organisation": "Lucid"
+  },
+  {
+    "id": "f4cbe7a3a59c",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "CISA Adds Four New Vulnerabilities To Its Exploited Catalog",
+    "organisation": "CISA"
+  }
+]
