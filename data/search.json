@@ -1,5 +1,82 @@
 [
   {
+    "id": "5f0b7fea199c",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Kfc japan warns of data breach affecting millions of customers",
+    "organisation": "KFC Japan"
+  },
+  {
+    "id": "b9bd44a3dc99",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Acko files draft IPO papers to raise funds",
+    "organisation": "Acko"
+  },
+  {
+    "id": "e72d009df64d",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "CSB bank discloses cyberattack resulting in unauthorised customer transactions",
+    "organisation": "CSB Bank"
+  },
+  {
+    "id": "48f5d60bd27c",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "It ministry proposes interoperability between whatsapp and other messaging platforms",
+    "organisation": "Ministry of Electronics and Information Technology"
+  },
+  {
+    "id": "3b32fbbdaf2d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Centre commits rs 1,214 cr to 23 deeptech companies",
+    "organisation": "Technology Development Board"
+  },
+  {
+    "id": "928ccf52f32c",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Meta employees knew ai models might drive traffic away from publishers",
+    "organisation": "Meta"
+  },
+  {
+    "id": "8d26cf072eab",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "PaperCut servers targeted in artificial intelligence assisted zero day attacks",
+    "organisation": "PaperCut"
+  },
+  {
+    "id": "58ad9594a458",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Government begins consultations on online safety for citizens",
+    "organisation": ""
+  },
+  {
+    "id": "2b60ba0c5ec0",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "New ecommerce rules target dark patterns and misleading discounts in India",
+    "organisation": "Consumer Affairs Ministry"
+  },
+  {
+    "id": "3972c0145bfc",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "organisation": "Meta"
+  },
+  {
+    "id": "3cddf2155443",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Nvidia will now be a frontier AI model company says Jensen Huang",
+    "organisation": "Nvidia"
+  },
+  {
     "id": "d4b57a91d136",
     "day": "2026-12-24",
     "section": "inventions",
@@ -33,6 +110,13 @@
     "section": "business",
     "headline": "India data centre capacity grows to 1800 megawatts",
     "organisation": "Ministry of Electronics and Information Technology"
+  },
+  {
+    "id": "f1b2b6e49e75",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Samsung moves SmartThings API access behind paywall",
+    "organisation": "Samsung"
   },
   {
     "id": "2dccc8215358",

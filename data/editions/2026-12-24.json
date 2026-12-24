@@ -129,7 +129,7 @@
       "date": "2026-12-23T00:00:00+00:00",
       "date_kind": "published",
       "support": "official",
-      "popularity": 399,
+      "popularity": 415,
       "section": "ai",
       "importance": 7,
       "relevance": 8,
@@ -193,7 +193,7 @@
           "date": "2026-12-24T02:13:48+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 399
+          "popularity": 415
         }
       ]
     },
@@ -259,7 +259,7 @@
       "date": "2026-12-23T16:29:20+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 375,
+      "popularity": 390,
       "section": "developer",
       "importance": 6,
       "relevance": 9,
@@ -301,7 +301,7 @@
           "date": "2026-12-23T16:29:20+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 375
+          "popularity": 390
         }
       ]
     },
@@ -313,7 +313,7 @@
       "date": "2026-12-23T17:15:15+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 111,
+      "popularity": 112,
       "section": "ai",
       "importance": 6,
       "relevance": 9,
@@ -357,7 +357,7 @@
           "date": "2026-12-23T17:15:15+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 111
+          "popularity": 112
         }
       ]
     },
@@ -655,7 +655,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 426,
+        "popularity": 520,
         "section": "ai",
         "importance": 6,
         "relevance": 8,
@@ -699,7 +699,7 @@
             "date": "2026-12-24T06:01:58+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 426
+            "popularity": 520
           }
         ]
       },
@@ -1054,7 +1054,7 @@
         "date": "2026-12-23T19:56:25+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 186,
+        "popularity": 194,
         "section": "developer",
         "importance": 5,
         "relevance": 7,
@@ -1099,7 +1099,7 @@
             "date": "2026-12-23T19:56:25+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 186
+            "popularity": 194
           }
         ]
       },

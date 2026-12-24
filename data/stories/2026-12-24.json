@@ -1,5 +1,921 @@
 [
   {
+    "id": "be0f411ea8b0",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "From Dharavi to COP31: Bringing local climate realities to the global conversation",
+    "url": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation",
+    "date": "2026-12-24T14:19:09+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "From Dharavi to COP31: Bringing local climate realities to the global conversation",
+        "url": "https://yourstory.com/2026/12/from-dharavi-to-cop31-bringing-local-climate-realities-to-the-global-conversation",
+        "date": "2026-12-24T14:19:09+00:00",
+        "date_kind": "published",
+        "summary": "Mumbai-based college student Vani Adani mapped surface heat across Dharavi and logged air quality at five sites, then presented the findings at the Children and Youth Pavilion at COP31 in Antalya, Turkey.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5f0b7fea199c",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+    "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+    "date": "2026-12-24T14:00:43+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Kfc japan warns of data breach affecting millions of customers",
+      "what_happened": "KFC Japan discovered a data breach on a third-party cloud-based data analytics service used by the company. Hackers gained unauthorized access and extracted personal information belonging to KFC app users and employees. The incident happened last Friday and was discovered the following day.",
+      "why_it_matters": "Personal details like full names, phone numbers, and email addresses of up to 17.45 million users may have been leaked. This puts users at risk of phishing and targeted scams.",
+      "how_it_works": "A third-party cloud-based data analytics service was targeted by hackers who performed unauthorized data extraction operations. The company responded by blocking the unauthorized access route and suspending certain prepaid card functions.",
+      "real_use": "The affected service is the KFC app in Japan, which handles customer memberships, card numbers, and orders.",
+      "industry_impact": "This security incident follows recent data breaches at McDonald's Japan and Burger King Japan.",
+      "for_you": "As a computer engineering student, you should note how third-party cloud services can become security weak points in enterprise architectures. You can practice secure coding and learn about cloud data protection to prevent such vulnerabilities.",
+      "organisation": "KFC Japan",
+      "event_date": "2026-12-18",
+      "terms": [
+        {
+          "term": "cloud-based data analytics service",
+          "meaning": "A computing service hosted on remote servers used to process and analyze large amounts of data."
+        },
+        {
+          "term": "data breach",
+          "meaning": "An security incident where unauthorized users access confidential or sensitive data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
+        "url": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+        "date": "2026-12-24T14:00:43+00:00",
+        "date_kind": "published",
+        "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8aa9be66c30e",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Humanoid Robots Take a Step Back From Legs",
+    "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+    "date": "2026-12-24T14:00:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "Humanoid Robots Take a Step Back From Legs",
+        "url": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+        "date": "2026-12-24T14:00:03+00:00",
+        "date_kind": "published",
+        "summary": "The promise of fully humanoid robots is that by replicating the human form, they will rapidly be able to integrate into all sorts of jobs that humans do now. So far, this promise remains unrealized. Despite splashy, high-profile demonstrations, humanoid robots have yet to be deployed in any large-scale commercial setting. Cost, complexity, and the fundamental risk of a robot that has to constantly balance itself are all factors working against legged humanoids . Anywhere a legged robot is working around humans, it presents a potential danger of falling on them, which has made prospective…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3c72533d37a5",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "IIT Guwahati, NABARD set up Rs 2.75 Cr fund for Northeast startups",
+    "url": "https://entrackr.com/snippets/iit-guwahati-nabard-set-up-rs-275-cr-fund-for-northeast-startups-12945359",
+    "date": "2026-12-24T13:58:36+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "IIT Guwahati, NABARD set up Rs 2.75 Cr fund for Northeast startups",
+        "url": "https://entrackr.com/snippets/iit-guwahati-nabard-set-up-rs-275-cr-fund-for-northeast-startups-12945359",
+        "date": "2026-12-24T13:58:36+00:00",
+        "date_kind": "published",
+        "summary": "The Indian Institute of Technology (IIT) Guwahati has partnered with the National Bank for Agriculture and Rural Development (NABARD) to launch a Rs 2.75 crore Catalytic Capital Fund to support early-stage startups across Northeast India. The fund will operate for two years and aims to address capital constraints faced by emerging ventures and improve access to financial support as they develop and scale their businesses. The two institutions formalised the partnership through a Memorandum of Agreement (MoA) signed at the IIT Guwahati campus. The agreement was signed by Prof. Rohit Sinha,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "686f3942147f",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+    "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+    "date": "2026-12-24T13:51:27+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Zouk Raises ₹135 Cr To Expand Offline Presence",
+        "url": "https://inc42.com/buzz/zouk-raises-%e2%82%b9135-cr-to-expand-offline-presence/",
+        "date": "2026-12-24T13:51:27+00:00",
+        "date_kind": "published",
+        "summary": "Vegan bags and lifestyle brand Zouk has raised ₹135 Cr ($14.5 Mn) in a Series C funding round led by…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b9bd44a3dc99",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "A Look At IPO-Bound Acko’s Board Room & Captable",
+    "url": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
+    "date": "2026-12-24T13:49:25+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Acko files draft IPO papers to raise funds",
+      "what_happened": "Insurtech major Acko has filed its draft IPO papers to raise 1,250 Cr rupees from the public market. Existing investors also intend to pare up to 1.9 Cr shares through an offer for sale. Acko plans to allocate a portion of the fresh issue proceeds to salaries for its product engineering, AI and technology development teams.",
+      "why_it_matters": "The company wants to strengthen the capital base and maintain solvency levels for its general and life insurance subsidiaries. It also highlights how tech startups are moving towards public markets.",
+      "how_it_works": "",
+      "real_use": "The raised capital will fund general and life insurance subsidiaries, technology development teams, and potential acquisitions.",
+      "industry_impact": "This move shows another major Indian insurtech startup preparing for a public market listing.",
+      "for_you": "The company has earmarked funds specifically for salaries of product engineering, AI, and technology development teams, which indicates future hiring in these technical roles.",
+      "organisation": "Acko",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "Initial Public Offering is the process by which a private company offers its shares to the public for the first time."
+        },
+        {
+          "term": "Solvency ratio",
+          "meaning": "A key metric that measures a company's ability to meet its long-term debt obligations and financial duties."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "A Look At IPO-Bound Acko’s Board Room & Captable",
+        "url": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
+        "date": "2026-12-24T13:49:25+00:00",
+        "date_kind": "published",
+        "summary": "Acko became the latest unicorn to join the long list of Indian startups making a beeline to the bourses. As…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e72d009df64d",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+    "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+    "date": "2026-12-24T13:46:56+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "CSB bank discloses cyberattack resulting in unauthorised customer transactions",
+      "what_happened": "CSB Bank disclosed unauthorised transactions in certain customer accounts due to a cyber incident. The bank temporarily suspended certain digital banking services as a precautionary measure. These services have now been restored.",
+      "why_it_matters": "It highlights the growing cybersecurity threats targeting India's banking and financial services ecosystem. Limited disclosures by affected institutions leave key questions about the scale of the incidents unanswered.",
+      "how_it_works": "A cyberattack involves unauthorized access to computer systems or networks. Attackers exploit vulnerabilities to bypass security controls and perform illicit actions like unauthorized transactions.",
+      "real_use": "Digital banking systems and financial platforms.",
+      "industry_impact": "The incident highlights the risks posed by unauthorised access and increasingly sophisticated cyber threats to digital financial infrastructure.",
+      "for_you": "As a computer engineering student, you can study network security and vulnerability assessment to help prevent such unauthorized access.",
+      "organisation": "CSB Bank",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "cyberattack",
+          "meaning": "An attempt by hackers to damage or gain unauthorized access to computer systems or networks."
+        },
+        {
+          "term": "digital banking services",
+          "meaning": "Banking services accessed and used by customers online."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+        "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+        "date": "2026-12-24T13:46:56+00:00",
+        "date_kind": "published",
+        "summary": "Adding to the ongoing trend of cyberattacks swarming India’s banking ecosystem, now CSB Bank has disclosed unauthorised transactions in certain…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "48f5d60bd27c",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+    "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+    "date": "2026-12-24T13:33:06+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "It ministry proposes interoperability between whatsapp and other messaging platforms",
+      "what_happened": "The Ministry of Electronics and Information Technology has proposed requiring online communication platforms to support interoperability. This proposal is part of a consultation paper outlining new obligations for digital platforms. Union IT Minister Ashwini Vaishnaw spoke about this at the launch of the paper.",
+      "why_it_matters": "Interoperability could help smaller messaging apps overcome adoption barriers by letting users communicate across different apps without forcing contacts to switch. The framework also aims to increase accountability and address cyber fraud, fake accounts, and online abuse.",
+      "how_it_works": "Interoperability lets users on different messaging networks send and receive messages directly with each other. This is typically achieved by using shared communication protocols and standardized application programming interfaces so independent systems can exchange data.",
+      "real_use": "This can be used to send messages from a smaller app like Zoho Arattai to a major platform like WhatsApp. It is also part of a broader framework covering user verification and AI content labelling.",
+      "industry_impact": "Messaging platforms operating in India may need to support cross-app communication and stronger user verification if the proposed framework becomes final.",
+      "for_you": "You can read the consultation paper and submit feedback before the consultation closes on January 31, 2027.",
+      "organisation": "Ministry of Electronics and Information Technology",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Interoperability",
+          "meaning": "The ability of different software systems or communication platforms to exchange information and work together."
+        },
+        {
+          "term": "Application programming interface",
+          "meaning": "A set of rules and tools that lets different software applications communicate with each other."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+        "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+        "date": "2026-12-24T13:33:06+00:00",
+        "date_kind": "published",
+        "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "30ca182b5993",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Tamil Nadu backs 13 spacetech startups in first phase of fund",
+    "url": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund",
+    "date": "2026-12-24T13:26:42+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Tamil Nadu backs 13 spacetech startups in first phase of fund",
+        "url": "https://yourstory.com/2026/12/tamil-nadu-backs-13-spacetech-startups-in-first-phase-of-fund",
+        "date": "2026-12-24T13:26:42+00:00",
+        "date_kind": "published",
+        "summary": "Tamil Nadu has sanctioned funding to 13 spacetech startups, backing indigenous technologies across launch systems, satellites, propulsion and geospatial intelligence.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e35dc01da1b2",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Credit score and phone could shape car insurance price at Acko",
+    "url": "https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-insurance-price-at-acko",
+    "date": "2026-12-24T13:19:31+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Credit score and phone could shape car insurance price at Acko",
+        "url": "https://yourstory.com/2026/12/your-credit-score-and-phone-could-shape-your-car-insurance-price-at-acko",
+        "date": "2026-12-24T13:19:31+00:00",
+        "date_kind": "published",
+        "summary": "Acko's draft IPO papers show that it prices motor insurance using not only vehicle details but also credit history, app usage, traffic fines and even how price-sensitive a customer is.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3b32fbbdaf2d",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+    "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+    "date": "2026-12-24T13:13:53+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "Centre commits rs 1,214 cr to 23 deeptech companies",
+      "what_happened": "The Centre has committed ₹1,214.3 Cr to 23 tech companies under the second cohort of its RDI Scheme. The announcement was made by the Technology Development Board today. These projects cover areas like AI, robotics, quantum tech, and biotech.",
+      "why_it_matters": "This funding helps develop local technology capabilities and reduces import dependence. It also moves research-led innovations toward commercialisation.",
+      "how_it_works": "",
+      "real_use": "The funds are used for projects focused on indigenous AI infrastructure, humanoid robotics, quantum technologies, and advanced medical diagnostics.",
+      "industry_impact": "The RDI Scheme aims to encourage private-sector investment in research and development in strategic technology sectors.",
+      "for_you": "As a computer engineering student, you can look at these 23 selected deeptech companies for future job and skill opportunities in emerging fields.",
+      "organisation": "Technology Development Board",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Deeptech",
+          "meaning": "Technology based on substantial scientific research and high engineering innovation."
+        },
+        {
+          "term": "RDI Scheme",
+          "meaning": "A government scheme that provides research, development, and innovation support to tech companies."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+        "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+        "date": "2026-12-24T13:13:53+00:00",
+        "date_kind": "published",
+        "summary": "The Centre has committed ₹1,214.3 Cr in research, development and innovation (RDI) support to 23 tech companies under the second…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "928ccf52f32c",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "date": "2026-12-24T13:08:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Meta employees knew ai models might drive traffic away from publishers",
+      "what_happened": "An unredacted legal filing in a copyright lawsuit shows Meta employees discussed the risk their AI models posed to websites. Employees admitted they benefited from publisher content without sharing the money.",
+      "why_it_matters": "This filing shows that Meta knew its AI tools could hurt publishers by stopping users from visiting external sites.",
+      "how_it_works": "Meta used data from publisher websites and books to train its artificial intelligence models. The AI models then generate direct answers for users, which removes the need to click on external website links.",
+      "real_use": "This technology is used in AI chat assistants that answer user questions directly instead of sending them to source links.",
+      "industry_impact": "This lawsuit highlights the ongoing tension between AI companies using publisher data and the resulting loss of web traffic for those publishers.",
+      "for_you": "As a computer engineering student, you can study how large language models are trained on large text datasets and how copyright issues affect software development.",
+      "organisation": "Meta",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that normally require human intelligence, such as answering questions."
+        },
+        {
+          "term": "Copyright",
+          "meaning": "Legal rights that give the creator exclusive control over how their original work is used and copied."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+        "date": "2026-12-24T13:08:03+00:00",
+        "date_kind": "published",
+        "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8d26cf072eab",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+    "date": "2026-12-24T13:02:50+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.0,
+    "explanation": {
+      "headline": "PaperCut servers targeted in artificial intelligence assisted zero day attacks",
+      "what_happened": "Hackers are using artificial intelligence tools to exploit vulnerabilities in PaperCut NG and MF servers. PaperCut stated that complex multi-step attacks are being developed and used. The company is warning customers to prepare for upcoming software patches.",
+      "why_it_matters": "Attackers are using advanced artificial intelligence techniques to quickly reverse engineer patches and weaponize fixes. This means software vulnerabilities can be exploited very fast after a fix is released.",
+      "how_it_works": "Artificial intelligence tools help attackers analyze compiled software or patches to find security flaws. This process is called reverse engineering, where code is broken down to understand how it works and how to bypass security controls.",
+      "real_use": "This technology or attack method applies to internet-facing printing and management servers used by various organizations.",
+      "industry_impact": "Software vendors are finding that automated bots can reverse engineer fixes within 24 to 48 hours.",
+      "for_you": "As a computer engineering student, you should study how automated tools and artificial intelligence impact software security and patch management cycles.",
+      "organisation": "PaperCut",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Zero-day",
+          "meaning": "A software vulnerability that is unknown to the vendor and has no official fix available yet."
+        },
+        {
+          "term": "Reverse engineer",
+          "meaning": "The process of analyzing compiled software to understand its design and find security flaws."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "date": "2026-12-24T13:02:50+00:00",
+        "date_kind": "published",
+        "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2648c537802b",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+    "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+    "date": "2026-12-24T13:00:41+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+        "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+        "date": "2026-12-24T13:00:41+00:00",
+        "date_kind": "published",
+        "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "07c064579b53",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+    "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+    "date": "2026-12-24T13:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+        "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+        "date": "2026-12-24T13:00:00+00:00",
+        "date_kind": "published",
+        "summary": "The window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b7837cc63ea6",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Government urges balance between ecommerce boom and buyer protection",
+    "url": "https://yourstory.com/2026/12/govt-urges-balance-between-ecommerce-boom-buyer-protection",
+    "date": "2026-12-24T12:55:42+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Government urges balance between ecommerce boom and buyer protection",
+        "url": "https://yourstory.com/2026/12/govt-urges-balance-between-ecommerce-boom-buyer-protection",
+        "date": "2026-12-24T12:55:42+00:00",
+        "date_kind": "published",
+        "summary": "Food and Consumer Affairs Minister Pralhad Joshi said rising incomes had made consumer protection more pressing, citing a World Bank report that he said showed 500 million people had come out of poverty.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "58ad9594a458",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Government begins consultations on online safety for citizens: IT Minister",
+    "url": "https://yourstory.com/2026/12/government-begins-consultations-online-safety-citizens-it-minister",
+    "date": "2026-12-24T12:49:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Government begins consultations on online safety for citizens",
+      "what_happened": "The government has started discussions on online safety for citizens. The IT Minister stated that issues like revenge porn, doxing, and addiction are major concerns.",
+      "why_it_matters": "This highlights official actions being taken against rising digital crimes and online harms.",
+      "how_it_works": "",
+      "real_use": "This relates to policy making and legal frameworks to protect users on digital platforms.",
+      "industry_impact": "Technology companies operating in the country may face stricter rules for content moderation and immediate takedowns.",
+      "for_you": "As a computer engineering student, you should understand how platform security and content moderation policies affect software development.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "doxing",
+          "meaning": "Publishing private information about someone online without their consent."
+        },
+        {
+          "term": "revenge porn",
+          "meaning": "Sharing sexually explicit images of a person without their consent."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Government begins consultations on online safety for citizens: IT Minister",
+        "url": "https://yourstory.com/2026/12/government-begins-consultations-online-safety-citizens-it-minister",
+        "date": "2026-12-24T12:49:59+00:00",
+        "date_kind": "published",
+        "summary": "The minister listed five groups affected by online harms: children, women, senior citizens, the young generation, and startups and entrepreneurs.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2b60ba0c5ec0",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "New ecommerce rules to kick in from January 1, target dark patterns, misleading discounts",
+    "url": "https://yourstory.com/2026/12/new-ecommerce-rules-january-1-target-dark-patterns-misleading-discounts",
+    "date": "2026-12-24T12:47:14+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "New ecommerce rules target dark patterns and misleading discounts in India",
+      "what_happened": "New ecommerce rules will come into force on January 1. They tighten norms on price transparency, sponsored listings, search result manipulation, and dark patterns. Consumer Affairs Secretary Nidhi Khare announced these changes.",
+      "why_it_matters": "These rules aim to prevent online fraud and protect consumers from unfair trade practices. They make ecommerce platforms responsible for ensuring products and services are safe.",
+      "how_it_works": "",
+      "real_use": "Ecommerce platforms must now disclose both the reduced price and the prior price for any price cut. They are also barred from manipulating search results or using consumer information without explicit consent.",
+      "industry_impact": "Online marketplaces must comply with new transparency standards, annual self-audits, and mandatory partnership with the National Consumer Helpline.",
+      "for_you": "As a computer engineering student, you should note how software systems on ecommerce platforms must be updated to handle strict data disclosures, search result fairness, and user consent management.",
+      "organisation": "Consumer Affairs Ministry",
+      "event_date": "2026-01-01",
+      "terms": [
+        {
+          "term": "Dark patterns",
+          "meaning": "User interface designs that trick users into doing things they might not otherwise do."
+        },
+        {
+          "term": "Sponsored listings",
+          "meaning": "Paid product placements in search results that must now be clearly identified."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "New ecommerce rules to kick in from January 1, target dark patterns, misleading discounts",
+        "url": "https://yourstory.com/2026/12/new-ecommerce-rules-january-1-target-dark-patterns-misleading-discounts",
+        "date": "2026-12-24T12:47:14+00:00",
+        "date_kind": "published",
+        "summary": "Under the amended rules, ecommerce entities will have to disclose both the reduced price and the \"prior price\" whenever they announce a price cut.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3972c0145bfc",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+    "date": "2026-12-24T12:34:55+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 679,
+    "section": "business",
+    "importance": 6,
+    "relevance": 4,
+    "score": 5.7,
+    "explanation": {
+      "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "what_happened": "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands. The judge said the glasses violate GDPR regulations and fail to protect the privacy of people who are filmed. Meta must also stop processing recordings of Dutch residents and stop using them to train AI models by January 18th.",
+      "why_it_matters": "This ruling sets a strict legal precedent for how wearable tech must respect public privacy and data protection laws. Companies face huge daily fines if they fail to add proper privacy safeguards.",
+      "how_it_works": "Smart glasses use built-in cameras to capture video footage of the surrounding environment. This visual data is then processed and can be used to train artificial intelligence models.",
+      "real_use": "These glasses are worn in public spaces to record videos and interact with digital features.",
+      "industry_impact": "Hardware makers may need to redesign wearable cameras to make recording much more obvious to bystanders.",
+      "for_you": "As a computer engineering student, you should consider privacy-by-design principles when building systems that use cameras or machine learning.",
+      "organisation": "Meta",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GDPR",
+          "meaning": "GDPR stands for General Data Protection Regulation, which is a strict data privacy law in Europe."
+        },
+        {
+          "term": "AI model",
+          "meaning": "An AI model is a computer program trained on data to recognize patterns and make decisions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+        "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+        "date": "2026-12-24T12:34:55+00:00",
+        "date_kind": "published",
+        "summary": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+        "popularity": 0
+      },
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+        "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+        "date": "2026-12-24T13:45:26+00:00",
+        "date_kind": "published",
+        "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+        "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Meta Glasses Banned in the Netherlands",
+        "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+        "date": "2026-12-24T11:45:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 382
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Judge Bans Meta Glasses Effective Immediately in the Netherlands",
+        "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+        "date": "2026-12-24T11:35:41+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 679
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Sale of Meta glasses banned in the Netherlands",
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/rechtbanken/rechtbank-amsterdam/nieuws/2027/12/verkoop-meta-bril-in-nederland-verboden",
+        "date": "2026-12-24T11:28:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 124
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+        "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+        "date": "2026-12-24T11:23:22+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 225
+      }
+    ]
+  },
+  {
+    "id": "c5ca9afd6ce4",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Gabit Enters Fitness Band Segment With Subscription-Free Tracker",
+    "url": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/",
+    "date": "2026-12-24T12:02:07+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Gabit Enters Fitness Band Segment With Subscription-Free Tracker",
+        "url": "https://inc42.com/buzz/gabit-enters-fitness-band-segment-with-subscription-free-tracker/",
+        "date": "2026-12-24T12:02:07+00:00",
+        "date_kind": "published",
+        "summary": "Wearable healthtech startup Gabit has entered the fitness band segment with a screenless tracker, expanding beyond its smart ring business…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3fe331b62edf",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "We made some big predictions for 2026 in spaceflight. How did we do?",
+    "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+    "date": "2026-12-24T12:00:10+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+        "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+        "date": "2026-12-24T12:00:10+00:00",
+        "date_kind": "published",
+        "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "51a7c855aeee",
     "first_seen": "2026-12-24T12:01:45.946357+00:00",
     "headline": "The night sky is not your server farm",
@@ -27,6 +943,58 @@
         "date_kind": "published",
         "summary": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution? Why not just blast the data centers where no one is living? Put them in orbit. Problem solved. That's what SpaceX plans to do, having recently received […]",
         "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3cddf2155443",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "date": "2026-12-24T11:33:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 427,
+    "section": "business",
+    "importance": 8,
+    "relevance": 7,
+    "score": 7.6,
+    "explanation": {
+      "headline": "Nvidia will now be a frontier AI model company says Jensen Huang",
+      "what_happened": "Nvidia chief executive Jensen Huang announced that the company will now be a frontier AI model company. He stated that Nvidia defines the frontier in physical AI, robotics, biology, and transportation, while building fundamental core models for language that partners fine-tune into specialized systems.",
+      "why_it_matters": "This shift turns Nvidia from a hardware vendor into an active competitor and supplier of core foundational models across multiple high-stakes industries.",
+      "how_it_works": "Nvidia builds fundamental core models like Nemotron, which partner companies then post-train, fine-tune, and optimize through reinforcement learning into specialized systems. Reinforcement learning is a type of machine learning where an agent learns to make decisions by taking actions to achieve a goal and receiving rewards or penalties.",
+      "real_use": "These open models are used by companies to build specialized systems for driving, biology, robotics, and cybersecurity defense.",
+      "industry_impact": "Nvidia aims to create massive recurring revenue by retaining ownership of its technology through the entire supply chain and renting products.",
+      "for_you": "As a computer engineering student, you can track Nvidia's open-weight models like Nemotron and Cosmos to understand how foundational models are adapted for physical AI and robotics.",
+      "organisation": "Nvidia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Open models",
+          "meaning": "AI models whose weights and structures are publicly released so that developers can study, modify, and fine-tune them."
+        },
+        {
+          "term": "Post-training",
+          "meaning": "The process of further training a pre-trained AI model on specific data or tasks to adapt it for specialized applications."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+        "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+        "date": "2026-12-24T11:33:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 427
       }
     ]
   },
@@ -518,6 +1486,58 @@
     ]
   },
   {
+    "id": "f1b2b6e49e75",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Samsung moves SmartThings API access behind paywall",
+    "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+    "date": "2026-12-24T08:12:25+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 159,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Samsung moves SmartThings API access behind paywall",
+      "what_happened": "Samsung is replacing the current SmartThings integration in Home Assistant with a new one. The new integration requires a paid SmartThings API plan for individual users. Users must switch to this paid plan by December 15, 2026, or their devices will stop working.",
+      "why_it_matters": "Users must pay for a developer plan and update their systems to keep their smart home devices connected to Home Assistant. Without taking action, existing integrations will stop functioning after the deadline.",
+      "how_it_works": "An API lets different software programs talk to each other over a network. OAuth is a security protocol that allows a user to grant a website or application access to their information without sharing their password.",
+      "real_use": "This is used for connecting smart home devices to the Home Assistant platform.",
+      "industry_impact": "Smart home platforms are shifting free API access to paid developer plans for integration users.",
+      "for_you": "You can check how APIs and authentication tokens like OAuth are used to securely link third-party applications in software development.",
+      "organisation": "Samsung",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "API",
+          "meaning": "An Application Programming Interface is a set of rules that allows different software applications to communicate with each other."
+        },
+        {
+          "term": "OAuth",
+          "meaning": "An open standard for access delegation that lets users grant websites or applications limited access to their data without giving away their passwords."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Samsung moves SmartThings API access behind paywall",
+        "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+        "date": "2026-12-24T08:12:25+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 159
+      }
+    ]
+  },
+  {
     "id": "2854944d1397",
     "first_seen": "2026-12-24T11:29:38.397881+00:00",
     "headline": "Palmonas clocks 6X revenue growth to Rs 231 Cr in FY26, ad cost balloons 7X",
@@ -748,7 +1768,7 @@
     "date": "2026-12-24T06:01:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 426,
+    "popularity": 520,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
@@ -792,7 +1812,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 426
+        "popularity": 520
       }
     ]
   },
@@ -835,7 +1855,7 @@
     "date": "2026-12-24T05:23:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 125,
+    "popularity": 154,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -854,7 +1874,7 @@
         "date": "2026-12-24T05:23:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 125
+        "popularity": 154
       }
     ]
   },
@@ -919,6 +1939,17 @@
         "date": "2026-12-24T06:03:19+00:00",
         "date_kind": "published",
         "summary": "Accel-backed wealthtech startup Scripbox has filed its DRHP through the confidential route, taking another step towards a public listing. Scripbox…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Scripbox files confidential IPO papers with SEBI",
+        "url": "https://yourstory.com/2026/12/scripbox-files-confidential-ipo-papers-with-sebi",
+        "date": "2026-12-24T14:07:16+00:00",
+        "date_kind": "published",
+        "summary": "Scripbox has confidentially filed its draft IPO papers with SEBI, marking a step towards a potential stock market listing.",
         "popularity": 0
       }
     ]
@@ -1221,7 +2252,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 29,
+    "popularity": 79,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1265,7 +2296,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight…",
-        "popularity": 29
+        "popularity": 79
       }
     ]
   },
@@ -1277,7 +2308,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 60,
+    "popularity": 61,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1296,7 +2327,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior…",
-        "popularity": 60
+        "popularity": 61
       }
     ]
   },
@@ -1339,7 +2370,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 20,
+    "popularity": 33,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1358,7 +2389,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived…",
-        "popularity": 20
+        "popularity": 33
       }
     ]
   },
@@ -1370,7 +2401,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 7,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1389,7 +2420,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from 3D points and camera rays to language and noisy tokens for generation. The same weights build the memory offline over all views or online as views arrive. Memor keeps improving…",
-        "popularity": 6
+        "popularity": 7
       }
     ]
   },
@@ -1401,7 +2432,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 7,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1420,7 +2451,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of…",
-        "popularity": 6
+        "popularity": 7
       }
     ]
   },
@@ -1432,7 +2463,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 21,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1477,7 +2508,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "AGI holds the promise of freeing people from the burden of work. Working agents offer a path toward that goal, but real work demands more than interpreting a single input or generating a fluent response. Agents must reconcile multiple materials, carry decisions across stages, and produce structured deliverables that satisfy professional requirements. We introduce See2Work, a benchmark of 120 visual working tasks across nine occupational domains and 24 scenarios. The tasks connect observations from images and videos to professional judgments and usable work products. Our construction pipeline…",
-        "popularity": 21
+        "popularity": 22
       }
     ]
   },
@@ -1489,7 +2520,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1508,7 +2539,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -1675,7 +2706,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 17,
+    "popularity": 19,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -1694,7 +2725,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution. Existing compression strategies either rely on fixed anchor budgets and clean camera poses or rebuild target-aware…",
-        "popularity": 17
+        "popularity": 19
       }
     ]
   },
@@ -1706,7 +2737,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1725,7 +2756,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Learning compact representations for robot manipulation requires suppressing task-irrelevant variation while preserving information essential for control. We introduce Roll-JEPA, a simple and efficient Joint-Embedding Predictive Architecture for implicit representation compression. Roll-JEPA jointly optimizes two complementary objectives. Future prediction encourages compactness by suppressing unpredictable variations, while action supervision preserves control-relevant information and counteracts representation collapse. This design enables end-to-end training without separate target…",
-        "popularity": 4
+        "popularity": 5
       }
     ]
   },
@@ -1825,7 +2856,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 29,
+    "popularity": 30,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1844,7 +2875,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps…",
-        "popularity": 29
+        "popularity": 30
       }
     ]
   },
@@ -1980,7 +3011,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1999,7 +3030,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Deep Delta Learning (DDL) corrects one key-value prediction per sublayer, leaving the residual state unchanged in directions orthogonal to the key. We derive two extensions from a common weighted ridge regression objective. In Gated Delta Learning (GDL), a ridge penalty scales the entire incoming state by γ_l=1-η_lλ_l. DDL-2 jointly corrects the r most recent predictions with an update of rank at most r. GDL-2 combines both extensions. For the resulting update, we derive a descent condition and the spectrum of the homogeneous operator. At a fixed pretraining budget, GDL-2 achieves the lowest…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -2099,7 +3130,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2118,7 +3149,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on E2B and less than 500 ms on Agent Substrate, so over 99% of compute time can be spent swapping state rather than doing agent work. This report presents Sandswap, a compute-disk decoupled tinyVM pooling architecture. A tinyVM is not a…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -2278,6 +3309,99 @@
     ]
   },
   {
+    "id": "47c94d24f0cc",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+    "url": "https://arxiv.org/abs/2612.28568",
+    "date": "2026-12-24T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "What does utm_source=chatgpt.com on a visit prove? Measurements on one site, December 2026",
+        "url": "https://arxiv.org/abs/2612.28568",
+        "date": "2026-12-24T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Public sources read the address tag utm_source=chatgpt.com on a visit as a sign that ChatGPT used the page as a source, or as proof that the link came from a ChatGPT answer. We tested whether ChatGPT added the tag to the links it displayed in conditions fixed in advance, using clicks we made ourselves on one small, new website in December 2026, with each plan written to a timestamped repository before its first ask. On ChatGPT's web app (signed in, free plan), every click on the link in an answer that had opened our page arrived with the tag and no referrer (20 of 20; exact 95% interval 83%…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "cc5cb4ddb5b4",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+    "url": "https://arxiv.org/abs/2612.38888",
+    "date": "2026-12-24T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 10,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Did Your LLM Really Forget? Measuring Factual Recall During LLM Post-Training",
+        "url": "https://arxiv.org/abs/2612.38888",
+        "date": "2026-12-24T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.…",
+        "popularity": 10
+      }
+    ]
+  },
+  {
+    "id": "485cbaecd317",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+    "url": "https://arxiv.org/abs/2612.36801",
+    "date": "2026-12-24T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "B2B-Parts-Rec: A Novel Dataset to Study Business-to-Business Recommendation Problems",
+        "url": "https://arxiv.org/abs/2612.36801",
+        "date": "2026-12-24T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Recommender systems (RS) research is dominated almost entirely by Business-to-Consumer (B2C) benchmarks, such as e-commerce and media streaming, partly because of the wide availability of public datasets in these domains. The Business-to-Business (B2B) domain remains comparatively unexplored, largely because inter-and intra-company transactional data are highly proprietary and no comparable public datasets exist. To support the development of RS tailored to the B2B setting, we introduce B2B-Parts-Rec, the first publicly available large-scale dataset of real-world B2B industrial procurement…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "e623a0183286",
     "first_seen": "2026-12-24T11:29:38.397881+00:00",
     "headline": "Opus 5.6 passes Opus 5.5 as most condescending model",
@@ -2285,7 +3409,7 @@
     "date": "2026-12-23T23:53:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 518,
+    "popularity": 554,
     "section": "ai",
     "importance": 2,
     "relevance": 2,
@@ -2304,7 +3428,7 @@
         "date": "2026-12-23T23:53:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 518
+        "popularity": 554
       }
     ]
   },
@@ -2316,7 +3440,7 @@
     "date": "2026-12-23T23:51:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 383,
+    "popularity": 423,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -2335,7 +3459,7 @@
         "date": "2026-12-23T23:51:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 383
+        "popularity": 423
       }
     ]
   },
@@ -2378,7 +3502,7 @@
     "date": "2026-12-23T23:10:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 232,
+    "popularity": 236,
     "section": "business",
     "importance": 5,
     "relevance": 3,
@@ -2420,7 +3544,7 @@
         "date": "2026-12-23T23:10:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 232
+        "popularity": 236
       }
     ]
   },
@@ -2486,7 +3610,7 @@
     "date": "2026-12-23T22:12:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 141,
+    "popularity": 149,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -2505,7 +3629,7 @@
         "date": "2026-12-23T22:12:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 141
+        "popularity": 149
       }
     ]
   },
@@ -2517,7 +3641,7 @@
     "date": "2026-12-23T21:18:15+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 225,
+    "popularity": 241,
     "section": "business",
     "importance": 4,
     "relevance": 2,
@@ -2536,7 +3660,7 @@
         "date": "2026-12-23T21:18:15+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 225
+        "popularity": 241
       }
     ]
   },
@@ -2548,7 +3672,7 @@
     "date": "2026-12-23T21:04:41+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 136,
+    "popularity": 145,
     "section": "inventions",
     "importance": 3,
     "relevance": 1,
@@ -2567,7 +3691,7 @@
         "date": "2026-12-23T21:04:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 136
+        "popularity": 145
       }
     ]
   },
@@ -2644,7 +3768,7 @@
     "date": "2026-12-23T20:57:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 258,
+    "popularity": 284,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -2663,7 +3787,7 @@
         "date": "2026-12-23T20:57:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 258
+        "popularity": 284
       }
     ]
   },
@@ -2794,7 +3918,7 @@
     "date": "2026-12-23T20:45:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 120,
+    "popularity": 124,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -2836,7 +3960,7 @@
         "date": "2026-12-23T20:45:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 120
+        "popularity": 124
       }
     ]
   },
@@ -2879,7 +4003,7 @@
     "date": "2026-12-23T19:56:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 186,
+    "popularity": 194,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -2924,7 +4048,7 @@
         "date": "2026-12-23T19:56:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 186
+        "popularity": 194
       }
     ]
   },
@@ -3001,7 +4125,7 @@
     "date": "2026-12-23T19:21:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 103,
+    "popularity": 108,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -3020,7 +4144,7 @@
         "date": "2026-12-23T19:21:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 103
+        "popularity": 108
       }
     ]
   },
@@ -3292,7 +4416,7 @@
     "date": "2026-12-23T17:58:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 176,
+    "popularity": 179,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -3311,7 +4435,7 @@
         "date": "2026-12-23T17:58:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 176
+        "popularity": 179
       }
     ]
   },
@@ -3354,7 +4478,7 @@
     "date": "2026-12-23T17:46:50+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 451,
+    "popularity": 466,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -3373,7 +4497,7 @@
         "date": "2026-12-23T17:46:50+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 451
+        "popularity": 466
       }
     ]
   },
@@ -3524,7 +4648,7 @@
     "date": "2026-12-23T17:15:15+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 111,
+    "popularity": 112,
     "section": "ai",
     "importance": 6,
     "relevance": 9,
@@ -3568,7 +4692,7 @@
         "date": "2026-12-23T17:15:15+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 111
+        "popularity": 112
       }
     ]
   },
@@ -3580,7 +4704,7 @@
     "date": "2026-12-23T17:13:48+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1169,
+    "popularity": 1207,
     "section": "developer",
     "importance": 2,
     "relevance": 3,
@@ -3599,7 +4723,7 @@
         "date": "2026-12-23T17:13:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1169
+        "popularity": 1207
       }
     ]
   },
@@ -3820,7 +4944,7 @@
     "date": "2026-12-23T16:29:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 375,
+    "popularity": 390,
     "section": "developer",
     "importance": 6,
     "relevance": 9,
@@ -3862,7 +4986,7 @@
         "date": "2026-12-23T16:29:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 375
+        "popularity": 390
       }
     ]
   },
@@ -4281,7 +5405,7 @@
     "date": "2026-12-23T14:52:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 109,
+    "popularity": 113,
     "section": "other",
     "importance": 3,
     "relevance": 2,
@@ -4300,7 +5424,7 @@
         "date": "2026-12-23T14:52:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 109
+        "popularity": 113
       }
     ]
   },
@@ -5655,7 +6779,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 399,
+    "popularity": 415,
     "section": "ai",
     "importance": 7,
     "relevance": 8,
@@ -5719,7 +6843,7 @@
         "date": "2026-12-24T02:13:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 399
+        "popularity": 415
       }
     ]
   },
@@ -5816,7 +6940,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 45,
+    "popularity": 59,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -5835,7 +6959,7 @@
         "date": "2026-12-23T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Tackling a clinical task often requires a medical agent to consult reference sources and to judge whether their recommendations apply to the patient at hand. The sources, the tools that reach them and the clinical skills that guide their use form the agent's action infrastructure. However, building and maintaining such infrastructure by hand becomes impractical as an agent covers more specialties and tasks. To address this, we present med-e1, a plugin library that pairs stepwise clinical skills with 15 tools for consulting 75 reference sources, and the evolution engine that built it through…",
-        "popularity": 45
+        "popularity": 59
       }
     ]
   },
