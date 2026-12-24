@@ -12,7 +12,7 @@ on:
       timezone: "Asia/Kolkata"
   workflow_dispatch:
   push:
-    branches: [main, step-2]
+    branches: [main]
     paths: ["site/**", "src/**", "questions/**", "*.toml", ".github/workflows/update.yml"]
 
 permissions:

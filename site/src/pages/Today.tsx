@@ -166,6 +166,7 @@ export function Today({ index, day, past = false }: { index: Index; day?: string
 
       <section className="band" id="projects">
         <h2>Open-source projects gaining stars</h2>
+        <p>New and popular does not mean safe. Read the README and the code before you run anything.</p>
         <div className="projects">
           {edition.projects.map((p) => (
             <article key={p.name}>

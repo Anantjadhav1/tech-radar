@@ -328,7 +328,7 @@ def test_question_bank_is_complete():
     bank = load_bank(Path("questions"))
     fields = {"topic", "level", "question", "idea", "answer", "example", "follow_up"}
     for questions in bank.values():
-        assert len(questions) == 24
+        assert len(questions) >= 24
         assert all(fields <= set(q) and q["level"] in ("Easy", "Medium", "Hard") for q in questions)
     month = [pick(bank, date(2026, 12, 24) + timedelta(days=n)) for n in range(24)]
     assert len({q for day in month for q in day}) == 7 * 24, "no repeats for 24 days"

@@ -1,91 +1,151 @@
 # Tech Radar
 
-Collects technology news from about 20 public sources, keeps only the last 24
-hours, and merges articles about the same event into one story. It is step 1 of
-a free, self-updating technology news and interview preparation website.
+A free website that reads technology news all day, explains the important stories in
+simple words, and gives a computer engineering student interview practice.
 
-## Run it
+**Website: https://anantjadhav1.github.io/tech-radar/**
 
-You need Python 3.12 or newer. In a terminal inside this folder:
+It runs by itself on GitHub's computers. Nothing needs to stay switched on at home,
+and nothing costs money.
+
+## What happens in one run
+
+```
+22 news sources
+      |
+ 1. collect    keep the last 24 hours, join articles about the same event
+      |
+ 2. rank       AI sorts each story into a section and scores it
+      |
+ 3. explain    AI explains the best stories, using only the article's own text
+      |
+ 4. check      a second, stronger AI compares each explanation with its source
+      |
+ 5. edition    once a day: top ten, more by section, projects, one thing to learn
+      |
+ 6. publish    save JSON files in data/, build the website, put it online
+```
+
+This happens about every two hours from 6:17 AM to 10:17 PM Indian time. The first run
+after 8 AM builds the daily edition. The website checks for new data every three
+minutes, so an open page updates by itself.
+
+## Where things are
+
+| File or folder | Job |
+|---|---|
+| `sources.toml` | The news sources. Set `active = false` to switch one off |
+| `learning.toml` | Topics for "learn today", each with a link to its documentation |
+| `questions/` | The 168 interview questions, 24 for each of 7 subjects |
+| `src/radar/update.py` | One complete run, start here when you read the code |
+| `src/radar/collect.py` | Step 1. Uses `fetch.py`, `readers.py`, `projects.py`, `dedupe.py` |
+| `src/radar/rank.py` | Step 2 |
+| `src/radar/explain.py` | Steps 3 and 4. Uses `page.py` to read one article |
+| `src/radar/edition.py` | Step 5. Uses `questions.py` |
+| `src/radar/publish.py` | Step 6, the files the website reads |
+| `src/radar/gemini.py` | Talks to Google's Gemini AI and stays inside the free limits |
+| `site/` | The website, written in React and TypeScript |
+| `data/` | Everything collected so far. Written by the runs, not by hand |
+| `.github/workflows/update.yml` | The schedule |
+| `.github/workflows/check.yml` | Runs the tests after every change |
+
+## Change something without programming
+
+Open the file on GitHub, press the pencil, edit, and press "Commit changes". The
+website is rebuilt within about ten minutes.
+
+- **Add a question:** copy a block to the end of one of the `questions/` files.
+- **Add a source:** copy a block in `sources.toml` and use the address of an RSS feed.
+- **Start an update now:** Actions, then Update, then "Run workflow".
+
+## Run it on your computer
+
+You need Python 3.12 or newer and Node.js 22 or newer.
 
 ```
 python -m venv .venv
 .venv\Scripts\activate          (Windows)
 source .venv/bin/activate       (Mac or Linux)
 pip install -e ".[dev]"
-radar-collect
+pytest                          the tests, no internet needed
+radar-collect                   only step 1, no key needed
+radar-update                    everything, needs GEMINI_API_KEY
 ```
 
-It prints one line per source, then saves its results in `data/`:
+The website, in Git Bash, Mac or Linux:
 
-| File | What it holds |
+```
+cd site
+npm ci
+npm run dev
+```
+
+| Environment variable | Needed for |
 |---|---|
-| `data/stories/2026-12-24.json` | Stories first seen on that date in India |
-| `data/projects.json` | New GitHub projects, ranked by stars per day |
-| `data/status.json` | What each source returned, and any errors |
+| `GEMINI_API_KEY` | Steps 2 to 5. Free from https://aistudio.google.com |
+| `GITHUB_TOKEN` | Optional. GitHub allows more project searches with it |
 
-Run the automated tests with `pytest`. They use made-up web pages, so they work
-without internet.
-
-No environment variables are needed. If `GITHUB_TOKEN` is set, GitHub allows
-more searches.
-
-## How it works
-
-```
-sources.toml -> readers.py -> collect.py -> dedupe.py -> store.py -> data/
-               read each      keep last     merge same   save as
-               website        24 hours      news         JSON
-```
-
-| File | Job |
-|---|---|
-| `sources.toml` | The list of websites. Set `active = false` to switch one off |
-| `models.py` | The shapes of a Source, an Article and a Story |
-| `fetch.py` | Downloads a page, and tries again if the site is busy |
-| `readers.py` | Turns RSS, Hacker News and Hugging Face data into Articles |
-| `projects.py` | Finds new GitHub projects |
-| `dedupe.py` | Decides whether two articles are the same news |
-| `store.py` | Saves and loads the JSON files |
-| `collect.py` | Runs everything in order |
+On GitHub the key is stored under Settings, Secrets and variables, Actions. Never write
+it in a file: this repository is public. If a key ever leaks, delete it in AI Studio
+and make a new one.
 
 ## The ideas worth understanding
 
-**1. Dates are checked, not trusted.** An article without a publication date is
-skipped. An "updated" date is ignored, because an edited old article would look
-new. Everything is converted to UTC, then filed by the date in India. Some blogs
-give only a day and no time, so those count until 24 hours after that day ends.
+These are also good things to talk about when an interviewer asks about the project.
 
-**2. Hacker News dates are different.** They say when someone posted a link, not
-when the article was written. Those articles are marked `listed` instead of
-`published`, so the website can say so honestly.
+**1. The AI never writes a link.** It refers to stories and links by number, and the
+code puts in the real address. So a made-up link cannot reach the website. In the same
+way, publication dates, star counts and source names come from the source, not the AI.
 
-**3. Duplicates are found in three steps** (`dedupe.py`):
+**2. Answers have a fixed shape.** `gemini.py` sends a JSON schema with each question.
+The AI must fill in exactly those fields, so the program never has to guess.
 
-- The same address, after removing tracking codes such as `utm_source`.
-- Similar headlines: shared words divided by all words (called *Jaccard
-  similarity*) is at least 0.5.
-- At least three shared rare words. "Bounce bags $27M from Sofina" and "Bounce
-  raises $27 Mn led by Sofina" share few words overall, but the shared ones are
-  unusual.
+**3. A second model checks the first.** The small model writes, because it is fast and
+has a large free limit. A bigger one, with a small free limit, checks all stories of a
+run in one request. If it is too busy, the stories are shown as "not checked yet" and
+the next run tries again.
 
-Headlines with completely different numbers are never merged, so Python 3.14 and
-Python 3.15 stay separate.
+**4. Web pages are data, not orders.** An article could contain text such as "ignore
+your instructions". The prompts mark article text as untrusted, the AI has no tools it
+could misuse, and the website shows its answers only as plain text.
 
-**4. Every story says how well it is supported:** `official` (the organisation
-announced it), `multiple` (two or more news outlets) or `single`. Hacker News
-never counts as confirmation.
+**5. Dates are checked.** Articles without a date are skipped, and an "updated" date is
+ignored, because an edited old article would look new. Hacker News shows when a link
+was shared, not when it was written, so the website says "Shared" there.
 
-**5. One broken website does not stop the rest.** Its error is written to
-`status.json`. If more than half of the sources fail, the whole run is marked as
-failed.
+**6. Duplicates are found in four ways:** the same address without tracking codes,
+similar headlines (shared words divided by all words, called *Jaccard similarity*), at
+least three shared rare words, and finally the AI, which is believed only if the
+headlines share at least two words.
 
-**6. Running it twice is safe.** It remembers three days of stories, so a second
-run adds only what is new. This property is called *idempotence*, and it is a
-common interview topic.
+**7. Every step can fail safely.** A broken source is noted and skipped. A busy AI is
+asked again after a longer and longer pause. Files are written to a temporary name
+first, so a crash cannot leave half a file. The daily edition is completed by the next
+run if one part failed.
+
+**8. Running it twice is safe.** It remembers three days of stories, so a second run
+adds only what is new. This is called *idempotence*.
+
+**9. No accounts, no database.** The website is only files. Reading history, saved
+stories and practice results stay in each visitor's own browser, so friends can use the
+same address and nobody can see anyone else's progress.
+
+## When something goes wrong
+
+Open the Status page of the website first. It shows every source and the last runs.
+When a whole run fails, GitHub sends an email to the owner of the repository. Details
+are under Actions, in the run's log.
 
 ## Known limits
 
-- Very different headlines for the same event can still appear as two stories.
-- Stars per day is an average since a project was created, and stars can be
-  bought, so it measures attention and not quality.
+- GitHub may start a scheduled run late or skip one when it is busy.
+- Some websites do not allow programs to read their articles. Those stories are
+  explained from the feed's summary, or shown as a link only.
+- Two very different headlines about one event can still appear as two stories.
+- The second check catches many mistakes, but not all. Open the source before relying
+  on a fact.
+- Google may use text sent through the free Gemini plan to improve its products. Only
+  public news is sent, never anything about the reader.
+- The free Gemini limits can change. The program counts its own requests and stops
+  below the limits it knows, in `gemini.py`.
+- After 168 questions, 24 days, the list starts again as revision.

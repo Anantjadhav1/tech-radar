@@ -69,7 +69,7 @@ export function Learn({ index }: { index: Index }) {
         <div>
           <h1>Interview practice</h1>
           <p>
-            Seven questions a day cover every subject in 24 days. Questions you did not know come back
+            Seven questions a day, one from each subject. Questions you did not know come back
             the next day, and the ones you knew come back after 3, 7, 16 and 35 days.
           </p>
           <dl className="figures">
