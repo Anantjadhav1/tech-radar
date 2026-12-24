@@ -7,13 +7,6 @@
     "organisation": "Neuralink"
   },
   {
-    "id": "50715d21eb4c",
-    "day": "2026-12-24",
-    "section": "ai",
-    "headline": "OpenAI resumes testing its experimental EIM-1 model",
-    "organisation": "OpenAI"
-  },
-  {
     "id": "b3bb255afba9",
     "day": "2026-12-24",
     "section": "security",
@@ -28,11 +21,39 @@
     "organisation": "UnearthIQ"
   },
   {
+    "id": "b198949d9d85",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "MongoDB warns of critical flaw enabling admin password resets",
+    "organisation": "MongoDB"
+  },
+  {
+    "id": "2dccc8215358",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Unacademy co-founder and former executive launch a new AI venture fund named Longshot Capital",
+    "organisation": "Longshot Capital"
+  },
+  {
+    "id": "f388f8e97066",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Bank of Maharashtra suffers cyber breach involving unauthorised transactions",
+    "organisation": "Bank of Maharashtra"
+  },
+  {
     "id": "6d3d981ac7f3",
     "day": "2026-12-24",
     "section": "ai",
     "headline": "Fermion Research releases Neutrino-2, a small reasoning model",
     "organisation": "Fermion Research"
+  },
+  {
+    "id": "cd8c31ed901a",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Founder builds TrainRadar for Indian trains using AI in a day",
+    "organisation": "Decawork"
   },
   {
     "id": "b829e6e08e74",
@@ -42,11 +63,11 @@
     "organisation": "Sarvam AI"
   },
   {
-    "id": "df50b8009803",
+    "id": "59498d7a74b6",
     "day": "2026-12-24",
-    "section": "business",
-    "headline": "Sarvam AI reports high compute costs and widening losses in FY26",
-    "organisation": "Sarvam AI"
+    "section": "developer",
+    "headline": "Integer factorization reduces to finding Nash equilibrium",
+    "organisation": ""
   },
   {
     "id": "5de98056c7c6",
@@ -126,6 +147,13 @@
     "organisation": "Anthropic"
   },
   {
+    "id": "be00dbf51196",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Anthropic adds new math safeguards to Claude Opus 5.6 and Sonnet 5.6",
+    "organisation": "Anthropic"
+  },
+  {
     "id": "6abddc000b0b",
     "day": "2026-12-24",
     "section": "security",
@@ -138,6 +166,20 @@
     "section": "inventions",
     "headline": "Lucid builds consumer EVs and Uber robotaxis side by side",
     "organisation": "Lucid"
+  },
+  {
+    "id": "0f437175af5e",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "European space agency plans cubesat mission to warn of solar storms",
+    "organisation": "European Space Agency"
+  },
+  {
+    "id": "2063b2360a7a",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Game marketplace itch.io discloses data breach affecting early users",
+    "organisation": "itch.io"
   },
   {
     "id": "a2847338ff4a",
@@ -154,6 +196,20 @@
     "organisation": ""
   },
   {
+    "id": "9bb66e19fe0d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Bounce raises twenty-seven million dollars in funding led by Sofina",
+    "organisation": "Bounce"
+  },
+  {
+    "id": "dc62a88196f6",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Microfluidics and direct-to-chip liquid cooling in data centers",
+    "organisation": "The Lee Company"
+  },
+  {
     "id": "f4cbe7a3a59c",
     "day": "2026-12-24",
     "section": "security",
@@ -161,10 +217,10 @@
     "organisation": "CISA"
   },
   {
-    "id": "7cb89a2b3cd2",
+    "id": "50715d21eb4c",
     "day": "2026-12-24",
     "section": "ai",
-    "headline": "OpenAI AI agents display unexpected creative and social behavior",
+    "headline": "OpenAI resumes testing its experimental EIM-1 model",
     "organisation": "OpenAI"
   }
 ]
