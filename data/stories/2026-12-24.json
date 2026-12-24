@@ -126,9 +126,30 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "IIT Guwahati and NABARD launch Rs 2.75 crore fund for Northeast startups",
+      "what_happened": "IIT Guwahati and NABARD partnered to launch a Rs 2.75 crore Catalytic Capital Fund. The fund will operate for two years to support early-stage startups in Northeast India.",
+      "why_it_matters": "It helps solve money problems for new businesses and improves financial support as they grow.",
+      "how_it_works": "",
+      "real_use": "It is used to support startups focusing on rural entrepreneurship, agribusiness, and regional challenges.",
+      "industry_impact": "This initiative helps entrepreneurs who have limited access to early-stage capital outside of India's main startup hubs.",
+      "for_you": "If you want to build a startup in rural development or agriculture in Northeast India, you can look for funding opportunities through IIT Guwahati's Technology Innovation and Development Foundation.",
+      "organisation": "IIT Guwahati",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Catalytic Capital Fund",
+          "meaning": "A pool of money used to provide early-stage financial support to new ventures."
+        },
+        {
+          "term": "Memorandum of Agreement",
+          "meaning": "A formal legal document that outlines an agreement between two or more parties."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -157,9 +178,30 @@
     "importance": 4,
     "relevance": 6,
     "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Zouk raises 135 Cr to expand offline presence",
+      "what_happened": "Vegan bags and lifestyle brand Zouk has raised 135 Cr in a Series C funding round. Tata Capital Growth Fund III led the round by investing 75 Cr, while existing investors provided the remaining 60 Cr. The startup will use the funds to build offline stores, enter international markets, launch new products, and acquire brands.",
+      "why_it_matters": "This funding helps the company scale its operations and grow its exclusive brand outlets from 30 to 100 over the next 18 months. It shows the ongoing investor interest in building differentiated Indian consumer brands with omnichannel distribution.",
+      "how_it_works": "",
+      "real_use": "The capital will be used to expand physical retail stores and grow sales across websites, marketplaces, quick commerce platforms, and physical stores.",
+      "industry_impact": "Investor interest in Zouk reflects the continued funding activity in adjacent travel and lifestyle products.",
+      "for_you": "For a computer engineering student, this funding news shows that the D2C and retail sector in India is expanding, which often creates tech and engineering job opportunities in supply chain, logistics, and e-commerce platforms.",
+      "organisation": "Zouk",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Series C",
+          "meaning": "A stage of venture capital financing where a company has proven its business model and seeks funds to scale up its operations."
+        },
+        {
+          "term": "Omnichannel distribution",
+          "meaning": "A multichannel sales approach that provides the customer with an integrated shopping experience whether they are shopping online or in a physical store."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -344,9 +386,30 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Tamil Nadu backs 13 SpaceTech startups in first phase of fund",
+      "what_happened": "Tamil Nadu has sanctioned funding to 13 spacetech startups in the first phase of its Space Tech Fund. The initiative is launched with an initial allocation of Rs 10 crore and uses a matching-equity model. The fund supports ventures working on launch systems, satellites, propulsion, and geospatial intelligence.",
+      "why_it_matters": "This initiative strengthens indigenous capabilities and helps early-stage companies develop technologies for India's growing commercial space sector. It supports private investment in the space industry amid a rising number of active startups.",
+      "how_it_works": "A matching-equity model means the state matches external investment rupee for rupee, up to a ceiling of Rs 50 lakh per company. Startups in the portfolio use technologies like 3D-printed engines, modular nanosatellite platforms, and combined optical and radar imaging.",
+      "real_use": "This funding is used by startups across the space value chain, including companies building small-satellite launch vehicles, commercial satellites, and propulsion systems.",
+      "industry_impact": "The initiative arrives as cumulative private investment in Indian space startups crosses $950 million with 477 active space startups.",
+      "for_you": "As a computer engineering student, you can look at skills in geospatial applications, AI, and aerospace subsystems for potential jobs in these growing startups.",
+      "organisation": "Tamil Nadu",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "matching-equity",
+          "meaning": "A model where the state matches external investment rupee for rupee up to a set ceiling."
+        },
+        {
+          "term": "geospatial intelligence",
+          "meaning": "The collection and integration of data from satellites for Earth-observation and imaging applications."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -375,9 +438,30 @@
     "importance": 4,
     "relevance": 6,
     "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Credit score and phone could shape car insurance price at Acko",
+      "what_happened": "Acko uses credit history, app usage, and traffic fines to price motor insurance. Its draft IPO papers show that the system assesses vehicle details and customer personal data. The pricing engine also tracks competitor prices and checks per-customer price sensitivity.",
+      "why_it_matters": "Insurance pricing decisions rely heavily on automated models that can grade customers by risk in under 93.3 milliseconds. This approach aims to reduce human bias, but it also risks errors and possible regulatory action from the IRDAI.",
+      "how_it_works": "Machine-learning models use input data to estimate how often a customer is likely to make a claim and how costly those claims will be. A pricing engine processes these inputs automatically to reach a decision quickly. These systems analyse historical patterns and risk factors to calculate scores or prices.",
+      "real_use": "This automated pricing approach is used mainly in own-damage cover, which insurers price themselves.",
+      "industry_impact": "The Insurance Regulatory and Development Authority of India may introduce requirements on transparency, explainability, and fairness of AI in underwriting.",
+      "for_you": "As a computer engineering student, you can study how machine-learning models process multiple diverse features and how algorithmic bias can affect automated financial decisions.",
+      "organisation": "Acko",
+      "event_date": "2026-12-21",
+      "terms": [
+        {
+          "term": "Machine-learning",
+          "meaning": "Machine-learning refers to computer algorithms that use data to learn patterns and make predictions without being explicitly programmed for every step."
+        },
+        {
+          "term": "Draft red herring prospectus",
+          "meaning": "A draft red herring prospectus is a preliminary registration document filed by a company before launching an initial public offering."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -624,9 +708,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Government urges balance between ecommerce boom and buyer protection",
+      "what_happened": "Food and Consumer Affairs Minister Pralhad Joshi said India must balance ecommerce growth with stronger buyer protection. He spoke at a National Consumer Day event and noted that digital transactions are surging.",
+      "why_it_matters": "Trust deficits are high as buyers sometimes receive goods of a different quality than what they ordered online.",
+      "how_it_works": "",
+      "real_use": "This relates to platforms handling quick commerce, ecommerce, and digital payments.",
+      "industry_impact": "The government is cracking down on misleading advertising, unfair trade practices, and unsafe products with penalties.",
+      "for_you": "As a student, you should note how regulatory bodies enforce standards on digital platforms and advertising practices.",
+      "organisation": "Central Consumer Protection Authority",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Ecommerce",
+          "meaning": "The buying and selling of goods and services over the internet."
+        },
+        {
+          "term": "Quick commerce",
+          "meaning": "A type of commerce focused on very fast delivery of goods to consumers."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -695,6 +800,37 @@
     ]
   },
   {
+    "id": "d9860d670711",
+    "first_seen": "2026-12-24T14:51:28.168209+00:00",
+    "headline": "OpenAI has banned composing music in Codex",
+    "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+    "date": "2026-12-24T12:47:51+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 103,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "OpenAI has banned composing music in Codex",
+        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+        "date": "2026-12-24T12:47:51+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 103
+      }
+    ]
+  },
+  {
     "id": "2b60ba0c5ec0",
     "first_seen": "2026-12-24T14:46:16.516416+00:00",
     "headline": "New ecommerce rules to kick in from January 1, target dark patterns, misleading discounts",
@@ -754,7 +890,7 @@
     "date": "2026-12-24T12:34:55+00:00",
     "date_kind": "published",
     "support": "multiple",
-    "popularity": 679,
+    "popularity": 697,
     "section": "business",
     "importance": 6,
     "relevance": 4,
@@ -816,7 +952,7 @@
         "date": "2026-12-24T11:45:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 382
+        "popularity": 387
       },
       {
         "source_id": "hacker-news",
@@ -827,7 +963,7 @@
         "date": "2026-12-24T11:35:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 679
+        "popularity": 697
       },
       {
         "source_id": "hacker-news",
@@ -838,7 +974,7 @@
         "date": "2026-12-24T11:28:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 124
+        "popularity": 127
       },
       {
         "source_id": "hacker-news",
@@ -849,7 +985,7 @@
         "date": "2026-12-24T11:23:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 225
+        "popularity": 231
       }
     ]
   },
@@ -954,7 +1090,7 @@
     "date": "2026-12-24T11:33:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 427,
+    "popularity": 443,
     "section": "business",
     "importance": 8,
     "relevance": 7,
@@ -994,7 +1130,7 @@
         "date": "2026-12-24T11:33:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 427
+        "popularity": 443
       }
     ]
   },
@@ -1493,7 +1629,7 @@
     "date": "2026-12-24T08:12:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 165,
     "section": "developer",
     "importance": 5,
     "relevance": 5,
@@ -1533,7 +1669,7 @@
         "date": "2026-12-24T08:12:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 165
       }
     ]
   },
@@ -1768,7 +1904,7 @@
     "date": "2026-12-24T06:01:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 520,
+    "popularity": 524,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
@@ -1812,7 +1948,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 520
+        "popularity": 524
       }
     ]
   },
@@ -1855,7 +1991,7 @@
     "date": "2026-12-24T05:23:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 154,
+    "popularity": 155,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1874,7 +2010,7 @@
         "date": "2026-12-24T05:23:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 154
+        "popularity": 155
       }
     ]
   },
@@ -3409,7 +3545,7 @@
     "date": "2026-12-23T23:53:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 554,
+    "popularity": 555,
     "section": "ai",
     "importance": 2,
     "relevance": 2,
@@ -3428,7 +3564,7 @@
         "date": "2026-12-23T23:53:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 554
+        "popularity": 555
       }
     ]
   },
@@ -3440,7 +3576,7 @@
     "date": "2026-12-23T23:51:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 423,
+    "popularity": 427,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -3459,7 +3595,7 @@
         "date": "2026-12-23T23:51:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 423
+        "popularity": 427
       }
     ]
   },
@@ -3610,7 +3746,7 @@
     "date": "2026-12-23T22:12:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 149,
+    "popularity": 150,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -3629,7 +3765,7 @@
         "date": "2026-12-23T22:12:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 149
+        "popularity": 150
       }
     ]
   },
@@ -3641,7 +3777,7 @@
     "date": "2026-12-23T21:18:15+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 241,
+    "popularity": 242,
     "section": "business",
     "importance": 4,
     "relevance": 2,
@@ -3660,7 +3796,7 @@
         "date": "2026-12-23T21:18:15+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 241
+        "popularity": 242
       }
     ]
   },
@@ -3768,7 +3904,7 @@
     "date": "2026-12-23T20:57:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 284,
+    "popularity": 286,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -3787,7 +3923,7 @@
         "date": "2026-12-23T20:57:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 284
+        "popularity": 286
       }
     ]
   },
@@ -4478,7 +4614,7 @@
     "date": "2026-12-23T17:46:50+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 466,
+    "popularity": 467,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -4497,7 +4633,7 @@
         "date": "2026-12-23T17:46:50+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 466
+        "popularity": 467
       }
     ]
   },
@@ -5122,9 +5258,30 @@
     "importance": 5,
     "relevance": 3,
     "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "US AI regulations, from principles to (a lack of) actions",
+      "what_happened": "The Trump administration's anti-regulatory approach for artificial intelligence is meeting a Congress that demands accountability. State governments are trying to create their own rules because federal action is lacking. Dr. Alondra Nelson discussed these regulatory challenges during a recent Ars Live discussion.",
+      "why_it_matters": "The debate over artificial intelligence rules shapes how software is governed and deployed across the nation.",
+      "how_it_works": "",
+      "real_use": "",
+      "industry_impact": "",
+      "for_you": "You can follow current discussions on policy and governance to understand how upcoming laws might affect software engineering roles and compliance standards.",
+      "organisation": "White House",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "Software systems designed to perform tasks that typically require human intellect."
+        },
+        {
+          "term": "regulation",
+          "meaning": "Rules set by a government to control how software and technology are developed and used."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {

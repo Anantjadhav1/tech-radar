@@ -7,6 +7,20 @@
     "organisation": "KFC Japan"
   },
   {
+    "id": "3c72533d37a5",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "IIT Guwahati and NABARD launch Rs 2.75 crore fund for Northeast startups",
+    "organisation": "IIT Guwahati"
+  },
+  {
+    "id": "686f3942147f",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Zouk raises 135 Cr to expand offline presence",
+    "organisation": "Zouk"
+  },
+  {
     "id": "b9bd44a3dc99",
     "day": "2026-12-24",
     "section": "business",
@@ -28,6 +42,20 @@
     "organisation": "Ministry of Electronics and Information Technology"
   },
   {
+    "id": "30ca182b5993",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Tamil Nadu backs 13 SpaceTech startups in first phase of fund",
+    "organisation": "Tamil Nadu"
+  },
+  {
+    "id": "e35dc01da1b2",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Credit score and phone could shape car insurance price at Acko",
+    "organisation": "Acko"
+  },
+  {
     "id": "3b32fbbdaf2d",
     "day": "2026-12-24",
     "section": "business",
@@ -47,6 +75,13 @@
     "section": "security",
     "headline": "PaperCut servers targeted in AI-assisted zero-day attacks",
     "organisation": "PaperCut"
+  },
+  {
+    "id": "b7837cc63ea6",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Government urges balance between ecommerce boom and buyer protection",
+    "organisation": "Central Consumer Protection Authority"
   },
   {
     "id": "58ad9594a458",
@@ -320,6 +355,13 @@
     "section": "ai",
     "headline": "Anthropic AI models might evade oversight and safety safeguards, researchers warn",
     "organisation": "Anthropic"
+  },
+  {
+    "id": "3cfe20991f94",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "US AI regulations, from principles to (a lack of) actions",
+    "organisation": "White House"
   },
   {
     "id": "8691ea405c60",

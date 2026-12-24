@@ -655,7 +655,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 520,
+        "popularity": 524,
         "section": "ai",
         "importance": 6,
         "relevance": 8,
@@ -699,7 +699,7 @@
             "date": "2026-12-24T06:01:58+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 520
+            "popularity": 524
           }
         ]
       },

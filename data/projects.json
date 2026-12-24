@@ -5,8 +5,8 @@
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "language": "",
     "license": "NOASSERTION",
-    "stars": 23936,
-    "stars_per_day": 4734,
+    "stars": 23939,
+    "stars_per_day": 4731,
     "created": "2026-12-19T13:24:49Z",
     "last_push": "2026-12-24T14:35:25Z"
   },
@@ -16,8 +16,8 @@
     "description": "",
     "language": "Rust",
     "license": "Apache-2.0",
-    "stars": 32788,
-    "stars_per_day": 4695,
+    "stars": 32793,
+    "stars_per_day": 4694,
     "created": "2026-12-17T15:10:54Z",
     "last_push": "2026-12-17T18:59:46Z"
   },
@@ -27,8 +27,8 @@
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "language": "Python",
     "license": "MIT",
-    "stars": 42373,
-    "stars_per_day": 4408,
+    "stars": 42379,
+    "stars_per_day": 4407,
     "created": "2026-12-15T00:03:35Z",
     "last_push": "2026-12-24T13:39:44Z"
   },
@@ -38,7 +38,7 @@
     "description": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
     "language": "Rust",
     "license": "GPL-3.0",
-    "stars": 37314,
+    "stars": 37317,
     "stars_per_day": 1707,
     "created": "2026-12-02T18:09:07Z",
     "last_push": "2026-12-24T04:58:10Z"
@@ -49,8 +49,8 @@
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "language": "C",
     "license": "AGPL-3.0",
-    "stars": 11187,
-    "stars_per_day": 1544,
+    "stars": 11190,
+    "stars_per_day": 1543,
     "created": "2026-12-17T08:51:46Z",
     "last_push": "2026-12-23T22:57:06Z"
   },
@@ -60,7 +60,7 @@
     "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
     "language": "C++",
     "license": "GPL-3.0",
-    "stars": 20450,
+    "stars": 20452,
     "stars_per_day": 1356,
     "created": "2026-12-09T12:52:57Z",
     "last_push": "2026-12-24T12:01:33Z"
@@ -71,7 +71,7 @@
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "language": "Python",
     "license": "",
-    "stars": 4030,
+    "stars": 4034,
     "stars_per_day": 1201,
     "created": "2026-12-21T06:15:06Z",
     "last_push": "2026-12-24T03:59:24Z"
@@ -82,7 +82,7 @@
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 7455,
+    "stars": 7457,
     "stars_per_day": 834,
     "created": "2026-12-15T16:09:30Z",
     "last_push": "2026-12-24T13:21:11Z"
@@ -104,7 +104,7 @@
     "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
     "language": "C",
     "license": "AGPL-3.0",
-    "stars": 15944,
+    "stars": 15948,
     "stars_per_day": 720,
     "created": "2026-12-02T11:33:28Z",
     "last_push": "2026-12-21T16:55:03Z"
@@ -115,10 +115,10 @@
     "description": "A stupidly fast language for building anything.",
     "language": "C",
     "license": "MIT",
-    "stars": 8840,
+    "stars": 8847,
     "stars_per_day": 704,
     "created": "2026-12-12T01:26:58Z",
-    "last_push": "2026-12-24T14:46:06Z"
+    "last_push": "2026-12-24T14:50:56Z"
   },
   {
     "name": "lymvista/DeskDive",
@@ -137,7 +137,7 @@
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "language": "Python",
     "license": "MIT",
-    "stars": 3744,
+    "stars": 3745,
     "stars_per_day": 652,
     "created": "2026-12-18T20:56:48Z",
     "last_push": "2026-12-24T00:36:11Z"
@@ -159,7 +159,7 @@
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "language": "Python",
     "license": "Apache-2.0",
-    "stars": 7997,
+    "stars": 7996,
     "stars_per_day": 595,
     "created": "2026-12-11T04:21:45Z",
     "last_push": "2026-12-24T12:09:43Z"
@@ -192,10 +192,10 @@
     "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
     "language": "C++",
     "license": "NOASSERTION",
-    "stars": 3621,
+    "stars": 3622,
     "stars_per_day": 451,
     "created": "2026-12-16T14:12:21Z",
-    "last_push": "2026-12-24T13:36:58Z"
+    "last_push": "2026-12-24T14:47:32Z"
   },
   {
     "name": "gary23w/f-ck_data_brokers",
@@ -203,7 +203,7 @@
     "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
     "language": "Python",
     "license": "MIT",
-    "stars": 11626,
+    "stars": 11627,
     "stars_per_day": 417,
     "created": "2026-11-26T17:53:07Z",
     "last_push": "2026-12-24T11:09:10Z"
@@ -214,10 +214,10 @@
     "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
     "language": "Rust",
     "license": "MIT",
-    "stars": 10195,
+    "stars": 10197,
     "stars_per_day": 381,
     "created": "2026-11-27T20:42:34Z",
-    "last_push": "2026-12-24T14:41:04Z"
+    "last_push": "2026-12-24T14:50:39Z"
   },
   {
     "name": "mxhm11cr/WSM",
@@ -236,7 +236,7 @@
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "language": "Rust",
     "license": "Apache-2.0",
-    "stars": 6303,
+    "stars": 6305,
     "stars_per_day": 364,
     "created": "2026-12-07T06:58:03Z",
     "last_push": "2026-12-22T01:24:34Z"
@@ -258,7 +258,7 @@
     "description": "Beyond Linux, CUDA, and the OS: bare-metal UEFI Ring-0 self-evolving AI OS running Qwen4-35B-A3B on a single RTX 3090 in pure x86-64 NASM & SM86 SASS (150 tok/s, 64K ctx in 22 GB VRAM, Tiny C + hot-reload).",
     "language": "Assembly",
     "license": "NOASSERTION",
-    "stars": 9469,
+    "stars": 9470,
     "stars_per_day": 323,
     "created": "2026-11-25T07:28:51Z",
     "last_push": "2026-12-24T09:58:56Z"
@@ -291,8 +291,8 @@
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "stars": 3972,
-    "stars_per_day": 278,
+    "stars": 3992,
+    "stars_per_day": 279,
     "created": "2026-12-10T07:24:56Z",
     "last_push": "2026-12-24T14:40:19Z"
   },
@@ -316,7 +316,7 @@
     "stars": 7603,
     "stars_per_day": 261,
     "created": "2026-11-25T10:35:45Z",
-    "last_push": "2026-12-24T14:18:02Z"
+    "last_push": "2026-12-24T14:51:21Z"
   },
   {
     "name": "QwenLM/Qwen-SVG",
@@ -349,7 +349,7 @@
     "stars": 3775,
     "stars_per_day": 234,
     "created": "2026-12-08T11:49:20Z",
-    "last_push": "2026-12-24T14:41:38Z"
+    "last_push": "2026-12-24T14:47:41Z"
   },
   {
     "name": "petergpt/cpp-3d-styles",
@@ -390,7 +390,7 @@
     "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
     "language": "Rust",
     "license": "MIT",
-    "stars": 3144,
+    "stars": 3145,
     "stars_per_day": 201,
     "created": "2026-12-08T23:15:03Z",
     "last_push": "2026-12-24T12:58:36Z"
@@ -445,7 +445,7 @@
     "description": "",
     "language": "C++",
     "license": "MIT",
-    "stars": 3447,
+    "stars": 3448,
     "stars_per_day": 178,
     "created": "2026-12-05T06:13:39Z",
     "last_push": "2026-12-24T12:47:11Z"
@@ -511,10 +511,10 @@
     "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
     "language": "Python",
     "license": "Apache-2.0",
-    "stars": 3695,
+    "stars": 3696,
     "stars_per_day": 140,
     "created": "2026-11-28T06:10:41Z",
-    "last_push": "2026-12-24T14:29:39Z"
+    "last_push": "2026-12-24T14:48:48Z"
   },
   {
     "name": "isaac-btw/AmericasLauncher",
@@ -544,7 +544,7 @@
     "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
     "language": "Rust",
     "license": "AGPL-3.0",
-    "stars": 3087,
+    "stars": 3088,
     "stars_per_day": 111,
     "created": "2026-11-26T17:00:03Z",
     "last_push": "2026-12-24T11:23:18Z"
