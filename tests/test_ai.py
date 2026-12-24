@@ -10,7 +10,7 @@ import pytest
 from radar import gemini as gemini_module
 from radar import store
 from radar.edition import is_due, update, window_start
-from radar.explain import TEXT_FIELDS, check, choose, event_date, explain, run
+from radar.explain import TEXT_FIELDS, check, choose, event_date, explain, name_capitals, run
 from radar.gemini import CHECKER, WRITER, Gemini, GeminiError, read_limit
 from radar.models import Article, Story
 from radar.page import PageReader
@@ -212,6 +212,12 @@ def test_event_date_is_dropped_when_an_older_article_joins(tmp_path):
     run(tmp_path, FakeGemini(), None, NOW)
     dates = {s.id: s.explanation["event_date"] for s in store.load_recent(tmp_path, NOW)}
     assert dates == {"late": "", "good": "2026-12-20"}
+
+
+def test_names_in_a_headline_get_their_capitals_back():
+    text = "Headline: IT Ministry Seeks Rules\n\nThe rules ask that WhatsApp opens up. In Japan, KFC and gVisor agree, but it waits."
+    assert name_capitals("Kfc and whatsapp in Japan face rules", text) == "KFC and WhatsApp in Japan face rules"
+    assert name_capitals("It seeks gVisor rules", text) == "It seeks gVisor rules"
 
 
 def website(pages):

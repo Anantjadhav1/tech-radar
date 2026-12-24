@@ -802,6 +802,9 @@ footer nav a {
   .row-title {
     margin-top: 44px;
   }
+  .row-title h2 {
+    font-size: 27px;
+  }
   .top nav a {
     padding: 0 13px;
   }

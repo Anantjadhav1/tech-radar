@@ -1,6 +1,7 @@
 """Explains the most important stories in simple words, then checks the facts."""
 
 import json
+import re
 from datetime import date, datetime, timedelta
 from pathlib import Path
 
@@ -25,7 +26,9 @@ Facts about the news must come only from <source>. If the source does not say
 something, leave it out; do not guess numbers, dates, prices or reasons.
 
 Fields:
-- headline: a clear headline of at most 14 words, in sentence case
+- headline: a clear headline of at most 14 words. Start only the first word, names and
+  abbreviations with a capital, and write them exactly as the source does, such as
+  WhatsApp, KFC Japan or IT ministry. Write numbers and amounts with digits.
 - organisation: the company or organisation the news is about, never the website that
   reports it, or "" if there is none
 - event_date: when it happened as YYYY-MM-DD, only if the text of the source states it,
@@ -151,8 +154,25 @@ def explain(story: Story, text: str, links: list[str], gemini: Gemini) -> None:
     # The AI returns only numbers, so a link it made up cannot get through.
     answer["resources"] = [links[i - 1] for i in answer["resources"] if 0 < i <= len(links)]
     answer["event_date"] = event_date(answer["event_date"], text, story.lead.date.date())
-    answer["headline"] = answer["headline"].rstrip(".")
+    answer["headline"] = name_capitals(answer["headline"].rstrip("."), text)
     story.explanation = answer
+
+
+def name_capitals(headline: str, text: str) -> str:
+    """Write "whatsapp" as "WhatsApp" if the article never writes it differently.
+
+    Only words in the middle of a sentence count, because there a capital means a name.
+    """
+    forms: dict[str, set[str]] = {}
+    for word in re.findall(r"(?<=[a-z,] )\w+", text.split("\n\n", 1)[-1]):
+        forms.setdefault(word.lower(), set()).add(word)
+
+    def restore(match: re.Match) -> str:
+        written = forms.get(match[0].lower(), set())
+        name = next(iter(written)) if len(written) == 1 else ""
+        return name if name != name.lower() else match[0]
+
+    return re.sub(r"\w+", restore, headline)
 
 
 def event_date(claimed: str, text: str, published: date) -> str:
