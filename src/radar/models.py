@@ -8,6 +8,10 @@ from datetime import datetime
 PUBLISHED = "published"
 LISTED = "listed"
 
+SAVED_AI_FIELDS = (
+    "section", "importance", "relevance", "explanation", "basis", "checked_by", "corrections",
+)
+
 
 @dataclass(frozen=True)
 class Source:
@@ -44,6 +48,15 @@ class Story:
     id: str
     first_seen: datetime
     articles: list[Article] = field(default_factory=list)
+    # Filled in by the AI. An empty section means "not sorted yet".
+    section: str = ""
+    importance: int = 0
+    relevance: int = 0
+    explanation: dict = field(default_factory=dict)
+    # What the explanation was written from: "article", "summary" or "none".
+    basis: str = ""
+    checked_by: str = ""
+    corrections: int = 0
 
     @property
     def lead(self) -> Article:
@@ -59,6 +72,16 @@ class Story:
         outlets = {a.source_id for a in self.articles if a.trust == "media"}
         return "multiple" if len(outlets) > 1 else "single"
 
+    @property
+    def popularity(self) -> int:
+        return max(a.popularity for a in self.articles)
+
+    @property
+    def score(self) -> float:
+        """Used to choose stories: mostly importance, then usefulness to a student."""
+        backed_up = 0.5 if self.support != "single" else 0
+        return round(0.6 * self.importance + 0.4 * self.relevance + backed_up, 1)
+
     def to_dict(self) -> dict:
         return {
             "id": self.id,
@@ -68,7 +91,15 @@ class Story:
             "date": self.lead.date.isoformat(),
             "date_kind": self.lead.date_kind,
             "support": self.support,
-            "popularity": max(a.popularity for a in self.articles),
+            "popularity": self.popularity,
+            "section": self.section,
+            "importance": self.importance,
+            "relevance": self.relevance,
+            "score": self.score,
+            "explanation": self.explanation,
+            "basis": self.basis,
+            "checked_by": self.checked_by,
+            "corrections": self.corrections,
             "articles": [a.to_dict() for a in self.articles],
         }
 
@@ -78,4 +109,5 @@ class Story:
             id=raw["id"],
             first_seen=datetime.fromisoformat(raw["first_seen"]),
             articles=[Article.from_dict(a) for a in raw["articles"]],
+            **{name: raw[name] for name in SAVED_AI_FIELDS},
         )

@@ -1,0 +1,56 @@
+# Runs the whole chain on today's real news and shows the result on the run's page.
+# It saves nothing. Start it by hand from the Actions tab to try a change.
+name: Trial edition
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [step-2]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gemini
+  cancel-in-progress: false
+
+jobs:
+  trial:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - run: pip install -e .
+      - run: radar-collect --data "$RUNNER_TEMP/data"
+      - run: radar-explain --data "$RUNNER_TEMP/data" --limit 16
+      - run: radar-edition --data "$RUNNER_TEMP/data" --preview "$RUNNER_TEMP/edition.md"
+      - name: Show the edition
+        run: |
+          cat "$RUNNER_TEMP/edition.md" >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/edition.md"
+      - name: TEMP details
+        if: always()
+        run: |
+          python - <<'P'
+          import json, os, glob, tomllib, httpx
+          for f in glob.glob(os.environ["RUNNER_TEMP"] + "/data/stories/*.json"):
+              for s in sorted(json.load(open(f)), key=lambda s: -s["score"]):
+                  a = s["articles"]
+                  print("RANK", s["score"], s["section"], s["importance"], s["relevance"], s["basis"] or "-", len(a), "|", a[0]["title"][:90], "|", a[0]["source_name"])
+          for t in tomllib.load(open("learning.toml", "rb"))["topic"]:
+              try:
+                  r = httpx.get(t["url"], follow_redirects=True, timeout=20, headers={"user-agent": "Mozilla/5.0 tech-radar"})
+                  import re
+                  title = re.search(r"<title[^>]*>(.*?)</title>", r.text, re.S)
+                  print("LINK", r.status_code, t["id"], r.url, "|", title and title.group(1).strip()[:80])
+              except Exception as e:
+                  print("LINK", "ERR", t["id"], type(e).__name__)
+          P
