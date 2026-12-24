@@ -1,5 +1,36 @@
 [
   {
+    "id": "74fc04c87085",
+    "first_seen": "2026-12-24T20:19:18.872080+00:00",
+    "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "date": "2026-12-24T18:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "date": "2026-12-24T18:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "a3b87378260d",
     "first_seen": "2026-12-24T17:22:29.462238+00:00",
     "headline": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
@@ -59,7 +90,7 @@
     "date": "2026-12-24T14:10:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 124,
+    "popularity": 160,
     "section": "developer",
     "importance": 5,
     "relevance": 9,
@@ -103,7 +134,7 @@
         "date": "2026-12-24T14:10:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 124
+        "popularity": 160
       }
     ]
   },
@@ -167,7 +198,7 @@
     "date": "2026-12-24T10:20:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 142,
+    "popularity": 176,
     "section": "inventions",
     "importance": 6,
     "relevance": 4,
@@ -186,7 +217,7 @@
         "date": "2026-12-24T10:20:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 142
+        "popularity": 176
       }
     ]
   },
@@ -343,7 +374,7 @@
     "date": "2026-12-24T11:33:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 737,
+    "popularity": 943,
     "section": "business",
     "importance": 8,
     "relevance": 7,
@@ -383,7 +414,7 @@
         "date": "2026-12-24T11:33:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 737
+        "popularity": 943
       }
     ]
   },
@@ -761,7 +792,7 @@
         "date": "2026-12-24T11:23:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 297
+        "popularity": 470
       }
     ]
   },
@@ -1085,7 +1116,7 @@
     "date": "2026-12-24T08:12:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 224,
+    "popularity": 253,
     "section": "developer",
     "importance": 5,
     "relevance": 5,
@@ -1125,7 +1156,7 @@
         "date": "2026-12-24T08:12:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 224
+        "popularity": 253
       }
     ]
   },
@@ -1324,7 +1355,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 14,
+    "popularity": 15,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1343,7 +1374,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.…",
-        "popularity": 14
+        "popularity": 15
       }
     ]
   },
@@ -1567,7 +1598,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 428,
+    "popularity": 434,
     "section": "ai",
     "importance": 7,
     "relevance": 8,
@@ -1631,7 +1662,7 @@
         "date": "2026-12-24T02:13:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 428
+        "popularity": 434
       }
     ]
   },
@@ -1969,7 +2000,7 @@
     "date": "2026-12-24T06:01:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 608,
+    "popularity": 669,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
@@ -2013,7 +2044,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 608
+        "popularity": 669
       }
     ]
   },
@@ -3281,7 +3312,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 51,
+    "popularity": 52,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -3326,7 +3357,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses…",
-        "popularity": 51
+        "popularity": 52
       }
     ]
   },
@@ -3338,7 +3369,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 126,
+    "popularity": 154,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -3383,7 +3414,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A…",
-        "popularity": 126
+        "popularity": 154
       }
     ]
   },
@@ -3395,7 +3426,7 @@
     "date": "2026-12-23T20:57:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 306,
+    "popularity": 317,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -3414,7 +3445,7 @@
         "date": "2026-12-23T20:57:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 306
+        "popularity": 317
       }
     ]
   },
@@ -3426,7 +3457,7 @@
     "date": "2026-12-23T20:45:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 128,
+    "popularity": 130,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -3468,7 +3499,7 @@
         "date": "2026-12-23T20:45:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 128
+        "popularity": 130
       }
     ]
   },
@@ -3644,7 +3675,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 134,
+    "popularity": 190,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -3688,7 +3719,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight…",
-        "popularity": 134
+        "popularity": 190
       }
     ]
   },
@@ -4200,7 +4231,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 34,
+    "popularity": 35,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -4219,7 +4250,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived…",
-        "popularity": 34
+        "popularity": 35
       }
     ]
   },
@@ -4324,7 +4355,7 @@
     "date": "2026-12-23T22:12:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 162,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -4343,7 +4374,7 @@
         "date": "2026-12-23T22:12:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 162
       }
     ]
   },
@@ -4898,7 +4929,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4917,7 +4948,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -4929,7 +4960,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 91,
+    "popularity": 92,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4948,7 +4979,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Flow-based robot policies generate high-quality actions, yet iterative denoising bottlenecks their closed-loop responsiveness. Existing methods accelerate generation by reducing computation, sacrificing either generality or quality. We instead scale test-time computation within a single forward pass, denoising multiple timesteps in parallel. Such parallelism, however, conflicts with the sequential nature of denoising. Our key insight is to amortize the sequential denoising process across replanning steps, enabling the parallel computation of successive action chunks within each forward pass.…",
-        "popularity": 91
+        "popularity": 92
       }
     ]
   },
@@ -4991,7 +5022,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 23,
+    "popularity": 24,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -5010,7 +5041,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic…",
-        "popularity": 23
+        "popularity": 24
       }
     ]
   },
@@ -5022,7 +5053,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -5041,7 +5072,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an important problem. A natural approach is to relabel the trajectories: at every step, a teacher shows what should have been done, and the agent is trained to follow. In context distillation (CD) and…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -5084,7 +5115,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 15,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -5103,7 +5134,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain.…",
-        "popularity": 13
+        "popularity": 15
       }
     ]
   },
@@ -5115,7 +5146,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 7,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -5134,7 +5165,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "General-purpose multimodal large language models (MLLMs) have emerged as promising robot policies, yet their ability to perform reliable robotic manipulation remains limited. Despite evolving visual information needs during manipulation, existing MLLM-based robot policies predominantly rely on predefined viewpoints. In this work, we explore active perception as part of the MLLM's decision-making process, allowing the model itself to determine whether and from which viewpoints to acquire additional observations, without additional policy training. Assuming access to the complete environment…",
-        "popularity": 6
+        "popularity": 7
       }
     ]
   },

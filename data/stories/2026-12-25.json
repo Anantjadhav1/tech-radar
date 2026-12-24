@@ -1,0 +1,157 @@
+[
+  {
+    "id": "23f1701a7ed4",
+    "first_seen": "2026-12-24T20:19:18.872080+00:00",
+    "headline": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+    "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+    "date": "2026-12-24T18:44:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+        "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+        "date": "2026-12-24T18:44:38+00:00",
+        "date_kind": "published",
+        "summary": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "74fc04c87085",
+    "first_seen": "2026-12-24T20:19:18.872080+00:00",
+    "headline": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+    "date": "2026-12-24T18:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+        "date": "2026-12-24T18:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "caaae9ad805f",
+    "first_seen": "2026-12-24T20:19:18.872080+00:00",
+    "headline": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+    "date": "2026-12-24T17:05:01+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 110,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+        "date": "2026-12-24T17:05:01+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 110
+      }
+    ]
+  },
+  {
+    "id": "3aab6bf5fa2a",
+    "first_seen": "2026-12-24T20:19:18.872080+00:00",
+    "headline": "A Clinical Trial Nightmare",
+    "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+    "date": "2026-12-24T07:18:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 109,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A Clinical Trial Nightmare",
+        "url": "https://www.science.org/content/blog-post/clinical-trial-nightmare",
+        "date": "2026-12-24T07:18:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 109
+      }
+    ]
+  },
+  {
+    "id": "f44917c6c8e5",
+    "first_seen": "2026-12-24T20:19:18.872080+00:00",
+    "headline": "Polyphase Looped Language Models",
+    "url": "https://arxiv.org/abs/2612.39608",
+    "date": "2026-12-24T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Polyphase Looped Language Models",
+        "url": "https://arxiv.org/abs/2612.39608",
+        "date": "2026-12-24T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single…",
+        "popularity": 4
+      }
+    ]
+  }
+]
