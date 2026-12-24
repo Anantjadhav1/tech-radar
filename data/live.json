@@ -59,7 +59,7 @@
     "date": "2026-12-24T14:10:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 123,
+    "popularity": 124,
     "section": "developer",
     "importance": 5,
     "relevance": 9,
@@ -103,7 +103,7 @@
         "date": "2026-12-24T14:10:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 123
+        "popularity": 124
       }
     ]
   },
@@ -343,7 +343,7 @@
     "date": "2026-12-24T11:33:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 735,
+    "popularity": 737,
     "section": "business",
     "importance": 8,
     "relevance": 7,
@@ -383,7 +383,7 @@
         "date": "2026-12-24T11:33:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 735
+        "popularity": 737
       }
     ]
   },
@@ -666,7 +666,7 @@
     "date": "2026-12-24T12:34:55+00:00",
     "date_kind": "published",
     "support": "multiple",
-    "popularity": 1166,
+    "popularity": 1168,
     "section": "business",
     "importance": 6,
     "relevance": 4,
@@ -728,7 +728,7 @@
         "date": "2026-12-24T11:45:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 562
+        "popularity": 563
       },
       {
         "source_id": "hacker-news",
@@ -739,7 +739,7 @@
         "date": "2026-12-24T11:35:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1166
+        "popularity": 1168
       },
       {
         "source_id": "hacker-news",
@@ -761,7 +761,7 @@
         "date": "2026-12-24T11:23:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 295
+        "popularity": 297
       }
     ]
   },
@@ -1085,7 +1085,7 @@
     "date": "2026-12-24T08:12:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 223,
+    "popularity": 224,
     "section": "developer",
     "importance": 5,
     "relevance": 5,
@@ -1125,7 +1125,7 @@
         "date": "2026-12-24T08:12:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 223
+        "popularity": 224
       }
     ]
   },
@@ -1567,7 +1567,7 @@
     "date": "2026-12-23T00:00:00+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 425,
+    "popularity": 428,
     "section": "ai",
     "importance": 7,
     "relevance": 8,
@@ -1631,7 +1631,7 @@
         "date": "2026-12-24T02:13:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 425
+        "popularity": 428
       }
     ]
   },
@@ -4355,7 +4355,7 @@
     "date": "2026-12-23T17:46:50+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 477,
+    "popularity": 478,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -4374,7 +4374,7 @@
         "date": "2026-12-23T17:46:50+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 477
+        "popularity": 478
       }
     ]
   },

@@ -5,7 +5,7 @@
     "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
     "language": "",
     "license": "NOASSERTION",
-    "stars": 23999,
+    "stars": 24000,
     "stars_per_day": 4646,
     "created": "2026-12-19T13:24:49Z",
     "last_push": "2026-12-24T14:35:25Z"
@@ -16,8 +16,8 @@
     "description": "",
     "language": "Rust",
     "license": "Apache-2.0",
-    "stars": 32845,
-    "stars_per_day": 4632,
+    "stars": 32844,
+    "stars_per_day": 4631,
     "created": "2026-12-17T15:10:54Z",
     "last_push": "2026-12-17T18:59:46Z"
   },
@@ -28,7 +28,7 @@
     "language": "Python",
     "license": "MIT",
     "stars": 42508,
-    "stars_per_day": 4373,
+    "stars_per_day": 4372,
     "created": "2026-12-15T00:03:35Z",
     "last_push": "2026-12-24T16:56:54Z"
   },
@@ -49,7 +49,7 @@
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "language": "C",
     "license": "AGPL-3.0",
-    "stars": 11217,
+    "stars": 11218,
     "stars_per_day": 1525,
     "created": "2026-12-17T08:51:46Z",
     "last_push": "2026-12-23T22:57:06Z"
@@ -71,7 +71,7 @@
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "language": "Python",
     "license": "",
-    "stars": 4096,
+    "stars": 4099,
     "stars_per_day": 1183,
     "created": "2026-12-21T06:15:06Z",
     "last_push": "2026-12-24T03:59:24Z"
@@ -82,7 +82,7 @@
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 7508,
+    "stars": 7509,
     "stars_per_day": 830,
     "created": "2026-12-15T16:09:30Z",
     "last_push": "2026-12-24T13:21:11Z"
@@ -104,7 +104,7 @@
     "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
     "language": "C",
     "license": "AGPL-3.0",
-    "stars": 16069,
+    "stars": 16070,
     "stars_per_day": 722,
     "created": "2026-12-02T11:33:28Z",
     "last_push": "2026-12-21T16:55:03Z"
@@ -115,10 +115,10 @@
     "description": "A stupidly fast language for building anything.",
     "language": "C",
     "license": "MIT",
-    "stars": 9139,
+    "stars": 9141,
     "stars_per_day": 722,
     "created": "2026-12-12T01:26:58Z",
-    "last_push": "2026-12-24T17:22:26Z"
+    "last_push": "2026-12-24T17:24:15Z"
   },
   {
     "name": "lymvista/DeskDive",
@@ -137,7 +137,7 @@
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
     "language": "Python",
     "license": "MIT",
-    "stars": 3783,
+    "stars": 3784,
     "stars_per_day": 647,
     "created": "2026-12-18T20:56:48Z",
     "last_push": "2026-12-24T16:53:00Z"
@@ -159,7 +159,7 @@
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "language": "Python",
     "license": "Apache-2.0",
-    "stars": 8002,
+    "stars": 8003,
     "stars_per_day": 591,
     "created": "2026-12-11T04:21:45Z",
     "last_push": "2026-12-24T12:09:43Z"
@@ -192,7 +192,7 @@
     "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
     "language": "C++",
     "license": "NOASSERTION",
-    "stars": 3638,
+    "stars": 3639,
     "stars_per_day": 447,
     "created": "2026-12-16T14:12:21Z",
     "last_push": "2026-12-24T15:43:29Z"
@@ -269,8 +269,8 @@
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "stars": 4344,
-    "stars_per_day": 301,
+    "stars": 4348,
+    "stars_per_day": 302,
     "created": "2026-12-10T07:24:56Z",
     "last_push": "2026-12-24T17:01:22Z"
   },
@@ -379,7 +379,7 @@
     "description": "Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
     "language": "Python",
     "license": "MIT",
-    "stars": 6075,
+    "stars": 6077,
     "stars_per_day": 205,
     "created": "2026-11-25T03:33:15Z",
     "last_push": "2026-12-16T06:53:11Z"
@@ -456,7 +456,7 @@
     "description": "An Agent Skill for making pixel art games and animations",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 3570,
+    "stars": 3572,
     "stars_per_day": 173,
     "created": "2026-12-04T00:52:37Z",
     "last_push": "2026-12-19T17:03:18Z"
@@ -511,8 +511,8 @@
     "description": "Your own voice AI assistant for Windows and Android, for $0. Talk to it, or let Pilot use your PC or phone for you. Asks before anything risky. Free AI keys or fully offline. Open source, built on Stanford's OpenJarvis.",
     "language": "Python",
     "license": "Apache-2.0",
-    "stars": 3745,
-    "stars_per_day": 141,
+    "stars": 3747,
+    "stars_per_day": 142,
     "created": "2026-11-28T06:10:41Z",
     "last_push": "2026-12-24T15:18:52Z"
   },
