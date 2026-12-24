@@ -65,7 +65,8 @@ An earlier version also had lessons and interview questions. It is kept in the b
 | `src/radar/gemini.py` | Talks to Google's Gemini AI and stays inside the free limits |
 | `site/` | The website, written in React and TypeScript |
 | `data/` | Everything collected so far. Written by the runs, not by hand |
-| `.github/workflows/update.yml` | The schedule |
+| `.github/workflows/update.yml` | The schedule, and the steps of every update |
+| `.github/workflows/clock.yml` | A second timer, for when GitHub starts the schedule late |
 | `.github/workflows/check.yml` | Runs the tests after every change |
 
 ## Change something without programming
@@ -156,7 +157,8 @@ are under Actions, in the run's log.
 
 ## Known limits
 
-- GitHub may start a scheduled run late or skip one when it is busy.
+- GitHub may start a scheduled run hours late or skip it. `clock.yml` fills the gaps. It
+  needs a wait timer of 60 minutes in Settings, Environments, `one-hour`.
 - Some websites do not allow programs to read their articles. Those stories are
   explained from the feed's summary, or shown as a link only.
 - Two very different headlines about one event can still appear as two stories.

@@ -5,7 +5,8 @@ name: Update
 on:
   schedule:
     # Every two hours from 6:17 to 22:17 Indian time. The morning edition is made by
-    # the 8:17 run. 9:17 is a spare, because GitHub sometimes skips or delays a run.
+    # the 8:17 run. GitHub often starts these late or not at all, so clock.yml starts
+    # updates too.
     # The times below are in UTC, which is 5 hours 30 minutes behind India.
     - cron: "47 0-16/2 * * *"
     - cron: "47 3 * * *"
@@ -78,3 +79,21 @@ jobs:
           git add --all
           git commit --quiet -m "Website from ${GITHUB_SHA::7}"
           git push --quiet --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
+
+  # Starts the second timer if it is not running, for example after it was interrupted.
+  clock:
+    needs: update
+    if: ${{ !cancelled() }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - run: |
+          running=$(gh api "repos/$GH_REPO/actions/workflows/clock.yml/runs?per_page=5" \
+            --jq '[.workflow_runs[] | select(.status != "completed")] | length')
+          echo "Clocks running: $running"
+          if (( running == 0 )); then gh workflow run clock.yml; fi

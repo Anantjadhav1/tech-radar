@@ -1,0 +1,45 @@
+# A second timer, because GitHub often starts scheduled runs hours late or not at all.
+# It waits one hour, starts an update if one is due, and then starts itself again.
+#
+# The waiting is done by the "wait timer" of the environment "one-hour", under Settings,
+# Environments. It uses no computer time. Without the timer this workflow just stops.
+name: Clock
+
+on:
+  workflow_dispatch:
+
+permissions:
+  actions: write
+
+# The next clock stays in line until this one has finished, so there is never a second.
+concurrency:
+  group: clock
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    environment: one-hour
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Start the next clock, and an update if one is due
+        run: |
+          now=$(date +%s)
+          asked=$(date -d "$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq .run_started_at)" +%s)
+          if (( now - asked < 20 * 60 )); then
+            echo "::notice::The clock is off: set a wait timer of 60 minutes in the environment one-hour."
+            exit 0
+          fi
+          gh workflow run clock.yml
+
+          last=$(date -d "$(gh api "repos/$GH_REPO/actions/workflows/update.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at')" +%s)
+          hour=$(TZ=Asia/Kolkata date -d "@$now" +%-H)
+          eight=$(TZ=Asia/Kolkata date -d "$(TZ=Asia/Kolkata date -d "@$now" +%F) 08:00" +%s)
+          echo "It is $hour o'clock in India. The last update began $(( (now - last) / 60 )) minutes ago."
+          # Every two hours by day. The first one after 8 makes the morning edition, so it
+          # does not wait for its turn.
+          if (( hour >= 6 && hour <= 22 )) && (( now - last >= 100 * 60 || (now >= eight && last < eight) )); then
+            gh workflow run update.yml
+          fi
