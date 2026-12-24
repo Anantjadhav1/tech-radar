@@ -13,10 +13,14 @@ export interface Progress {
   saved: Record<string, { day: string; headline: string }>;
   practice: Record<string, Practice>;
   activeDays: string[];
+  // Dates of the daily editions you have opened.
+  opened: string[];
+  // Subjects you chose not to practise.
+  skipped: string[];
 }
 
 const KEY = "tech-radar";
-const EMPTY: Progress = { read: {}, saved: {}, practice: {}, activeDays: [] };
+const EMPTY: Progress = { read: {}, saved: {}, practice: {}, activeDays: [], opened: [], skipped: [] };
 
 /** Days until the next revision. Each correct answer moves one step along. */
 export const INTERVALS = [1, 3, 7, 16, 35];
@@ -54,7 +58,17 @@ export function parseProgress(text: string): Progress {
     saved: isObject(raw.saved) ? raw.saved : {},
     practice: isObject(raw.practice) ? raw.practice : {},
     activeDays: Array.isArray(raw.activeDays) ? raw.activeDays : [],
+    opened: Array.isArray(raw.opened) ? raw.opened : [],
+    skipped: Array.isArray(raw.skipped) ? raw.skipped : [],
   };
+}
+
+/** Editions of the last week you have not opened, not counting those before you started. */
+export function missedEditions(editions: string[], opened: string[], today: string): string[] {
+  const first = [...opened].sort()[0];
+  if (!first) return [];
+  const oldest = addDays(today, -7);
+  return editions.filter((day) => day > first && day >= oldest && day < today && !opened.includes(day));
 }
 
 function load(): Progress {
@@ -105,6 +119,17 @@ export function useProgress(): Progress {
 
 export function markRead(id: string) {
   if (!current.read[id]) set({ ...current, read: { ...current.read, [id]: indianDate() } }, true);
+}
+
+export function markOpened(day: string) {
+  if (!current.opened.includes(day)) set({ ...current, opened: [...current.opened, day] });
+}
+
+export function toggleTrack(track: string) {
+  const skipped = current.skipped.includes(track)
+    ? current.skipped.filter((t) => t !== track)
+    : [...current.skipped, track];
+  set({ ...current, skipped });
 }
 
 export function toggleSaved(id: string, day: string, headline: string) {

@@ -1,6 +1,6 @@
 import { expect, test } from "vitest";
 import { ago, indianDate } from "./format";
-import { dueQuestions, nextPractice, parseProgress, streak } from "./progress";
+import { dueQuestions, missedEditions, nextPractice, parseProgress, streak } from "./progress";
 
 const TODAY = "2026-12-31";
 
@@ -30,12 +30,21 @@ test("a streak survives until the end of the next day", () => {
   expect(streak(["2026-12-28", "2026-12-29"], TODAY)).toBe(0);
 });
 
+test("missed editions start after your first visit and go back one week", () => {
+  const editions = ["2026-12-31", "2026-12-30", "2026-12-29", "2026-12-28", "2026-12-20"];
+  expect(missedEditions(editions, [], TODAY)).toEqual([]);
+  expect(missedEditions(editions, ["2026-12-28", "2026-12-30"], TODAY)).toEqual(["2026-12-29"]);
+  expect(missedEditions(editions, ["2026-12-01"], TODAY)).toEqual(editions.slice(1, 4));
+});
+
 test("a damaged copy cannot break the page", () => {
   expect(parseProgress('{"read": 5, "activeDays": "x"}')).toEqual({
     read: {},
     saved: {},
     practice: {},
     activeDays: [],
+    opened: [],
+    skipped: [],
   });
   expect(() => parseProgress("null")).toThrow();
 });

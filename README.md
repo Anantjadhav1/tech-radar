@@ -127,8 +127,8 @@ run if one part failed.
 adds only what is new. This is called *idempotence*.
 
 **9. No accounts, no database.** The website is only files. Reading history, saved
-stories and practice results stay in each visitor's own browser, so friends can use the
-same address and nobody can see anyone else's progress.
+stories, chosen subjects and practice results stay in each visitor's own browser, so
+friends can use the same address and nobody can see anyone else's progress.
 
 ## When something goes wrong
 

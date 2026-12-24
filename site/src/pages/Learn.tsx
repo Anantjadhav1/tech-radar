@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useData, type Edition, type Index, type Question } from "../data";
 import { indianDate, TRACKS } from "../format";
-import { dueQuestions, exportProgress, importProgress, streak, useProgress } from "../progress";
+import { dueQuestions, exportProgress, importProgress, streak, toggleTrack, useProgress } from "../progress";
 import { Notice, QuestionView } from "../ui";
 
 function Backup() {
@@ -57,10 +57,14 @@ export function Learn({ index }: { index: Index }) {
 
   if (!bank) return <Notice failed={failed} />;
 
-  const find = (ids: string[]) => ids.flatMap((id) => bank.find((q) => q.id === id) ?? []);
+  const find = (ids: string[]) =>
+    ids
+      .flatMap((id) => bank.find((q) => q.id === id) ?? [])
+      .filter((q) => !progress.skipped.includes(q.track));
   const known = (questions: Question[]) =>
     questions.filter((q) => (progress.practice[q.id]?.step ?? 0) > 0).length;
   const days = streak(progress.activeDays, indianDate());
+  const revise = find(due);
   const today = find(edition?.questions ?? []).filter((q) => !due.includes(q.id));
 
   return (
@@ -78,7 +82,7 @@ export function Learn({ index }: { index: Index }) {
               <dt>{days === 1 ? "day" : "days"} in a row</dt>
             </div>
             <div>
-              <dd>{due.length}</dd>
+              <dd>{revise.length}</dd>
               <dt>to revise today</dt>
             </div>
             <div>
@@ -88,12 +92,20 @@ export function Learn({ index }: { index: Index }) {
           </dl>
         </div>
         <div className="bars">
+          <p>Untick a subject to leave it out of your daily questions.</p>
           {Object.entries(TRACKS).map(([id, name]) => {
             const questions = bank.filter((q) => q.track === id);
             const count = known(questions);
             return (
               <div key={id}>
-                <span>{name}</span>
+                <label>
+                  <input
+                    type="checkbox"
+                    checked={!progress.skipped.includes(id)}
+                    onChange={() => toggleTrack(id)}
+                  />
+                  {name}
+                </label>
                 <span>
                   {count} of {questions.length}
                 </span>
@@ -105,16 +117,17 @@ export function Learn({ index }: { index: Index }) {
           })}
         </div>
       </section>
-      {due.length > 0 && (
+      {revise.length > 0 && (
         <section className="band">
           <h2>Revise first</h2>
-          {find(due).map((q) => (
+          {revise.map((q) => (
             <QuestionView key={q.id} question={q} />
           ))}
         </section>
       )}
       <section className="band">
         <h2>Today's questions</h2>
+        {today.length === 0 && <p>There is nothing new for your subjects today.</p>}
         {today.map((q) => (
           <QuestionView key={q.id} question={q} />
         ))}

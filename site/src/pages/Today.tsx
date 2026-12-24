@@ -1,6 +1,7 @@
+import { useEffect } from "react";
 import { useData, type Edition, type Index, type Learning, type Question } from "../data";
 import { indianDate, longDay, SECTION_IDS, SECTIONS, shortDate, time } from "../format";
-import { useProgress } from "../progress";
+import { markOpened, missedEditions, useProgress } from "../progress";
 import { Radar } from "../Radar";
 import { Notice, Out, QuestionView, StoryView } from "../ui";
 
@@ -78,10 +79,18 @@ export function Today({ index, day, past = false }: { index: Index; day?: string
   const { data: bank } = useData<Question[]>("questions.json", index.updated);
   const progress = useProgress();
 
+  const loaded = edition?.date;
+  useEffect(() => {
+    if (loaded) markOpened(loaded);
+  }, [loaded]);
+
   if (!day) return <p className="notice">The first edition is being prepared. The Live page already has news.</p>;
   if (!edition) return <Notice failed={failed} />;
 
-  const questions = edition.questions.flatMap((id) => bank?.find((q) => q.id === id) ?? []);
+  const questions = edition.questions
+    .flatMap((id) => bank?.find((q) => q.id === id) ?? [])
+    .filter((q) => !progress.skipped.includes(q.track));
+  const missed = past ? [] : missedEditions(index.editions, progress.opened, day);
   const learning = "topic" in edition.learning ? (edition.learning as Learning) : null;
   const read = edition.top.filter((s) => s.id in progress.read).length;
   const early = !past && day !== indianDate();
@@ -102,6 +111,18 @@ export function Today({ index, day, past = false }: { index: Index; day?: string
             {read > 0 && `You have read ${read} of ${edition.top.length}.`}
           </p>
           {early && <p>This is the latest edition. The next one comes at about 8:30 in the morning.</p>}
+          {missed.length > 0 && (
+            <p>
+              You have not opened{" "}
+              {missed.map((other, i) => (
+                <span key={other}>
+                  {i > 0 && ", "}
+                  <a href={`#/archive/${other}`}>{longDay(other)}</a>
+                </span>
+              ))}
+              .
+            </p>
+          )}
           <nav aria-label="Parts of this edition" className="parts">
             {[
               ["top", "Top stories"],
@@ -191,7 +212,7 @@ export function Today({ index, day, past = false }: { index: Index; day?: string
       {learning && <LearnToday learning={learning} />}
 
       <section className="band" id="questions">
-        <h2>Seven interview questions</h2>
+        <h2>Interview questions of the day</h2>
         <p>Say your answer aloud first, then compare.</p>
         {questions.map((q) => (
           <QuestionView key={q.id} question={q} />

@@ -561,7 +561,21 @@ h2 + .more,
   gap: 4px 16px;
   margin: 12px 0;
 }
-.bars span + span {
+.bars label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  cursor: pointer;
+}
+.bars input {
+  width: 20px;
+  height: 20px;
+  min-height: 0;
+  accent-color: var(--ink);
+}
+.bars span {
+  align-self: center;
   color: var(--soft);
 }
 .bar {
