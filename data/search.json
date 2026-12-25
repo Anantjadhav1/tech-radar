@@ -1,5 +1,33 @@
 [
   {
+    "id": "3b50ed0b2a37",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Backdoor in upstream anacron since Dec 2025",
+    "organisation": "Google"
+  },
+  {
+    "id": "63ae953f5c11",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "NixOS user finds a backdoor disguised as a Nix update service",
+    "organisation": ""
+  },
+  {
+    "id": "520560a7331a",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
+    "organisation": "Coinbase"
+  },
+  {
+    "id": "9868563f5902",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Twenty two new age tech companies entered public markets with IPOs in 2026",
+    "organisation": "AceVector"
+  },
+  {
     "id": "02edb1b9e92f",
     "day": "2026-12-25",
     "section": "security",
@@ -42,6 +70,13 @@
     "organisation": "Eternal"
   },
   {
+    "id": "3d207daaf325",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Indian food delivery platforms shift focus to profit and new monetization methods",
+    "organisation": "Eternal"
+  },
+  {
     "id": "a55946d4c6cc",
     "day": "2026-12-25",
     "section": "business",
@@ -49,11 +84,25 @@
     "organisation": "Inc42"
   },
   {
+    "id": "1b942dccb6ae",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Bergner India raised $27 million in its first funding round from A91 Partners",
+    "organisation": "Bergner India"
+  },
+  {
     "id": "e7ad11f0f45c",
     "day": "2026-12-25",
     "section": "business",
     "headline": "India's retail sector expects 10% growth in 2027 driven by AI and quick commerce",
     "organisation": "Deloitte India"
+  },
+  {
+    "id": "1c1f30332733",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Anacron software package was backdoored and went unnoticed for about a year",
+    "organisation": "Debian"
   },
   {
     "id": "e6973427ff4b",
@@ -103,13 +152,6 @@
     "section": "security",
     "headline": "Singapore healthcare data breach impacts 1.1 million people",
     "organisation": "NHG Health"
-  },
-  {
-    "id": "3b50ed0b2a37",
-    "day": "2026-12-25",
-    "section": "security",
-    "headline": "Backdoor in upstream anacron since Dec 2025",
-    "organisation": "Google"
   },
   {
     "id": "8dd7c6bd49ee",

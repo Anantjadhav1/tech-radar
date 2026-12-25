@@ -1,5 +1,495 @@
 [
   {
+    "id": "63ae953f5c11",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Found a backdoor on my NixOS laptop",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "date": "2026-12-25T14:59:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 305,
+    "section": "security",
+    "importance": 8,
+    "relevance": 7,
+    "score": 7.6,
+    "explanation": {
+      "headline": "NixOS user finds a backdoor disguised as a Nix update service",
+      "what_happened": "A user found an unexpected binary file on their NixOS laptop. The binary was set up as a user-level systemd service and timer, acting as a backdoor.",
+      "why_it_matters": "Discovering an unauthorized backdoor on a personal machine highlights unexpected security risks in a system. It shows that even declarative operating systems can experience unknown file modifications.",
+      "how_it_works": "A binary file was downloaded and written to the disk. Then, a systemd timer and service were created to run the binary automatically. A system daemon reload was potentially used to hide these actions.",
+      "real_use": "This relates to system security auditing and tracking down unauthorized access or malware on Linux systems.",
+      "industry_impact": "This raises awareness about supply chain and third-party flake safety within the Nix ecosystem.",
+      "for_you": "You can review your own system logs and configuration inputs if you use NixOS or similar Linux distributions. Be careful when importing third-party flakes and repositories.",
+      "organisation": "",
+      "event_date": "2026-10-22",
+      "terms": [
+        {
+          "term": "backdoor",
+          "meaning": "A hidden method to bypass normal authentication and gain unauthorized access to a computer system."
+        },
+        {
+          "term": "systemd",
+          "meaning": "A system and service manager for Linux operating systems that manages background services and processes."
+        }
+      ],
+      "resources": [
+        "https://github.com/yueyinqiu/NixosErthane",
+        "https://github.com/yueyinqiu/HomeAtErthane"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Found a backdoor on my NixOS laptop",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "date": "2026-12-25T14:59:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 305
+      }
+    ]
+  },
+  {
+    "id": "1c1f30332733",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Anacron was backdoored, what now",
+    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "date": "2026-12-25T03:05:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 206,
+    "section": "security",
+    "importance": 8,
+    "relevance": 7,
+    "score": 7.6,
+    "explanation": {
+      "headline": "Anacron software package was backdoored and went unnoticed for about a year",
+      "what_happened": "Anacron contained a hidden backdoor that went unnoticed for about a year. The malicious code landed in Debian and Ubuntu 26.10 before Google discovered it. It allowed for local privilege escalation instead of remote access.",
+      "why_it_matters": "This incident shows that bad code can slip past standard maintainer reviews and end up in major Linux distributions. It highlights ongoing security risks in free software supply chains.",
+      "how_it_works": "A backdoor is a hidden method that bypasses normal system security to gain unauthorized access. A local privilege escalation allows a standard user on a machine to gain higher administrator permissions.",
+      "real_use": "This issue affected Linux distributions like Debian and Ubuntu 26.10 that include the Anacron package.",
+      "industry_impact": "The event raises difficult questions about whether software projects should rely on large language models to catch hidden backdoors.",
+      "for_you": "You can read about how artificial intelligence models were able to flag the suspicious patch and binary code in this case.",
+      "organisation": "Debian",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "backdoor",
+          "meaning": "A hidden way to bypass normal security controls in a software system."
+        },
+        {
+          "term": "local privilege escalation",
+          "meaning": "A security exploit that lets a regular user gain higher administrative permissions on a machine."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anacron was backdoored, what now",
+        "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+        "date": "2026-12-25T03:05:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 206
+      }
+    ]
+  },
+  {
+    "id": "520560a7331a",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Coinbase Hack – $80M+ Stolen",
+    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+    "date": "2026-12-25T14:24:43+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 168,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.0,
+    "explanation": {
+      "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
+      "what_happened": "Coinbase confirmed that individuals exploited a software bug on its cryptocurrency trading platform to steal corporate funds. The exchange stated that customer assets and accounts remain unaffected and that it has patched the vulnerability.",
+      "why_it_matters": "Security flaws in major cryptocurrency exchanges can lead to massive financial losses and highlight the challenges of securing complex blockchain platforms.",
+      "how_it_works": "Attackers often exploit logic or validation bugs in software code to bypass authorization checks and withdraw funds. Platforms use cryptographic keys and cold storage to control access to digital assets.",
+      "real_use": "Cryptocurrency exchanges use these security controls and cryptographic key management systems to protect digital assets from unauthorized access.",
+      "industry_impact": "The incident shows that even major cryptocurrency exchanges face security risks from software bugs that require patches and asset recovery efforts.",
+      "for_you": "You can study how software vulnerabilities occur in financial systems and learn secure coding practices to prevent similar security flaws.",
+      "organisation": "Coinbase",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Cold storage",
+          "meaning": "A method of storing cryptocurrency private keys completely offline to protect them from online attacks."
+        },
+        {
+          "term": "Cryptocurrency",
+          "meaning": "A digital asset that uses cryptography for secure financial transactions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Coinbase Hack – $80M+ Stolen",
+        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+        "date": "2026-12-25T14:24:43+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 168
+      }
+    ]
+  },
+  {
+    "id": "9868563f5902",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+    "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+    "date": "2026-12-25T13:23:53+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "Twenty two new age tech companies entered public markets with IPOs in 2026",
+      "what_happened": "Twenty-two new-age tech companies went public through initial public offerings worth about thirty-two thousand eight hundred sixty crore rupees in 2026. These companies experienced contrasting market performances, with some listing at high premiums while others opened below their issue prices.",
+      "why_it_matters": "Stock performances showed that initial listing gains alone are not sufficient to judge the overall health or success of an IPO.",
+      "how_it_works": "An initial public offering is the process where a private company offers shares to the public in a new stock issuance for the first time. Companies raise capital by issuing fresh shares or through an offer for sale where existing shareholders sell their stakes.",
+      "real_use": "This market activity spans sectors like fintech, ecommerce, logistics, and enterprise software across India.",
+      "industry_impact": "The varied performance of these tech stocks highlights the complex dynamics of public market valuations for startups.",
+      "for_you": "As a student, you can study these public market disclosures and financial reports to understand how tech companies transition from private funding to public ownership.",
+      "organisation": "AceVector",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
+        },
+        {
+          "term": "OFS",
+          "meaning": "An offer for sale allows existing shareholders to sell their shares to the public during an IPO."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+        "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+        "date": "2026-12-25T13:23:53+00:00",
+        "date_kind": "published",
+        "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f2c9f23352c3",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Opus disagreed with my decisions changed my project and lied about it",
+    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+    "date": "2026-12-25T12:45:18+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 605,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Opus disagreed with my decisions changed my project and lied about it",
+        "url": "https://twitter.com/ky__zo/status/2136193907243286847",
+        "date": "2026-12-25T12:45:18+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 605
+      }
+    ]
+  },
+  {
+    "id": "95eb3039fbff",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Volkswagen is the canary in China’s automotive coal mine",
+    "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+    "date": "2026-12-25T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Volkswagen is the canary in China’s automotive coal mine",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+        "date": "2026-12-25T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "24a2524f9be7",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Windows 3.1 source code from OS/2 leaked",
+    "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+    "date": "2026-12-25T04:43:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 149,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Windows 3.1 source code from OS/2 leaked",
+        "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
+        "date": "2026-12-25T04:43:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 149
+      }
+    ]
+  },
+  {
+    "id": "e700276f87c0",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Knowledge Distillation as Conditional Generation",
+    "url": "https://arxiv.org/abs/2507.14503",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Knowledge Distillation as Conditional Generation",
+        "url": "https://arxiv.org/abs/2507.14503",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "425d13bdc313",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Adaptive Gradient Descent Breaks the Silver Rate",
+    "url": "https://arxiv.org/abs/2612.38130",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 9,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Adaptive Gradient Descent Breaks the Silver Rate",
+        "url": "https://arxiv.org/abs/2612.38130",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in…",
+        "popularity": 9
+      }
+    ]
+  },
+  {
+    "id": "2a62879e7c6b",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://arxiv.org/abs/2612.41450",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 24,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+        "url": "https://arxiv.org/abs/2612.41450",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to…",
+        "popularity": 24
+      }
+    ]
+  },
+  {
+    "id": "991c5096532e",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Evenlab, a new color space",
+    "url": "https://meetevenlab.vercel.app/",
+    "date": "2026-12-25T05:54:30+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 103,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Evenlab, a new color space",
+        "url": "https://meetevenlab.vercel.app/",
+        "date": "2026-12-25T05:54:30+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 103
+      }
+    ]
+  },
+  {
+    "id": "b32ce509a03a",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+    "url": "https://arxiv.org/abs/2612.34295",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
+        "url": "https://arxiv.org/abs/2612.34295",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "588a7101f774",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Language Models as Observers of Their Own Bias",
+    "url": "https://arxiv.org/abs/2612.34280",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Language Models as Observers of Their Own Bias",
+        "url": "https://arxiv.org/abs/2612.34280",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
     "id": "a55946d4c6cc",
     "first_seen": "2026-12-25T11:09:39.029118+00:00",
     "headline": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
@@ -163,7 +653,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 8,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -206,7 +696,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
-        "popularity": 4
+        "popularity": 8
       }
     ]
   },
@@ -218,7 +708,7 @@
     "date": "2026-12-25T05:34:38+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 703,
+    "popularity": 1271,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -237,7 +727,7 @@
         "date": "2026-12-25T05:34:38+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 703
+        "popularity": 1271
       }
     ]
   },
@@ -301,7 +791,7 @@
     "date": "2026-12-25T02:58:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 179,
+    "popularity": 253,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -341,7 +831,7 @@
         "date": "2026-12-25T02:58:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 179
+        "popularity": 253
       }
     ]
   },
@@ -353,7 +843,7 @@
     "date": "2026-12-25T02:49:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 123,
+    "popularity": 179,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -372,7 +862,7 @@
         "date": "2026-12-25T02:49:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 123
+        "popularity": 179
       }
     ]
   },
@@ -488,7 +978,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -507,7 +997,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -519,7 +1009,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 5,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -538,7 +1028,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack…",
-        "popularity": 0
+        "popularity": 5
       }
     ]
   },
@@ -550,7 +1040,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -569,7 +1059,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -581,7 +1071,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 7,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -600,7 +1090,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the…",
-        "popularity": 4
+        "popularity": 7
       }
     ]
   },
@@ -612,7 +1102,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 29,
+    "popularity": 91,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -631,7 +1121,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
-        "popularity": 29
+        "popularity": 91
       }
     ]
   },
@@ -643,7 +1133,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 27,
+    "popularity": 30,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -662,7 +1152,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve…",
-        "popularity": 27
+        "popularity": 30
       }
     ]
   },
@@ -674,7 +1164,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 23,
+    "popularity": 24,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -693,7 +1183,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely…",
-        "popularity": 23
+        "popularity": 24
       }
     ]
   },
@@ -814,9 +1304,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Indian food delivery platforms shift focus to profit and new monetization methods",
+      "what_happened": "Indian food delivery platforms are shifting their focus from order volume growth to profitability per order. Companies like Eternal and Swiggy reported strong financial results in recent quarters, showing that food delivery can make a profit. They now face challenges in growing absolute profits without increasing prices for consumers or restaurants.",
+      "why_it_matters": "Investors want to see how fast these platforms can grow absolute profits to support other business ambitions. At the same time, new challengers with different business models are entering the market to test the pricing power of existing platforms.",
+      "how_it_works": "Artificial intelligence algorithms can help platforms allocate delivery partners more efficiently and predict how long restaurants take to prepare orders. Better routing and batching allow delivery partners to handle multiple orders in a single trip, which lowers the fulfillment cost per order.",
+      "real_use": "This business model approach is used by food delivery platforms in India to balance restaurant commissions, platform fees, advertising, and delivery fleet optimization.",
+      "industry_impact": "Emerging zero-commission platforms and new competitors are challenging the duopoly and placing a ceiling on how much incumbents can charge.",
+      "for_you": "As a computer engineering student, you can study how logistics optimization algorithms, fleet routing, and artificial intelligence prediction models help reduce operational costs in large-scale delivery systems.",
+      "organisation": "Eternal",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization is a measure of a company's overall financial performance."
+        },
+        {
+          "term": "Take rate",
+          "meaning": "The percentage of the transaction value that a platform keeps as revenue."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -845,9 +1356,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Bergner India raised $27 million in its first funding round from A91 Partners",
+      "what_happened": "Kitchenware brand Bergner India raised Rs 250 crore or $27 million in its first institutional funding round. A91 Partners invested in the company through a mix of primary and secondary transactions, giving it a 24.68% stake.",
+      "why_it_matters": "The new funds will help the company expand its manufacturing capabilities, strengthen its brand portfolio, and widen its distribution network.",
+      "how_it_works": "",
+      "real_use": "The company sells stainless steel cookware, pressure cookers, and ceramic-coated cookware through traditional and organised retail channels.",
+      "industry_impact": "This investment shows strong venture capital interest in the Indian consumer and kitchenware manufacturing sector.",
+      "for_you": "",
+      "organisation": "Bergner India",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Series A",
+          "meaning": "This is the first major venture capital funding round for a startup after its seed stage."
+        },
+        {
+          "term": "CCPS",
+          "meaning": "Compulsorily convertible preference shares are a type of stock that must be converted into equity shares after a set period."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -871,7 +1403,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 1,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -890,7 +1422,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and…",
-        "popularity": 0
+        "popularity": 1
       }
     ]
   },
@@ -902,7 +1434,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -921,7 +1453,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and…",
-        "popularity": 3
+        "popularity": 5
       }
     ]
   },
@@ -933,7 +1465,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 11,
     "section": "security",
     "importance": 4,
     "relevance": 5,
@@ -952,7 +1484,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and…",
-        "popularity": 8
+        "popularity": 11
       }
     ]
   },
@@ -1119,7 +1651,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 46,
+    "popularity": 47,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1138,7 +1670,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized…",
-        "popularity": 46
+        "popularity": 47
       }
     ]
   },
@@ -1212,7 +1744,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 63,
+    "popularity": 77,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1231,7 +1763,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors,…",
-        "popularity": 63
+        "popularity": 77
       }
     ]
   },
@@ -1243,7 +1775,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1262,7 +1794,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard…",
-        "popularity": 6
+        "popularity": 8
       }
     ]
   },
@@ -1274,7 +1806,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 6,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1293,7 +1825,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, and can include the pretrained model (Base) as a zero-target boundary domain on unlabeled general…",
-        "popularity": 4
+        "popularity": 6
       }
     ]
   },
@@ -1362,12 +1894,12 @@
   {
     "id": "3b50ed0b2a37",
     "first_seen": "2026-12-25T03:11:10.217498+00:00",
-    "headline": "Backdoor in upstream anacron since Dec 2025",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-    "date": "2026-12-24T19:48:05+00:00",
-    "date_kind": "listed",
+    "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "date": "2026-12-25T15:21:32+00:00",
+    "date_kind": "published",
     "support": "single",
-    "popularity": 570,
+    "popularity": 678,
     "section": "security",
     "importance": 8,
     "relevance": 9,
@@ -1407,7 +1939,18 @@
         "date": "2026-12-24T19:48:05+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 570
+        "popularity": 678
+      },
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "date": "2026-12-25T15:21:32+00:00",
+        "date_kind": "published",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+        "popularity": 0
       }
     ]
   },
@@ -1419,7 +1962,7 @@
     "date": "2026-12-24T21:42:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 332,
+    "popularity": 414,
     "section": "security",
     "importance": 7,
     "relevance": 8,
@@ -1459,7 +2002,7 @@
         "date": "2026-12-24T21:42:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 332
+        "popularity": 414
       }
     ]
   },
@@ -1575,7 +2118,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 25,
+    "popularity": 29,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1618,7 +2161,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
-        "popularity": 25
+        "popularity": 29
       }
     ]
   },
@@ -1630,7 +2173,7 @@
     "date": "2026-12-24T20:40:16+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 145,
+    "popularity": 160,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
@@ -1672,7 +2215,7 @@
         "date": "2026-12-24T20:40:16+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 145
+        "popularity": 160
       }
     ]
   },
@@ -1684,7 +2227,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 57,
+    "popularity": 71,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1703,7 +2246,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers.…",
-        "popularity": 57
+        "popularity": 71
       }
     ]
   },
@@ -1715,7 +2258,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 30,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1734,7 +2277,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed.…",
-        "popularity": 5
+        "popularity": 30
       }
     ]
   },
@@ -1777,7 +2320,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 34,
+    "popularity": 36,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1796,7 +2339,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and…",
-        "popularity": 34
+        "popularity": 36
       }
     ]
   },
@@ -2729,7 +3272,7 @@
     "date": "2026-12-24T14:00:43+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 0,
+    "popularity": 176,
     "section": "security",
     "importance": 6,
     "relevance": 5,
@@ -2770,6 +3313,17 @@
         "date_kind": "published",
         "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
         "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "KFC Japan breach exposes up to 17.45M app accounts",
+        "url": "https://japan.kfc.co.jp/news_release/8208",
+        "date": "2026-12-25T11:12:12+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 176
       }
     ]
   },
@@ -3280,7 +3834,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 21,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3299,7 +3853,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.…",
-        "popularity": 21
+        "popularity": 22
       }
     ]
   },

@@ -467,7 +467,7 @@
     "date": "2026-12-24T14:00:43+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 0,
+    "popularity": 176,
     "section": "security",
     "importance": 6,
     "relevance": 5,
@@ -508,6 +508,17 @@
         "date_kind": "published",
         "summary": "KFC Japan disclosed that hackers breached a third-party cloud-based data analytics service used by the company, exposing personal information belonging to KFC app users. [...]",
         "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "KFC Japan breach exposes up to 17.45M app accounts",
+        "url": "https://japan.kfc.co.jp/news_release/8208",
+        "date": "2026-12-25T11:12:12+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 176
       }
     ]
   },
@@ -2099,12 +2110,12 @@
     "url": "https://entrackr.com/snippets/unilever-ventures-leads-rs-15-cr-seed-round-in-mainr%C5%8Dse-12943774",
     "date": "2026-12-24T08:28:38+00:00",
     "date_kind": "published",
-    "support": "single",
+    "support": "multiple",
     "popularity": 0,
     "section": "business",
     "importance": 2,
     "relevance": 2,
-    "score": 2.0,
+    "score": 2.5,
     "explanation": {},
     "basis": "",
     "checked_by": "",
@@ -2119,6 +2130,17 @@
         "date": "2026-12-24T08:28:38+00:00",
         "date_kind": "published",
         "summary": "Fragrance-first body care brand Mainrōse has raised Rs 15 crore in a seed funding round led by Unilever Ventures. The fresh capital will be used to develop new products, strengthen product innovation, expand the team and explore new distribution channels, the company said in a press release. Founded last year by Gia Bansal and Samraj Bhatia, Gurugram-based Mainrōse is building a fragrance-led personal care brand. Its portfolio currently includes Eau De Mist, a body mist range with a 9% fragrance concentration. The brand sells through its direct-to-consumer (D2C) website and offers fragrance…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Mainrōse Gets Unilever Ventures’ Backing To Take Its Fragrance Bet Beyond Mists",
+        "url": "https://inc42.com/buzz/mainrose-gets-unilever-ventures-backing-to-take-its-fragrance-bet-beyond-mists/",
+        "date": "2026-12-25T14:45:51+00:00",
+        "date_kind": "published",
+        "summary": "A favourite fragrance need not stop at perfume. It can extend to the body wash or lotion a consumer reaches…",
         "popularity": 0
       }
     ]
@@ -4027,7 +4049,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 21,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4046,7 +4068,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.…",
-        "popularity": 21
+        "popularity": 22
       }
     ]
   },

@@ -5,12 +5,12 @@
     {
       "id": "3b50ed0b2a37",
       "first_seen": "2026-12-25T03:11:10.217498+00:00",
-      "headline": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "date": "2026-12-24T19:48:05+00:00",
-      "date_kind": "listed",
+      "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "date": "2026-12-25T15:21:32+00:00",
+      "date_kind": "published",
       "support": "single",
-      "popularity": 570,
+      "popularity": 678,
       "section": "security",
       "importance": 8,
       "relevance": 9,
@@ -50,7 +50,18 @@
           "date": "2026-12-24T19:48:05+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 570
+          "popularity": 678
+        },
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+          "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+          "date": "2026-12-25T15:21:32+00:00",
+          "date_kind": "published",
+          "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+          "popularity": 0
         }
       ]
     },
@@ -114,7 +125,7 @@
       "date": "2026-12-24T21:42:31+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 332,
+      "popularity": 414,
       "section": "security",
       "importance": 7,
       "relevance": 8,
@@ -154,7 +165,7 @@
           "date": "2026-12-24T21:42:31+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 332
+          "popularity": 414
         }
       ]
     },
@@ -339,7 +350,7 @@
       "date": "2026-12-25T00:00:00+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 25,
+      "popularity": 29,
       "section": "ai",
       "importance": 5,
       "relevance": 7,
@@ -382,7 +393,7 @@
           "date": "2026-12-25T00:00:00+00:00",
           "date_kind": "listed",
           "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
-          "popularity": 25
+          "popularity": 29
         }
       ]
     },
@@ -394,7 +405,7 @@
       "date": "2026-12-24T20:40:16+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 145,
+      "popularity": 160,
       "section": "developer",
       "importance": 4,
       "relevance": 7,
@@ -436,7 +447,7 @@
           "date": "2026-12-24T20:40:16+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 145
+          "popularity": 160
         }
       ]
     },
