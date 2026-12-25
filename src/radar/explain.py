@@ -23,11 +23,15 @@ student in India. Use simple English and short sentences. Explain any technical 
 the first time you use it. Write plainly, without hype.
 
 Facts about the news must come only from <source>. If the source does not say
-something, leave it out; do not guess numbers, dates, prices or reasons.
+something, leave it out; do not guess numbers, dates, prices or reasons. Never write
+"today", "yesterday" or "this week", because the reader may come later. Give the date,
+or leave the time out.
 
 Fields:
-- headline: a clear headline of at most 14 words. Start only the first word, names and
-  abbreviations with a capital, and write them exactly as the source does, such as
+- headline: a clear headline of at most 14 words that says what happened, in your own
+  words and not as a copy of the source's title. "Rust 1.101.0" says too little; "Rust
+  1.101.0 lets you optimise single functions" is clear. Start only the first word, names
+  and abbreviations with a capital, and write them exactly as the source does, such as
   WhatsApp, KFC Japan or IT ministry. Write numbers and amounts with digits.
 - organisation: the company or organisation the news is about, never the website that
   reports it, or "" if there is none

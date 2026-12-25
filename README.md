@@ -26,9 +26,9 @@ and nothing costs money.
  6. publish    save JSON files in data/, build the website, put it online
 ```
 
-This happens about every two hours from 6:17 AM to 10:17 PM Indian time. The first run
-after 8 AM builds the daily edition. The website checks for new data every three
-minutes, so an open page updates by itself.
+This happens many times a day, about every two hours. The first run after 8 AM Indian
+time builds the daily edition. The website checks for new data every three minutes, so an
+open page updates by itself.
 
 ## The pages
 

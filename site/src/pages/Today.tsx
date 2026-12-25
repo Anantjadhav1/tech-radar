@@ -32,7 +32,7 @@ export function EditionBoxes({ edition, base, open }: { edition: Edition; base: 
           stories={top}
           base={base}
           title={longDay(edition.date)}
-          note={waiting ? "The next news edition comes at about 8:30 in the morning." : count}
+          note={waiting ? "The next news edition comes in the morning." : count}
         />
         {top.map((story, i) => (
           <StoryBox key={story.id} story={story} base={base} strong big={i === 0} />

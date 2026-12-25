@@ -28,7 +28,7 @@ export function Latest({ version, open }: { version: string; open?: string }) {
         note={
           fresh > 0
             ? `${fresh} new since your last visit`
-            : "Newest first. This page updates by itself about every two hours."
+            : "Newest first. This page updates by itself through the day."
         }
       >
         Latest news

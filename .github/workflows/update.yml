@@ -4,12 +4,9 @@ name: Update
 
 on:
   schedule:
-    # Every two hours from 6:17 to 22:17 Indian time. The morning edition is made by
-    # the 8:17 run. GitHub often starts these late or not at all, so clock.yml starts
-    # updates too.
-    # The times below are in UTC, which is 5 hours 30 minutes behind India.
-    - cron: "47 0-16/2 * * *"
-    - cron: "47 3 * * *"
+    # Every hour. GitHub starts many of these hours late or not at all, so asking often
+    # gives a few updates a day. clock.yml adds an update every two hours.
+    - cron: "47 * * * *"
   workflow_dispatch:
   push:
     branches: [main]

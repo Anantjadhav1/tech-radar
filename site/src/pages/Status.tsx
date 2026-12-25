@@ -10,7 +10,7 @@ export function Status({ index }: { index: Index }) {
   if (!runs || !status) return <Notice failed={failed} />;
 
   const last = runs[0];
-  // The longest normal gap is the night, from 10:17 PM to 6:17 AM.
+  // Gaps of a few hours are normal, above all at night.
   const late = Date.now() - Date.parse(index.updated) > LATE_AFTER_HOURS * 3600_000;
   const broken = status.sources.filter((s) => !s.ok);
   const requests = Object.entries(last.ai_requests_today ?? {});
@@ -19,7 +19,7 @@ export function Status({ index }: { index: Index }) {
     <>
       <Title
         tone="latest"
-        note={`The last update finished ${ago(index.updated)}. Updates run about every two hours from 6:17 AM to 10:17 PM Indian time, on GitHub's computers. GitHub can start them late when it is busy.`}
+        note={`The last update finished ${ago(index.updated)}. Updates run through the day on GitHub's computers, which can start them late when they are busy.`}
       >
         {late ? "Updates have stopped" : last.ok ? "Everything is working" : "The last update had a problem"}
       </Title>
