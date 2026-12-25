@@ -10,7 +10,7 @@
       "date": "2026-12-24T19:48:05+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 362,
+      "popularity": 570,
       "section": "security",
       "importance": 8,
       "relevance": 9,
@@ -50,7 +50,7 @@
           "date": "2026-12-24T19:48:05+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 362
+          "popularity": 570
         }
       ]
     },
@@ -62,7 +62,7 @@
       "date": "2026-12-24T11:33:09+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 1110,
+      "popularity": 1221,
       "section": "business",
       "importance": 8,
       "relevance": 7,
@@ -102,7 +102,7 @@
           "date": "2026-12-24T11:33:09+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 1110
+          "popularity": 1221
         }
       ]
     },
@@ -114,7 +114,7 @@
       "date": "2026-12-24T21:42:31+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 171,
+      "popularity": 332,
       "section": "security",
       "importance": 7,
       "relevance": 8,
@@ -154,7 +154,7 @@
           "date": "2026-12-24T21:42:31+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 171
+          "popularity": 332
         }
       ]
     },
@@ -229,7 +229,7 @@
       "date": "2026-12-24T14:10:34+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 183,
+      "popularity": 191,
       "section": "developer",
       "importance": 5,
       "relevance": 9,
@@ -273,7 +273,7 @@
           "date": "2026-12-24T14:10:34+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 183
+          "popularity": 191
         }
       ]
     },
@@ -339,7 +339,7 @@
       "date": "2026-12-25T00:00:00+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 4,
+      "popularity": 25,
       "section": "ai",
       "importance": 5,
       "relevance": 7,
@@ -382,7 +382,7 @@
           "date": "2026-12-25T00:00:00+00:00",
           "date_kind": "listed",
           "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
-          "popularity": 4
+          "popularity": 25
         }
       ]
     },
@@ -394,7 +394,7 @@
       "date": "2026-12-24T20:40:16+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 103,
+      "popularity": 145,
       "section": "developer",
       "importance": 4,
       "relevance": 7,
@@ -436,7 +436,7 @@
           "date": "2026-12-24T20:40:16+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 103
+          "popularity": 145
         }
       ]
     },

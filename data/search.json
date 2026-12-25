@@ -1,5 +1,68 @@
 [
   {
+    "id": "02edb1b9e92f",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
+    "organisation": "Rajasthan government"
+  },
+  {
+    "id": "ea7682ef347c",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Straive files draft papers for Rs 3,000 crore IPO with Sebi",
+    "organisation": "Straive"
+  },
+  {
+    "id": "6947a1b87192",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "India's next deeptech giant will rise from industrial hubs, says Ronnie Screwvala",
+    "organisation": "upGrad"
+  },
+  {
+    "id": "6b3b5693e80c",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "PhonePe reports profit and revenue growth in its latest financial filings",
+    "organisation": "PhonePe"
+  },
+  {
+    "id": "ff1ee4bb3ab9",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Pilgrim reports revenue of Rs 691 crore in FY26 with rising losses",
+    "organisation": "Pilgrim"
+  },
+  {
+    "id": "b5fedbcbd53e",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Eternal gets ₹99 cr GST demand order from Maharashtra authorities",
+    "organisation": "Eternal"
+  },
+  {
+    "id": "a55946d4c6cc",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Big Tech firms plan $81 Bn for India AI infrastructure",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "e7ad11f0f45c",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "India's retail sector expects 10% growth in 2027 driven by AI and quick commerce",
+    "organisation": "Deloitte India"
+  },
+  {
+    "id": "e6973427ff4b",
+    "day": "2026-12-25",
+    "section": "developer",
+    "headline": "Ruby 4.1.0 brings new methods, performance gains and production-ready ZJIT",
+    "organisation": "Ruby"
+  },
+  {
     "id": "0841acbf1d41",
     "day": "2026-12-25",
     "section": "security",
@@ -11,6 +74,13 @@
     "day": "2026-12-25",
     "section": "ai",
     "headline": "LLaVA-OneVision-2.5: towards codec-native full-frame-rate streaming Intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "5e3ef2d2dcd6",
+    "day": "2026-12-25",
+    "section": "ai",
+    "headline": "Researchers compress LLM key-value cache into 2 KB tokens to speed up inference",
     "organisation": ""
   },
   {

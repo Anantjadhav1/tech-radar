@@ -1,5 +1,721 @@
 [
   {
+    "id": "d0513f544cc4",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+    "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+    "date": "2026-12-25T11:00:28+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+        "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+        "date": "2026-12-25T11:00:28+00:00",
+        "date_kind": "published",
+        "summary": "This holiday season, give the gift of repairability.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "02edb1b9e92f",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+    "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+    "date": "2026-12-25T10:02:49+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
+      "what_happened": "The Rajasthan government took over 100 departmental websites offline after detecting signs of a suspected ransomware attack. Officials stated that shutting down the systems prevented data loss.",
+      "why_it_matters": "This shutdown affected key portals like the state assembly and property registration, showing how digital attacks can halt public services.",
+      "how_it_works": "A ransomware attack is a type of malicious software that locks or encrypts computer systems until a payment is made. Security teams often shut down servers proactively to isolate the threat and stop it from spreading across the network.",
+      "real_use": "Governments and large organisations use emergency system shutdowns to contain cyber threats and protect sensitive data from being stolen or locked.",
+      "industry_impact": "This event highlights growing cybersecurity risks across Indian government infrastructure and the financial sector.",
+      "for_you": "You can study how cybersecurity teams detect abnormal network traffic and how incident response plans work during server breaches.",
+      "organisation": "Rajasthan government",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Ransomware",
+          "meaning": "A type of malicious software that blocks access to a computer system or data until a ransom is paid."
+        },
+        {
+          "term": "IP address",
+          "meaning": "A unique numerical label assigned to every device connected to a computer network."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+        "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+        "date": "2026-12-25T10:02:49+00:00",
+        "date_kind": "published",
+        "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "978c69ec0c28",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Tiny trackers are unlocking the lives of insects",
+    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+    "date": "2026-12-25T10:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "mit-tech-review",
+        "source_name": "MIT Technology Review",
+        "trust": "media",
+        "title": "Tiny trackers are unlocking the lives of insects",
+        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+        "date": "2026-12-25T10:00:00+00:00",
+        "date_kind": "published",
+        "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9912aac61c92",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
+    "url": "https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again",
+    "date": "2026-12-25T09:33:57+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Flights, payments, emails: How tech outages brought 2026 to a standstill, again and again",
+        "url": "https://yourstory.com/2026/12/flights-payments-emails-how-tech-outages-brought-2026-standstill-again-again",
+        "date": "2026-12-25T09:33:57+00:00",
+        "date_kind": "published",
+        "summary": "A string of outages at global technology firms and Indian lenders disrupted travel, payments and work for thousands of people across the country in 2026.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ea7682ef347c",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Straive files draft papers for Rs 3,000-cr IPO",
+    "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+    "date": "2026-12-25T09:26:15+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Straive files draft papers for Rs 3,000 crore IPO with Sebi",
+      "what_happened": "Straive has filed preliminary papers with Sebi for a Rs 3,000 crore initial public offering. The share sale is an Offer for Sale entirely by its backer EQT, meaning Straive will not receive any proceeds.",
+      "why_it_matters": "This share sale allows the current investor EQT to monetise its investment in the data analytics and AI services firm.",
+      "how_it_works": "Straive helps enterprises make data ready for artificial intelligence, builds AI models and agents, and integrates them into business workflows. It also provides ongoing oversight to check accuracy and performance.",
+      "real_use": "The company serves clients across 37 countries in sectors like financial services, healthcare, retail, and manufacturing.",
+      "industry_impact": "The global market for AI operationalisation services is projected to grow significantly in the coming years.",
+      "for_you": "You can watch how data analytics and AI firms prepare for public market listings and scale enterprise solutions.",
+      "organisation": "Straive",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is the process of offering shares of a private corporation to the public in a new stock issuance."
+        },
+        {
+          "term": "Offer for Sale",
+          "meaning": "An Offer for Sale allows existing shareholders of a company to sell their shares to the public."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Straive files draft papers for Rs 3,000-cr IPO",
+        "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+        "date": "2026-12-25T09:26:15+00:00",
+        "date_kind": "published",
+        "summary": "The proposed IPO is entirely an Offer for Sale (OFS) by EQT, with no fresh issue component, according to the draft red herring prospectus (DRHP) filed with Sebi.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6947a1b87192",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
+    "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
+    "date": "2026-12-25T08:55:06+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "India's next deeptech giant will rise from industrial hubs, says Ronnie Screwvala",
+      "what_happened": "Ronnie Screwvala wrote on LinkedIn that India's next deeptech giant will likely come from industrial estates in Rajkot, Coimbatore or Ludhiana. He noted that software made India rich, but hardware will make India powerful. He also pointed to investments in deeptech venture funds by IIT Bombay, IIT Madras and IIT Kanpur.",
+      "why_it_matters": "This matters because it highlights a shift in India from just building software apps to manufacturing hard technology and physical products. It connects research from premier engineering colleges with established industrial manufacturing clusters.",
+      "how_it_works": "Deeptech combines advanced engineering research with heavy manufacturing like casting, machining, semiconductors and robotics to build complex physical systems. Educational institutions contribute design and research capabilities while industrial hubs provide decades of manufacturing expertise.",
+      "real_use": "This approach is used to build complex hardware systems like jet engines, satellites, drones and quantum technology.",
+      "industry_impact": "The industry will need lakhs of skilled professionals in fields like semiconductors, quantum technology and robotics to support deeptech growth.",
+      "for_you": "As a computer engineering student, you should look to build skills in hardware-related fields like semiconductors, robotics and quantum technology to prepare for upcoming deeptech jobs.",
+      "organisation": "upGrad",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Deeptech",
+          "meaning": "Technology based on substantial scientific research and high engineering innovation, often involving physical hardware."
+        },
+        {
+          "term": "Semiconductors",
+          "meaning": "Materials used to build computer chips that control electrical signals in electronic devices."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
+        "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
+        "date": "2026-12-25T08:55:06+00:00",
+        "date_kind": "published",
+        "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India rich, hardware will make India powerful.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6b3b5693e80c",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "PhonePe's financials: what the numbers show beyond UPI scale",
+    "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+    "date": "2026-12-25T07:50:39+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "PhonePe reports profit and revenue growth in its latest financial filings",
+      "what_happened": "PhonePe reported a profit after tax of Rs 201 crore for the first half of FY27. Its total net revenue grew 34% year on year while operating expenses rose at a slower pace.",
+      "why_it_matters": "The financial results show that the company's large user scale is successfully turning into revenue and stronger earnings.",
+      "how_it_works": "Financial performance is measured by comparing net revenue growth against operating expenses and employee stock option costs. Companies also track EBITDA, which measures operating profitability before interest, taxes, depreciation, and amortization.",
+      "real_use": "The platform is used for digital payments, merchant payment devices, and lending services.",
+      "industry_impact": "The company continues to expand its core payments and lending businesses while preparing for an initial public offering.",
+      "for_you": "You can study how large-scale consumer applications convert high transaction volumes into sustainable revenue streams and profits.",
+      "organisation": "PhonePe",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization, which measures a company's overall financial performance from operations."
+        },
+        {
+          "term": "Merchant discount rate",
+          "meaning": "A small fee that merchants pay to accept a digital payment."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+        "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+        "date": "2026-12-25T07:50:39+00:00",
+        "date_kind": "published",
+        "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ff1ee4bb3ab9",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
+    "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+    "date": "2026-12-25T06:51:36+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Pilgrim reports revenue of Rs 691 crore in FY26 with rising losses",
+      "what_happened": "Pilgrim grew its operating revenue by 69.36% to Rs 691 crore in FY26. However, its losses increased to Rs 73 crore in the same period.",
+      "why_it_matters": "It shows that high revenue growth in digital-first brands does not always translate into immediate profits.",
+      "how_it_works": "",
+      "real_use": "Pilgrim sells beauty and personal care products through online marketplaces, direct-to-consumer channels, and retail stores.",
+      "industry_impact": "India's beauty and personal care market is shifting towards digital-first and ingredient-led products.",
+      "for_you": "You can study how direct-to-consumer startups manage logistics, procurement, and high marketing expenses while scaling their operations.",
+      "organisation": "Pilgrim",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SKU",
+          "meaning": "A stock-keeping unit is a distinct code stored for each distinct product and service that can be purchased."
+        },
+        {
+          "term": "EBITDA margin",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization margin is a measure of a company's operating profitability relative to its total revenue."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
+        "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+        "date": "2026-12-25T06:51:36+00:00",
+        "date_kind": "published",
+        "summary": "Beauty and personal care brand Pilgrim has grown rapidly over the past three years, with its revenue rose nearly 9.5X from Rs 73 crore in FY23 to Rs 691 crore in FY26. However, the Mumbai-based startup is still struggling to turn this growth into profits, with losses continuing to mount. Pilgrim's revenue from operations grew 69.36% year-on-year to Rs 691 crore in FY26 from Rs 408 crore in FY25, according to its annual financial statements sourced from the Registrar of Companies (RoC). Founded in 2019 by Anurag Kedia, Pilgrim operates in India's fast-growing beauty and personal care market.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b5fedbcbd53e",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+    "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+    "date": "2026-12-25T06:42:34+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Eternal gets ₹99 cr GST demand order from Maharashtra authorities",
+      "what_happened": "Eternal received a GST demand order for ₹98.51 cr from Maharashtra authorities on December 24, 2026. The order includes tax, interest, and penalty for an alleged short payment of output tax in FY23. Eternal stated it has a strong case and will file an appeal.",
+      "why_it_matters": "Tax disputes can affect corporate finances and regulatory compliance for major technology holding companies in India.",
+      "how_it_works": "",
+      "real_use": "",
+      "industry_impact": "Foodtech companies face ongoing regulatory scrutiny over tax payments related to their delivery and commerce operations.",
+      "for_you": "As a computer engineering student, you can track how large tech firms handle legal and tax compliance issues alongside rapid business expansion.",
+      "organisation": "Eternal",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "GST",
+          "meaning": "Goods and Services Tax is an indirect tax used in India on the supply of goods and services."
+        },
+        {
+          "term": "Quick commerce",
+          "meaning": "A type of e-commerce focused on very fast deliveries of everyday items."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+        "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+        "date": "2026-12-25T06:42:34+00:00",
+        "date_kind": "published",
+        "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3d207daaf325",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "What’s Cooking For Indian Food Delivery In 2027?",
+    "url": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
+    "date": "2026-12-25T06:32:01+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "What’s Cooking For Indian Food Delivery In 2027?",
+        "url": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
+        "date": "2026-12-25T06:32:01+00:00",
+        "date_kind": "published",
+        "summary": "The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a55946d4c6cc",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+    "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+    "date": "2026-12-25T06:28:57+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Big Tech firms plan $81 Bn for India AI infrastructure",
+      "what_happened": "Amazon, Microsoft, and Alphabet have announced investment plans totaling about $81 Bn for India between 2026 and 2030. This spending focuses on building cloud and AI infrastructure and expanding data centre capacity in locations such as Mumbai, Hyderabad, and Visakhapatnam. Industry experts note that this expansion will make computing power easier to find in India, but it may not make it cheaper right away.",
+      "why_it_matters": "Startups and enterprises in India need local compute infrastructure to build and run AI models. While more data centres will improve availability and reduce latency, pricing will still depend on demand and operating costs.",
+      "how_it_works": "Cloud providers build large data centres containing physical servers and specialized processors to handle heavy computations. Customers access these remote computing resources over a network to train and deploy machine learning models. Energy availability and cooling systems are key factors that shape the operational economics of running these facilities.",
+      "real_use": "These data centre investments are used to power cloud services, host artificial intelligence applications, and serve both local and overseas customers.",
+      "industry_impact": "Big Tech companies are directing billions into regional infrastructure, though limited global chip supplies and high energy costs continue to influence how capacity is allocated.",
+      "for_you": "As a computer engineering student, you can track how large-scale infrastructure investments shape local tech ecosystems and career opportunities in cloud engineering and artificial intelligence.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Compute",
+          "meaning": "The processing power and hardware resources needed to run programs and execute computations."
+        },
+        {
+          "term": "Data centre",
+          "meaning": "A physical facility used to house computer systems and associated components like telecommunications and storage systems."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+        "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+        "date": "2026-12-25T06:28:57+00:00",
+        "date_kind": "published",
+        "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1b942dccb6ae",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Decoding: Bergner India founder and family retain 26.36% stake after $27 Mn maiden round",
+    "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848",
+    "date": "2026-12-25T05:53:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Decoding: Bergner India founder and family retain 26.36% stake after $27 Mn maiden round",
+        "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848",
+        "date": "2026-12-25T05:53:45+00:00",
+        "date_kind": "published",
+        "summary": "Kitchenware brand Bergner India recently raised Rs 250 crore ($27 million) in its first institutional funding round (Series A) from A91 Partners through a mix of primary and secondary transactions. The deal values the company at approximately Rs 1,013 crore, with A91 Partners acquiring a 24.68% stake. Entrackr examined Bergner India’s latest regulatory filings to break down the investment, secondary transactions, valuation and updated shareholding structure. According to regulatory filings accessed by Entrackr , the company allotted 18,20,188 Series A compulsorily convertible preference…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2f78992a2eaf",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+    "date": "2026-12-25T05:34:38+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 703,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+        "date": "2026-12-25T05:34:38+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 703
+      }
+    ]
+  },
+  {
+    "id": "e7ad11f0f45c",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+    "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+    "date": "2026-12-25T05:25:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "India's retail sector expects 10% growth in 2027 driven by AI and quick commerce",
+      "what_happened": "India's retail sector is expected to grow by around 10% in 2027. This growth is driven by demand from smaller cities, digital commerce, and quick commerce. However, retailers still face challenges with high operating costs and maintaining profitability.",
+      "why_it_matters": "Retailers are adopting artificial intelligence to manage inventory, forecast demand, and optimise supply chains. This shift changes how companies operate and how consumers discover products.",
+      "how_it_works": "Artificial intelligence uses machine learning algorithms to analyse past sales data and predict future demand. This helps companies automate inventory management, personalise marketing, and optimise supply-chain routes.",
+      "real_use": "Retail companies use these technologies in inventory management, pricing systems, and supply-chain platforms to improve delivery speeds and customer experiences.",
+      "industry_impact": "The retail market is projected to reach $1.9 trillion by 2030, while online retail is expected to expand to $250 billion.",
+      "for_you": "You can study how machine learning models handle demand forecasting and supply-chain optimisation for your engineering coursework or software projects.",
+      "organisation": "Deloitte India",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that typically require human intelligence, such as learning and decision-making."
+        },
+        {
+          "term": "quick commerce",
+          "meaning": "A type of e-commerce focused on very fast deliveries of small quantities of goods."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+        "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+        "date": "2026-12-25T05:25:22+00:00",
+        "date_kind": "published",
+        "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e6973427ff4b",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "What's New in Ruby 4.1",
+    "url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "date": "2026-12-25T02:58:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 179,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Ruby 4.1.0 brings new methods, performance gains and production-ready ZJIT",
+      "what_happened": "Ruby 4.1.0 is released with new standard library methods and performance wins. ZJIT is now production ready and surpasses YJIT on many benchmarks. The update also brings lazy loading of error gems, which speeds up boot time.",
+      "why_it_matters": "Performance improvements and new methods help you write cleaner code and run applications faster.",
+      "how_it_works": "A JIT compiler translates code into machine code during execution to speed up performance. Lazy loading delays loading libraries until they are actually needed, which reduces startup time.",
+      "real_use": "Ruby is used for web development, especially with the Rails framework.",
+      "industry_impact": "Ongoing compiler improvements help Ruby remain competitive for web applications.",
+      "for_you": "You can try out the new Ruby 4.1.0 features and test the ZJIT compiler with your own workloads.",
+      "organisation": "Ruby",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "JIT compiler",
+          "meaning": "A JIT compiler translates program code into native machine instructions at runtime to improve execution speed."
+        },
+        {
+          "term": "Garbage collection",
+          "meaning": "Garbage collection is automatic memory management that frees up memory occupied by objects that are no longer in use."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "date": "2026-12-25T02:58:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 179
+      }
+    ]
+  },
+  {
+    "id": "5c4b995b0107",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Zerotier Data Security Incident",
+    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+    "date": "2026-12-25T02:49:27+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 123,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Zerotier Data Security Incident",
+        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
+        "date": "2026-12-25T02:49:27+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 123
+      }
+    ]
+  },
+  {
+    "id": "d5efb6dcea19",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+    "url": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
+    "date": "2026-12-25T02:30:52+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Instant Help’s 2027 Chores, Scripbox Files DRHP & More",
+        "url": "https://inc42.com/buzz/instant-helps-2027-chores-scripbox-files-drhp-more/",
+        "date": "2026-12-25T02:30:52+00:00",
+        "date_kind": "published",
+        "summary": "The Chore Economy In 2027 The year 2026 proved urban India’s penchant for instant home services. Yet steep discounts and…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "3ac282136ea0",
     "first_seen": "2026-12-25T03:11:10.217498+00:00",
     "headline": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
@@ -121,7 +837,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -140,7 +856,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a…",
-        "popularity": 5
+        "popularity": 9
       }
     ]
   },
@@ -152,7 +868,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 57,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -171,7 +887,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers.…",
-        "popularity": 4
+        "popularity": 57
       }
     ]
   },
@@ -183,7 +899,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 25,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -226,7 +942,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
-        "popularity": 4
+        "popularity": 25
       }
     ]
   },
@@ -238,7 +954,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 34,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -257,7 +973,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and…",
-        "popularity": 13
+        "popularity": 34
       }
     ]
   },
@@ -269,7 +985,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -288,7 +1004,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -300,7 +1016,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -319,7 +1035,961 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed.…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "a31bb1548879",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+    "url": "https://arxiv.org/abs/2612.41229",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Do LLM Reviewers Favor LLM-Rewritten Papers? Evidence from Neutral and Acceptance-Maximizing Rewrites",
+        "url": "https://arxiv.org/abs/2612.41229",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "d798629ab0c6",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "url": "https://arxiv.org/abs/2612.41084",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+        "url": "https://arxiv.org/abs/2612.41084",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2aea35cb3d8f",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+    "url": "https://arxiv.org/abs/2612.37025",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "R^2: Geometric Regressors Are Effective Point Cloud Registration Learners",
+        "url": "https://arxiv.org/abs/2612.37025",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We propose R^2, a point cloud registration framework that recasts registration as one-shot shared geometry regression. Instead of learning explicit correspondences or descriptors, R^2 predicts a shared, pair-conditioned canonical space for both partial observations. Using a compact set of geometric anchors, R^2 assigns canonical coordinates to sampled points from both views, including points outside the overlapping regions. Correspondences are then derived naturally from the predicted canonical geometry through mutual nearest-neighbor matching, and the rigid transformation is recovered in the…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2e2d4431ee9f",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+    "url": "https://arxiv.org/abs/2612.35130",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+        "url": "https://arxiv.org/abs/2612.35130",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "1a326a11c9c5",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+    "url": "https://arxiv.org/abs/2612.31909",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "BambooSR: Super-Resolving Dark Matter Detection with Physics-Aware Implicit Neural Representation",
+        "url": "https://arxiv.org/abs/2612.31909",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photomultiplier tubes, with inactive channels and incomplete coverage further degrading reconstruction near the detector wall. We introduce BambooSR, which formulates this readout as a continuous-field super-resolution problem. Rather than mapping sensor counts directly to a position, BambooSR…",
         "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "4f72c98423d6",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+    "url": "https://arxiv.org/abs/2612.40749",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
+        "url": "https://arxiv.org/abs/2612.40749",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "d2a55e507c54",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+    "url": "https://arxiv.org/abs/2612.37946",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
+        "url": "https://arxiv.org/abs/2612.37946",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "bc6d94397986",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+    "url": "https://arxiv.org/abs/2612.39025",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 8,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
+        "url": "https://arxiv.org/abs/2612.39025",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and…",
+        "popularity": 8
+      }
+    ]
+  },
+  {
+    "id": "c18eb33f5faf",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+    "url": "https://arxiv.org/abs/2612.40954",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
+        "url": "https://arxiv.org/abs/2612.40954",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "cb08f0e5d8e6",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+    "url": "https://arxiv.org/abs/2612.37326",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "SafeJev: Toward Scalable Monitoring through Question-Conditioned Activation Monitoring",
+        "url": "https://arxiv.org/abs/2612.37326",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "A safety monitor may need to check the same conversation for several behaviours, including some that are hard to infer from the reply alone. SafeJev-9B compresses a frozen language model's activations once and scores a batch of trained yes/no questions over the resulting vectors. Across six detection tasks on Llama-3.3-70B, it achieves a mean AUROC of 0.768 versus 0.692 for a prompted probe. The gain comes from detecting knowledge denial (0.873 versus 0.378). Without that task the means are 0.748 and 0.755, and SafeJev-9B performs near chance on the related forced-choice task (0.541).…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "5e3ef2d2dcd6",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+    "url": "https://arxiv.org/abs/2612.40502",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Researchers compress LLM key-value cache into 2 KB tokens to speed up inference",
+      "what_happened": "Researchers introduced a new method to compress the keys and values of long context large language models. The system packs data from all layers of a token into a shared 2 KB code. This reduces memory use and speeds up decoding on standard graphics cards.",
+      "why_it_matters": "Running long texts in large language models uses too much memory and slows down the hardware. This method saves memory space so computers can process many long texts at the same time without losing accuracy.",
+      "how_it_works": "The model compresses keys and values into an int4 format using a small linear encoder. A custom Triton kernel reads slices of this code directly without converting the data back to its original high precision size. This avoids the heavy memory traffic usually caused by fetching large layers from the computer memory.",
+      "real_use": "This method is used in data centers and local servers to run large language models with long prompts and large batch sizes. It allows a single graphics card to handle many concurrent users asking long questions.",
+      "industry_impact": "This approach helps companies lower the hardware costs of serving large language models by making better use of standard graphics card memory.",
+      "for_you": "You can read the research paper to understand how custom kernels and tensor compression reduce hardware bottlenecks in deep learning.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "KV cache",
+          "meaning": "A memory store used by large language models to save previous keys and values so the model does not recalculate them for every new word."
+        },
+        {
+          "term": "Triton",
+          "meaning": "A programming language and compiler that lets developers write fast custom GPU code for deep learning operations."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.40502",
+        "https://arxiv.org/abs/2612.40502v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+        "url": "https://arxiv.org/abs/2612.40502",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "1642f773c40e",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+    "url": "https://arxiv.org/abs/2612.41432",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+        "url": "https://arxiv.org/abs/2612.41432",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "e07fedbff55d",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "https://arxiv.org/abs/2612.41291",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 29,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+        "url": "https://arxiv.org/abs/2612.41291",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
+        "popularity": 29
+      }
+    ]
+  },
+  {
+    "id": "12e60c79da22",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+    "url": "https://arxiv.org/abs/2612.40532",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
+        "url": "https://arxiv.org/abs/2612.40532",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "9420b2567f93",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+    "url": "https://arxiv.org/abs/2612.30876",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "SpaceNeXt: Spatial Understanding Is All About Language-Geometry Consistency",
+        "url": "https://arxiv.org/abs/2612.30876",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Previous spatial understanding approaches typically rely on vision-language models (VLMs) to generate spatial answers either directly from video or with the aid of geometric features and tools. However, we observe that these methods often give different answers to semantically equivalent questions about the same scene, revealing an inconsistency between their predictions and the geometry of the referenced objects that is a key bottleneck for their performance. In this paper, we propose SpaceNeXt, a new framework that explicitly establishes language-geometry consistency by identifying each…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "bb6b211c36c5",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "url": "https://arxiv.org/abs/2612.41368",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 27,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+        "url": "https://arxiv.org/abs/2612.41368",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve…",
+        "popularity": 27
+      }
+    ]
+  },
+  {
+    "id": "043edf07d689",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+    "url": "https://arxiv.org/abs/2612.39173",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
+        "url": "https://arxiv.org/abs/2612.39173",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "3c6b02147771",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+    "url": "https://arxiv.org/abs/2612.41332",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 8,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+        "url": "https://arxiv.org/abs/2612.41332",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional…",
+        "popularity": 8
+      }
+    ]
+  },
+  {
+    "id": "a5773d8057b5",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+    "url": "https://arxiv.org/abs/2612.40097",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+        "url": "https://arxiv.org/abs/2612.40097",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "46a1a914a321",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+    "url": "https://arxiv.org/abs/2612.41441",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 11,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Can Video Models Retake Dynamic Scenes from Extreme Viewpoints?",
+        "url": "https://arxiv.org/abs/2612.41441",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which…",
+        "popularity": 11
+      }
+    ]
+  },
+  {
+    "id": "df59962a58bc",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "url": "https://arxiv.org/abs/2612.41454",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 11,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+        "url": "https://arxiv.org/abs/2612.41454",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM…",
+        "popularity": 11
+      }
+    ]
+  },
+  {
+    "id": "0e4b14701460",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+    "url": "https://arxiv.org/abs/2612.33738",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "SingVL: Strengthening and Unifying Specialist Capabilities in Vision-Language Models",
+        "url": "https://arxiv.org/abs/2612.33738",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "General multimodal competence can coexist with weak local perception, temporal reasoning, perturbed-text recognition, and domain-knowledge application. Improving these abilities separately does not ensure that a single model can use them together. We present SingVL, a unified multimodal model that preserves general capabilities while strengthening and integrating specialist abilities in perception, reasoning, and cognition, and supports rule-guided fast-slow cooperative assessment. Its four-stage construction loop begins with specialist strengthening: targeted problem solving across eight…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "25f750cecabd",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "url": "https://arxiv.org/abs/2612.41443",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 23,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+        "url": "https://arxiv.org/abs/2612.41443",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely…",
+        "popularity": 23
+      }
+    ]
+  },
+  {
+    "id": "a26abd9b0eab",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Nesterov Policy Optimization",
+    "url": "https://arxiv.org/abs/2612.41057",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 9,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Nesterov Policy Optimization",
+        "url": "https://arxiv.org/abs/2612.41057",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.…",
+        "popularity": 9
+      }
+    ]
+  },
+  {
+    "id": "431e917649f5",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "url": "https://arxiv.org/abs/2612.39353",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 46,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+        "url": "https://arxiv.org/abs/2612.39353",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized…",
+        "popularity": 46
+      }
+    ]
+  },
+  {
+    "id": "23f34d11f56e",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+    "url": "https://arxiv.org/abs/2612.38977",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
+        "url": "https://arxiv.org/abs/2612.38977",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, and can include the pretrained model (Base) as a zero-target boundary domain on unlabeled general…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "7dcf8c15ecd7",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "MoRA-World: A World Robots Can Practice In",
+    "url": "https://arxiv.org/abs/2612.40964",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 15,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MoRA-World: A World Robots Can Practice In",
+        "url": "https://arxiv.org/abs/2612.40964",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action…",
+        "popularity": 15
+      }
+    ]
+  },
+  {
+    "id": "ec2407d41fde",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+    "url": "https://arxiv.org/abs/2612.32047",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 10,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
+        "url": "https://arxiv.org/abs/2612.32047",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person's enduring identity to their changing appearance and behavior. Its five interrelated dimensions capture a person's appearance and state at each moment, trace the course of…",
+        "popularity": 10
+      }
+    ]
+  },
+  {
+    "id": "e098396f6f33",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+    "url": "https://arxiv.org/abs/2612.39846",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 10,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
+        "url": "https://arxiv.org/abs/2612.39846",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and δ_1 across six datasets. To establish the practical relevance of…",
+        "popularity": 10
+      }
+    ]
+  },
+  {
+    "id": "ed6c4200f87a",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://arxiv.org/abs/2612.31967",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 63,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+        "url": "https://arxiv.org/abs/2612.31967",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors,…",
+        "popularity": 63
       }
     ]
   },
@@ -362,7 +2032,7 @@
     "date": "2026-12-24T21:58:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 188,
+    "popularity": 312,
     "section": "other",
     "importance": 3,
     "relevance": 2,
@@ -381,7 +2051,7 @@
         "date": "2026-12-24T21:58:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 188
+        "popularity": 312
       }
     ]
   },
@@ -393,7 +2063,7 @@
     "date": "2026-12-24T21:42:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 171,
+    "popularity": 332,
     "section": "security",
     "importance": 7,
     "relevance": 8,
@@ -433,7 +2103,7 @@
         "date": "2026-12-24T21:42:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 171
+        "popularity": 332
       }
     ]
   },
@@ -445,7 +2115,7 @@
     "date": "2026-12-24T20:40:16+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 103,
+    "popularity": 145,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
@@ -487,7 +2157,7 @@
         "date": "2026-12-24T20:40:16+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 103
+        "popularity": 145
       }
     ]
   },
@@ -551,7 +2221,7 @@
     "date": "2026-12-24T20:02:13+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 463,
+    "popularity": 490,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -570,7 +2240,7 @@
         "date": "2026-12-24T20:02:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 463
+        "popularity": 490
       }
     ]
   },
@@ -582,7 +2252,7 @@
     "date": "2026-12-24T19:48:05+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 362,
+    "popularity": 570,
     "section": "security",
     "importance": 8,
     "relevance": 9,
@@ -622,7 +2292,7 @@
         "date": "2026-12-24T19:48:05+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 362
+        "popularity": 570
       }
     ]
   },
@@ -689,6 +2359,37 @@
     ]
   },
   {
+    "id": "29caaefc370c",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "The App Store and the end of software scarcity",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+    "date": "2026-12-24T17:56:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 134,
+    "section": "business",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The App Store and the end of software scarcity",
+        "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+        "date": "2026-12-24T17:56:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 134
+      }
+    ]
+  },
+  {
     "id": "caaae9ad805f",
     "first_seen": "2026-12-24T20:19:18.872080+00:00",
     "headline": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
@@ -696,7 +2397,7 @@
     "date": "2026-12-24T17:05:01+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 204,
+    "popularity": 263,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -715,7 +2416,7 @@
         "date": "2026-12-24T17:05:01+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 204
+        "popularity": 263
       }
     ]
   },

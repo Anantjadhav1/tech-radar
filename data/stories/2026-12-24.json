@@ -121,7 +121,7 @@
     "date": "2026-12-24T15:42:51+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 438,
+    "popularity": 502,
     "section": "inventions",
     "importance": 3,
     "relevance": 4,
@@ -140,7 +140,7 @@
         "date": "2026-12-24T15:42:51+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 438
+        "popularity": 502
       }
     ]
   },
@@ -411,7 +411,7 @@
     "date": "2026-12-24T14:10:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 183,
+    "popularity": 191,
     "section": "developer",
     "importance": 5,
     "relevance": 9,
@@ -455,7 +455,7 @@
         "date": "2026-12-24T14:10:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 183
+        "popularity": 191
       }
     ]
   },
@@ -1456,7 +1456,7 @@
         "date": "2026-12-24T11:23:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 701
+        "popularity": 867
       }
     ]
   },
@@ -1561,7 +1561,7 @@
     "date": "2026-12-24T11:33:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1110,
+    "popularity": 1221,
     "section": "business",
     "importance": 8,
     "relevance": 7,
@@ -1601,7 +1601,7 @@
         "date": "2026-12-24T11:33:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1110
+        "popularity": 1221
       }
     ]
   },
@@ -2932,7 +2932,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 200,
+    "popularity": 215,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -2976,7 +2976,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight…",
-        "popularity": 200
+        "popularity": 215
       }
     ]
   },
@@ -2988,7 +2988,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 63,
+    "popularity": 64,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -3007,7 +3007,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior…",
-        "popularity": 63
+        "popularity": 64
       }
     ]
   },
@@ -4027,7 +4027,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 19,
+    "popularity": 21,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4046,7 +4046,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.…",
-        "popularity": 19
+        "popularity": 21
       }
     ]
   },
