@@ -1,0 +1,940 @@
+{
+  "date": "2026-12-25",
+  "built": "2026-12-25T03:11:10.217498+00:00",
+  "top": [
+    {
+      "id": "3b50ed0b2a37",
+      "first_seen": "2026-12-25T03:11:10.217498+00:00",
+      "headline": "Backdoor in upstream anacron since Dec 2025",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+      "date": "2026-12-24T19:48:05+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 360,
+      "section": "security",
+      "importance": 8,
+      "relevance": 9,
+      "score": 8.4,
+      "explanation": {
+        "headline": "Backdoor in upstream anacron since Dec 2025",
+        "what_happened": "Google Security found a backdoor in upstream Debian packages of anacron versions 2.3-46 through 2.3-53. The backdoor lets an attacker run a 4KB payload as the root user. The code was added to fix a bug while secretly hiding the backdoor.",
+        "why_it_matters": "It matters because a backdoor allows unauthorized users to gain high-level root access to affected systems. This compromises the overall security and integrity of systems running the vulnerable software.",
+        "how_it_works": "The backdoor checks if a specific temporary file exists and has a size of exactly 4KB. If it matches a hidden hash decoded from an error message, it executes the contents of the file as root. It also hides the malicious job from standard log messages to avoid detection.",
+        "real_use": "This was discovered during an audit of Debian packages and affects machines running the vulnerable versions of anacron.",
+        "industry_impact": "This discovery highlights ongoing security supply chain risks in open-source software packages.",
+        "for_you": "You can review the mailing list report to understand how security audits uncover hidden vulnerabilities in open-source codebases.",
+        "organisation": "Google",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Backdoor",
+            "meaning": "A hidden method that bypasses normal security controls to grant unauthorized access to a system."
+          },
+          {
+            "term": "Root",
+            "meaning": "The superuser account in Unix-like operating systems that has full administrative rights over the system."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Backdoor in upstream anacron since Dec 2025",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+          "date": "2026-12-24T19:48:05+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 360
+        }
+      ]
+    },
+    {
+      "id": "3cddf2155443",
+      "first_seen": "2026-12-24T14:46:16.516416+00:00",
+      "headline": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "date": "2026-12-24T11:33:09+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 1109,
+      "section": "business",
+      "importance": 8,
+      "relevance": 7,
+      "score": 7.6,
+      "explanation": {
+        "headline": "Nvidia will now be a frontier AI model company says Jensen Huang",
+        "what_happened": "Nvidia chief executive Jensen Huang announced that the company will now be a frontier AI model company. He stated that Nvidia defines the frontier in physical AI, robotics, biology, and transportation, while building fundamental core models for language that partners fine-tune into specialized systems.",
+        "why_it_matters": "This shift turns Nvidia from a hardware vendor into an active competitor and supplier of core foundational models across multiple high-stakes industries.",
+        "how_it_works": "Nvidia builds fundamental core models like Nemotron, which partner companies then post-train, fine-tune, and optimize through reinforcement learning into specialized systems. Reinforcement learning is a type of machine learning where an agent learns to make decisions by taking actions to achieve a goal and receiving rewards or penalties.",
+        "real_use": "These open models are used by companies to build specialized systems for driving, biology, robotics, and cybersecurity defense.",
+        "industry_impact": "Nvidia aims to create massive recurring revenue by retaining ownership of its technology through the entire supply chain and renting products.",
+        "for_you": "As a computer engineering student, you can track Nvidia's open-weight models like Nemotron and Cosmos to understand how foundational models are adapted for physical AI and robotics.",
+        "organisation": "Nvidia",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Open models",
+            "meaning": "AI models whose weights and structures are publicly released so that developers can study, modify, and fine-tune them."
+          },
+          {
+            "term": "Post-training",
+            "meaning": "The process of further training a pre-trained AI model on specific data or tasks to adapt it for specialized applications."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "date": "2026-12-24T11:33:09+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 1109
+        }
+      ]
+    },
+    {
+      "id": "804b34328b8b",
+      "first_seen": "2026-12-25T03:11:10.217498+00:00",
+      "headline": "A full 0-click AirDrop chain from a TLS bug",
+      "url": "https://calif.io/research/airdrop",
+      "date": "2026-12-24T21:42:31+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 168,
+      "section": "security",
+      "importance": 7,
+      "relevance": 8,
+      "score": 7.4,
+      "explanation": {
+        "headline": "A full 0-click AirDrop chain from a TLS bug",
+        "what_happened": "Researchers at Calif used a TLS bug fixed by Apple to build a full zero-click attack chain via AirDrop on iOS 27.3. The attack allows a laptop to pass as a phone's owner and send a malicious PDF that takes over the phone without any user interaction.",
+        "why_it_matters": "It shows how a network transport layer bug can be chained with other exploits to bypass security settings and compromise a device completely without user clicks.",
+        "how_it_works": "A TLS bug lets an attacker manipulate certificate parsing during a handshake. The first malformed certificate is dropped, and a valid certificate following it is read instead. This tricks the system into trusting the attacker.",
+        "real_use": "This research demonstrates potential security vulnerabilities in file sharing and network connections on mobile devices.",
+        "industry_impact": "It highlights the importance of rigorous security patching and vulnerability research in operating system firmware and cryptographic libraries.",
+        "for_you": "You can study how low-level certificate parsing errors lead to critical system compromises.",
+        "organisation": "Calif",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "TLS",
+            "meaning": "A security protocol used to encrypt data sent over the internet."
+          },
+          {
+            "term": "Kernel exploit",
+            "meaning": "Low-level code that takes advantage of an operating system kernel flaw to gain full control of a device."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "A full 0-click AirDrop chain from a TLS bug",
+          "url": "https://calif.io/research/airdrop",
+          "date": "2026-12-24T21:42:31+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 168
+        }
+      ]
+    },
+    {
+      "id": "3b32fbbdaf2d",
+      "first_seen": "2026-12-24T14:46:16.516416+00:00",
+      "headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+      "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+      "date": "2026-12-24T13:13:53+00:00",
+      "date_kind": "published",
+      "support": "multiple",
+      "popularity": 0,
+      "section": "business",
+      "importance": 6,
+      "relevance": 8,
+      "score": 7.3,
+      "explanation": {
+        "headline": "Centre commits Rs 1,214 Cr to 23 deeptech companies",
+        "what_happened": "The Centre has committed ₹1,214.3 Cr to 23 tech companies under the second cohort of its RDI Scheme. The announcement was made by the Technology Development Board today. These projects cover areas like AI, robotics, quantum tech, and biotech.",
+        "why_it_matters": "This funding helps develop local technology capabilities and reduces import dependence. It also moves research-led innovations toward commercialisation.",
+        "how_it_works": "",
+        "real_use": "The funds are used for projects focused on indigenous AI infrastructure, humanoid robotics, quantum technologies, and advanced medical diagnostics.",
+        "industry_impact": "The RDI Scheme aims to encourage private-sector investment in research and development in strategic technology sectors.",
+        "for_you": "As a computer engineering student, you can look at these 23 selected deeptech companies for future job and skill opportunities in emerging fields.",
+        "organisation": "Technology Development Board",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Deeptech",
+            "meaning": "Technology based on substantial scientific research and high engineering innovation."
+          },
+          {
+            "term": "RDI Scheme",
+            "meaning": "A government scheme that provides research, development, and innovation support to tech companies."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
+          "url": "https://inc42.com/buzz/centre-commits-%e2%82%b91214-cr-to-23-deeptech-companies-under-rdi-scheme/",
+          "date": "2026-12-24T13:13:53+00:00",
+          "date_kind": "published",
+          "summary": "The Centre has committed ₹1,214.3 Cr in research, development and innovation (RDI) support to 23 tech companies under the second…",
+          "popularity": 0
+        },
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "India’s deep-tech push: RDI Fund backs 23 projects with Rs 1,214 crore",
+          "url": "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
+          "date": "2026-12-24T14:54:05+00:00",
+          "date_kind": "published",
+          "summary": "India’s Rs 1 lakh crore RDI Fund commits Rs 1,214 crore to 23 deep-tech projects. Here’s how fresh funding could boost AI, robotics and indigenous technology.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "6ae1e3f36123",
+      "first_seen": "2026-12-24T17:22:29.462238+00:00",
+      "headline": "Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "date": "2026-12-24T14:10:34+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 183,
+      "section": "developer",
+      "importance": 5,
+      "relevance": 9,
+      "score": 6.6,
+      "explanation": {
+        "headline": "Rust 1.101.0",
+        "what_happened": "The Rust team released version 1.101.0 of the programming language. This update brings new configuration options, per-function optimizations, and privacy features to Cargo.",
+        "why_it_matters": "It gives developers more control over code size, speed, privacy, and multi-threaded data sharing without extra runtime costs.",
+        "how_it_works": "Rust introduces a SyncView wrapper that lets you share types with interior mutability across threads safely. It disables access to non-Sync fields unless you have unique access, verified at compile time.",
+        "real_use": "It is used for building reliable and efficient software, helping developers manage compilation profiles and optimize specific functions for size or speed.",
+        "industry_impact": "This release continues to improve Rust for performance-sensitive and privacy-conscious software development.",
+        "for_you": "You can try the new release by running rustup update stable in your terminal.",
+        "organisation": "Rust",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Cargo",
+            "meaning": "Cargo is the package manager for Rust that handles building code and managing dependencies."
+          },
+          {
+            "term": "SyncView",
+            "meaning": "SyncView is a wrapper that helps share interior-mutable values across threads safely at compile time without runtime costs."
+          }
+        ],
+        "resources": [
+          "https://github.com/rust-lang/rust",
+          "https://github.com/rust-lang/cargo",
+          "https://github.com/rust-lang/rust-clippy"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Rust 1.101.0",
+          "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+          "date": "2026-12-24T14:10:34+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 183
+        }
+      ]
+    },
+    {
+      "id": "d4b57a91d136",
+      "first_seen": "2026-12-24T11:35:36.377509+00:00",
+      "headline": "Neuralink Blindsight awaits FDA nod for first human implant",
+      "url": "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant",
+      "date": "2026-12-24T11:32:00+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "inventions",
+      "importance": 7,
+      "relevance": 5,
+      "score": 6.2,
+      "explanation": {
+        "headline": "Neuralink Blindsight awaits FDA nod for first human implant",
+        "what_happened": "Elon Musk said that Neuralink's Blindsight device is ready for its first human implant from an engineering standpoint. The vision device is now waiting for US FDA approval before any human procedure can start. Musk shared this update in a post on X on December 22, 2026.",
+        "why_it_matters": "This marks a major milestone claim for Neuralink's second product line. However, the device has not yet been cleared for human use.",
+        "how_it_works": "The proposed system uses a camera to capture images from the outside world. This captured information is processed and transmitted wirelessly to a specialised implant in the brain. The implant then stimulates the visual cortex to create visual perception.",
+        "real_use": "It is intended to help restore sight to people who are totally blind by bypassing damaged eyes or optic nerves.",
+        "industry_impact": "If it proceeds to human testing, Blindsight would mark a new direction for Neuralink alongside its existing paralysis studies.",
+        "for_you": "You can follow the company's clinical trial updates to learn how neurotechnology interfaces hardware with biological neural signals. This field combines biomedical engineering with software and embedded systems.",
+        "subject_link": "This topic relates to Computer Architecture and embedded systems, where specialized hardware chips process sensory data and communicate wirelessly with external controllers.",
+        "organisation": "Neuralink",
+        "event_date": "2026-12-22",
+        "subject": "Computer Architecture",
+        "terms": [
+          {
+            "term": "Visual cortex",
+            "meaning": "The region of the brain that processes visual information."
+          },
+          {
+            "term": "FDA",
+            "meaning": "The US Food and Drug Administration, a regulatory agency that reviews and approves medical devices."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "Neuralink Blindsight awaits FDA nod for first human implant",
+          "url": "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant",
+          "date": "2026-12-24T11:32:00+00:00",
+          "date_kind": "published",
+          "summary": "Neuralink Blindsight is ready for its first human implant from an engineering standpoint, Elon Musk said, but the vision device still needs US FDA approval before any human procedure.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "9a93c60ea3ed",
+      "first_seen": "2026-12-25T03:11:10.217498+00:00",
+      "headline": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+      "url": "https://arxiv.org/abs/2612.38897",
+      "date": "2026-12-25T00:00:00+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 4,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 7,
+      "score": 5.8,
+      "explanation": {
+        "headline": "LLaVA-OneVision-2.5: towards codec-native full-frame-rate streaming Intelligence",
+        "what_happened": "Researchers introduced LLaVA-OneVision-2.5, a family of multimodal models that unify offline and streaming video understanding. These models support full-frame-rate streaming at up to 30 fps using codec-based tokenization. The authors released their code, data, and model weights for future research.",
+        "why_it_matters": "This model processes dense visual inputs efficiently and maintains continuous perception during response generation. It achieves high scores on video benchmarks while using far fewer visual tokens.",
+        "how_it_works": "Adaptive Peak-Canvas uses coding costs from the video bitstream to select active blocks at each spatial location. A fork-and-commit duplex inference architecture lets the parent stream process incoming frames while a forked decoder generates a response. This response is later committed to the parent stream's memory.",
+        "real_use": "This technology is useful for computer-use agents, embodied AI, and robotics tasks that require high-frame-rate visual perception.",
+        "industry_impact": "OV2.5-9B outperforms several existing models on multiple offline and streaming video benchmarks.",
+        "for_you": "You can check the released code, data, and model weights to study how these multimodal streaming models work.",
+        "organisation": "",
+        "event_date": "2026-12-23",
+        "terms": [
+          {
+            "term": "Multimodal model",
+            "meaning": "An artificial intelligence model that can process and understand multiple types of information, such as text and video."
+          },
+          {
+            "term": "Tokenization",
+            "meaning": "The process of converting raw data into smaller pieces called tokens that a machine learning model can process."
+          }
+        ],
+        "resources": [
+          "https://arxiv.org/abs/2612.38897",
+          "https://arxiv.org/abs/2612.38897v1"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hf-papers",
+          "source_name": "Hugging Face Daily Papers",
+          "trust": "signal",
+          "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+          "url": "https://arxiv.org/abs/2612.38897",
+          "date": "2026-12-25T00:00:00+00:00",
+          "date_kind": "listed",
+          "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
+          "popularity": 4
+        }
+      ]
+    },
+    {
+      "id": "d35ba8c1bbe7",
+      "first_seen": "2026-12-25T03:11:10.217498+00:00",
+      "headline": "Roc is sans-io",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "date": "2026-12-24T20:40:16+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 103,
+      "section": "developer",
+      "importance": 4,
+      "relevance": 7,
+      "score": 5.2,
+      "explanation": {
+        "headline": "Roc v0.1 released, bringing pure functional programming and sans-io design",
+        "what_happened": "The new programming language Roc recently reached v0.1 after years of design and syntax changes. Created by Richard Feldman, Roc is a fast, functional language that enforces code purity through its compiler.",
+        "why_it_matters": "Enforced code purity and the separation of platforms from the core logic help prevent hidden side effects and make testing easier.",
+        "how_it_works": "Roc is a pure language where any function that causes a side effect must end with an exclamation mark. Because Roc has no ambient input/output capabilities, a platform written in a systems language must supply those functions. This design allows all pure logic to remain inside Roc while input/output operations are handled separately.",
+        "real_use": "This architecture is useful for building applications where deterministic simulation testing and verification are important.",
+        "industry_impact": "Other languages like Zig are also introducing explicit input/output interfaces to help separate side effects from pure logic.",
+        "for_you": "You can try out Roc by visiting its community resources or following the tutorial to write your own pure modules and platforms.",
+        "organisation": "Richard Feldman",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "side effects",
+            "meaning": "Changes to system state or interactions with the outside world, such as writing to a file or communicating over a network, that happen outside a function's local scope."
+          },
+          {
+            "term": "sans-io",
+            "meaning": "A programming model where pure functions and state machines handle core logic, while input and output operations are driven entirely at the topmost layers."
+          }
+        ],
+        "resources": [
+          "https://github.com/roc-lang/basic-cli"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Roc is sans-io",
+          "url": "https://arjunbajaj.com/roc-is-sans-io/",
+          "date": "2026-12-24T20:40:16+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 103
+        }
+      ]
+    },
+    {
+      "id": "f1b2b6e49e75",
+      "first_seen": "2026-12-24T14:46:16.516416+00:00",
+      "headline": "Samsung moves SmartThings API access behind paywall",
+      "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+      "date": "2026-12-24T08:12:25+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 274,
+      "section": "developer",
+      "importance": 5,
+      "relevance": 5,
+      "score": 5.0,
+      "explanation": {
+        "headline": "Samsung moves SmartThings API access behind paywall",
+        "what_happened": "Samsung is replacing the current SmartThings integration in Home Assistant with a new one. The new integration requires a paid SmartThings API plan for individual users. Users must switch to this paid plan by December 15, 2026, or their devices will stop working.",
+        "why_it_matters": "Users must pay for a developer plan and update their systems to keep their smart home devices connected to Home Assistant. Without taking action, existing integrations will stop functioning after the deadline.",
+        "how_it_works": "An API lets different software programs talk to each other over a network. OAuth is a security protocol that allows a user to grant a website or application access to their information without sharing their password.",
+        "real_use": "This is used for connecting smart home devices to the Home Assistant platform.",
+        "industry_impact": "Smart home platforms are shifting free API access to paid developer plans for integration users.",
+        "for_you": "You can check how APIs and authentication tokens like OAuth are used to securely link third-party applications in software development.",
+        "organisation": "Samsung",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "API",
+            "meaning": "An Application Programming Interface is a set of rules that allows different software applications to communicate with each other."
+          },
+          {
+            "term": "OAuth",
+            "meaning": "An open standard for access delegation that lets users grant websites or applications limited access to their data without giving away their passwords."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Samsung moves SmartThings API access behind paywall",
+          "url": "https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942",
+          "date": "2026-12-24T08:12:25+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 274
+        }
+      ]
+    },
+    {
+      "id": "928ccf52f32c",
+      "first_seen": "2026-12-24T14:46:16.516416+00:00",
+      "headline": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "date": "2026-12-24T13:08:03+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 5,
+      "score": 5.0,
+      "explanation": {
+        "headline": "Meta employees knew AI models might drive traffic away from publishers",
+        "what_happened": "An unredacted legal filing in a copyright lawsuit shows Meta employees discussed the risk their AI models posed to websites. Employees admitted they benefited from publisher content without sharing the money.",
+        "why_it_matters": "This filing shows that Meta knew its AI tools could hurt publishers by stopping users from visiting external sites.",
+        "how_it_works": "Meta used data from publisher websites and books to train its artificial intelligence models. The AI models then generate direct answers for users, which removes the need to click on external website links.",
+        "real_use": "This technology is used in AI chat assistants that answer user questions directly instead of sending them to source links.",
+        "industry_impact": "This lawsuit highlights the ongoing tension between AI companies using publisher data and the resulting loss of web traffic for those publishers.",
+        "for_you": "As a computer engineering student, you can study how large language models are trained on large text datasets and how copyright issues affect software development.",
+        "organisation": "Meta",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Artificial intelligence",
+            "meaning": "Computer systems built to perform tasks that normally require human intelligence, such as answering questions."
+          },
+          {
+            "term": "Copyright",
+            "meaning": "Legal rights that give the creator exclusive control over how their original work is used and copied."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "the-verge",
+          "source_name": "The Verge",
+          "trust": "media",
+          "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "date": "2026-12-24T13:08:03+00:00",
+          "date_kind": "published",
+          "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was […]",
+          "popularity": 0
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "anthropics/rattle",
+      "url": "https://github.com/anthropics/rattle",
+      "description": "",
+      "language": "Rust",
+      "license": "Apache-2.0",
+      "stars": 32996,
+      "stars_per_day": 4399,
+      "created": "2026-12-17T15:10:54Z",
+      "last_push": "2026-12-17T18:59:46Z",
+      "what_it_does": "Rattle is a Rust-like, dependently-typed language designed for end-to-end verification of general-purpose programs down to executable bytes. It features memory safety by default and scales up to functional correctness proofs of large systems.",
+      "stack": "Rust, Lean, AnTT",
+      "why_interesting": "It offers a rare look at a systems-programming language built from the ground up for formal program verification and correctness proofs.",
+      "how_to_try": "Explore the code inside the rattle, antt, and x86-model folders in the repository to examine the compiler, proof assistant, and formal processor models."
+    },
+    {
+      "name": "tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
+      "language": "C++",
+      "license": "GPL-3.0",
+      "stars": 20699,
+      "stars_per_day": 1327,
+      "created": "2026-12-09T12:52:57Z",
+      "last_push": "2026-12-25T03:03:26Z",
+      "what_it_does": "iDroid runs an unmodified iOS system natively on an Android phone's arm64 CPU inside an ordinary app. It achieves this without root access, flashing, or CPU emulation by utilizing a small program called ikernel to stand in for Apple's XNU kernel.",
+      "stack": "C++, Android, ARM64",
+      "why_interesting": "It demonstrates an unconventional approach to running native operating systems across different hardware platforms without traditional virtualization or emulation.",
+      "how_to_try": "Download the APK from the GitHub releases page, open it on your device, and choose a system from the welcome screen to install."
+    },
+    {
+      "name": "azakhary/humanoit",
+      "url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 7603,
+      "stars_per_day": 804,
+      "created": "2026-12-15T16:09:30Z",
+      "last_push": "2026-12-24T13:21:11Z",
+      "what_it_does": "Humanoit is an open-source 3D character editor that runs in the browser. It combines body and face sculpting, strand-based hair grooming, garment pattern design, and animation workflows into a single tool.",
+      "stack": "JavaScript, Three.js, Node.js",
+      "why_interesting": "It brings complex 3D character creation pipelines traditionally found in heavy desktop software directly into a web browser.",
+      "how_to_try": "Clone the repository, ensure you have Node.js 22.12 or newer installed, and run the project locally to open the editor in Chrome or Edge."
+    },
+    {
+      "name": "LewisOrton/tailremote",
+      "url": "https://github.com/LewisOrton/tailremote",
+      "description": "The fastest remote desktop. 0.5 MB native host (macOS · Windows · Linux), ultra-low-latency, butter smooth, over Tailscale & LAN.",
+      "language": "C",
+      "license": "AGPL-3.0",
+      "stars": 16313,
+      "stars_per_day": 720,
+      "created": "2026-12-02T11:33:28Z",
+      "last_push": "2026-12-21T16:55:03Z",
+      "what_it_does": "TailRemote is a high-performance remote desktop tool that streams hardware-accelerated HEVC video via peer-to-peer WebRTC over Tailscale or a local network. It features a compact native host application for macOS, Windows, and Linux.",
+      "stack": "C, WebRTC, WireGuard, Tailscale",
+      "why_interesting": "It achieves ultra-low-latency screen sharing using minimal system resources by leveraging existing modern browser capabilities and P2P networking.",
+      "how_to_try": "Download the native host for your operating system and connect from any supported browser or client device over your network or Tailscale."
+    }
+  ],
+  "window_start": "2026-12-24T11:29:38.397881+00:00",
+  "window_end": "2026-12-25T03:11:10.217498+00:00",
+  "sections": {
+    "ai": [],
+    "inventions": [],
+    "developer": [],
+    "security": [
+      {
+        "id": "8d26cf072eab",
+        "first_seen": "2026-12-24T14:46:16.516416+00:00",
+        "headline": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+        "date": "2026-12-24T13:02:50+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 7,
+        "score": 7.0,
+        "explanation": {
+          "headline": "PaperCut servers targeted in AI-assisted zero-day attacks",
+          "what_happened": "Hackers are using artificial intelligence tools to exploit vulnerabilities in PaperCut NG and MF servers. PaperCut stated that complex multi-step attacks are being developed and used. The company is warning customers to prepare for upcoming software patches.",
+          "why_it_matters": "Attackers are using advanced artificial intelligence techniques to quickly reverse engineer patches and weaponize fixes. This means software vulnerabilities can be exploited very fast after a fix is released.",
+          "how_it_works": "Artificial intelligence tools help attackers analyze compiled software or patches to find security flaws. This process is called reverse engineering, where code is broken down to understand how it works and how to bypass security controls.",
+          "real_use": "This technology or attack method applies to internet-facing printing and management servers used by various organizations.",
+          "industry_impact": "Software vendors are finding that automated bots can reverse engineer fixes within 24 to 48 hours.",
+          "for_you": "As a computer engineering student, you should study how automated tools and artificial intelligence impact software security and patch management cycles.",
+          "organisation": "PaperCut",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Zero-day",
+              "meaning": "A software vulnerability that is unknown to the vendor and has no official fix available yet."
+            },
+            {
+              "term": "Reverse engineer",
+              "meaning": "The process of analyzing compiled software to understand its design and find security flaws."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
+            "url": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+            "date": "2026-12-24T13:02:50+00:00",
+            "date_kind": "published",
+            "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "e72d009df64d",
+        "first_seen": "2026-12-24T14:46:16.516416+00:00",
+        "headline": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+        "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+        "date": "2026-12-24T13:46:56+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 6,
+        "relevance": 7,
+        "score": 6.4,
+        "explanation": {
+          "headline": "CSB Bank discloses cyberattack resulting in unauthorised customer transactions",
+          "what_happened": "CSB Bank disclosed unauthorised transactions in certain customer accounts due to a cyber incident. The bank temporarily suspended certain digital banking services as a precautionary measure. These services have now been restored.",
+          "why_it_matters": "It highlights the growing cybersecurity threats targeting India's banking and financial services ecosystem. Limited disclosures by affected institutions leave key questions about the scale of the incidents unanswered.",
+          "how_it_works": "A cyberattack involves unauthorized access to computer systems or networks. Attackers exploit vulnerabilities to bypass security controls and perform illicit actions like unauthorized transactions.",
+          "real_use": "Digital banking systems and financial platforms.",
+          "industry_impact": "The incident highlights the risks posed by unauthorised access and increasingly sophisticated cyber threats to digital financial infrastructure.",
+          "for_you": "As a computer engineering student, you can study network security and vulnerability assessment to help prevent such unauthorized access.",
+          "organisation": "CSB Bank",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "cyberattack",
+              "meaning": "An attempt by hackers to damage or gain unauthorized access to computer systems or networks."
+            },
+            {
+              "term": "digital banking services",
+              "meaning": "Banking services accessed and used by customers online."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Now, CSB Bank Hit With A Cyberattack With Customer Accounts Compromised",
+            "url": "https://inc42.com/buzz/now-csb-bank-hit-with-a-cyberattack-with-customer-accounts-compromised/",
+            "date": "2026-12-24T13:46:56+00:00",
+            "date_kind": "published",
+            "summary": "Adding to the ongoing trend of cyberattacks swarming India’s banking ecosystem, now CSB Bank has disclosed unauthorised transactions in certain…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "8453a75192e2",
+        "first_seen": "2026-12-25T03:11:10.217498+00:00",
+        "headline": "Singapore healthcare data breach impacts 1.1 million people",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "date": "2026-12-24T20:35:45+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 5,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Singapore healthcare data breach impacts 1.1 million people",
+          "what_happened": "NHG Health in Singapore reported a data breach that affected 1.1 million people. Threat actors accessed the customer relationship management system three times in August and September 2026.",
+          "why_it_matters": "The attack exposed personal information like names and contact details, and officials indicate that threat actors may have used AI tools.",
+          "how_it_works": "Attackers gained access through a feedback survey application by exploiting an application weakness and misusing a session key. This misuse allowed the attackers to blend their activity in with legitimate system access.",
+          "real_use": "The affected customer relationship management system is used to manage interactions with patients and residents through feedback surveys.",
+          "industry_impact": "AI-powered cyberattacks are making healthcare and public service systems increasingly vulnerable worldwide.",
+          "for_you": "You can study how session keys and CRM applications work to understand the vulnerabilities exploited in this incident.",
+          "organisation": "NHG Health",
+          "event_date": "2026-12-22",
+          "terms": [
+            {
+              "term": "CRM system",
+              "meaning": "Customer relationship management system is software used to manage interactions with patients and residents."
+            },
+            {
+              "term": "session key",
+              "meaning": "A session key is a unique piece of security information used to validate a user session during a single connection."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "Singapore healthcare data breach impacts 1.1 million people",
+            "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+            "date": "2026-12-24T20:35:45+00:00",
+            "date_kind": "published",
+            "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "a3b87378260d",
+        "first_seen": "2026-12-24T17:22:29.462238+00:00",
+        "headline": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+        "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+        "date": "2026-12-24T15:28:40+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 6,
+        "relevance": 8,
+        "score": 6.8,
+        "explanation": {
+          "headline": "MeitY proposes rules for AI agents making payments, sharing data",
+          "what_happened": "MeitY has flagged liability gaps around AI agents that can initiate payments and share personal data. The ministry released a consultation paper to seek stakeholder views on how to assign responsibility for AI actions. It also explores safeguards like verifiable agent identities and human approval for consequential actions.",
+          "why_it_matters": "It matters because it addresses security and accountability concerns as Indian fintech companies build infrastructure for agentic commerce. The rules could shape compliance responsibilities for businesses integrating third-party AI models.",
+          "how_it_works": "The proposed framework examines safeguards such as restricted permissions, action logs and verifiable agent identities. It suggests that responsibility across the AI value chain should depend on an actor's role, control and ability to prevent harm.",
+          "real_use": "This is used in agentic commerce where AI assistants discover products, build shopping carts and initiate transactions on behalf of users.",
+          "industry_impact": "This may bring additional compliance responsibilities for businesses integrating third-party AI models into their products.",
+          "for_you": "You can read the consultation paper and submit your comments or views to the ministry until January 31, 2027.",
+          "organisation": "MeitY",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "AI agent",
+              "meaning": "An artificial intelligence system that can initiate payments, share data and exercise consent on behalf of users."
+            },
+            {
+              "term": "Agentic commerce",
+              "meaning": "A system where AI assistants discover products, build shopping carts and initiate transactions on behalf of users."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "MeitY Proposes Rules For AI Agents Making Payments, Sharing Data",
+            "url": "https://inc42.com/buzz/meity-proposes-rules-for-ai-agents-making-payments-sharing-data/",
+            "date": "2026-12-24T15:28:40+00:00",
+            "date_kind": "published",
+            "summary": "The Ministry of Electronics and Information Technology (MeitY) has flagged potential liability gaps around AI agents that can initiate payments,…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "48f5d60bd27c",
+        "first_seen": "2026-12-24T14:46:16.516416+00:00",
+        "headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+        "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+        "date": "2026-12-24T13:33:06+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 6,
+        "relevance": 8,
+        "score": 6.8,
+        "explanation": {
+          "headline": "IT ministry proposes interoperability between WhatsApp and other messaging platforms",
+          "what_happened": "The Ministry of Electronics and Information Technology has proposed requiring online communication platforms to support interoperability. This proposal is part of a consultation paper outlining new obligations for digital platforms. Union IT Minister Ashwini Vaishnaw spoke about this at the launch of the paper.",
+          "why_it_matters": "Interoperability could help smaller messaging apps overcome adoption barriers by letting users communicate across different apps without forcing contacts to switch. The framework also aims to increase accountability and address cyber fraud, fake accounts, and online abuse.",
+          "how_it_works": "Interoperability lets users on different messaging networks send and receive messages directly with each other. This is typically achieved by using shared communication protocols and standardized application programming interfaces so independent systems can exchange data.",
+          "real_use": "This can be used to send messages from a smaller app like Zoho Arattai to a major platform like WhatsApp. It is also part of a broader framework covering user verification and AI content labelling.",
+          "industry_impact": "Messaging platforms operating in India may need to support cross-app communication and stronger user verification if the proposed framework becomes final.",
+          "for_you": "You can read the consultation paper and submit feedback before the consultation closes on January 31, 2027.",
+          "organisation": "Ministry of Electronics and Information Technology",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Interoperability",
+              "meaning": "The ability of different software systems or communication platforms to exchange information and work together."
+            },
+            {
+              "term": "Application programming interface",
+              "meaning": "A set of rules and tools that lets different software applications communicate with each other."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+            "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+            "date": "2026-12-24T13:33:06+00:00",
+            "date_kind": "published",
+            "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "b9bd44a3dc99",
+        "first_seen": "2026-12-24T14:46:16.516416+00:00",
+        "headline": "A Look At IPO-Bound Acko’s Board Room & Captable",
+        "url": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
+        "date": "2026-12-24T13:49:25+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 5,
+        "relevance": 7,
+        "score": 5.8,
+        "explanation": {
+          "headline": "Acko files draft IPO papers to raise funds",
+          "what_happened": "Insurtech major Acko has filed its draft IPO papers to raise 1,250 Cr rupees from the public market. Existing investors also intend to pare up to 1.9 Cr shares through an offer for sale. Acko plans to allocate a portion of the fresh issue proceeds to salaries for its product engineering, AI and technology development teams.",
+          "why_it_matters": "The company wants to strengthen the capital base and maintain solvency levels for its general and life insurance subsidiaries. It also highlights how tech startups are moving towards public markets.",
+          "how_it_works": "",
+          "real_use": "The raised capital will fund general and life insurance subsidiaries, technology development teams, and potential acquisitions.",
+          "industry_impact": "This move shows another major Indian insurtech startup preparing for a public market listing.",
+          "for_you": "The company has earmarked funds specifically for salaries of product engineering, AI, and technology development teams, which indicates future hiring in these technical roles.",
+          "organisation": "Acko",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "IPO",
+              "meaning": "Initial Public Offering is the process by which a private company offers its shares to the public for the first time."
+            },
+            {
+              "term": "Solvency ratio",
+              "meaning": "A key metric that measures a company's ability to meet its long-term debt obligations and financial duties."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "A Look At IPO-Bound Acko’s Board Room & Captable",
+            "url": "https://inc42.com/buzz/a-look-at-ipo-bound-ackos-board-room-captable/",
+            "date": "2026-12-24T13:49:25+00:00",
+            "date_kind": "published",
+            "summary": "Acko became the latest unicorn to join the long list of Indian startups making a beeline to the bourses. As…",
+            "popularity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "links_only": [
+    {
+      "headline": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "url": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
+      "source": "Hacker News"
+    }
+  ]
+}

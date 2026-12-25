@@ -1,5 +1,47 @@
 [
   {
+    "id": "0841acbf1d41",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "CloudSEK CEO alleges AI-driven attack campaign after exposing ransomware group",
+    "organisation": "CloudSEK"
+  },
+  {
+    "id": "9a93c60ea3ed",
+    "day": "2026-12-25",
+    "section": "ai",
+    "headline": "LLaVA-OneVision-2.5: towards codec-native full-frame-rate streaming Intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "804b34328b8b",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "A full 0-click AirDrop chain from a TLS bug",
+    "organisation": "Calif"
+  },
+  {
+    "id": "d35ba8c1bbe7",
+    "day": "2026-12-25",
+    "section": "developer",
+    "headline": "Roc v0.1 released, bringing pure functional programming and sans-io design",
+    "organisation": "Richard Feldman"
+  },
+  {
+    "id": "8453a75192e2",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Singapore healthcare data breach impacts 1.1 million people",
+    "organisation": "NHG Health"
+  },
+  {
+    "id": "3b50ed0b2a37",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Backdoor in upstream anacron since Dec 2025",
+    "organisation": "Google"
+  },
+  {
     "id": "8dd7c6bd49ee",
     "day": "2026-12-24",
     "section": "business",

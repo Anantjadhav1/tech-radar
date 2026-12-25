@@ -1,5 +1,632 @@
 [
   {
+    "id": "3ac282136ea0",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
+    "url": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/",
+    "date": "2026-12-25T02:07:17+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Delhi Police’s EoW Arrests FashionAndYou Cofounder Rahul Narvekar",
+        "url": "https://inc42.com/buzz/delhi-polices-eow-arrests-fashionandyou-cofounder-rahul-narvekar/",
+        "date": "2026-12-25T02:07:17+00:00",
+        "date_kind": "published",
+        "summary": "The Economic Offences Wing (EoW) of the Delhi Police has reportedly arrested FashionAndYou (now defunct) cofounder and former NDTV Commerce…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "07b3ae8cb014",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
+    "url": "https://yourstory.com/2026/12/taking-indian-businesses-global-manufacturing-strength-globally-recognised-brands",
+    "date": "2026-12-25T01:40:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Taking Indian businesses global: From manufacturing strength to globally-recognised brands",
+        "url": "https://yourstory.com/2026/12/taking-indian-businesses-global-manufacturing-strength-globally-recognised-brands",
+        "date": "2026-12-25T01:40:00+00:00",
+        "date_kind": "published",
+        "summary": "India’s next phase of export growth must go beyond manufacturing and sourcing to building globally recognised consumer brands. Ecommerce, policy support and stronger industry collaboration can help Indian businesses make that transition.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0841acbf1d41",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+    "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+    "date": "2026-12-25T01:17:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "CloudSEK CEO alleges AI-driven attack campaign after exposing ransomware group",
+      "what_happened": "Cybersecurity startup CloudSEK stated that a ransomware group named WhiteArmor launched an AI-driven cyberattack campaign against it. This happened after CloudSEK published a research report exposing the group's operations and private dashboard.",
+      "why_it_matters": "The attack highlights how ransomware groups can retaliate against security firms using automated cyberattacks to pressure them into deleting research.",
+      "how_it_works": "Ransomware groups use malicious software to encrypt files on target systems and demand payment for a decryption key. In some cases, flawed encryption or decryption routines can permanently destroy data instead of restoring it.",
+      "real_use": "This involves ransomware operations and cybersecurity investigations used to track digital extortion groups.",
+      "industry_impact": "Cybersecurity firms face increasing retaliation risks when they publish investigations into active ransomware affiliate groups.",
+      "for_you": "You can study how initial attack vectors and ransomware panels operate to understand modern threat intelligence.",
+      "organisation": "CloudSEK",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "ransomware",
+          "meaning": "A type of malicious software that locks or encrypts a victim's files until a ransom is paid."
+        },
+        {
+          "term": "dashboard",
+          "meaning": "An administrative interface used to monitor and manage system operations or data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+        "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+        "date": "2026-12-25T01:17:38+00:00",
+        "date_kind": "published",
+        "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6e1cf131048b",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+    "url": "https://arxiv.org/abs/2612.39800",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "From Parts to Sim: Bottom-Up Autoregressive Generation of Sim-Ready 3D Assets",
+        "url": "https://arxiv.org/abs/2612.39800",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "b3533e82ecad",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "url": "https://arxiv.org/abs/2612.32186",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+        "url": "https://arxiv.org/abs/2612.32186",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers.…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "9a93c60ea3ed",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "url": "https://arxiv.org/abs/2612.38897",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "LLaVA-OneVision-2.5: towards codec-native full-frame-rate streaming Intelligence",
+      "what_happened": "Researchers introduced LLaVA-OneVision-2.5, a family of multimodal models that unify offline and streaming video understanding. These models support full-frame-rate streaming at up to 30 fps using codec-based tokenization. The authors released their code, data, and model weights for future research.",
+      "why_it_matters": "This model processes dense visual inputs efficiently and maintains continuous perception during response generation. It achieves high scores on video benchmarks while using far fewer visual tokens.",
+      "how_it_works": "Adaptive Peak-Canvas uses coding costs from the video bitstream to select active blocks at each spatial location. A fork-and-commit duplex inference architecture lets the parent stream process incoming frames while a forked decoder generates a response. This response is later committed to the parent stream's memory.",
+      "real_use": "This technology is useful for computer-use agents, embodied AI, and robotics tasks that require high-frame-rate visual perception.",
+      "industry_impact": "OV2.5-9B outperforms several existing models on multiple offline and streaming video benchmarks.",
+      "for_you": "You can check the released code, data, and model weights to study how these multimodal streaming models work.",
+      "organisation": "",
+      "event_date": "2026-12-23",
+      "terms": [
+        {
+          "term": "Multimodal model",
+          "meaning": "An artificial intelligence model that can process and understand multiple types of information, such as text and video."
+        },
+        {
+          "term": "Tokenization",
+          "meaning": "The process of converting raw data into smaller pieces called tokens that a machine learning model can process."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.38897",
+        "https://arxiv.org/abs/2612.38897v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+        "url": "https://arxiv.org/abs/2612.38897",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "d1daeb225f8d",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "WorldVerse: Any Views To Compose, One World To Traverse",
+    "url": "https://arxiv.org/abs/2612.39578",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 12,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WorldVerse: Any Views To Compose, One World To Traverse",
+        "url": "https://arxiv.org/abs/2612.39578",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and…",
+        "popularity": 12
+      }
+    ]
+  },
+  {
+    "id": "8e7cdb5eafdb",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+    "url": "https://arxiv.org/abs/2612.39741",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+        "url": "https://arxiv.org/abs/2612.39741",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "aa8be406558d",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Omni-Agent: Harnessing Agents for Any Modality",
+    "url": "https://arxiv.org/abs/2612.35524",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Omni-Agent: Harnessing Agents for Any Modality",
+        "url": "https://arxiv.org/abs/2612.35524",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed.…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "63631329e789",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "In defense of OpenAI’s anti-capitalist poet AI agents",
+    "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "date": "2026-12-24T22:32:42+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+        "date": "2026-12-24T22:32:42+00:00",
+        "date_kind": "published",
+        "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "da84a6bfa3e7",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+    "date": "2026-12-24T21:58:46+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 187,
+    "section": "other",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+        "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+        "date": "2026-12-24T21:58:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 187
+      }
+    ]
+  },
+  {
+    "id": "804b34328b8b",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "A full 0-click AirDrop chain from a TLS bug",
+    "url": "https://calif.io/research/airdrop",
+    "date": "2026-12-24T21:42:31+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 168,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "A full 0-click AirDrop chain from a TLS bug",
+      "what_happened": "Researchers at Calif used a TLS bug fixed by Apple to build a full zero-click attack chain via AirDrop on iOS 27.3. The attack allows a laptop to pass as a phone's owner and send a malicious PDF that takes over the phone without any user interaction.",
+      "why_it_matters": "It shows how a network transport layer bug can be chained with other exploits to bypass security settings and compromise a device completely without user clicks.",
+      "how_it_works": "A TLS bug lets an attacker manipulate certificate parsing during a handshake. The first malformed certificate is dropped, and a valid certificate following it is read instead. This tricks the system into trusting the attacker.",
+      "real_use": "This research demonstrates potential security vulnerabilities in file sharing and network connections on mobile devices.",
+      "industry_impact": "It highlights the importance of rigorous security patching and vulnerability research in operating system firmware and cryptographic libraries.",
+      "for_you": "You can study how low-level certificate parsing errors lead to critical system compromises.",
+      "organisation": "Calif",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "TLS",
+          "meaning": "A security protocol used to encrypt data sent over the internet."
+        },
+        {
+          "term": "Kernel exploit",
+          "meaning": "Low-level code that takes advantage of an operating system kernel flaw to gain full control of a device."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "date": "2026-12-24T21:42:31+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 168
+      }
+    ]
+  },
+  {
+    "id": "d35ba8c1bbe7",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "date": "2026-12-24T20:40:16+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 103,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Roc v0.1 released, bringing pure functional programming and sans-io design",
+      "what_happened": "The new programming language Roc recently reached v0.1 after years of design and syntax changes. Created by Richard Feldman, Roc is a fast, functional language that enforces code purity through its compiler.",
+      "why_it_matters": "Enforced code purity and the separation of platforms from the core logic help prevent hidden side effects and make testing easier.",
+      "how_it_works": "Roc is a pure language where any function that causes a side effect must end with an exclamation mark. Because Roc has no ambient input/output capabilities, a platform written in a systems language must supply those functions. This design allows all pure logic to remain inside Roc while input/output operations are handled separately.",
+      "real_use": "This architecture is useful for building applications where deterministic simulation testing and verification are important.",
+      "industry_impact": "Other languages like Zig are also introducing explicit input/output interfaces to help separate side effects from pure logic.",
+      "for_you": "You can try out Roc by visiting its community resources or following the tutorial to write your own pure modules and platforms.",
+      "organisation": "Richard Feldman",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "side effects",
+          "meaning": "Changes to system state or interactions with the outside world, such as writing to a file or communicating over a network, that happen outside a function's local scope."
+        },
+        {
+          "term": "sans-io",
+          "meaning": "A programming model where pure functions and state machines handle core logic, while input and output operations are driven entirely at the topmost layers."
+        }
+      ],
+      "resources": [
+        "https://github.com/roc-lang/basic-cli"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Roc is sans-io",
+        "url": "https://arjunbajaj.com/roc-is-sans-io/",
+        "date": "2026-12-24T20:40:16+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 103
+      }
+    ]
+  },
+  {
+    "id": "8453a75192e2",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Singapore healthcare data breach impacts 1.1 million people",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "date": "2026-12-24T20:35:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 5,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Singapore healthcare data breach impacts 1.1 million people",
+      "what_happened": "NHG Health in Singapore reported a data breach that affected 1.1 million people. Threat actors accessed the customer relationship management system three times in August and September 2026.",
+      "why_it_matters": "The attack exposed personal information like names and contact details, and officials indicate that threat actors may have used AI tools.",
+      "how_it_works": "Attackers gained access through a feedback survey application by exploiting an application weakness and misusing a session key. This misuse allowed the attackers to blend their activity in with legitimate system access.",
+      "real_use": "The affected customer relationship management system is used to manage interactions with patients and residents through feedback surveys.",
+      "industry_impact": "AI-powered cyberattacks are making healthcare and public service systems increasingly vulnerable worldwide.",
+      "for_you": "You can study how session keys and CRM applications work to understand the vulnerabilities exploited in this incident.",
+      "organisation": "NHG Health",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "CRM system",
+          "meaning": "Customer relationship management system is software used to manage interactions with patients and residents."
+        },
+        {
+          "term": "session key",
+          "meaning": "A session key is a unique piece of security information used to validate a user session during a single connection."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "date": "2026-12-24T20:35:45+00:00",
+        "date_kind": "published",
+        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f09a159a07f6",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "url": "https://github.com/openai/codex/issues/70477",
+    "date": "2026-12-24T20:02:13+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 462,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+        "url": "https://github.com/openai/codex/issues/70477",
+        "date": "2026-12-24T20:02:13+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 462
+      }
+    ]
+  },
+  {
+    "id": "3b50ed0b2a37",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+    "date": "2026-12-24T19:48:05+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 360,
+    "section": "security",
+    "importance": 8,
+    "relevance": 9,
+    "score": 8.4,
+    "explanation": {
+      "headline": "Backdoor in upstream anacron since Dec 2025",
+      "what_happened": "Google Security found a backdoor in upstream Debian packages of anacron versions 2.3-46 through 2.3-53. The backdoor lets an attacker run a 4KB payload as the root user. The code was added to fix a bug while secretly hiding the backdoor.",
+      "why_it_matters": "It matters because a backdoor allows unauthorized users to gain high-level root access to affected systems. This compromises the overall security and integrity of systems running the vulnerable software.",
+      "how_it_works": "The backdoor checks if a specific temporary file exists and has a size of exactly 4KB. If it matches a hidden hash decoded from an error message, it executes the contents of the file as root. It also hides the malicious job from standard log messages to avoid detection.",
+      "real_use": "This was discovered during an audit of Debian packages and affects machines running the vulnerable versions of anacron.",
+      "industry_impact": "This discovery highlights ongoing security supply chain risks in open-source software packages.",
+      "for_you": "You can review the mailing list report to understand how security audits uncover hidden vulnerabilities in open-source codebases.",
+      "organisation": "Google",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Backdoor",
+          "meaning": "A hidden method that bypasses normal security controls to grant unauthorized access to a system."
+        },
+        {
+          "term": "Root",
+          "meaning": "The superuser account in Unix-like operating systems that has full administrative rights over the system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "date": "2026-12-24T19:48:05+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 360
+      }
+    ]
+  },
+  {
     "id": "23f1701a7ed4",
     "first_seen": "2026-12-24T20:19:18.872080+00:00",
     "headline": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
@@ -69,7 +696,7 @@
     "date": "2026-12-24T17:05:01+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 204,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -88,7 +715,38 @@
         "date": "2026-12-24T17:05:01+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 110
+        "popularity": 204
+      }
+    ]
+  },
+  {
+    "id": "06a21ec6709b",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "I built a live commentator for my kids' table hockey game",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+    "date": "2026-12-24T10:33:33+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 105,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "I built a live commentator for my kids' table hockey game",
+        "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
+        "date": "2026-12-24T10:33:33+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 105
       }
     ]
   },
@@ -100,7 +758,7 @@
     "date": "2026-12-24T07:18:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 109,
+    "popularity": 116,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -119,7 +777,7 @@
         "date": "2026-12-24T07:18:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 109
+        "popularity": 116
       }
     ]
   },
@@ -131,7 +789,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 12,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -150,7 +808,38 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single…",
-        "popularity": 4
+        "popularity": 12
+      }
+    ]
+  },
+  {
+    "id": "b38149132ea0",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+    "url": "https://arxiv.org/abs/2612.39594",
+    "date": "2026-12-24T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Asynchronous RL Done Right: Balance the Nodes Before Bounding Staleness",
+        "url": "https://arxiv.org/abs/2612.39594",
+        "date": "2026-12-24T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL…",
+        "popularity": 1
       }
     ]
   }

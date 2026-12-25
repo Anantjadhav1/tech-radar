@@ -121,7 +121,7 @@
     "date": "2026-12-24T15:42:51+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 306,
+    "popularity": 435,
     "section": "inventions",
     "importance": 3,
     "relevance": 4,
@@ -140,7 +140,7 @@
         "date": "2026-12-24T15:42:51+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 306
+        "popularity": 435
       }
     ]
   },
@@ -411,7 +411,7 @@
     "date": "2026-12-24T14:10:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 160,
+    "popularity": 183,
     "section": "developer",
     "importance": 5,
     "relevance": 9,
@@ -455,7 +455,7 @@
         "date": "2026-12-24T14:10:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 160
+        "popularity": 183
       }
     ]
   },
@@ -758,7 +758,7 @@
     "date": "2026-12-24T13:33:24+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 137,
+    "popularity": 146,
     "section": "developer",
     "importance": 3,
     "relevance": 4,
@@ -777,7 +777,7 @@
         "date": "2026-12-24T13:33:24+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 137
+        "popularity": 146
       }
     ]
   },
@@ -1456,7 +1456,7 @@
         "date": "2026-12-24T11:23:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 470
+        "popularity": 701
       }
     ]
   },
@@ -1561,7 +1561,7 @@
     "date": "2026-12-24T11:33:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 943,
+    "popularity": 1109,
     "section": "business",
     "importance": 8,
     "relevance": 7,
@@ -1601,7 +1601,7 @@
         "date": "2026-12-24T11:33:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 943
+        "popularity": 1109
       }
     ]
   },
@@ -1698,7 +1698,7 @@
     "date": "2026-12-24T11:07:04+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 163,
+    "popularity": 218,
     "section": "other",
     "importance": 3,
     "relevance": 4,
@@ -1717,7 +1717,7 @@
         "date": "2026-12-24T11:07:04+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 163
+        "popularity": 218
       }
     ]
   },
@@ -1814,7 +1814,7 @@
     "date": "2026-12-24T10:20:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 176,
+    "popularity": 228,
     "section": "inventions",
     "importance": 6,
     "relevance": 4,
@@ -1833,7 +1833,7 @@
         "date": "2026-12-24T10:20:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 176
+        "popularity": 228
       }
     ]
   },
@@ -2162,7 +2162,7 @@
     "date": "2026-12-24T08:12:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 253,
+    "popularity": 274,
     "section": "developer",
     "importance": 5,
     "relevance": 5,
@@ -2202,7 +2202,7 @@
         "date": "2026-12-24T08:12:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 253
+        "popularity": 274
       }
     ]
   },
@@ -2437,7 +2437,7 @@
     "date": "2026-12-24T06:01:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 669,
+    "popularity": 717,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
@@ -2481,7 +2481,7 @@
         "date": "2026-12-24T06:01:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 669
+        "popularity": 717
       }
     ]
   },
@@ -2707,6 +2707,17 @@
         "date_kind": "published",
         "summary": "TrainRadar is a Flightradar24-inspired platform for Indian trains. YC-backed founder Sarthak Aggarwal built it in a day using AI.",
         "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Flightradar24, but for Indian trains; Bringing men into the family planning conversation",
+        "url": "https://yourstory.com/2026/12/flightradar24-but-for-indian-trains-bringing-men-into-the-family-planning-conversation",
+        "date": "2026-12-25T02:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Launched on December 17, TrainRadar covers 12,411 train services and 8,414 railway stations across India at launch.",
+        "popularity": 0
       }
     ]
   },
@@ -2772,7 +2783,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 1,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -2791,7 +2802,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Most models that forecast what a soccer player will do with the ball treat the players as interchangeable: two players in the same spot get the same forecast, whoever they are. Most of the few that take identity into account do it through a player ID. An ID adds one dimension per player, so it needs a lot of data for every one of them and overfits when a season or two is all there is; it also says nothing about a player the model has not seen. We model the players as individual agents instead, each described by what he usually does and how well: a few statistics and ratings from his club…",
-        "popularity": 0
+        "popularity": 1
       }
     ]
   },
@@ -2803,7 +2814,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 1,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -2822,7 +2833,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Studies in economics and finance can use the same term for different quantities or agree on an estimate while sharing the assumption that governs its interpretation. The Economic and Financial Foundational Ontology (EFFO) connects economic propositions to their models, measurements and evidential warrants. It spans four foundations, eight core modules and 39 subject areas (1,905 classes, 493 object properties). An executable epistemic gate evaluates each proposed use of a finding, and an answer X-ray traces the decision to the exact wording it affects. We evaluated EFFO using OWL 2 DL…",
-        "popularity": 0
+        "popularity": 1
       }
     ]
   },
@@ -2921,7 +2932,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 190,
+    "popularity": 200,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -2965,7 +2976,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance and behavior. The agent can revisit the reference website throughout development but has no access to its source code. We evaluate reconstructions using 46,916 hidden tests covering page responses, visual fidelity, multi-step interactions, and state persistence across restarts. Across eight…",
-        "popularity": 190
+        "popularity": 200
       }
     ]
   },
@@ -2977,7 +2988,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 61,
+    "popularity": 63,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -2996,7 +3007,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal Large Language Models (MLLMs) trained on sequential tasks suffer from catastrophic forgetting. We study this problem in LoRA-based multimodal continual instruction tuning. By analyzing the diagonal Fisher information of LoRA parameters, we find that forgetting is amplified not merely by shared high-sensitivity parameters across tasks, but by the concentration of updates on those shared parameters, i.e., some tasks distribute their change uniformly across parameters, while others pack most of it into a narrow subset, causing disproportionate interference on the parameters that prior…",
-        "popularity": 61
+        "popularity": 63
       }
     ]
   },
@@ -3039,7 +3050,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 35,
+    "popularity": 37,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -3058,7 +3069,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Scalable pretraining and self-improvement of foundation models are promising approaches to embodied generalization, but current benchmarks rely on abundant task-specific fine-tuning that may mask or even harm generalization. In this work, we decompose embodied generalization into 10 controlled dimensions and introduce EmbodiGrade with three evaluation tracks for few-shot, zero-shot, and in-context learning (ICL). EmbodiGrade includes 568 laboratory tasks (EmbodiGrade-Lab) and 50 real-world work tasks (EmbodiGrade-Real), 95 of them demonstrated, spanning 45 actions over 416 objects, derived…",
-        "popularity": 35
+        "popularity": 37
       }
     ]
   },
@@ -3070,7 +3081,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3089,7 +3100,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Models for spatial intelligence are largely built per task, yet they share one computation: they encode images into a latent scene memory and read it out. Since many of these tasks depend on camera motion and metric 3D structure, we ask: can pose and geometry pretraining alone produce one memory that serves them all? We answer with Memor, in which any task can read the same memory with its own queries, ranging from 3D points and camera rays to language and noisy tokens for generation. The same weights build the memory offline over all views or online as views arrive. Memor keeps improving…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },
@@ -3101,7 +3112,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3120,7 +3131,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural weights. As a result, they struggle under viewpoint changes, physics-grounded edits, and multi-instruction edits, and leave errors hard to inspect or fix. In contrast, our core idea is to shift video editing from pixels to executable 3D scene code. Because code is structured, exact to compute, and the native language of…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -3189,7 +3200,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -3208,7 +3219,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot-use agents (RUAs) operate a robot in the way that computer-use agents operate a computer: a vision-language model observes the camera images and decides the next move. However, recent RUAs reason for thousands of tokens before every move, so a single round takes seconds even on a datacenter GPU. We present JevBot, an RUA built on a decision model that generates no text: in each round, it answers eight choice questions about the next keyframe of the arm in one forward pass, and a motion planner moves the arm there. To train a model that does not reason, we introduce robot-use…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -3251,7 +3262,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3270,7 +3281,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Memory allows LLM agents to carry experience from past interactions into new situations, where earlier successes and failures can inform their decisions. Yet many systems supply retrieved memories as context, leaving their influence on action selection to the model's interpretation. Memory used this way remains advisory, suggesting what to do without explicitly determining action admissibility or candidate values. We introduce Memory as Program (MemAP), a framework that expresses an agent's control policy through executable programs configured by accumulated experience. MemAP exposes memory…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -3344,7 +3355,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 7,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -3363,7 +3374,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging…",
-        "popularity": 5
+        "popularity": 7
       }
     ]
   },
@@ -3375,7 +3386,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 19,
+    "popularity": 21,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -3394,7 +3405,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Feed-forward novel view synthesis (NVS) generally follows two paradigms: explicit 3D Gaussian Splatting (3DGS) and latent NVS transformers. Although effective under sparse inputs, both degrade sharply as view density grows. Pixel-aligned 3DGS predicts redundant per-pixel primitives that amplify minor cross-view depth errors into double surfaces, floaters, and out-of-memory failures, whereas dense self-attention in latent NVS suffers quadratic slowdown and attention dilution. Existing compression strategies either rely on fixed anchor budgets and clean camera poses or rebuild target-aware…",
-        "popularity": 19
+        "popularity": 21
       }
     ]
   },
@@ -3468,7 +3479,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 52,
+    "popularity": 54,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -3513,7 +3524,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "As LLM-based agents take on long-horizon tasks in real-world environments, advancing the capability-safety frontier at compact model scales remains challenging. Stronger competence does not ensure safe execution, while safety alignment often incurs a safety tax of over-refusal and capability regressions. We introduce Agent-Venus, a family of intrinsically safe Mixture-of-Experts agents (Agent-Venus-125BA6B and Agent-Venus-35BA3B) spanning diverse agentic domains alongside corresponding execution and content safety. For capability construction, a tri-engine recursive self-improvement loop uses…",
-        "popularity": 52
+        "popularity": 54
       }
     ]
   },
@@ -3525,7 +3536,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 30,
+    "popularity": 31,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -3544,7 +3555,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot-use agents let an off-the-shelf language-model agent operate a robot through software, with no robot data and no training. A coding agent, however, owes much of its competence to its environment: a repository keeps what it has learned, and tests check a change before it ships. A robot's world offers neither and has no undo, so robot-use agents learn by trial and error on the robot and largely relearn in every task. We argue that the agent should grow its own world model while it acts, and present WorldRUA, which rehearses every program in this model and runs on the robot only the steps…",
-        "popularity": 30
+        "popularity": 31
       }
     ]
   },
@@ -3587,7 +3598,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 24,
+    "popularity": 26,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3606,7 +3617,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Simultaneous machine translation (SiMT) must balance translation quality against latency through irrevocable READ/WRITE decisions at every step. Adapting a large language model to this setting requires both suitable streaming supervision and effective optimization of conflicting objectives. We present Confucius4-T3PO, a text-to-text SiMT model trained through a two-stage pipeline. First, Sentence-wise Iterative Beam Search Segmentation (SIBS) constructs segment-aligned data using the target model itself as the translator. It combines latency-guided segmentation sampling with soft linguistic…",
-        "popularity": 24
+        "popularity": 26
       }
     ]
   },
@@ -3618,7 +3629,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3637,7 +3648,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Language agents are increasingly deployed in complex environments, and every deployment leaves behind trajectories. Rebuilding the environment for post-training, as reinforcement learning requires, is often impractical: it may be proprietary, involve real users, or be too expensive to run again. Environment-free learning, which improves an agent from these trajectories alone, is therefore an important problem. A natural approach is to relabel the trajectories: at every step, a teacher shows what should have been done, and the agent is trained to follow. In context distillation (CD) and…",
-        "popularity": 8
+        "popularity": 10
       }
     ]
   },
@@ -3742,7 +3753,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 154,
+    "popularity": 193,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -3787,7 +3798,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Long-term memory systems depend on memory writers to extract and organize important information from interaction history, yet a general-purpose LLM guided by prompts alone struggles to simultaneously control information completeness, structural consistency, and output cost. We present MemoraX-Text-Writer-1.0 (MemoraX W1), a family of dedicated memory-writing models built on Qwen3.5-9B, together with the EvalFramework end-to-end evaluation framework and the MemoraX-MemBench private benchmark. Our models use a unified five-field protocol to produce structured, traceable memories. A…",
-        "popularity": 154
+        "popularity": 193
       }
     ]
   },
@@ -3830,7 +3841,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 29,
+    "popularity": 31,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -3849,7 +3860,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we still lack a rigorous test of whether they can conduct end-to-end scientific discovery in human genetics. We introduce LiveGeneBench, a continuously extensible benchmark and standardized research environment that converts newly published wet-lab and clinical discoveries (2022-2026) into prospective agent tasks solved…",
-        "popularity": 29
+        "popularity": 31
       }
     ]
   },
@@ -3861,7 +3872,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 18,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3880,7 +3891,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A streaming omni interaction model (SOIM) processes audio, video, audio-visual, or text input chunk by chunk. After each chunk, the SOIM decides whether to reply in text or remain silent. Learning to stay silent for long intervals and respond proactively requires diverse, precisely annotated streaming data. For example, a user may ask a question long before it can be answered. A single user query can also prompt the model to respond multiple times. User queries vary widely in type and span a broad range of scenarios. Video and audio-visual recordings of such interactions are hard to obtain.…",
-        "popularity": 15
+        "popularity": 18
       }
     ]
   },
@@ -3923,7 +3934,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -3942,7 +3953,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning process. To address this gap, we propose a novel framework to align interpretable policies with human feedback during training. Our framework interleaves preference learning with an evolutionary algorithm, using updated preference estimates to guide the generation of better-aligned policies, and using newly-generated…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -3954,7 +3965,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3973,7 +3984,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can a language model learn a classification task from examples once and then classify new cases without reading those examples again? We train the Experience Updater, a 7.9-million-parameter network that predicts how each example should change one layer of a frozen language model. Ridge regression combines these predictions into a single update. With 32 examples per task, the updated model reaches 74.9% accuracy across 53 public tasks, a gain of 4.7 percentage points over prompting (95% interval 0.8 to 8.7). A linear classifier on features from the same layer reaches 77.8%, although it loses…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -4016,7 +4027,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 19,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -4035,7 +4046,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Post-training shapes LLM behavior, e.g., by aligning models with user preferences and scaling test-time compute through long reasoning trajectories. While post-training rarely teaches models new facts about the world, it might induce forgetting of factual knowledge acquired during pretraining. Previous studies of this phenomenon either rely on aggregate measures that mask individual facts or compare only two checkpoints. We propose a different way to approach this problem, investigating how the probability of recalling individual facts is altered across the entire post-training trajectory.…",
-        "popularity": 15
+        "popularity": 19
       }
     ]
   },
@@ -4078,7 +4089,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -4097,7 +4108,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
