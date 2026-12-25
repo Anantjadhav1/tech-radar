@@ -10,7 +10,7 @@
       "date": "2026-12-24T19:48:05+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 360,
+      "popularity": 362,
       "section": "security",
       "importance": 8,
       "relevance": 9,
@@ -50,7 +50,7 @@
           "date": "2026-12-24T19:48:05+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 360
+          "popularity": 362
         }
       ]
     },
@@ -62,7 +62,7 @@
       "date": "2026-12-24T11:33:09+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 1109,
+      "popularity": 1110,
       "section": "business",
       "importance": 8,
       "relevance": 7,
@@ -102,7 +102,7 @@
           "date": "2026-12-24T11:33:09+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 1109
+          "popularity": 1110
         }
       ]
     },
@@ -114,7 +114,7 @@
       "date": "2026-12-24T21:42:31+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 168,
+      "popularity": 171,
       "section": "security",
       "importance": 7,
       "relevance": 8,
@@ -154,7 +154,7 @@
           "date": "2026-12-24T21:42:31+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 168
+          "popularity": 171
         }
       ]
     },

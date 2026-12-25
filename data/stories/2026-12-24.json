@@ -121,7 +121,7 @@
     "date": "2026-12-24T15:42:51+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 435,
+    "popularity": 438,
     "section": "inventions",
     "importance": 3,
     "relevance": 4,
@@ -140,7 +140,7 @@
         "date": "2026-12-24T15:42:51+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 435
+        "popularity": 438
       }
     ]
   },
@@ -1561,7 +1561,7 @@
     "date": "2026-12-24T11:33:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1109,
+    "popularity": 1110,
     "section": "business",
     "importance": 8,
     "relevance": 7,
@@ -1601,7 +1601,7 @@
         "date": "2026-12-24T11:33:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1109
+        "popularity": 1110
       }
     ]
   },
@@ -1698,7 +1698,7 @@
     "date": "2026-12-24T11:07:04+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 218,
+    "popularity": 219,
     "section": "other",
     "importance": 3,
     "relevance": 4,
@@ -1717,7 +1717,7 @@
         "date": "2026-12-24T11:07:04+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 218
+        "popularity": 219
       }
     ]
   },

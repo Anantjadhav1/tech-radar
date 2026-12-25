@@ -121,7 +121,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -140,7 +140,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recent advances in 3D generation have enabled high-quality object synthesis, yet most generated assets remain static, limiting their use in physical simulation and embodied learning. A simulation-ready articulated asset must specify not only its geometry and appearance, but also how its components are organized, how they move, and which physical properties govern their interactions. Existing approaches often recover articulation after geometry generation or represent geometric parts and kinematic links at the same granularity, making it difficult to preserve fine details while maintaining a…",
-        "popularity": 1
+        "popularity": 5
       }
     ]
   },
@@ -152,7 +152,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -171,7 +171,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers.…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -238,7 +238,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -257,7 +257,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -269,7 +269,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -288,7 +288,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -362,7 +362,7 @@
     "date": "2026-12-24T21:58:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 187,
+    "popularity": 188,
     "section": "other",
     "importance": 3,
     "relevance": 2,
@@ -381,7 +381,7 @@
         "date": "2026-12-24T21:58:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 187
+        "popularity": 188
       }
     ]
   },
@@ -393,7 +393,7 @@
     "date": "2026-12-24T21:42:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 168,
+    "popularity": 171,
     "section": "security",
     "importance": 7,
     "relevance": 8,
@@ -433,7 +433,7 @@
         "date": "2026-12-24T21:42:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 168
+        "popularity": 171
       }
     ]
   },
@@ -551,7 +551,7 @@
     "date": "2026-12-24T20:02:13+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 462,
+    "popularity": 463,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -570,7 +570,7 @@
         "date": "2026-12-24T20:02:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 462
+        "popularity": 463
       }
     ]
   },
@@ -582,7 +582,7 @@
     "date": "2026-12-24T19:48:05+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 360,
+    "popularity": 362,
     "section": "security",
     "importance": 8,
     "relevance": 9,
@@ -622,7 +622,7 @@
         "date": "2026-12-24T19:48:05+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 360
+        "popularity": 362
       }
     ]
   },
