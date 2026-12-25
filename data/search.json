@@ -1,5 +1,26 @@
 [
   {
+    "id": "534b0d71c4bb",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Freenet 1.0 launches as a decentralized replacement for the World Wide Web",
+    "organisation": "Freenet"
+  },
+  {
+    "id": "73c26c288614",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Ladybird 2026.52.0 alpha release improves passwords, extensions and performance",
+    "organisation": "Ladybird"
+  },
+  {
+    "id": "b30b56a8af2d",
+    "day": "2026-12-26",
+    "section": "security",
+    "headline": "France suspends online fine payments after an unauthorised data processing system breach",
+    "organisation": "ANSSI"
+  },
+  {
     "id": "3b50ed0b2a37",
     "day": "2026-12-25",
     "section": "security",

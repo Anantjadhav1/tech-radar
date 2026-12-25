@@ -467,7 +467,7 @@
     "date": "2026-12-24T14:00:43+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 176,
+    "popularity": 232,
     "section": "security",
     "importance": 6,
     "relevance": 5,
@@ -518,7 +518,7 @@
         "date": "2026-12-25T11:12:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 176
+        "popularity": 232
       }
     ]
   },

@@ -1,0 +1,253 @@
+[
+  {
+    "id": "caba3f5246f7",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+    "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+    "date": "2026-12-25T19:58:31+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+        "url": "https://twitter.com/_sholtodouglas/status/2136543791209455758",
+        "date": "2026-12-25T19:58:31+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
+      }
+    ]
+  },
+  {
+    "id": "1fa3cb6dc776",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "Jev 1.16",
+    "url": "https://typesafe.ai/blog/jev-1-16",
+    "date": "2026-12-25T19:15:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 119,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Jev 1.16",
+        "url": "https://typesafe.ai/blog/jev-1-16",
+        "date": "2026-12-25T19:15:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 119
+      }
+    ]
+  },
+  {
+    "id": "534b0d71c4bb",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "date": "2026-12-25T18:01:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 551,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Freenet 1.0 launches as a decentralized replacement for the World Wide Web",
+      "what_happened": "Ian Clarke released Freenet 1.0. The network has been running for a year to fix bugs and improve performance.",
+      "why_it_matters": "It lets developers build real-time applications without central servers or creator control.",
+      "how_it_works": "Every user running a node contributes bandwidth, storage, and processing power. Together, these computers host every app on the network, and capacity grows as more people use an app.",
+      "real_use": "People are using it to build group chats, forums, games, and encrypted file transfer.",
+      "industry_impact": "This release provides a commitment to backwards compatibility for applications built on the network.",
+      "for_you": "You can try Freenet in your browser through a hosted gateway or download and run your own node.",
+      "organisation": "Freenet",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Node",
+          "meaning": "A computer that connects to a network and helps host or relay data."
+        },
+        {
+          "term": "Decentralized",
+          "meaning": "A system that runs on many computers instead of a single central server."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "date": "2026-12-25T18:01:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 551
+      }
+    ]
+  },
+  {
+    "id": "6a82966c513b",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "Inference Cooperative",
+    "url": "https://docs.inference.coop/",
+    "date": "2026-12-25T15:49:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 252,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Inference Cooperative",
+        "url": "https://docs.inference.coop/",
+        "date": "2026-12-25T15:49:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 252
+      }
+    ]
+  },
+  {
+    "id": "73c26c288614",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "date": "2026-12-25T14:05:26+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 111,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Ladybird 2026.52.0 alpha release improves passwords, extensions and performance",
+      "what_happened": "Ladybird released version 2026.52.0 alpha with updates for extensions, user interface and performance. The browser added support for Bitwarden autofill suggestions and sign-in prompts for password-protected sites. It also improved memory usage and fixed multiple bugs.",
+      "why_it_matters": "These changes make the browser more stable and usable for daily tasks like managing accounts and running extensions. Performance upgrades help the app use less memory and run faster.",
+      "how_it_works": "Browsers isolate web pages and extensions into separate processes to improve security and stability. Ladybird now cleans up JavaScript memory in smaller steps while the page is idle, which avoids long pauses. It also reuses open network connections when following links within a site to save time.",
+      "real_use": "You can use this browser version on Linux and macOS to browse the web, test extensions and join Microsoft Teams calls.",
+      "industry_impact": "This update shows steady progress in building an independent web browser from scratch.",
+      "for_you": "You can download the latest alpha release to test how a modern browser implements web standards and handles memory management.",
+      "organisation": "Ladybird",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Autofill",
+          "meaning": "A feature that automatically fills in form fields like usernames and passwords using saved data."
+        },
+        {
+          "term": "Sandboxed",
+          "meaning": "A security setup that isolates running programs or web pages from the rest of the system to prevent harmful actions."
+        }
+      ],
+      "resources": [
+        "https://github.com/LadybirdBrowser/ladybird"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+        "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+        "date": "2026-12-25T14:05:26+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 111
+      }
+    ]
+  },
+  {
+    "id": "b30b56a8af2d",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "France suspends online fine payments after ANSSI confirms compromise",
+    "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+    "date": "2026-12-25T12:52:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 148,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "France suspends online fine payments after an unauthorised data processing system breach",
+      "what_happened": "France stopped online fine payments on Amendes.gouv.fr on 2026-12-24 after a cybercrime site posted a 6.31 GB archive of fine and payment information. ANSSI, the French national cybersecurity agency, confirmed the compromise.",
+      "why_it_matters": "A massive dataset containing over 2.7 million fine references and payment records was leaked from a third-party payment provider system, raising risks of targeted phishing attacks.",
+      "how_it_works": "Attackers gained unauthorised access to an automated data processing system used by a third-party payment provider, extracting a database containing fine history and masked card numbers. The stolen data includes transaction references and partial card details, which can be combined with public fine numbers for social engineering.",
+      "real_use": "This incident shows how third-party payment and analytics vendors can become weak points in large public sector architectures.",
+      "industry_impact": "This breach highlights the security risks that external payment vendors introduce to critical government digital infrastructure.",
+      "for_you": "As a student, you should study how third-party vendor integrations expand the attack surface of web applications and learn to design secure boundary controls.",
+      "organisation": "ANSSI",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "Social engineering",
+          "meaning": "Manipulating people into giving up confidential information by tricking them through fraudulent messages."
+        },
+        {
+          "term": "Automated data processing system",
+          "meaning": "Any system or equipment that automatically processes digital data using programmed instructions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "France suspends online fine payments after ANSSI confirms compromise",
+        "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+        "date": "2026-12-25T12:52:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 148
+      }
+    ]
+  }
+]

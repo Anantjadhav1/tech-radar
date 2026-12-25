@@ -70,7 +70,7 @@
     "date": "2026-12-25T14:59:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 305,
+    "popularity": 483,
     "section": "security",
     "importance": 8,
     "relevance": 7,
@@ -113,7 +113,7 @@
         "date": "2026-12-25T14:59:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 305
+        "popularity": 483
       }
     ]
   },
@@ -125,7 +125,7 @@
     "date": "2026-12-25T14:24:43+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 168,
+    "popularity": 267,
     "section": "security",
     "importance": 7,
     "relevance": 7,
@@ -165,7 +165,7 @@
         "date": "2026-12-25T14:24:43+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 168
+        "popularity": 267
       }
     ]
   },
@@ -260,7 +260,7 @@
     "date": "2026-12-25T12:45:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 605,
+    "popularity": 799,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -279,7 +279,7 @@
         "date": "2026-12-25T12:45:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 605
+        "popularity": 799
       }
     ]
   },
@@ -862,7 +862,7 @@
     "date": "2026-12-25T05:54:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 103,
+    "popularity": 115,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -881,7 +881,7 @@
         "date": "2026-12-25T05:54:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 103
+        "popularity": 115
       }
     ]
   },
@@ -945,7 +945,7 @@
     "date": "2026-12-25T05:34:38+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1271,
+    "popularity": 1408,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -964,7 +964,7 @@
         "date": "2026-12-25T05:34:38+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1271
+        "popularity": 1408
       }
     ]
   },
@@ -1028,7 +1028,7 @@
     "date": "2026-12-25T04:43:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 149,
+    "popularity": 158,
     "section": "developer",
     "importance": 3,
     "relevance": 6,
@@ -1047,7 +1047,7 @@
         "date": "2026-12-25T04:43:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 149
+        "popularity": 158
       }
     ]
   },
@@ -1059,7 +1059,7 @@
     "date": "2026-12-25T03:05:17+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 206,
+    "popularity": 250,
     "section": "security",
     "importance": 8,
     "relevance": 7,
@@ -1099,7 +1099,7 @@
         "date": "2026-12-25T03:05:17+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 206
+        "popularity": 250
       }
     ]
   },
@@ -1111,7 +1111,7 @@
     "date": "2026-12-25T02:58:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 253,
+    "popularity": 271,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -1151,7 +1151,7 @@
         "date": "2026-12-25T02:58:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 253
+        "popularity": 271
       }
     ]
   },
@@ -1163,7 +1163,7 @@
     "date": "2026-12-25T02:49:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 179,
+    "popularity": 190,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -1182,7 +1182,7 @@
         "date": "2026-12-25T02:49:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 179
+        "popularity": 190
       }
     ]
   },
@@ -1339,7 +1339,7 @@
     "date": "2026-12-25T01:04:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 108,
+    "popularity": 111,
     "section": "business",
     "importance": 3,
     "relevance": 3,
@@ -1358,7 +1358,7 @@
         "date": "2026-12-25T01:04:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 108
+        "popularity": 111
       }
     ]
   },
@@ -1401,7 +1401,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 71,
+    "popularity": 72,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1420,7 +1420,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers.…",
-        "popularity": 71
+        "popularity": 72
       }
     ]
   },
@@ -1518,7 +1518,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 7,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1537,7 +1537,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vectors exhibit two properties that are especially important for merging: (i) apparent sparsity under low-precision representation, and (ii) substantial heterogeneity in update energy across experts. These properties make sparsification-based…",
-        "popularity": 4
+        "popularity": 7
       }
     ]
   },
@@ -1549,7 +1549,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 30,
+    "popularity": 31,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1568,7 +1568,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed.…",
-        "popularity": 30
+        "popularity": 31
       }
     ]
   },
@@ -1611,7 +1611,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1630,7 +1630,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1704,7 +1704,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 8,
     "section": "inventions",
     "importance": 3,
     "relevance": 4,
@@ -1723,7 +1723,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Dark matter direct-detection experiments reconstruct rare particle interactions from faint optical signals. In the PandaX-4T detector, the transverse position of an interaction is encoded in a secondary-scintillation (S2) light pattern that is sparsely and irregularly sampled by 169 top-array photomultiplier tubes, with inactive channels and incomplete coverage further degrading reconstruction near the detector wall. We introduce BambooSR, which formulates this readout as a continuous-field super-resolution problem. Rather than mapping sensor counts directly to a position, BambooSR…",
-        "popularity": 6
+        "popularity": 8
       }
     ]
   },
@@ -1735,7 +1735,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 7,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1754,7 +1754,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and…",
-        "popularity": 5
+        "popularity": 7
       }
     ]
   },
@@ -1828,7 +1828,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1847,7 +1847,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -1890,7 +1890,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 10,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1933,7 +1933,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
-        "popularity": 8
+        "popularity": 10
       }
     ]
   },
@@ -1945,7 +1945,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1964,7 +1964,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -1976,7 +1976,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 91,
+    "popularity": 96,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1995,7 +1995,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
-        "popularity": 91
+        "popularity": 96
       }
     ]
   },
@@ -2162,7 +2162,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2181,7 +2181,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },
@@ -2193,7 +2193,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 14,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -2212,7 +2212,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which…",
-        "popularity": 11
+        "popularity": 14
       }
     ]
   },
@@ -2224,7 +2224,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 12,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2243,7 +2243,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM…",
-        "popularity": 11
+        "popularity": 12
       }
     ]
   },
@@ -2317,7 +2317,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2336,7 +2336,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -2379,7 +2379,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 7,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2398,7 +2398,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, and can include the pretrained model (Base) as a zero-target boundary domain on unlabeled general…",
-        "popularity": 6
+        "popularity": 7
       }
     ]
   },
@@ -2596,7 +2596,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 24,
+    "popularity": 100,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -2615,7 +2615,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to…",
-        "popularity": 24
+        "popularity": 100
       }
     ]
   },
@@ -3126,7 +3126,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -3145,7 +3145,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A language model can be viewed as a latent-variable model that infers a latent state from the context and decodes the next token from it. Looped language models use looping as an inductive bias for this inference. They apply one block of layers to the latent state repeatedly, so that the state converges before the next token is decoded, in the hope of better reasoning. No matter how many rounds the loop runs, the state it converges to is a point estimate of the latent state. People, in contrast, are thought to hold a distribution over explanations of what they observe rather than a single…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -3157,7 +3157,7 @@
     "date": "2026-12-24T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3176,7 +3176,7 @@
         "date": "2026-12-24T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Disaggregated asynchronous RL (Async RL) assigns training and rollout to dedicated GPU nodes to reduce GPU idle time in LLM post-training. How stale data affects stability remains unclear. Prior work focuses on upper bounds such as maximum weight staleness (W_{max}), but staleness depends on how the train:rollout node ratio balances trainer consumption and rollout generation. We formalize how the node ratio shifts execution between train-bound and rollout-bound regimes and determines step time and staleness via a steady-state queueing relation, validating this analysis across 59 reasoning RL…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   }
