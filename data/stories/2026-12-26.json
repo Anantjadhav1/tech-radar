@@ -1,5 +1,47 @@
 [
   {
+    "id": "bfb4174cffae",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Study finds AI chatbots abandon safe medical advice when users push back",
+    "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+    "date": "2026-12-26T18:25:12+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 143,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "date": "2026-12-26T06:21:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 143
+      },
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+        "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+        "date": "2026-12-26T18:25:12+00:00",
+        "date_kind": "published",
+        "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "a6c1937354b3",
     "first_seen": "2026-12-26T16:41:24.779354+00:00",
     "headline": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
@@ -90,7 +132,7 @@
     "date": "2026-12-26T15:33:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 105,
+    "popularity": 387,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -109,7 +151,7 @@
         "date": "2026-12-26T15:33:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 105
+        "popularity": 387
       }
     ]
   },
@@ -121,7 +163,7 @@
     "date": "2026-12-26T15:29:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 108,
+    "popularity": 185,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -163,7 +205,7 @@
         "date": "2026-12-26T15:29:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 108
+        "popularity": 185
       }
     ]
   },
@@ -175,7 +217,7 @@
     "date": "2026-12-26T15:20:23+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 131,
+    "popularity": 231,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -194,7 +236,7 @@
         "date": "2026-12-26T15:20:23+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 131
+        "popularity": 231
       }
     ]
   },
@@ -289,7 +331,7 @@
     "date": "2026-12-26T13:08:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 182,
+    "popularity": 267,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -329,7 +371,7 @@
         "date": "2026-12-26T13:08:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 182
+        "popularity": 267
       }
     ]
   },
@@ -341,7 +383,7 @@
     "date": "2026-12-26T13:05:59+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 234,
+    "popularity": 292,
     "section": "business",
     "importance": 3,
     "relevance": 4,
@@ -360,7 +402,7 @@
         "date": "2026-12-26T13:05:59+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 234
+        "popularity": 292
       }
     ]
   },
@@ -538,7 +580,7 @@
     "date": "2026-12-26T10:26:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 172,
+    "popularity": 198,
     "section": "inventions",
     "importance": 4,
     "relevance": 6,
@@ -557,7 +599,7 @@
         "date": "2026-12-26T10:26:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 172
+        "popularity": 198
       }
     ]
   },
@@ -850,7 +892,7 @@
     "date": "2026-12-26T06:49:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 134,
+    "popularity": 154,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
@@ -869,38 +911,7 @@
         "date": "2026-12-26T06:49:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 134
-      }
-    ]
-  },
-  {
-    "id": "bfb4174cffae",
-    "first_seen": "2026-12-26T16:41:24.779354+00:00",
-    "headline": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "date": "2026-12-26T06:21:09+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 130,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-        "date": "2026-12-26T06:21:09+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 130
+        "popularity": 154
       }
     ]
   },
@@ -1037,7 +1048,7 @@
     "date": "2026-12-26T00:39:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 122,
+    "popularity": 130,
     "section": "inventions",
     "importance": 6,
     "relevance": 7,
@@ -1077,7 +1088,7 @@
         "date": "2026-12-26T00:39:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 122
+        "popularity": 130
       }
     ]
   },
@@ -1089,7 +1100,7 @@
     "date": "2026-12-26T00:37:41+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 126,
+    "popularity": 130,
     "section": "developer",
     "importance": 4,
     "relevance": 5,
@@ -1108,7 +1119,7 @@
         "date": "2026-12-26T00:37:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 126
+        "popularity": 130
       }
     ]
   },
@@ -1278,7 +1289,7 @@
     "date": "2026-12-25T23:17:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 234,
+    "popularity": 241,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -1318,7 +1329,7 @@
         "date": "2026-12-25T23:17:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 234
+        "popularity": 241
       }
     ]
   },
@@ -1330,7 +1341,7 @@
     "date": "2026-12-25T22:34:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 123,
+    "popularity": 132,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -1349,7 +1360,7 @@
         "date": "2026-12-25T22:34:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 123
+        "popularity": 132
       }
     ]
   },
@@ -1361,7 +1372,7 @@
     "date": "2026-12-25T21:29:57+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 786,
+    "popularity": 901,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -1380,7 +1391,7 @@
         "date": "2026-12-25T21:29:57+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 786
+        "popularity": 901
       }
     ]
   },

@@ -1,0 +1,369 @@
+[
+  {
+    "id": "9496f005bc56",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+    "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+    "date": "2026-12-26T17:48:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "India's enterprise AI market is projected to reach $71 Bn by 2030",
+      "what_happened": "India's enterprise AI market is projected to grow from $11 Bn in 2025 to $71 Bn by 2030. This growth is driven by businesses moving from AI experiments to actual production deployments.",
+      "why_it_matters": "Enterprise AI is expected to become the largest segment of India's overall AI market and will automate functions like customer support and financial operations.",
+      "how_it_works": "Model inference runs trained machine learning models on new data to make predictions or generate outputs. Businesses use these outputs to automate workflows, analyze data and handle customer interactions.",
+      "real_use": "Voice AI is used in the BFSI sector for banking and insurance applications, while other tools assist with healthcare claims processing and clinical record digitisation.",
+      "industry_impact": "Investors expect vertical AI solutions to create significant value, though converting pilots into production remains a key challenge.",
+      "for_you": "As a student, you can look into building specialised solutions for business workflows and learn about integrating AI models with legacy systems.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Enterprise AI",
+          "meaning": "Artificial intelligence solutions built specifically for businesses to automate tasks and improve operations."
+        },
+        {
+          "term": "Model inference",
+          "meaning": "The process of running a trained machine learning model to make predictions on new data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+        "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+        "date": "2026-12-26T17:48:00+00:00",
+        "date_kind": "published",
+        "summary": "With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2de508a847a2",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
+    "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
+    "date": "2026-12-26T17:35:19+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 1,
+    "relevance": 2,
+    "score": 1.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
+        "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
+        "date": "2026-12-26T17:35:19+00:00",
+        "date_kind": "published",
+        "summary": "Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "10e43b635ea7",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+    "date": "2026-12-26T16:49:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Orlando Health confirms disruptions caused by ARTEX cyberattack",
+      "what_happened": "Orlando Health confirmed that its recent disruptions were caused by an ARTEX cyberattack. The healthcare system had to take select technology systems offline to protect patients and employees.",
+      "why_it_matters": "This attack forced workers to switch to pen and paper and caused outages in patient portals and prescription systems.",
+      "how_it_works": "ARTEX is an artificial intelligence-powered penetration testing framework that uses AI agents to automate cyberattacks. It can discover vulnerabilities, exploit them, and steal data with minimal human intervention.",
+      "real_use": "It is used in healthcare systems and other sectors for malicious cyberattacks or security testing.",
+      "industry_impact": "Threat actors are using ARTEX to conduct attacks worldwide against government, healthcare, technology, defense, and financial sectors.",
+      "for_you": "As a computer engineering student, you can study how automated penetration testing frameworks operate and learn about zero-trust security principles to secure networks.",
+      "organisation": "Orlando Health",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems able to perform tasks that normally require human intelligence."
+        },
+        {
+          "term": "Penetration testing",
+          "meaning": "An authorized simulated cyberattack on a computer system to evaluate its security."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+        "date": "2026-12-26T16:49:38+00:00",
+        "date_kind": "published",
+        "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c91c090a9af2",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "date": "2026-12-26T16:19:19+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 491,
+    "section": "ai",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.0,
+    "explanation": {
+      "headline": "Small open-weight AI models lag behind the frontier by about 11 months",
+      "what_happened": "Open-weight artificial intelligence models with fewer than 40 billion parameters reach the performance level of overall frontier models after an average lag of 11.2 months. Meta released Muse Glimmer 1.5 on December 18, 2026, setting a new performance record in this small size category.",
+      "why_it_matters": "Developers can run advanced artificial intelligence capabilities locally on developer laptops instead of relying only on cloud servers. However, small models still perform poorly on tasks that require storing many facts offline.",
+      "how_it_works": "Architectural improvements like multi-token prediction and sparse attention reduce compute and memory costs. Offloaded n-gram lookup tables move common token sequences to system RAM or SSD storage to save space for model weights.",
+      "real_use": "Models under 40 billion parameters can run on a 48GB MacBook Pro with a context window of at least 256,000 tokens for local coding tasks.",
+      "industry_impact": "The performance gap between small open-weight models and the broader artificial intelligence frontier is widening over time.",
+      "for_you": "You can download open-weight models from platforms like Hugging Face and run them locally on a machine with enough memory to test coding agents.",
+      "organisation": "Epoch AI",
+      "event_date": "2026-12-18",
+      "terms": [
+        {
+          "term": "Open-weight model",
+          "meaning": "An artificial intelligence model whose internal parameter weights are publicly available for anyone to download and run."
+        },
+        {
+          "term": "Context window",
+          "meaning": "The maximum amount of text data an artificial intelligence model can process at one time."
+        }
+      ],
+      "resources": [
+        "https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX",
+        "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+        "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "date": "2026-12-26T16:19:19+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 491
+      }
+    ]
+  },
+  {
+    "id": "fe92f5c4f1f6",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "The bitter lesson of biology: Compute doesn’t always win",
+    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "date": "2026-12-26T14:51:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 131,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The bitter lesson of biology: Compute doesn’t always win",
+        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+        "date": "2026-12-26T14:51:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 131
+      }
+    ]
+  },
+  {
+    "id": "722baed1ab40",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+    "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+    "date": "2026-12-26T14:19:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 143,
+    "section": "inventions",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
+        "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
+        "date": "2026-12-26T14:19:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 143
+      }
+    ]
+  },
+  {
+    "id": "eb1e5ff18b07",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "Govt proposes interoperability, portability in messaging apps, verification of online accounts",
+    "url": "https://yourstory.com/2026/12/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts",
+    "date": "2026-12-26T06:41:32+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Indian government proposes messaging app interoperability and user verification",
+      "what_happened": "The Indian government has released a consultation paper on online safety for citizens. It proposes that messaging apps allow interoperability and portability, and that they verify users to remove fake accounts.",
+      "why_it_matters": "This proposal aims to stop spam, digital frauds, and fake accounts by making it easier to identify users. It also helps different communication platforms work together.",
+      "how_it_works": "Interoperability means different software systems can exchange data and communicate with each other. Portability lets users move their data or switch services easily, similar to mobile number portability.",
+      "real_use": "A user on WhatsApp could send a message to someone on another platform like Zoho.",
+      "industry_impact": "Online platforms may need to change their systems to comply with new verification and interoperability rules.",
+      "for_you": "You can read the consultation paper to understand the upcoming rules for building and managing communication software in India.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Interoperability",
+          "meaning": "The ability of different computer systems or software to communicate and exchange data with each other."
+        },
+        {
+          "term": "Portability",
+          "meaning": "The ability to easily move between different service providers without losing your core account details or access."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Govt proposes interoperability, portability in messaging apps, verification of online accounts",
+        "url": "https://yourstory.com/2026/12/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts",
+        "date": "2026-12-26T06:41:32+00:00",
+        "date_kind": "published",
+        "summary": "Telecom operators have also been demanding compliance by online messaging and calling apps, as it is binding on them, but online platforms have opposed it.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cee2e49c6447",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "Pill designed to remove radioactive metals well tolerated in first human trial",
+    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+    "date": "2026-12-26T00:31:37+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 141,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+        "date": "2026-12-26T00:31:37+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 141
+      }
+    ]
+  },
+  {
+    "id": "4c9651b77595",
+    "first_seen": "2026-12-26T20:30:51.377781+00:00",
+    "headline": "Roughly Here: Finds where you are from network delay alone",
+    "url": "https://roughlyhere.com/",
+    "date": "2026-12-25T20:55:43+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Roughly Here: Finds where you are from network delay alone",
+        "url": "https://roughlyhere.com/",
+        "date": "2026-12-25T20:55:43+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
+      }
+    ]
+  }
+]

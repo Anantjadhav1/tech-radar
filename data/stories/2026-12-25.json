@@ -1423,7 +1423,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 75,
+    "popularity": 76,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1442,7 +1442,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers.…",
-        "popularity": 75
+        "popularity": 76
       }
     ]
   },
@@ -1509,7 +1509,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 36,
+    "popularity": 37,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1528,7 +1528,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generative world modeling transforms limited observations into a coherent 3D world for traversal across sparse views, continuous trajectories, and multiple routes. View-based models synthesize separated views without guaranteeing trajectory smoothness, whereas trajectory-based video models waste computation on transition frames and weaken consistency across routes and revisits. We introduce WorldVerse, a versatile video-diffusion world model unifying precise camera control, flexible view organization, and consistent cross-view synthesis through three designs. First, frame-wise VAE latents and…",
-        "popularity": 36
+        "popularity": 37
       }
     ]
   },
@@ -1571,7 +1571,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 62,
+    "popularity": 64,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1590,7 +1590,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed.…",
-        "popularity": 62
+        "popularity": 64
       }
     ]
   },
@@ -1602,7 +1602,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1621,7 +1621,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "LLMs increasingly help both write and review scientific papers. This overlap raises a fairness question: do LLM reviewers favor LLM-rewritten manuscripts over human-written versions of the same work? Such a preference could disadvantage authors who do not use LLMs, even when the science is unchanged. A deeper concern is whether the response persists when a rewrite goes beyond the source evidence. We introduce AIRBench, a matched benchmark built from 117 accepted papers whose arXiv sources predate ChatGPT and serve as human-written proxies. From each source manuscript (H), we independently…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -1757,7 +1757,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1776,7 +1776,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -1967,7 +1967,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1986,7 +1986,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the…",
-        "popularity": 8
+        "popularity": 10
       }
     ]
   },
@@ -1998,7 +1998,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 140,
+    "popularity": 142,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2017,7 +2017,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
-        "popularity": 140
+        "popularity": 142
       }
     ]
   },
@@ -2029,7 +2029,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "inventions",
     "importance": 4,
     "relevance": 5,
@@ -2048,7 +2048,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -2091,7 +2091,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 32,
+    "popularity": 34,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2110,7 +2110,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve…",
-        "popularity": 32
+        "popularity": 34
       }
     ]
   },
@@ -2122,7 +2122,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2141,7 +2141,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly…",
-        "popularity": 4
+        "popularity": 5
       }
     ]
   },
@@ -2153,7 +2153,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2172,7 +2172,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -2246,7 +2246,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2265,7 +2265,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -2308,7 +2308,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 29,
+    "popularity": 32,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2327,7 +2327,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely…",
-        "popularity": 29
+        "popularity": 32
       }
     ]
   },
@@ -2370,7 +2370,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 47,
+    "popularity": 48,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2389,7 +2389,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized…",
-        "popularity": 47
+        "popularity": 48
       }
     ]
   },
@@ -2432,7 +2432,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 19,
+    "popularity": 20,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2451,7 +2451,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action…",
-        "popularity": 19
+        "popularity": 20
       }
     ]
   },
@@ -2587,7 +2587,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -2606,7 +2606,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -2618,7 +2618,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 177,
+    "popularity": 180,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -2637,7 +2637,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to…",
-        "popularity": 177
+        "popularity": 180
       }
     ]
   },

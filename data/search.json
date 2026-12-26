@@ -1,5 +1,33 @@
 [
   {
+    "id": "9496f005bc56",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "India's enterprise AI market is projected to reach $71 Bn by 2030",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "10e43b635ea7",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Orlando Health confirms disruptions caused by ARTEX cyberattack",
+    "organisation": "Orlando Health"
+  },
+  {
+    "id": "c91c090a9af2",
+    "day": "2026-12-27",
+    "section": "ai",
+    "headline": "Small open-weight AI models lag behind the frontier by about 11 months",
+    "organisation": "Epoch AI"
+  },
+  {
+    "id": "eb1e5ff18b07",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "Indian government proposes messaging app interoperability and user verification",
+    "organisation": ""
+  },
+  {
     "id": "8b6ae4c25598",
     "day": "2026-12-26",
     "section": "business",
