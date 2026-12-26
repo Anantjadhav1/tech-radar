@@ -467,7 +467,7 @@
     "date": "2026-12-24T14:00:43+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 238,
+    "popularity": 249,
     "section": "security",
     "importance": 6,
     "relevance": 5,
@@ -518,7 +518,7 @@
         "date": "2026-12-25T11:12:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 238
+        "popularity": 249
       }
     ]
   },
@@ -799,12 +799,12 @@
     "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
     "date": "2026-12-24T13:33:06+00:00",
     "date_kind": "published",
-    "support": "single",
+    "support": "multiple",
     "popularity": 0,
     "section": "business",
     "importance": 6,
     "relevance": 8,
-    "score": 6.8,
+    "score": 7.3,
     "explanation": {
       "headline": "IT ministry proposes interoperability between WhatsApp and other messaging platforms",
       "what_happened": "The Ministry of Electronics and Information Technology has proposed requiring online communication platforms to support interoperability. This proposal is part of a consultation paper outlining new obligations for digital platforms. Union IT Minister Ashwini Vaishnaw spoke about this at the launch of the paper.",
@@ -840,6 +840,17 @@
         "date": "2026-12-24T13:33:06+00:00",
         "date_kind": "published",
         "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Govt proposes interoperability, portability in messaging apps, verification of online accounts",
+        "url": "https://yourstory.com/2026/12/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts",
+        "date": "2026-12-26T06:41:32+00:00",
+        "date_kind": "published",
+        "summary": "Telecom operators have also been demanding compliance by online messaging and calling apps, as it is binding on them, but online platforms have opposed it.",
         "popularity": 0
       }
     ]

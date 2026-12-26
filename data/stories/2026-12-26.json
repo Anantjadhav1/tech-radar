@@ -1,5 +1,349 @@
 [
   {
+    "id": "99440fe61834",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "2026: The Year Travel Tech Went Off The Beaten Track",
+    "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
+    "date": "2026-12-26T09:24:06+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "2026: The Year Travel Tech Went Off The Beaten Track",
+        "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
+        "date": "2026-12-26T09:24:06+00:00",
+        "date_kind": "published",
+        "summary": "If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d6bdd707662e",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
+    "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+    "date": "2026-12-26T09:09:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
+        "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+        "date": "2026-12-26T09:09:45+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru-based fintech startup Tradomate has raised $2.5 million in a seed funding round led by Roots Ventures, with participation from Antler, Aashish Sommaiyaa, Akshaye Widhani, CEO of Yash Raj Films, Susmit Patodia, Nikhil Shettar and Jasmine Sarupria. The startup had previously raised $500,000 in a pre-seed round from Antler in January 2025. It has also secured a SEBI stockbroker registration through its subsidiary, Tradomate Broking. The fresh capital will be used to build stockbroking infrastructure and expand its product and engineering teams, Tradomate said in a press release.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0174636d21f1",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+    "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+    "date": "2026-12-26T08:40:37+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "MapmyIndia asks government to act over WhatsApp leaving out Mappls",
+      "what_happened": "MapmyIndia joint managing director Rohan Verma asked the government to step in because WhatsApp does not include Mappls in its location-sharing options. Verma stated that WhatsApp supports Google Maps and Apple Maps while leaving out Mappls. He asked Union IT Minister Ashwini Vaishnaw for a fair playing field.",
+      "why_it_matters": "This complaint adds to criticism against Meta for limiting competing services and rival artificial intelligence assistants on WhatsApp.",
+      "how_it_works": "Mapping integrations let messaging apps pass location coordinates to external navigation tools so users can get directions. Software developers use application programming interfaces to connect different apps and services together.",
+      "real_use": "Users can open shared locations in chats and get directions using integrated mapping services.",
+      "industry_impact": "WhatsApp faces increased scrutiny from regulators and competitors over how it restricts third-party services and access.",
+      "for_you": "As a computer engineering student, you can study how application programming interfaces allow different software systems to communicate and share data securely.",
+      "organisation": "MapmyIndia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Application programming interface",
+          "meaning": "A set of rules and tools that lets different software applications communicate with each other."
+        },
+        {
+          "term": "Interoperability",
+          "meaning": "The ability of different computer systems or software to exchange and make use of information."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+        "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+        "date": "2026-12-26T08:40:37+00:00",
+        "date_kind": "published",
+        "summary": "MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp’s alleged exclusion of Mappls from its location-sharing choices. His…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "aab6a871870c",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+    "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+    "date": "2026-12-26T08:14:39+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Skyroot targets 40 rockets a year with new Tirupati campus",
+      "what_happened": "Skyroot Aerospace has started work on its Xpanse rocket manufacturing and testing campus in Tirupati. The 300-acre facility will help the startup scale annual production capacity to 40 Vikram rockets. Andhra Pradesh chief minister N Chandrababu Naidu laid the foundation stone for the campus.",
+      "why_it_matters": "This large manufacturing facility helps the company scale up production and supports the development of reusable launch vehicles. It will also create hundreds of high-tech jobs in the region.",
+      "how_it_works": "Modular launch vehicles use interchangeable stages and components to build different rocket configurations based on payload needs. Cryogenic engines use supercooled liquid propellants like liquid oxygen and liquid hydrogen to provide high thrust efficiency for upper stages.",
+      "real_use": "The facility is used to manufacture, assemble, and test Vikram rockets for the global small satellite market.",
+      "industry_impact": "The project contributes to the growth of India's spacetech sector, which saw increased funding and investments in reusable rocket development.",
+      "for_you": "As a computer engineering student, you can watch for high-tech job opportunities at growing spacetech startups as they expand their manufacturing and software systems.",
+      "organisation": "Skyroot Aerospace",
+      "event_date": "2026-12-25",
+      "terms": [
+        {
+          "term": "low Earth orbit",
+          "meaning": "An Earth-centered orbit with an altitude of 2,000 km or less, commonly used for satellites."
+        },
+        {
+          "term": "cryogenic engine",
+          "meaning": "A rocket engine that uses propellants stored at extremely low temperatures in liquid form."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+        "date": "2026-12-26T08:14:39+00:00",
+        "date_kind": "published",
+        "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "faacd0920ced",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+    "date": "2026-12-26T08:09:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Bengaluru draws half of India's artificial intelligence startup funding",
+      "what_happened": "Bengaluru attracted 52% of the funding for India's artificial intelligence startups between January 2020 and September 2026. The city hosted 150 of the 279 artificial intelligence native startups tracked in a report by Inc42. Major funding rounds included companies such as Sarvam AI, Emergent, and Ema.",
+      "why_it_matters": "Funding concentration shows where capital flows, but experts warn that startups must move from building technology to finding paying customers. Investors also note that high local competition for engineers can increase hiring costs.",
+      "how_it_works": "",
+      "real_use": "Artificial intelligence startups use local networks in Bengaluru to connect with investors and early customers. Other cities like Pune and Hyderabad offer proximity to manufacturing, healthcare, and pharmaceutical industries.",
+      "industry_impact": "India's artificial intelligence market could reach $160 billion by 2031, with enterprise applications driving the most value.",
+      "for_you": "As a computer engineering student, you can look for career opportunities in artificial intelligence startups while noting that companies in different cities offer varying access to talent, customers, and engineering depth.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence startup",
+          "meaning": "A newly formed company that builds products or services centered around artificial intelligence technologies."
+        },
+        {
+          "term": "enterprise artificial intelligence",
+          "meaning": "Artificial intelligence software and systems designed to solve business problems for large organizations."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+        "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+        "date": "2026-12-26T08:09:38+00:00",
+        "date_kind": "published",
+        "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9479b1001d80",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+    "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+    "date": "2026-12-26T06:59:21+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.9,
+    "explanation": {
+      "headline": "CRED wins RBI approval to fully acquire Newtap Finance",
+      "what_happened": "CRED received approval from the Reserve Bank of India to buy the remaining 74.78 percent stake in Newtap Finance. The parent company of CRED, Dreamplug Technologies, will acquire the stake through secondary share purchases and primary subscription to fresh equity shares. This transaction will make Newtap Finance a wholly owned subsidiary.",
+      "why_it_matters": "This gives CRED direct control over lending operations and cuts its reliance on outside partners. It helps CRED grow its credit business and keep more lending revenue.",
+      "how_it_works": "",
+      "real_use": "Newtap Finance provides retail loans through digital channels and co-lending arrangements.",
+      "industry_impact": "The acquisition lets the fintech scale its lending business independently.",
+      "for_you": "You can study how fintech companies integrate non-banking financial companies to manage credit operations in-house.",
+      "organisation": "CRED",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "NBFC",
+          "meaning": "A non-banking financial company provides banking services without holding a banking license."
+        },
+        {
+          "term": "Stake",
+          "meaning": "A stake is a share or financial interest in a company."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+        "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+        "date": "2026-12-26T06:59:21+00:00",
+        "date_kind": "published",
+        "summary": "CRED has received approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, paving the way for the fintech to make the non-banking financial company (NBFC) its wholly owned subsidiary. According to a joint public notice published by Newtap Finance and Dreamplug Technologies (DTPL), the parent entity of CRED, DTPL proposes to acquire the stake through a combination of secondary share purchases from existing shareholders and a primary subscription to fresh equity shares. CRED currently holds a 25.22% stake in Newtap Finance. Upon completion of the…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+        "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+        "date": "2026-12-26T09:19:02+00:00",
+        "date_kind": "published",
+        "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9f21f41d03c0",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+    "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+    "date": "2026-12-26T03:30:11+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 4.3,
+    "explanation": {
+      "headline": "Nineteen Indian startups raised 197.6 million dollars in funding",
+      "what_happened": "Nineteen Indian startups raised a total of $197.6 million across 19 funding rounds. The ecosystem also recorded five key appointments, four fund launches, and one shutdown.",
+      "why_it_matters": "Startup funding data shows where money flows in the technology sector. This information helps students understand market trends and industry demand.",
+      "how_it_works": "Venture capital firms invest money into early and growth-stage companies in exchange for equity shares. Startups use this capital to scale operations, build products, and hire engineering talent.",
+      "real_use": "This funding activity supports various sectors including healthtech, artificial intelligence, and electric vehicles across India.",
+      "industry_impact": "Total weekly startup funding declined by 41.9% compared to the previous week.",
+      "for_you": "As an engineering student, tracking which sectors receive funding can help you identify high-demand skills and potential job opportunities in emerging startups.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Venture capital",
+          "meaning": "A form of private equity where investors fund startup companies with high growth potential."
+        },
+        {
+          "term": "Equity",
+          "meaning": "The value of shares issued by a company."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+        "date": "2026-12-26T05:02:16+00:00",
+        "date_kind": "published",
+        "summary": "This week, 19 Indian startups raised a total of $197.6 million across 6 growth-stage, 12 early-stage and 1 undisclosed funding round. The ecosystem also witnessed 5 key appointments, 4 fund launches and one shutdown. In comparison, 28 startups raised $340 million in the previous week. [ Growth-stage deals ] Growth-stage startups raised $180.5 million across six deals this week. Mumbai-based healthtech startup Traya secured $54 million in a Series C funding round led by Verlinest. Ice cream maker Hocco raised $49.5 million in a Series D round from existing investor Sofina. Kitchenware brand…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+        "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+        "date": "2026-12-26T03:30:11+00:00",
+        "date_kind": "published",
+        "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "7b7daa85fb7b",
     "first_seen": "2026-12-26T03:25:48.397292+00:00",
     "headline": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
@@ -58,6 +402,91 @@
         "date_kind": "published",
         "summary": "In this photo essay from the Nita Mukesh Ambani Cultural Centre in Mumbai, we showcase artistic highlights from the ongoing exhibition.",
         "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b4a4c1761553",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Dolphin Progress Release 2612",
+    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "date": "2026-12-26T00:37:41+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dolphin Progress Release 2612",
+        "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "date": "2026-12-26T00:37:41+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
+      }
+    ]
+  },
+  {
+    "id": "f3b554de039a",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Bash is the only tool a coding agent needs",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "date": "2026-12-26T00:25:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "New tests show coding agents work well using only bash",
+      "what_happened": "A test shows that modern coding agents can complete tasks successfully using only the bash tool instead of separate read, write and edit tools. Removing those extra tools reduced input tokens across all tested tasks, while also lowering overall steps, time and cost.",
+      "why_it_matters": "Using fewer tools reduces the amount of text the model has to read at each step, which saves time and money. It also shows that recent models are smart enough to handle file editing directly through the command line.",
+      "how_it_works": "A coding agent is an AI system that writes and runs software by calling different tools provided to it. The agent interacts with the computer shell to run commands, create files and modify code. A bash shell processes text commands, allowing the model to perform file operations without dedicated editing functions.",
+      "real_use": "This setup is used in coding agents that help developers write features and fix bugs in a codebase.",
+      "industry_impact": "Coding agent developers may remove redundant file management tools to make AI models faster and cheaper to run.",
+      "for_you": "You can try building your own coding workflow with fewer tools or check the open source repository to see how the agent handles tasks.",
+      "organisation": "ytimesy",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "input tokens",
+          "meaning": "Input tokens are the pieces of text, such as instructions and tool lists, that an AI model reads before each step."
+        },
+        {
+          "term": "bash",
+          "meaning": "Bash is a command processor that lets users type shell commands to run programs and manage files."
+        }
+      ],
+      "resources": [
+        "https://github.com/y-times-y/ytimesy"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Bash is the only tool a coding agent needs",
+        "url": "https://ytimesy.com/blog/bash-only",
+        "date": "2026-12-26T00:25:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
       }
     ]
   },
@@ -173,7 +602,7 @@
     "date": "2026-12-25T23:17:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 105,
+    "popularity": 199,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -213,7 +642,38 @@
         "date": "2026-12-25T23:17:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 105
+        "popularity": 199
+      }
+    ]
+  },
+  {
+    "id": "bb1fcce86982",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "150 Years of the Telephone",
+    "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+    "date": "2026-12-25T22:34:07+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 103,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "150 Years of the Telephone",
+        "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+        "date": "2026-12-25T22:34:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 103
       }
     ]
   },
@@ -225,7 +685,7 @@
     "date": "2026-12-25T21:29:57+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 155,
+    "popularity": 447,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -244,7 +704,7 @@
         "date": "2026-12-25T21:29:57+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 155
+        "popularity": 447
       }
     ]
   },
@@ -256,7 +716,7 @@
     "date": "2026-12-25T20:26:59+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 131,
+    "popularity": 185,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -275,7 +735,7 @@
         "date": "2026-12-25T20:26:59+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 131
+        "popularity": 185
       }
     ]
   },
@@ -287,7 +747,7 @@
     "date": "2026-12-25T20:05:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 155,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -329,7 +789,7 @@
         "date": "2026-12-25T20:05:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 110
+        "popularity": 155
       }
     ]
   },
@@ -341,7 +801,7 @@
     "date": "2026-12-25T19:58:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 245,
+    "popularity": 384,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -360,7 +820,7 @@
         "date": "2026-12-25T19:58:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 245
+        "popularity": 384
       }
     ]
   },
@@ -372,7 +832,7 @@
     "date": "2026-12-25T19:50:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 129,
+    "popularity": 174,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -414,7 +874,7 @@
         "date": "2026-12-25T19:50:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 129
+        "popularity": 174
       }
     ]
   },
@@ -426,7 +886,7 @@
     "date": "2026-12-25T19:15:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 153,
+    "popularity": 165,
     "section": "developer",
     "importance": 3,
     "relevance": 4,
@@ -445,7 +905,7 @@
         "date": "2026-12-25T19:15:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 153
+        "popularity": 165
       }
     ]
   },
@@ -457,7 +917,7 @@
     "date": "2026-12-25T18:32:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 132,
+    "popularity": 181,
     "section": "inventions",
     "importance": 3,
     "relevance": 2,
@@ -476,7 +936,7 @@
         "date": "2026-12-25T18:32:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 132
+        "popularity": 181
       }
     ]
   },
@@ -488,7 +948,7 @@
     "date": "2026-12-25T18:01:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 806,
+    "popularity": 1141,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -528,7 +988,69 @@
         "date": "2026-12-25T18:01:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 806
+        "popularity": 1141
+      }
+    ]
+  },
+  {
+    "id": "b2f5cec26512",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "World's largest telescope dome perform its first half-turn",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "date": "2026-12-25T17:57:49+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 130,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "World's largest telescope dome perform its first half-turn",
+        "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+        "date": "2026-12-25T17:57:49+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 130
+      }
+    ]
+  },
+  {
+    "id": "16e0cc9e323d",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Leonard Bernstein – What is a Melody? [video]",
+    "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+    "date": "2026-12-25T17:44:51+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 127,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Leonard Bernstein – What is a Melody? [video]",
+        "url": "https://www.youtube.com/watch?v=rytQgMhjh5I",
+        "date": "2026-12-25T17:44:51+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 127
       }
     ]
   },
@@ -540,7 +1062,7 @@
     "date": "2026-12-25T15:49:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 301,
+    "popularity": 376,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -559,7 +1081,7 @@
         "date": "2026-12-25T15:49:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 301
+        "popularity": 376
       }
     ]
   },
@@ -571,7 +1093,7 @@
     "date": "2026-12-25T14:11:51+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 114,
+    "popularity": 151,
     "section": "developer",
     "importance": 2,
     "relevance": 3,
@@ -590,7 +1112,7 @@
         "date": "2026-12-25T14:11:51+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 114
+        "popularity": 151
       }
     ]
   },
@@ -602,7 +1124,7 @@
     "date": "2026-12-25T14:05:26+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 142,
+    "popularity": 193,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -644,7 +1166,7 @@
         "date": "2026-12-25T14:05:26+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 142
+        "popularity": 193
       }
     ]
   },
@@ -656,7 +1178,7 @@
     "date": "2026-12-25T12:52:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 155,
+    "popularity": 159,
     "section": "security",
     "importance": 6,
     "relevance": 6,
@@ -696,7 +1218,7 @@
         "date": "2026-12-25T12:52:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 155
+        "popularity": 159
       }
     ]
   },

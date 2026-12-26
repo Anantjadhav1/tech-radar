@@ -1,5 +1,465 @@
 [
   {
+    "id": "9479b1001d80",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+    "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+    "date": "2026-12-26T06:59:21+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.9,
+    "explanation": {
+      "headline": "CRED wins RBI approval to fully acquire Newtap Finance",
+      "what_happened": "CRED received approval from the Reserve Bank of India to buy the remaining 74.78 percent stake in Newtap Finance. The parent company of CRED, Dreamplug Technologies, will acquire the stake through secondary share purchases and primary subscription to fresh equity shares. This transaction will make Newtap Finance a wholly owned subsidiary.",
+      "why_it_matters": "This gives CRED direct control over lending operations and cuts its reliance on outside partners. It helps CRED grow its credit business and keep more lending revenue.",
+      "how_it_works": "",
+      "real_use": "Newtap Finance provides retail loans through digital channels and co-lending arrangements.",
+      "industry_impact": "The acquisition lets the fintech scale its lending business independently.",
+      "for_you": "You can study how fintech companies integrate non-banking financial companies to manage credit operations in-house.",
+      "organisation": "CRED",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "NBFC",
+          "meaning": "A non-banking financial company provides banking services without holding a banking license."
+        },
+        {
+          "term": "Stake",
+          "meaning": "A stake is a share or financial interest in a company."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+        "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+        "date": "2026-12-26T06:59:21+00:00",
+        "date_kind": "published",
+        "summary": "CRED has received approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, paving the way for the fintech to make the non-banking financial company (NBFC) its wholly owned subsidiary. According to a joint public notice published by Newtap Finance and Dreamplug Technologies (DTPL), the parent entity of CRED, DTPL proposes to acquire the stake through a combination of secondary share purchases from existing shareholders and a primary subscription to fresh equity shares. CRED currently holds a 25.22% stake in Newtap Finance. Upon completion of the…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+        "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+        "date": "2026-12-26T09:19:02+00:00",
+        "date_kind": "published",
+        "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "aab6a871870c",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+    "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+    "date": "2026-12-26T08:14:39+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Skyroot targets 40 rockets a year with new Tirupati campus",
+      "what_happened": "Skyroot Aerospace has started work on its Xpanse rocket manufacturing and testing campus in Tirupati. The 300-acre facility will help the startup scale annual production capacity to 40 Vikram rockets. Andhra Pradesh chief minister N Chandrababu Naidu laid the foundation stone for the campus.",
+      "why_it_matters": "This large manufacturing facility helps the company scale up production and supports the development of reusable launch vehicles. It will also create hundreds of high-tech jobs in the region.",
+      "how_it_works": "Modular launch vehicles use interchangeable stages and components to build different rocket configurations based on payload needs. Cryogenic engines use supercooled liquid propellants like liquid oxygen and liquid hydrogen to provide high thrust efficiency for upper stages.",
+      "real_use": "The facility is used to manufacture, assemble, and test Vikram rockets for the global small satellite market.",
+      "industry_impact": "The project contributes to the growth of India's spacetech sector, which saw increased funding and investments in reusable rocket development.",
+      "for_you": "As a computer engineering student, you can watch for high-tech job opportunities at growing spacetech startups as they expand their manufacturing and software systems.",
+      "organisation": "Skyroot Aerospace",
+      "event_date": "2026-12-25",
+      "terms": [
+        {
+          "term": "low Earth orbit",
+          "meaning": "An Earth-centered orbit with an altitude of 2,000 km or less, commonly used for satellites."
+        },
+        {
+          "term": "cryogenic engine",
+          "meaning": "A rocket engine that uses propellants stored at extremely low temperatures in liquid form."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+        "date": "2026-12-26T08:14:39+00:00",
+        "date_kind": "published",
+        "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f3b554de039a",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Bash is the only tool a coding agent needs",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "date": "2026-12-26T00:25:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "New tests show coding agents work well using only bash",
+      "what_happened": "A test shows that modern coding agents can complete tasks successfully using only the bash tool instead of separate read, write and edit tools. Removing those extra tools reduced input tokens across all tested tasks, while also lowering overall steps, time and cost.",
+      "why_it_matters": "Using fewer tools reduces the amount of text the model has to read at each step, which saves time and money. It also shows that recent models are smart enough to handle file editing directly through the command line.",
+      "how_it_works": "A coding agent is an AI system that writes and runs software by calling different tools provided to it. The agent interacts with the computer shell to run commands, create files and modify code. A bash shell processes text commands, allowing the model to perform file operations without dedicated editing functions.",
+      "real_use": "This setup is used in coding agents that help developers write features and fix bugs in a codebase.",
+      "industry_impact": "Coding agent developers may remove redundant file management tools to make AI models faster and cheaper to run.",
+      "for_you": "You can try building your own coding workflow with fewer tools or check the open source repository to see how the agent handles tasks.",
+      "organisation": "ytimesy",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "input tokens",
+          "meaning": "Input tokens are the pieces of text, such as instructions and tool lists, that an AI model reads before each step."
+        },
+        {
+          "term": "bash",
+          "meaning": "Bash is a command processor that lets users type shell commands to run programs and manage files."
+        }
+      ],
+      "resources": [
+        "https://github.com/y-times-y/ytimesy"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Bash is the only tool a coding agent needs",
+        "url": "https://ytimesy.com/blog/bash-only",
+        "date": "2026-12-26T00:25:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
+      }
+    ]
+  },
+  {
+    "id": "faacd0920ced",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+    "date": "2026-12-26T08:09:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Bengaluru draws half of India's artificial intelligence startup funding",
+      "what_happened": "Bengaluru attracted 52% of the funding for India's artificial intelligence startups between January 2020 and September 2026. The city hosted 150 of the 279 artificial intelligence native startups tracked in a report by Inc42. Major funding rounds included companies such as Sarvam AI, Emergent, and Ema.",
+      "why_it_matters": "Funding concentration shows where capital flows, but experts warn that startups must move from building technology to finding paying customers. Investors also note that high local competition for engineers can increase hiring costs.",
+      "how_it_works": "",
+      "real_use": "Artificial intelligence startups use local networks in Bengaluru to connect with investors and early customers. Other cities like Pune and Hyderabad offer proximity to manufacturing, healthcare, and pharmaceutical industries.",
+      "industry_impact": "India's artificial intelligence market could reach $160 billion by 2031, with enterprise applications driving the most value.",
+      "for_you": "As a computer engineering student, you can look for career opportunities in artificial intelligence startups while noting that companies in different cities offer varying access to talent, customers, and engineering depth.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence startup",
+          "meaning": "A newly formed company that builds products or services centered around artificial intelligence technologies."
+        },
+        {
+          "term": "enterprise artificial intelligence",
+          "meaning": "Artificial intelligence software and systems designed to solve business problems for large organizations."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+        "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+        "date": "2026-12-26T08:09:38+00:00",
+        "date_kind": "published",
+        "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0174636d21f1",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+    "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+    "date": "2026-12-26T08:40:37+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "MapmyIndia asks government to act over WhatsApp leaving out Mappls",
+      "what_happened": "MapmyIndia joint managing director Rohan Verma asked the government to step in because WhatsApp does not include Mappls in its location-sharing options. Verma stated that WhatsApp supports Google Maps and Apple Maps while leaving out Mappls. He asked Union IT Minister Ashwini Vaishnaw for a fair playing field.",
+      "why_it_matters": "This complaint adds to criticism against Meta for limiting competing services and rival artificial intelligence assistants on WhatsApp.",
+      "how_it_works": "Mapping integrations let messaging apps pass location coordinates to external navigation tools so users can get directions. Software developers use application programming interfaces to connect different apps and services together.",
+      "real_use": "Users can open shared locations in chats and get directions using integrated mapping services.",
+      "industry_impact": "WhatsApp faces increased scrutiny from regulators and competitors over how it restricts third-party services and access.",
+      "for_you": "As a computer engineering student, you can study how application programming interfaces allow different software systems to communicate and share data securely.",
+      "organisation": "MapmyIndia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Application programming interface",
+          "meaning": "A set of rules and tools that lets different software applications communicate with each other."
+        },
+        {
+          "term": "Interoperability",
+          "meaning": "The ability of different computer systems or software to exchange and make use of information."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+        "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+        "date": "2026-12-26T08:40:37+00:00",
+        "date_kind": "published",
+        "summary": "MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp’s alleged exclusion of Mappls from its location-sharing choices. His…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b2f5cec26512",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "World's largest telescope dome perform its first half-turn",
+    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+    "date": "2026-12-25T17:57:49+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 130,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "World's largest telescope dome perform its first half-turn",
+        "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
+        "date": "2026-12-25T17:57:49+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 130
+      }
+    ]
+  },
+  {
+    "id": "b4a4c1761553",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Dolphin Progress Release 2612",
+    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+    "date": "2026-12-26T00:37:41+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dolphin Progress Release 2612",
+        "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
+        "date": "2026-12-26T00:37:41+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
+      }
+    ]
+  },
+  {
+    "id": "9f21f41d03c0",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+    "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+    "date": "2026-12-26T03:30:11+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 4.3,
+    "explanation": {
+      "headline": "Nineteen Indian startups raised 197.6 million dollars in funding",
+      "what_happened": "Nineteen Indian startups raised a total of $197.6 million across 19 funding rounds. The ecosystem also recorded five key appointments, four fund launches, and one shutdown.",
+      "why_it_matters": "Startup funding data shows where money flows in the technology sector. This information helps students understand market trends and industry demand.",
+      "how_it_works": "Venture capital firms invest money into early and growth-stage companies in exchange for equity shares. Startups use this capital to scale operations, build products, and hire engineering talent.",
+      "real_use": "This funding activity supports various sectors including healthtech, artificial intelligence, and electric vehicles across India.",
+      "industry_impact": "Total weekly startup funding declined by 41.9% compared to the previous week.",
+      "for_you": "As an engineering student, tracking which sectors receive funding can help you identify high-demand skills and potential job opportunities in emerging startups.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Venture capital",
+          "meaning": "A form of private equity where investors fund startup companies with high growth potential."
+        },
+        {
+          "term": "Equity",
+          "meaning": "The value of shares issued by a company."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+        "date": "2026-12-26T05:02:16+00:00",
+        "date_kind": "published",
+        "summary": "This week, 19 Indian startups raised a total of $197.6 million across 6 growth-stage, 12 early-stage and 1 undisclosed funding round. The ecosystem also witnessed 5 key appointments, 4 fund launches and one shutdown. In comparison, 28 startups raised $340 million in the previous week. [ Growth-stage deals ] Growth-stage startups raised $180.5 million across six deals this week. Mumbai-based healthtech startup Traya secured $54 million in a Series C funding round led by Verlinest. Ice cream maker Hocco raised $49.5 million in a Series D round from existing investor Sofina. Kitchenware brand…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+        "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+        "date": "2026-12-26T03:30:11+00:00",
+        "date_kind": "published",
+        "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "99440fe61834",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "2026: The Year Travel Tech Went Off The Beaten Track",
+    "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
+    "date": "2026-12-26T09:24:06+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "2026: The Year Travel Tech Went Off The Beaten Track",
+        "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
+        "date": "2026-12-26T09:24:06+00:00",
+        "date_kind": "published",
+        "summary": "If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d6bdd707662e",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
+    "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+    "date": "2026-12-26T09:09:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
+        "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
+        "date": "2026-12-26T09:09:45+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru-based fintech startup Tradomate has raised $2.5 million in a seed funding round led by Roots Ventures, with participation from Antler, Aashish Sommaiyaa, Akshaye Widhani, CEO of Yash Raj Films, Susmit Patodia, Nikhil Shettar and Jasmine Sarupria. The startup had previously raised $500,000 in a pre-seed round from Antler in January 2025. It has also secured a SEBI stockbroker registration through its subsidiary, Tradomate Broking. The fresh capital will be used to build stockbroking infrastructure and expand its product and engineering teams, Tradomate said in a press release.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "77b13700208a",
     "first_seen": "2026-12-26T03:25:48.397292+00:00",
     "headline": "I Built a Ruby Compiler",
@@ -7,7 +467,7 @@
     "date": "2026-12-25T20:05:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 155,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -49,7 +509,7 @@
         "date": "2026-12-25T20:05:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 110
+        "popularity": 155
       }
     ]
   },
@@ -61,7 +521,7 @@
     "date": "2026-12-25T23:17:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 105,
+    "popularity": 199,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -101,7 +561,7 @@
         "date": "2026-12-25T23:17:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 105
+        "popularity": 199
       }
     ]
   },
@@ -113,7 +573,7 @@
     "date": "2026-12-25T19:50:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 129,
+    "popularity": 174,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -155,7 +615,7 @@
         "date": "2026-12-25T19:50:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 129
+        "popularity": 174
       }
     ]
   },
@@ -302,7 +762,7 @@
     "date": "2026-12-25T20:26:59+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 131,
+    "popularity": 185,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -321,7 +781,7 @@
         "date": "2026-12-25T20:26:59+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 131
+        "popularity": 185
       }
     ]
   },
@@ -395,7 +855,7 @@
     "date": "2026-12-25T12:52:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 155,
+    "popularity": 159,
     "section": "security",
     "importance": 6,
     "relevance": 6,
@@ -435,7 +895,7 @@
         "date": "2026-12-25T12:52:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 155
+        "popularity": 159
       }
     ]
   },
@@ -447,7 +907,7 @@
     "date": "2026-12-25T18:01:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 806,
+    "popularity": 1141,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -487,7 +947,7 @@
         "date": "2026-12-25T18:01:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 806
+        "popularity": 1141
       }
     ]
   },
@@ -499,7 +959,7 @@
     "date": "2026-12-25T14:05:26+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 142,
+    "popularity": 193,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -541,7 +1001,7 @@
         "date": "2026-12-25T14:05:26+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 142
+        "popularity": 193
       }
     ]
   },
@@ -553,7 +1013,7 @@
     "date": "2026-12-25T19:58:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 245,
+    "popularity": 384,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -572,7 +1032,7 @@
         "date": "2026-12-25T19:58:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 245
+        "popularity": 384
       }
     ]
   },
@@ -584,7 +1044,7 @@
     "date": "2026-12-25T15:49:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 301,
+    "popularity": 376,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -603,7 +1063,7 @@
         "date": "2026-12-25T15:49:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 301
+        "popularity": 376
       }
     ]
   },
@@ -615,7 +1075,7 @@
     "date": "2026-12-25T14:59:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 536,
+    "popularity": 606,
     "section": "security",
     "importance": 8,
     "relevance": 7,
@@ -658,7 +1118,7 @@
         "date": "2026-12-25T14:59:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 536
+        "popularity": 606
       }
     ]
   },
@@ -722,7 +1182,7 @@
     "date": "2026-12-25T14:24:43+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 282,
+    "popularity": 290,
     "section": "security",
     "importance": 7,
     "relevance": 7,
@@ -762,7 +1222,7 @@
         "date": "2026-12-25T14:24:43+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 282
+        "popularity": 290
       }
     ]
   },
@@ -826,7 +1286,7 @@
     "date": "2026-12-25T12:45:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 832,
+    "popularity": 870,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -845,7 +1305,7 @@
         "date": "2026-12-25T12:45:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 832
+        "popularity": 870
       }
     ]
   },
@@ -981,7 +1441,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 101,
+    "popularity": 110,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1000,7 +1460,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to…",
-        "popularity": 101
+        "popularity": 110
       }
     ]
   },
@@ -1261,7 +1721,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 10,
+    "popularity": 11,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1304,7 +1764,70 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
-        "popularity": 10
+        "popularity": 11
+      }
+    ]
+  },
+  {
+    "id": "02edb1b9e92f",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+    "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+    "date": "2026-12-25T10:02:49+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.5,
+    "explanation": {
+      "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
+      "what_happened": "The Rajasthan government took over 100 departmental websites offline after detecting signs of a suspected ransomware attack. Officials stated that shutting down the systems prevented data loss.",
+      "why_it_matters": "This shutdown affected key portals like the state assembly and property registration, showing how digital attacks can halt public services.",
+      "how_it_works": "A ransomware attack is a type of malicious software that locks or encrypts computer systems until a payment is made. Security teams often shut down servers proactively to isolate the threat and stop it from spreading across the network.",
+      "real_use": "Governments and large organisations use emergency system shutdowns to contain cyber threats and protect sensitive data from being stolen or locked.",
+      "industry_impact": "This event highlights growing cybersecurity risks across Indian government infrastructure and the financial sector.",
+      "for_you": "You can study how cybersecurity teams detect abnormal network traffic and how incident response plans work during server breaches.",
+      "organisation": "Rajasthan government",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Ransomware",
+          "meaning": "A type of malicious software that blocks access to a computer system or data until a ransom is paid."
+        },
+        {
+          "term": "IP address",
+          "meaning": "A unique numerical label assigned to every device connected to a computer network."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+        "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+        "date": "2026-12-25T10:02:49+00:00",
+        "date_kind": "published",
+        "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
+        "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
+        "date": "2026-12-26T06:45:21+00:00",
+        "date_kind": "published",
+        "summary": "Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar, were also down.",
+        "popularity": 0
       }
     ]
   },
@@ -1471,58 +1994,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 190
-      }
-    ]
-  },
-  {
-    "id": "02edb1b9e92f",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-    "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
-    "date": "2026-12-25T10:02:49+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {
-      "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
-      "what_happened": "The Rajasthan government took over 100 departmental websites offline after detecting signs of a suspected ransomware attack. Officials stated that shutting down the systems prevented data loss.",
-      "why_it_matters": "This shutdown affected key portals like the state assembly and property registration, showing how digital attacks can halt public services.",
-      "how_it_works": "A ransomware attack is a type of malicious software that locks or encrypts computer systems until a payment is made. Security teams often shut down servers proactively to isolate the threat and stop it from spreading across the network.",
-      "real_use": "Governments and large organisations use emergency system shutdowns to contain cyber threats and protect sensitive data from being stolen or locked.",
-      "industry_impact": "This event highlights growing cybersecurity risks across Indian government infrastructure and the financial sector.",
-      "for_you": "You can study how cybersecurity teams detect abnormal network traffic and how incident response plans work during server breaches.",
-      "organisation": "Rajasthan government",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Ransomware",
-          "meaning": "A type of malicious software that blocks access to a computer system or data until a ransom is paid."
-        },
-        {
-          "term": "IP address",
-          "meaning": "A unique numerical label assigned to every device connected to a computer network."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-        "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
-        "date": "2026-12-25T10:02:49+00:00",
-        "date_kind": "published",
-        "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
-        "popularity": 0
       }
     ]
   },
@@ -1710,7 +2181,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 126,
+    "popularity": 136,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1729,7 +2200,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
-        "popularity": 126
+        "popularity": 136
       }
     ]
   },
@@ -2197,7 +2668,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2216,7 +2687,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -2228,7 +2699,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 10,
+    "popularity": 12,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2247,7 +2718,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.…",
-        "popularity": 10
+        "popularity": 12
       }
     ]
   },
@@ -2383,7 +2854,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2402,7 +2873,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -2726,7 +3197,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 31,
+    "popularity": 32,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2769,7 +3240,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
-        "popularity": 31
+        "popularity": 32
       }
     ]
   },
@@ -2835,7 +3306,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 72,
+    "popularity": 75,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2854,7 +3325,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe repetition loops, whereas pure-attention controls remain stable. Across nine hybrid families, we find that a zero initial linear state maps any boundary word to a shared sink key and a non-zero sink value. Carrying either short-convolution or recurrent state across an eviction seam erases this trigger and strips the boundary sink across layers.…",
-        "popularity": 72
+        "popularity": 75
       }
     ]
   },
@@ -2866,7 +3337,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 31,
+    "popularity": 58,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2885,7 +3356,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed.…",
-        "popularity": 31
+        "popularity": 58
       }
     ]
   },
@@ -3495,6 +3966,69 @@
     ]
   },
   {
+    "id": "48f5d60bd27c",
+    "first_seen": "2026-12-24T14:46:16.516416+00:00",
+    "headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+    "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+    "date": "2026-12-24T13:33:06+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 8,
+    "score": 7.3,
+    "explanation": {
+      "headline": "IT ministry proposes interoperability between WhatsApp and other messaging platforms",
+      "what_happened": "The Ministry of Electronics and Information Technology has proposed requiring online communication platforms to support interoperability. This proposal is part of a consultation paper outlining new obligations for digital platforms. Union IT Minister Ashwini Vaishnaw spoke about this at the launch of the paper.",
+      "why_it_matters": "Interoperability could help smaller messaging apps overcome adoption barriers by letting users communicate across different apps without forcing contacts to switch. The framework also aims to increase accountability and address cyber fraud, fake accounts, and online abuse.",
+      "how_it_works": "Interoperability lets users on different messaging networks send and receive messages directly with each other. This is typically achieved by using shared communication protocols and standardized application programming interfaces so independent systems can exchange data.",
+      "real_use": "This can be used to send messages from a smaller app like Zoho Arattai to a major platform like WhatsApp. It is also part of a broader framework covering user verification and AI content labelling.",
+      "industry_impact": "Messaging platforms operating in India may need to support cross-app communication and stronger user verification if the proposed framework becomes final.",
+      "for_you": "You can read the consultation paper and submit feedback before the consultation closes on January 31, 2027.",
+      "organisation": "Ministry of Electronics and Information Technology",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Interoperability",
+          "meaning": "The ability of different software systems or communication platforms to exchange information and work together."
+        },
+        {
+          "term": "Application programming interface",
+          "meaning": "A set of rules and tools that lets different software applications communicate with each other."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
+        "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
+        "date": "2026-12-24T13:33:06+00:00",
+        "date_kind": "published",
+        "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Govt proposes interoperability, portability in messaging apps, verification of online accounts",
+        "url": "https://yourstory.com/2026/12/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts",
+        "date": "2026-12-26T06:41:32+00:00",
+        "date_kind": "published",
+        "summary": "Telecom operators have also been demanding compliance by online messaging and calling apps, as it is binding on them, but online platforms have opposed it.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "3b32fbbdaf2d",
     "first_seen": "2026-12-24T14:46:16.516416+00:00",
     "headline": "Centre Commits ₹1,214 Cr To 23 Deeptech Companies Under RDI Scheme",
@@ -3605,58 +4139,6 @@
         "date": "2026-12-24T13:02:50+00:00",
         "date_kind": "published",
         "summary": "Printing software company PaperCut is warning that hackers are using AI tools to exploit complex chains of vulnerabilities in internet-facing NG and MF servers. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "48f5d60bd27c",
-    "first_seen": "2026-12-24T14:46:16.516416+00:00",
-    "headline": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
-    "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
-    "date": "2026-12-24T13:33:06+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 6,
-    "relevance": 8,
-    "score": 6.8,
-    "explanation": {
-      "headline": "IT ministry proposes interoperability between WhatsApp and other messaging platforms",
-      "what_happened": "The Ministry of Electronics and Information Technology has proposed requiring online communication platforms to support interoperability. This proposal is part of a consultation paper outlining new obligations for digital platforms. Union IT Minister Ashwini Vaishnaw spoke about this at the launch of the paper.",
-      "why_it_matters": "Interoperability could help smaller messaging apps overcome adoption barriers by letting users communicate across different apps without forcing contacts to switch. The framework also aims to increase accountability and address cyber fraud, fake accounts, and online abuse.",
-      "how_it_works": "Interoperability lets users on different messaging networks send and receive messages directly with each other. This is typically achieved by using shared communication protocols and standardized application programming interfaces so independent systems can exchange data.",
-      "real_use": "This can be used to send messages from a smaller app like Zoho Arattai to a major platform like WhatsApp. It is also part of a broader framework covering user verification and AI content labelling.",
-      "industry_impact": "Messaging platforms operating in India may need to support cross-app communication and stronger user verification if the proposed framework becomes final.",
-      "for_you": "You can read the consultation paper and submit feedback before the consultation closes on January 31, 2027.",
-      "organisation": "Ministry of Electronics and Information Technology",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Interoperability",
-          "meaning": "The ability of different software systems or communication platforms to exchange information and work together."
-        },
-        {
-          "term": "Application programming interface",
-          "meaning": "A set of rules and tools that lets different software applications communicate with each other."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "IT Ministry Seeks Interoperability Between WhatsApp, Other Messaging Platforms",
-        "url": "https://inc42.com/buzz/it-ministry-seeks-interoperability-between-whatsapp-other-messaging-platforms/",
-        "date": "2026-12-24T13:33:06+00:00",
-        "date_kind": "published",
-        "summary": "The Ministry of Electronics and Information Technology (MeitY) has proposed requiring online communication platforms, including WhatsApp and other messaging services,…",
         "popularity": 0
       }
     ]
@@ -3880,7 +4362,7 @@
     "date": "2026-12-24T14:00:43+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 238,
+    "popularity": 249,
     "section": "security",
     "importance": 6,
     "relevance": 5,
@@ -3931,7 +4413,7 @@
         "date": "2026-12-25T11:12:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 238
+        "popularity": 249
       }
     ]
   },

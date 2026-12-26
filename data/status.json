@@ -1,5 +1,5 @@
 {
-  "finished": "2026-12-26T03:25:48.397292+00:00",
+  "finished": "2026-12-26T10:39:36.205727+00:00",
   "window_hours": 24,
   "recent_articles": 86,
   "new_stories": 14,
@@ -127,7 +127,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 1
+      "recent": 0
     },
     {
       "id": "ieee-spectrum",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 6
+      "recent": 8
     },
     {
       "id": "yourstory",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 7
+      "recent": 4
     },
     {
       "id": "entrackr",
@@ -167,15 +167,15 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 2
+      "recent": 3
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 41,
-      "recent": 21
+      "found": 44,
+      "recent": 22
     },
     {
       "id": "hf-papers",

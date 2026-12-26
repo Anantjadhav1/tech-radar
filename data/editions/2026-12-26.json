@@ -10,7 +10,7 @@
       "date": "2026-12-25T14:59:10+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 536,
+      "popularity": 606,
       "section": "security",
       "importance": 8,
       "relevance": 7,
@@ -53,7 +53,7 @@
           "date": "2026-12-25T14:59:10+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 536
+          "popularity": 606
         }
       ]
     },
@@ -169,7 +169,7 @@
       "date": "2026-12-25T00:00:00+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 10,
+      "popularity": 11,
       "section": "ai",
       "importance": 5,
       "relevance": 7,
@@ -212,7 +212,7 @@
           "date": "2026-12-25T00:00:00+00:00",
           "date_kind": "listed",
           "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
-          "popularity": 10
+          "popularity": 11
         }
       ]
     },
@@ -276,7 +276,7 @@
       "date": "2026-12-25T20:05:39+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 110,
+      "popularity": 155,
       "section": "developer",
       "importance": 4,
       "relevance": 8,
@@ -318,7 +318,7 @@
           "date": "2026-12-25T20:05:39+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 110
+          "popularity": 155
         }
       ]
     },
@@ -330,7 +330,7 @@
       "date": "2026-12-25T18:01:56+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 806,
+      "popularity": 1141,
       "section": "developer",
       "importance": 5,
       "relevance": 6,
@@ -370,7 +370,7 @@
           "date": "2026-12-25T18:01:56+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 806
+          "popularity": 1141
         }
       ]
     },
@@ -434,7 +434,7 @@
       "date": "2026-12-25T19:50:33+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 129,
+      "popularity": 174,
       "section": "ai",
       "importance": 5,
       "relevance": 6,
@@ -476,7 +476,7 @@
           "date": "2026-12-25T19:50:33+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 129
+          "popularity": 174
         }
       ]
     },
@@ -488,7 +488,7 @@
       "date": "2026-12-25T23:17:07+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 105,
+      "popularity": 199,
       "section": "ai",
       "importance": 5,
       "relevance": 6,
@@ -528,7 +528,7 @@
           "date": "2026-12-25T23:17:07+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 105
+          "popularity": 199
         }
       ]
     }
@@ -662,7 +662,7 @@
         "date": "2026-12-25T14:05:26+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 142,
+        "popularity": 193,
         "section": "developer",
         "importance": 5,
         "relevance": 6,
@@ -704,7 +704,7 @@
             "date": "2026-12-25T14:05:26+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 142
+            "popularity": 193
           }
         ]
       }
@@ -718,7 +718,7 @@
         "date": "2026-12-25T14:24:43+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 282,
+        "popularity": 290,
         "section": "security",
         "importance": 7,
         "relevance": 7,
@@ -758,7 +758,7 @@
             "date": "2026-12-25T14:24:43+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 282
+            "popularity": 290
           }
         ]
       },
@@ -770,7 +770,7 @@
         "date": "2026-12-25T12:52:34+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 155,
+        "popularity": 159,
         "section": "security",
         "importance": 6,
         "relevance": 6,
@@ -810,7 +810,7 @@
             "date": "2026-12-25T12:52:34+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 155
+            "popularity": 159
           }
         ]
       },
@@ -821,12 +821,12 @@
         "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
         "date": "2026-12-25T10:02:49+00:00",
         "date_kind": "published",
-        "support": "single",
+        "support": "multiple",
         "popularity": 0,
         "section": "security",
         "importance": 5,
         "relevance": 5,
-        "score": 5.0,
+        "score": 5.5,
         "explanation": {
           "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
           "what_happened": "The Rajasthan government took over 100 departmental websites offline after detecting signs of a suspected ransomware attack. Officials stated that shutting down the systems prevented data loss.",
@@ -862,6 +862,17 @@
             "date": "2026-12-25T10:02:49+00:00",
             "date_kind": "published",
             "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
+            "popularity": 0
+          },
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
+            "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
+            "date": "2026-12-26T06:45:21+00:00",
+            "date_kind": "published",
+            "summary": "Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar, were also down.",
             "popularity": 0
           }
         ]
