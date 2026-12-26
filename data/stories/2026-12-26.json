@@ -1,5 +1,567 @@
 [
   {
+    "id": "a6c1937354b3",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-26T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-26T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8b6ae4c25598",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Startup Profitability: Who Turned The Corner In 2026?",
+    "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+    "date": "2026-12-26T15:42:44+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Indian tech startups shift toward profitability in 2026 through cost cuts",
+      "what_happened": "Many Indian tech startups moved toward profitability or reduced their losses in 2026. Companies like Paytm posted net profits, while others like PhonePe and MobiKwik relied heavily on cost cuts to turn profitable.",
+      "why_it_matters": "Investors look beyond net profits to check if companies found better ways of doing business or just postponed spending. This helps them understand if the profits are sustainable as startups prepare to go public.",
+      "how_it_works": "Startups improved their financial standing either by cutting direct costs and reducing employee stock option expenses or by growing their core business revenue faster than operating expenses. Some firms also used one-time accounting gains, tax credits, or income from unused cash to boost their net profit numbers.",
+      "real_use": "This analysis applies to tracking financial health, business models, and market readiness of tech startups before public stock market listings.",
+      "industry_impact": "The Indian tech startup ecosystem is seeing a broader shift from cash-burning growth to disciplined financial management and operational efficiency.",
+      "for_you": "As a computer engineering student, you can study how companies balance rapid feature development and cloud infrastructure costs with core business margins and sustainable unit economics.",
+      "organisation": "Paytm",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization is a measure of a company's overall financial performance."
+        },
+        {
+          "term": "Unit economics",
+          "meaning": "Unit economics refers to the direct revenues and costs associated with a particular business model on a per-unit basis."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Startup Profitability: Who Turned The Corner In 2026?",
+        "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+        "date": "2026-12-26T15:42:44+00:00",
+        "date_kind": "published",
+        "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "145bef460283",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+    "date": "2026-12-26T15:33:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 105,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Using Opus 5.6? Check your projects/skills with another provider immediately",
+        "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your/",
+        "date": "2026-12-26T15:33:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 105
+      }
+    ]
+  },
+  {
+    "id": "0b15800d7bb6",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "date": "2026-12-26T15:29:30+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 108,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Superintelligence 1 model released with frontier reasoning capabilities",
+      "what_happened": "CyberTofue released Superintelligence 1, which is a 72.9M-parameter frontier reasoning language model. It was trained on 20B tokens and performs well on math and science reasoning tasks compared to larger models.",
+      "why_it_matters": "It proves that a much smaller model can beat older, significantly larger models on specific reasoning benchmarks while using fewer training tokens.",
+      "how_it_works": "The model uses a deep-and-thin decoder-only transformer architecture with 20 layers. It incorporates techniques like Block Attention Residuals and SwiGLU to process text efficiently. It also uses reinforcement learning methods such as GRPO to improve its math and science reasoning.",
+      "real_use": "It can be used for math problem solving and science reasoning tasks through its native reasoning effort levels.",
+      "industry_impact": "This release shows that smaller language models can achieve strong reasoning performance previously restricted to much larger architectures.",
+      "for_you": "You can clone the GitHub repository and run the Python code to test or train the model on your own GPU.",
+      "organisation": "CyberTofue",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "transformer",
+          "meaning": "A type of neural network architecture that uses self-attention mechanisms to process sequential data."
+        },
+        {
+          "term": "tokens",
+          "meaning": "Basic chunks of text, such as words or subwords, that a language model reads and generates."
+        }
+      ],
+      "resources": [
+        "https://github.com/CyberTofue/Superintelligence-1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "date": "2026-12-26T15:29:30+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 108
+      }
+    ]
+  },
+  {
+    "id": "025ccedcfb36",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "date": "2026-12-26T15:20:23+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 131,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+        "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+        "date": "2026-12-26T15:20:23+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 131
+      }
+    ]
+  },
+  {
+    "id": "632198aa63b1",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-26T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-26T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e6051abb752f",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "date": "2026-12-26T14:31:40+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Kali Linux 2026.4 released with 5 new tools and GNOME 51",
+      "what_happened": "Kali Linux released version 2026.4 with five new tools and the GNOME 51 desktop environment. It also brings security updates and improved NetHunter support for smartwatches.",
+      "why_it_matters": "This update gives security professionals new tools and an upgraded operating system environment for testing networks.",
+      "how_it_works": "Kali Linux operates as a Linux distribution that bundles various security tools and desktop environments like GNOME together. A desktop environment provides the graphical user interface, window management, and default applications for the operating system.",
+      "real_use": "It is used by cybersecurity professionals and ethical hackers to perform penetration testing and security assessments.",
+      "industry_impact": "The release provides updated security packages and testing utilities for the ethical hacking community.",
+      "for_you": "You can try this update by downloading the new ISO image or by upgrading your existing Kali Linux installation using the terminal commands provided by the developers.",
+      "organisation": "Kali Linux",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "penetration testing",
+          "meaning": "An authorized simulated cyberattack on a computer system to evaluate its security."
+        },
+        {
+          "term": "desktop environment",
+          "meaning": "A bundle of software that provides a graphical user interface on top of an operating system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "date": "2026-12-26T14:31:40+00:00",
+        "date_kind": "published",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a46f2a46eb1b",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "date": "2026-12-26T13:08:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 182,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Nami is a new package manager for Linux and macOS written in Rust",
+      "what_happened": "A new tool called nami provides a declarative way to manage packages, dotfiles, environments, and services on Linux and macOS. Written in Rust, it uses its own language and can draw packages from sources like nixpkgs, Flathub, Homebrew, the AUR, and language registries without depending on Nix itself.",
+      "why_it_matters": "It offers an alternative option for users who want declarative system configuration and package management without using the Nix ecosystem directly.",
+      "how_it_works": "Users declare their system state, including packages and settings, inside a plain text configuration file. A package manager reads this file to install the required software and link configuration files to their correct paths. It also supports atomic rollbacks by creating a new generation for each change so users can revert past updates.",
+      "real_use": "You can use it to manage software installations, tool settings, and project-specific development environments on your computer.",
+      "industry_impact": "It provides another tool in the domain of declarative infrastructure and developer environment management.",
+      "for_you": "As a computer engineering student, you can try out nami to manage your local developer tools or look at its configuration approach to understand declarative system setups.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Package manager",
+          "meaning": "A tool that automates installing, upgrading, configuring, and removing software on a computer system."
+        },
+        {
+          "term": "Dotfiles",
+          "meaning": "Configuration files used by Unix and Linux programs, named with a leading dot so they remain hidden by default."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#",
+        "date": "2026-12-26T13:08:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 182
+      }
+    ]
+  },
+  {
+    "id": "54d8f6fbbfb3",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Lost our home in Georgia to eminent domain for a data center",
+    "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+    "date": "2026-12-26T13:05:59+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 234,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Lost our home in Georgia to eminent domain for a data center",
+        "url": "https://twitter.com/Ansleysgarden/status/2135831753877016946",
+        "date": "2026-12-26T13:05:59+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 234
+      }
+    ]
+  },
+  {
+    "id": "c416cd79aa27",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "One company says Congress just gave it a green light for deep-sea mining",
+    "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+    "date": "2026-12-26T13:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "One company says Congress just gave it a green light for deep-sea mining",
+        "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+        "date": "2026-12-26T13:00:00+00:00",
+        "date_kind": "published",
+        "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a5c81c569ee3",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+    "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+    "date": "2026-12-26T12:11:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 7,
+    "score": 4.6,
+    "explanation": {
+      "headline": "Inc42 launched a tracker for listed Indian new-age tech companies",
+      "what_happened": "Inc42 has launched the Indian Listed New-Age Tech Company Tracker to monitor public market data. Over 80 Indian new-age tech companies are now listed on the bourses, with a total market capitalisation of over $209 Bn. The startup IPO wave in India reached its peak in 2026.",
+      "why_it_matters": "A public listing signals operational maturity and creates pathways for investor exits and wealth creation. The tracker consolidates information about shares and financial performance in one place.",
+      "how_it_works": "",
+      "real_use": "The tracker can be used to view the movement in the shares and financial performance of listed tech companies.",
+      "industry_impact": "The startup ecosystem is evolving as more companies push for profitability and public listings.",
+      "for_you": "You can use this tracker to study the financial performance and market trends of publicly listed tech companies in India.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is the process of offering shares of a private corporation to the public in a new stock issuance."
+        },
+        {
+          "term": "Market capitalisation",
+          "meaning": "It is the total dollar market value of a company's outstanding shares of stock."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+        "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+        "date": "2026-12-26T12:11:59+00:00",
+        "date_kind": "published",
+        "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7100814614d7",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Europe finally builds world-class EVs — but will Americans pay the price?",
+    "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+    "date": "2026-12-26T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
+        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
+        "date": "2026-12-26T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "066d2bdf3b75",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+    "url": "https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/",
+    "date": "2026-12-26T11:30:56+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {
+      "headline": "D2CX Converge Lucknow brings founders together to discuss scaling consumer brands",
+      "what_happened": "Inc42 hosted the D2CX Converge event in Lucknow on December 9 in partnership with Shadowfax. Founders and operators discussed customer obsession, scaling strategies, and the path to ₹100 Cr in revenue.",
+      "why_it_matters": "The event highlighted the challenges and strategic choices consumer brands face when growing past early revenue milestones.",
+      "how_it_works": "",
+      "real_use": "Founders used the platform to swap notes on what works in retail, franchising, and channel selection.",
+      "industry_impact": "The discussions provide practical insights for consumer brands navigating growth beyond major metropolitan areas in India.",
+      "for_you": "As a computer engineering student, you can study how digital marketplaces and customer data analytics shape modern retail business models.",
+      "organisation": "Inc42",
+      "event_date": "2026-12-09",
+      "terms": [
+        {
+          "term": "Gross merchandise value",
+          "meaning": "The total monetary value of orders processed through a marketplace over a given period."
+        },
+        {
+          "term": "Customer acquisition cost",
+          "meaning": "The total cost of spending money on marketing and sales to win a new customer."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+        "url": "https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/",
+        "date": "2026-12-26T11:30:56+00:00",
+        "date_kind": "published",
+        "summary": "When Inc42’s D2CX Converge arrived in Lucknow on December 9, in partnership with Shadowfax, the conversations reflected a city where…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "285f0141bfe6",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+    "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+    "date": "2026-12-26T10:26:18+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 172,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
+        "url": "https://github.com/MaxGramser/homeassistant_espscreen",
+        "date": "2026-12-26T10:26:18+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 172
+      }
+    ]
+  },
+  {
     "id": "99440fe61834",
     "first_seen": "2026-12-26T10:39:36.205727+00:00",
     "headline": "2026: The Year Travel Tech Went Off The Beaten Track",
@@ -281,6 +843,68 @@
     ]
   },
   {
+    "id": "c72df2956650",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Happy Eyeballs v3 in Firefox",
+    "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+    "date": "2026-12-26T06:49:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 134,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Happy Eyeballs v3 in Firefox",
+        "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+        "date": "2026-12-26T06:49:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 134
+      }
+    ]
+  },
+  {
+    "id": "bfb4174cffae",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "date": "2026-12-26T06:21:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 130,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+        "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+        "date": "2026-12-26T06:21:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 130
+      }
+    ]
+  },
+  {
     "id": "9f21f41d03c0",
     "first_seen": "2026-12-26T10:39:36.205727+00:00",
     "headline": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
@@ -406,6 +1030,58 @@
     ]
   },
   {
+    "id": "e8cf798fc53b",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Thin NbP wires outperform copper in computer chips",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "date": "2026-12-26T00:39:14+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 122,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Stanford University researchers discover niobium phosphide wires outperform copper at tiny scales",
+      "what_happened": "Researchers at Stanford University found that niobium phosphide wires conduct electricity better than copper when made extremely small. This material maintains high energy efficiency at room temperature and can be made using standard manufacturing methods.",
+      "why_it_matters": "Copper wires lose electrical efficiency as computer chips shrink because electrons hit rough walls in narrow spaces. Niobium phosphide solves this problem by offering a more slippery surface for electrons at the nanoscale.",
+      "how_it_works": "Electrical resistivity in standard conductors increases when physical dimensions shrink to the scale of nanometers due to surface scattering. Niobium phosphide defies this trend, showing lower electrical resistance as its nanoribbons become narrower.",
+      "real_use": "This material can be used to build future nanoelectronics and high-density computer chips with smaller interconnect wires.",
+      "industry_impact": "Niobium phosphide could replace copper to build faster and more energy-efficient computer chips without needing supercooling systems.",
+      "for_you": "You can study materials science and semiconductor physics to understand how nanoscale conductors will shape future chip design.",
+      "organisation": "Stanford University",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Niobium phosphide",
+          "meaning": "A semimetal material that acts as a better conductor of electricity than copper when shaped into extremely thin wires."
+        },
+        {
+          "term": "Interconnects",
+          "meaning": "Microscopic wires inside a computer chip that connect different transistors and components together."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+        "date": "2026-12-26T00:39:14+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 122
+      }
+    ]
+  },
+  {
     "id": "b4a4c1761553",
     "first_seen": "2026-12-26T10:39:36.205727+00:00",
     "headline": "Dolphin Progress Release 2612",
@@ -413,7 +1089,7 @@
     "date": "2026-12-26T00:37:41+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 114,
+    "popularity": 126,
     "section": "developer",
     "importance": 4,
     "relevance": 5,
@@ -432,7 +1108,7 @@
         "date": "2026-12-26T00:37:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 114
+        "popularity": 126
       }
     ]
   },
@@ -602,7 +1278,7 @@
     "date": "2026-12-25T23:17:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 199,
+    "popularity": 234,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -642,7 +1318,7 @@
         "date": "2026-12-25T23:17:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 199
+        "popularity": 234
       }
     ]
   },
@@ -654,7 +1330,7 @@
     "date": "2026-12-25T22:34:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 103,
+    "popularity": 123,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -673,7 +1349,7 @@
         "date": "2026-12-25T22:34:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 103
+        "popularity": 123
       }
     ]
   },
@@ -685,7 +1361,7 @@
     "date": "2026-12-25T21:29:57+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 447,
+    "popularity": 786,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -704,7 +1380,7 @@
         "date": "2026-12-25T21:29:57+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 447
+        "popularity": 786
       }
     ]
   },
@@ -716,7 +1392,7 @@
     "date": "2026-12-25T20:26:59+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 185,
+    "popularity": 209,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -735,7 +1411,7 @@
         "date": "2026-12-25T20:26:59+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 185
+        "popularity": 209
       }
     ]
   },
@@ -747,7 +1423,7 @@
     "date": "2026-12-25T20:05:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 155,
+    "popularity": 180,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -789,7 +1465,7 @@
         "date": "2026-12-25T20:05:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 155
+        "popularity": 180
       }
     ]
   },
@@ -801,7 +1477,7 @@
     "date": "2026-12-25T19:58:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 384,
+    "popularity": 437,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -820,7 +1496,7 @@
         "date": "2026-12-25T19:58:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 384
+        "popularity": 437
       }
     ]
   },
@@ -832,7 +1508,7 @@
     "date": "2026-12-25T19:50:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 174,
+    "popularity": 184,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -874,7 +1550,7 @@
         "date": "2026-12-25T19:50:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 174
+        "popularity": 184
       }
     ]
   },
@@ -886,7 +1562,7 @@
     "date": "2026-12-25T19:15:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 165,
+    "popularity": 178,
     "section": "developer",
     "importance": 3,
     "relevance": 4,
@@ -905,7 +1581,7 @@
         "date": "2026-12-25T19:15:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 165
+        "popularity": 178
       }
     ]
   },
@@ -917,7 +1593,7 @@
     "date": "2026-12-25T18:32:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 181,
+    "popularity": 202,
     "section": "inventions",
     "importance": 3,
     "relevance": 2,
@@ -936,7 +1612,7 @@
         "date": "2026-12-25T18:32:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 181
+        "popularity": 202
       }
     ]
   },
@@ -948,7 +1624,7 @@
     "date": "2026-12-25T18:01:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1141,
+    "popularity": 1315,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -988,7 +1664,7 @@
         "date": "2026-12-25T18:01:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1141
+        "popularity": 1315
       }
     ]
   },
@@ -1000,7 +1676,7 @@
     "date": "2026-12-25T17:57:49+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 130,
+    "popularity": 145,
     "section": "inventions",
     "importance": 5,
     "relevance": 4,
@@ -1019,7 +1695,7 @@
         "date": "2026-12-25T17:57:49+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 130
+        "popularity": 145
       }
     ]
   },
@@ -1031,7 +1707,7 @@
     "date": "2026-12-25T17:44:51+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 127,
+    "popularity": 162,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -1050,7 +1726,7 @@
         "date": "2026-12-25T17:44:51+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 127
+        "popularity": 162
       }
     ]
   },

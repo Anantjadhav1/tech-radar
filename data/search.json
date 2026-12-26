@@ -1,5 +1,47 @@
 [
   {
+    "id": "8b6ae4c25598",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "Indian tech startups shift toward profitability in 2026 through cost cuts",
+    "organisation": "Paytm"
+  },
+  {
+    "id": "0b15800d7bb6",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "Superintelligence 1 model released with frontier reasoning capabilities",
+    "organisation": "CyberTofue"
+  },
+  {
+    "id": "e6051abb752f",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Kali Linux 2026.4 released with 5 new tools and GNOME 51",
+    "organisation": "Kali Linux"
+  },
+  {
+    "id": "a46f2a46eb1b",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Nami is a new package manager for Linux and macOS written in Rust",
+    "organisation": ""
+  },
+  {
+    "id": "a5c81c569ee3",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "Inc42 launched a tracker for listed Indian new-age tech companies",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "066d2bdf3b75",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "D2CX Converge Lucknow brings founders together to discuss scaling consumer brands",
+    "organisation": "Inc42"
+  },
+  {
     "id": "0174636d21f1",
     "day": "2026-12-26",
     "section": "business",
@@ -33,6 +75,13 @@
     "section": "business",
     "headline": "Nineteen Indian startups raised 197.6 million dollars in funding",
     "organisation": ""
+  },
+  {
+    "id": "e8cf798fc53b",
+    "day": "2026-12-26",
+    "section": "inventions",
+    "headline": "Stanford University researchers discover niobium phosphide wires outperform copper at tiny scales",
+    "organisation": "Stanford University"
   },
   {
     "id": "f3b554de039a",
@@ -98,6 +147,13 @@
     "organisation": "ANSSI"
   },
   {
+    "id": "520560a7331a",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
+    "organisation": "Coinbase"
+  },
+  {
     "id": "3b50ed0b2a37",
     "day": "2026-12-25",
     "section": "security",
@@ -110,13 +166,6 @@
     "section": "security",
     "headline": "NixOS user finds a backdoor disguised as a Nix update service",
     "organisation": ""
-  },
-  {
-    "id": "520560a7331a",
-    "day": "2026-12-25",
-    "section": "security",
-    "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
-    "organisation": "Coinbase"
   },
   {
     "id": "9868563f5902",

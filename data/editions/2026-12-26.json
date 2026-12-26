@@ -169,7 +169,7 @@
       "date": "2026-12-25T00:00:00+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 11,
+      "popularity": 13,
       "section": "ai",
       "importance": 5,
       "relevance": 7,
@@ -212,7 +212,7 @@
           "date": "2026-12-25T00:00:00+00:00",
           "date_kind": "listed",
           "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
-          "popularity": 11
+          "popularity": 13
         }
       ]
     },
@@ -276,7 +276,7 @@
       "date": "2026-12-25T20:05:39+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 155,
+      "popularity": 180,
       "section": "developer",
       "importance": 4,
       "relevance": 8,
@@ -318,7 +318,7 @@
           "date": "2026-12-25T20:05:39+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 155
+          "popularity": 180
         }
       ]
     },
@@ -330,7 +330,7 @@
       "date": "2026-12-25T18:01:56+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 1141,
+      "popularity": 1315,
       "section": "developer",
       "importance": 5,
       "relevance": 6,
@@ -370,7 +370,7 @@
           "date": "2026-12-25T18:01:56+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 1141
+          "popularity": 1315
         }
       ]
     },
@@ -434,7 +434,7 @@
       "date": "2026-12-25T19:50:33+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 174,
+      "popularity": 184,
       "section": "ai",
       "importance": 5,
       "relevance": 6,
@@ -476,7 +476,7 @@
           "date": "2026-12-25T19:50:33+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 174
+          "popularity": 184
         }
       ]
     },
@@ -488,7 +488,7 @@
       "date": "2026-12-25T23:17:07+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 199,
+      "popularity": 234,
       "section": "ai",
       "importance": 5,
       "relevance": 6,
@@ -528,7 +528,7 @@
           "date": "2026-12-25T23:17:07+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 199
+          "popularity": 234
         }
       ]
     }
@@ -713,10 +713,10 @@
       {
         "id": "520560a7331a",
         "first_seen": "2026-12-25T17:57:35.230362+00:00",
-        "headline": "Coinbase Hack – $80M+ Stolen",
-        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-        "date": "2026-12-25T14:24:43+00:00",
-        "date_kind": "listed",
+        "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "date": "2026-12-26T15:32:34+00:00",
+        "date_kind": "published",
         "support": "single",
         "popularity": 290,
         "section": "security",
@@ -759,6 +759,17 @@
             "date_kind": "listed",
             "summary": "",
             "popularity": 290
+          },
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+            "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+            "date": "2026-12-26T15:32:34+00:00",
+            "date_kind": "published",
+            "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+            "popularity": 0
           }
         ]
       },

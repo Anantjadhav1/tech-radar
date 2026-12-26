@@ -1,5 +1,68 @@
 [
   {
+    "id": "520560a7331a",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "date": "2026-12-26T15:32:34+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 290,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.0,
+    "explanation": {
+      "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
+      "what_happened": "Coinbase confirmed that individuals exploited a software bug on its cryptocurrency trading platform to steal corporate funds. The exchange stated that customer assets and accounts remain unaffected and that it has patched the vulnerability.",
+      "why_it_matters": "Security flaws in major cryptocurrency exchanges can lead to massive financial losses and highlight the challenges of securing complex blockchain platforms.",
+      "how_it_works": "Attackers often exploit logic or validation bugs in software code to bypass authorization checks and withdraw funds. Platforms use cryptographic keys and cold storage to control access to digital assets.",
+      "real_use": "Cryptocurrency exchanges use these security controls and cryptographic key management systems to protect digital assets from unauthorized access.",
+      "industry_impact": "The incident shows that even major cryptocurrency exchanges face security risks from software bugs that require patches and asset recovery efforts.",
+      "for_you": "You can study how software vulnerabilities occur in financial systems and learn secure coding practices to prevent similar security flaws.",
+      "organisation": "Coinbase",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Cold storage",
+          "meaning": "A method of storing cryptocurrency private keys completely offline to protect them from online attacks."
+        },
+        {
+          "term": "Cryptocurrency",
+          "meaning": "A digital asset that uses cryptography for secure financial transactions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Coinbase Hack – $80M+ Stolen",
+        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+        "date": "2026-12-25T14:24:43+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 290
+      },
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "date": "2026-12-26T15:32:34+00:00",
+        "date_kind": "published",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "3b50ed0b2a37",
     "first_seen": "2026-12-25T03:11:10.217498+00:00",
     "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
@@ -114,58 +177,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 606
-      }
-    ]
-  },
-  {
-    "id": "520560a7331a",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Coinbase Hack – $80M+ Stolen",
-    "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-    "date": "2026-12-25T14:24:43+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 290,
-    "section": "security",
-    "importance": 7,
-    "relevance": 7,
-    "score": 7.0,
-    "explanation": {
-      "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
-      "what_happened": "Coinbase confirmed that individuals exploited a software bug on its cryptocurrency trading platform to steal corporate funds. The exchange stated that customer assets and accounts remain unaffected and that it has patched the vulnerability.",
-      "why_it_matters": "Security flaws in major cryptocurrency exchanges can lead to massive financial losses and highlight the challenges of securing complex blockchain platforms.",
-      "how_it_works": "Attackers often exploit logic or validation bugs in software code to bypass authorization checks and withdraw funds. Platforms use cryptographic keys and cold storage to control access to digital assets.",
-      "real_use": "Cryptocurrency exchanges use these security controls and cryptographic key management systems to protect digital assets from unauthorized access.",
-      "industry_impact": "The incident shows that even major cryptocurrency exchanges face security risks from software bugs that require patches and asset recovery efforts.",
-      "for_you": "You can study how software vulnerabilities occur in financial systems and learn secure coding practices to prevent similar security flaws.",
-      "organisation": "Coinbase",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Cold storage",
-          "meaning": "A method of storing cryptocurrency private keys completely offline to protect them from online attacks."
-        },
-        {
-          "term": "Cryptocurrency",
-          "meaning": "A digital asset that uses cryptography for secure financial transactions."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Coinbase Hack – $80M+ Stolen",
-        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-        "date": "2026-12-25T14:24:43+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 290
       }
     ]
   },
@@ -1560,7 +1571,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 58,
+    "popularity": 62,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1579,7 +1590,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalities in the atlas we compile, and coding agents open almost any file yet often misread its content. We present Omni-Agent, an open-source agent harness that lets any LLM perceive, understand and reason over arbitrary modalities without training. It builds on one observation: modalities form an open set, whereas the data forms that carry them are closed.…",
-        "popularity": 58
+        "popularity": 62
       }
     ]
   },
@@ -1901,7 +1912,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 13,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1944,7 +1955,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
-        "popularity": 11
+        "popularity": 13
       }
     ]
   },
@@ -1987,7 +1998,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 136,
+    "popularity": 140,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2006,7 +2017,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
-        "popularity": 136
+        "popularity": 140
       }
     ]
   },
@@ -2080,7 +2091,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 31,
+    "popularity": 32,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2099,7 +2110,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve…",
-        "popularity": 31
+        "popularity": 32
       }
     ]
   },
@@ -2142,7 +2153,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2161,7 +2172,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },
@@ -2297,7 +2308,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 24,
+    "popularity": 29,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2316,7 +2327,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely…",
-        "popularity": 24
+        "popularity": 29
       }
     ]
   },
@@ -2328,7 +2339,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2347,7 +2358,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -2421,7 +2432,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 17,
+    "popularity": 19,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2440,7 +2451,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action…",
-        "popularity": 17
+        "popularity": 19
       }
     ]
   },
@@ -2607,7 +2618,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 177,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -2626,7 +2637,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to…",
-        "popularity": 110
+        "popularity": 177
       }
     ]
   },
