@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-25T23:14:12.909203+00:00",
+  "finished": "2026-12-26T03:25:48.397292+00:00",
   "window_hours": 24,
-  "recent_articles": 91,
-  "new_stories": 6,
+  "recent_articles": 86,
+  "new_stories": 14,
   "projects": {
     "ok": true,
     "error": "",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 0
+      "recent": 2
     },
     {
       "id": "the-verge",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 9
+      "recent": 6
     },
     {
       "id": "yourstory",
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 34,
-      "recent": 17
+      "found": 41,
+      "recent": 21
     },
     {
       "id": "hf-papers",
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 50
+      "recent": 42
     }
   ]
 }

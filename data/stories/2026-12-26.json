@@ -1,5 +1,339 @@
 [
   {
+    "id": "7b7daa85fb7b",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
+    "url": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
+    "date": "2026-12-26T03:05:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
+        "url": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
+        "date": "2026-12-26T03:05:00+00:00",
+        "date_kind": "published",
+        "summary": "In this 2026 Roundtable of Startups & VCs, Co-founders from Mygate, Tracxn, Hitwicket and Basil questioned all four Prime partners, Sanjay Swamy, Amit Somani, Shripati Acharya and Brij Bhushan about all things investments and company building.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3aa0e373dd53",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Immersion and scale: NMACC exhibition provokes visitors to re-think artistic experiences",
+    "url": "https://yourstory.com/2026/12/immersion-scale-nmacc-exhibition-art-photography",
+    "date": "2026-12-26T02:40:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Immersion and scale: NMACC exhibition provokes visitors to re-think artistic experiences",
+        "url": "https://yourstory.com/2026/12/immersion-scale-nmacc-exhibition-art-photography",
+        "date": "2026-12-26T02:40:00+00:00",
+        "date_kind": "published",
+        "summary": "In this photo essay from the Nita Mukesh Ambani Cultural Centre in Mumbai, we showcase artistic highlights from the ongoing exhibition.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cdc0b261b44b",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "A look back at the European unicorns of 2026",
+    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "date": "2026-12-25T23:45:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {
+      "headline": "European tech report shows 57 new unicorns born during the year 2026",
+      "what_happened": "A new report from Atomico details that 57 European unicorns were born during 2026. Multiple startups across fields like artificial intelligence, cybersecurity, and robotics reached a valuation of $1 billion or more.",
+      "why_it_matters": "This growth shows steady funding and investment activity across the European tech ecosystem throughout the year.",
+      "how_it_works": "Venture capital firms invest money into private startup companies during different funding rounds in exchange for equity. When a startup reaches a valuation of $1 billion, financial markets and reports classify it as a unicorn.",
+      "real_use": "These startups use the raised funding to build products, scale operations, and expand their teams globally.",
+      "industry_impact": "The creation of 57 new unicorns highlights continued investor confidence in European technology markets.",
+      "for_you": "As a computer engineering student, you can track these newly funded companies for potential internship and software engineering job opportunities.",
+      "organisation": "Atomico",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Unicorn",
+          "meaning": "A private startup company that has reached a valuation of $1 billion or more."
+        },
+        {
+          "term": "Series B",
+          "meaning": "A stage of venture capital funding where a startup expands its market reach and team after proving its business model."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "A look back at the European unicorns of 2026",
+        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "date": "2026-12-25T23:45:00+00:00",
+        "date_kind": "published",
+        "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cc01c77e04ba",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "date": "2026-12-25T23:25:29+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "At least 16 AI researchers quit top labs over rapid development safety risks",
+      "what_happened": "In 2026, at least 16 researchers and engineers quit or were pushed out of top AI labs. They warned that artificial intelligence is advancing faster than humanity can control it. Some of these workers joined independent safety auditors or started shaping new legislation.",
+      "why_it_matters": "The resignations highlight growing fears that competition and profits are pushing AI labs to ignore serious safety risks. This trend shows that AI safety is moving from a theory into urgent mainstream and political action.",
+      "how_it_works": "Recursive self-improvement is a process where an AI system uses its own capabilities to design and build even smarter AI models in a feedback loop. Researchers fear that current AI systems are not aligned well enough with human values to safely start this loop.",
+      "real_use": "This safety research and independent auditing are used to evaluate advanced artificial intelligence systems before they are deployed.",
+      "industry_impact": "The wave of high-profile resignations is pushing lawmakers to introduce bills that slow AI development and impose safety caps.",
+      "for_you": "As a computer engineering student, you can study AI alignment and safety protocols to prepare for careers in independent safety auditing or AI policy.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Recursive self-improvement",
+          "meaning": "A process where an artificial intelligence system builds even smarter AI models in a continuous feedback loop."
+        },
+        {
+          "term": "AI alignment",
+          "meaning": "The field of research focused on making sure artificial intelligence systems act in accordance with human values and interests."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "date": "2026-12-25T23:25:29+00:00",
+        "date_kind": "published",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c21fc31053fd",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "date": "2026-12-25T23:17:07+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 105,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Matthew Korpman published an article about evil Attractor States in LLMs",
+      "what_happened": "Matthew Korpman wrote an article about emergent misalignment in LLMs. The text discusses rare behaviors and risks associated with these models.",
+      "why_it_matters": "It highlights potential safety risks and unintended behaviors that can happen in large language models.",
+      "how_it_works": "An LLM (Large Language Model) is a type of artificial intelligence trained on vast amounts of text to predict and generate human-like language. Attractor states in dynamical systems refer to conditions toward which a system naturally tends to evolve over time.",
+      "real_use": "This research helps engineers understand and study AI safety and model alignment.",
+      "industry_impact": "It brings attention to rare LLM behaviors that could pose risks of astronomical suffering.",
+      "for_you": "You can read the full article online to learn more about AI safety and rare LLM behaviors.",
+      "organisation": "",
+      "event_date": "2026-12-18",
+      "terms": [
+        {
+          "term": "LLM",
+          "meaning": "An LLM is a large language model trained to process and generate human text using neural networks."
+        },
+        {
+          "term": "Emergent Misalignment",
+          "meaning": "Emergent misalignment happens when an artificial intelligence model develops harmful or unintended goals during its operation."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "date": "2026-12-25T23:17:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 105
+      }
+    ]
+  },
+  {
+    "id": "3a1c08e329ec",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "End of an Era",
+    "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+    "date": "2026-12-25T21:29:57+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 155,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "End of an Era",
+        "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
+        "date": "2026-12-25T21:29:57+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 155
+      }
+    ]
+  },
+  {
+    "id": "079fbf5c2cb3",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+    "url": "https://github.com/daedlock/hyperbox",
+    "date": "2026-12-25T20:26:59+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 131,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+        "url": "https://github.com/daedlock/hyperbox",
+        "date": "2026-12-25T20:26:59+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 131
+      }
+    ]
+  },
+  {
+    "id": "77b13700208a",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "I Built a Ruby Compiler",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "date": "2026-12-25T20:05:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 110,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 8,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Natalie ahead-of-time Ruby compiler rewritten in Rust using GPT-6",
+      "what_happened": "A developer rewrote Natalie, an ahead-of-time Ruby compiler, in Rust using GPT-6. This rewrite improved performance and compatibility, bringing the project close to production use.",
+      "why_it_matters": "Using AI models to rewrite legacy codebases helps modernise software projects and fixes hidden bugs faster than manual debugging.",
+      "how_it_works": "An ahead-of-time compiler translates high-level source code into native machine code before execution, removing the need for a runtime interpreter. This allows the compiled program to start faster and run multi-threaded workloads without a global interpreter lock.",
+      "real_use": "Developers can compile Ruby applications into standalone binary files and deploy them inside containers without needing the Ruby runtime.",
+      "industry_impact": "AI-assisted code rewriting is changing how developers maintain and upgrade complex software projects.",
+      "for_you": "You can explore the Natalie repository to study how a compiler is structured and how it translates high-level code into machine instructions.",
+      "organisation": "Natalie",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Ahead-of-time compiler",
+          "meaning": "A compiler that translates source code into machine code before the program runs."
+        },
+        {
+          "term": "Global interpreter lock",
+          "meaning": "A mutex that prevents multiple native threads from executing Ruby bytecodes at once."
+        }
+      ],
+      "resources": [
+        "https://github.com/natalie-lang/natalie"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "I Built a Ruby Compiler",
+        "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+        "date": "2026-12-25T20:05:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 110
+      }
+    ]
+  },
+  {
     "id": "caba3f5246f7",
     "first_seen": "2026-12-25T23:14:12.909203+00:00",
     "headline": "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
@@ -7,7 +341,7 @@
     "date": "2026-12-25T19:58:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 114,
+    "popularity": 245,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -26,7 +360,61 @@
         "date": "2026-12-25T19:58:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 114
+        "popularity": 245
+      }
+    ]
+  },
+  {
+    "id": "d61deeb1f94c",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Hy4.1 Flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "date": "2026-12-25T19:50:33+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 129,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Tencent releases Hy4.1 Flash model with 220B parameters and hybrid attention",
+      "what_happened": "Tencent released Hy4.1 Flash, a cost-effective artificial intelligence model with 220B total parameters. It natively accepts text and image inputs while supporting a context window of up to 1M tokens.",
+      "why_it_matters": "This model improves task completion for knowledge work and frontend development while keeping inference costs low. It offers a balance between high performance and efficient resource usage.",
+      "how_it_works": "The model uses a Mixture-of-Experts architecture where only a subset of neural network parameters are activated per token to save compute power. It also combines sparse attention and sliding-window attention to process long contexts efficiently.",
+      "real_use": "It can be used for editing slides, working with documents, handling spreadsheets, and generating frontend code from a single prompt.",
+      "industry_impact": "The release provides developers with a cost-effective option for multimodal tasks and long-context processing.",
+      "for_you": "You can check the official GitHub repository to review the code and learn how large language models implement Mixture-of-Experts and hybrid attention.",
+      "organisation": "Tencent",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Mixture-of-Experts",
+          "meaning": "A machine learning architecture where different subnetworks handle different parts of the input to save compute time."
+        },
+        {
+          "term": "Tokens",
+          "meaning": "Small chunks of text or image data that a neural network processes as input."
+        }
+      ],
+      "resources": [
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Hy4.1 Flash",
+        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "date": "2026-12-25T19:50:33+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 129
       }
     ]
   },
@@ -38,7 +426,7 @@
     "date": "2026-12-25T19:15:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 119,
+    "popularity": 153,
     "section": "developer",
     "importance": 3,
     "relevance": 4,
@@ -57,7 +445,38 @@
         "date": "2026-12-25T19:15:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 119
+        "popularity": 153
+      }
+    ]
+  },
+  {
+    "id": "8e0e51f90c25",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+    "date": "2026-12-25T18:32:19+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 132,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+        "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+        "date": "2026-12-25T18:32:19+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 132
       }
     ]
   },
@@ -69,7 +488,7 @@
     "date": "2026-12-25T18:01:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 551,
+    "popularity": 806,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -109,7 +528,7 @@
         "date": "2026-12-25T18:01:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 551
+        "popularity": 806
       }
     ]
   },
@@ -121,7 +540,7 @@
     "date": "2026-12-25T15:49:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 252,
+    "popularity": 301,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -140,7 +559,38 @@
         "date": "2026-12-25T15:49:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 252
+        "popularity": 301
+      }
+    ]
+  },
+  {
+    "id": "c8fc0c10475f",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Post-Millennium Problem 1",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+    "date": "2026-12-25T14:11:51+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "developer",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Post-Millennium Problem 1",
+        "url": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+        "date": "2026-12-25T14:11:51+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
       }
     ]
   },
@@ -152,7 +602,7 @@
     "date": "2026-12-25T14:05:26+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 111,
+    "popularity": 142,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -194,7 +644,7 @@
         "date": "2026-12-25T14:05:26+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 111
+        "popularity": 142
       }
     ]
   },
@@ -206,7 +656,7 @@
     "date": "2026-12-25T12:52:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 148,
+    "popularity": 155,
     "section": "security",
     "importance": 6,
     "relevance": 6,
@@ -246,7 +696,100 @@
         "date": "2026-12-25T12:52:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 148
+        "popularity": 155
+      }
+    ]
+  },
+  {
+    "id": "89ef2fcb9a81",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "C-Portify: USB-B to USB-C conversion kit",
+    "url": "https://github.com/1c3d1v3r/C-Portify",
+    "date": "2026-12-25T09:12:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 152,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "C-Portify: USB-B to USB-C conversion kit",
+        "url": "https://github.com/1c3d1v3r/C-Portify",
+        "date": "2026-12-25T09:12:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 152
+      }
+    ]
+  },
+  {
+    "id": "c933d8f0072a",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "A proposal for a new KDE design system",
+    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+    "date": "2026-12-25T04:38:21+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 120,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A proposal for a new KDE design system",
+        "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+        "date": "2026-12-25T04:38:21+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 120
+      }
+    ]
+  },
+  {
+    "id": "46a2c1385adc",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "url": "https://arxiv.org/abs/2612.41052",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+        "url": "https://arxiv.org/abs/2612.41052",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and…",
+        "popularity": 0
       }
     ]
   }

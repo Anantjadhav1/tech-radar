@@ -1,5 +1,40 @@
 [
   {
+    "id": "cdc0b261b44b",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "European tech report shows 57 new unicorns born during the year 2026",
+    "organisation": "Atomico"
+  },
+  {
+    "id": "cc01c77e04ba",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "At least 16 AI researchers quit top labs over rapid development safety risks",
+    "organisation": ""
+  },
+  {
+    "id": "c21fc31053fd",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "Matthew Korpman published an article about evil Attractor States in LLMs",
+    "organisation": ""
+  },
+  {
+    "id": "77b13700208a",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Natalie ahead-of-time Ruby compiler rewritten in Rust using GPT-6",
+    "organisation": "Natalie"
+  },
+  {
+    "id": "d61deeb1f94c",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "Tencent releases Hy4.1 Flash model with 220B parameters and hybrid attention",
+    "organisation": "Tencent"
+  },
+  {
     "id": "534b0d71c4bb",
     "day": "2026-12-26",
     "section": "developer",

@@ -70,7 +70,7 @@
     "date": "2026-12-25T14:59:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 483,
+    "popularity": 536,
     "section": "security",
     "importance": 8,
     "relevance": 7,
@@ -113,7 +113,7 @@
         "date": "2026-12-25T14:59:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 483
+        "popularity": 536
       }
     ]
   },
@@ -125,7 +125,7 @@
     "date": "2026-12-25T14:24:43+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 267,
+    "popularity": 282,
     "section": "security",
     "importance": 7,
     "relevance": 7,
@@ -165,7 +165,7 @@
         "date": "2026-12-25T14:24:43+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 267
+        "popularity": 282
       }
     ]
   },
@@ -260,7 +260,7 @@
     "date": "2026-12-25T12:45:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 799,
+    "popularity": 832,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -279,7 +279,7 @@
         "date": "2026-12-25T12:45:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 799
+        "popularity": 832
       }
     ]
   },
@@ -862,7 +862,7 @@
     "date": "2026-12-25T05:54:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 115,
+    "popularity": 124,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -881,7 +881,7 @@
         "date": "2026-12-25T05:54:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 115
+        "popularity": 124
       }
     ]
   },
@@ -945,7 +945,7 @@
     "date": "2026-12-25T05:34:38+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1408,
+    "popularity": 1436,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -964,7 +964,7 @@
         "date": "2026-12-25T05:34:38+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1408
+        "popularity": 1436
       }
     ]
   },
@@ -1432,7 +1432,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 29,
+    "popularity": 31,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1475,7 +1475,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
-        "popularity": 29
+        "popularity": 31
       }
     ]
   },
@@ -1766,7 +1766,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -1785,7 +1785,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -1797,7 +1797,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 12,
     "section": "security",
     "importance": 4,
     "relevance": 5,
@@ -1816,7 +1816,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and…",
-        "popularity": 11
+        "popularity": 12
       }
     ]
   },
@@ -1976,7 +1976,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 96,
+    "popularity": 126,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1995,7 +1995,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
-        "popularity": 96
+        "popularity": 126
       }
     ]
   },
@@ -2069,7 +2069,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 30,
+    "popularity": 31,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2088,7 +2088,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve…",
-        "popularity": 30
+        "popularity": 31
       }
     ]
   },
@@ -2193,7 +2193,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 14,
+    "popularity": 15,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -2212,7 +2212,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Camera redirection aims to replay a monocular source video along a target trajectory. Recent video models generate plausible redirected videos, but evaluations miss clear failures. A generated video may ignore the trajectory, distort the moving subject, or misplace it in the target view. Reliable evaluation needs references along the trajectory, yet existing sources are limited. Synthetic data has a domain gap, multi-camera capture covers only recorded views, and most internet videos come from a single camera. As a result, evaluations on real videos rely on realism or semantic metrics, which…",
-        "popularity": 14
+        "popularity": 15
       }
     ]
   },
@@ -2410,7 +2410,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 17,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2429,7 +2429,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action…",
-        "popularity": 15
+        "popularity": 17
       }
     ]
   },
@@ -2503,7 +2503,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 77,
+    "popularity": 79,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2522,7 +2522,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors,…",
-        "popularity": 77
+        "popularity": 79
       }
     ]
   },
@@ -2596,7 +2596,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 100,
+    "popularity": 101,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -2615,7 +2615,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to…",
-        "popularity": 100
+        "popularity": 101
       }
     ]
   },
@@ -2627,7 +2627,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2646,7 +2646,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -2658,7 +2658,7 @@
     "date": "2026-12-25T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2677,7 +2677,7 @@
         "date": "2026-12-25T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
