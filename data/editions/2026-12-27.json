@@ -10,7 +10,7 @@
       "date": "2026-12-26T16:19:19+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 938,
+      "popularity": 1097,
       "section": "ai",
       "importance": 7,
       "relevance": 7,
@@ -54,7 +54,7 @@
           "date": "2026-12-26T16:19:19+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 938
+          "popularity": 1097
         }
       ]
     },
@@ -118,7 +118,7 @@
       "date": "2026-12-26T15:29:30+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 229,
+      "popularity": 239,
       "section": "ai",
       "importance": 6,
       "relevance": 7,
@@ -160,7 +160,7 @@
           "date": "2026-12-26T15:29:30+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 229
+          "popularity": 239
         }
       ]
     },
@@ -172,7 +172,7 @@
       "date": "2026-12-26T17:35:31+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 177,
+      "popularity": 208,
       "section": "security",
       "importance": 6,
       "relevance": 7,
@@ -200,7 +200,7 @@
         "resources": []
       },
       "basis": "article",
-      "checked_by": "",
+      "checked_by": "gemini-3.5-flash",
       "corrections": 0,
       "articles": [
         {
@@ -212,7 +212,7 @@
           "date": "2026-12-26T17:35:31+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 177
+          "popularity": 208
         }
       ]
     },
@@ -671,7 +671,7 @@
         "date": "2026-12-26T20:23:20+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 136,
+        "popularity": 184,
         "section": "developer",
         "importance": 4,
         "relevance": 8,
@@ -683,7 +683,7 @@
           "how_it_works": "FTLC turns source code into a finished program in one process without reading headers repeatedly, making object files, using an assembler, or running a linker. A linker is a program that combines separate code modules into a single executable file, while an assembler translates assembly language into machine code.",
           "real_use": "It is used for x86-64, arm64, and WebAssembly on Linux, macOS, and Windows operating systems.",
           "industry_impact": "This tool aims to reduce waiting times for software builds and continuous integration processes.",
-          "for_you": "You can check the official GitHub repository to try or use FTLC for your C and C++ projects.",
+          "for_you": "You can try or use FTLC for your C and C++ projects.",
           "organisation": "Rysana",
           "event_date": "",
           "terms": [
@@ -701,8 +701,8 @@
           ]
         },
         "basis": "article",
-        "checked_by": "",
-        "corrections": 0,
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 1,
         "articles": [
           {
             "source_id": "hacker-news",
@@ -713,7 +713,7 @@
             "date": "2026-12-26T20:23:20+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 136
+            "popularity": 184
           }
         ]
       }
@@ -755,7 +755,7 @@
           "resources": []
         },
         "basis": "article",
-        "checked_by": "",
+        "checked_by": "gemini-3.5-flash",
         "corrections": 0,
         "articles": [
           {
@@ -783,58 +783,6 @@
         ]
       },
       {
-        "id": "b8f26350e07c",
-        "first_seen": "2026-12-27T00:09:20.644248+00:00",
-        "headline": "Global Blackboard service outage due to security incident",
-        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-        "date": "2026-12-26T16:09:16+00:00",
-        "date_kind": "listed",
-        "support": "single",
-        "popularity": 108,
-        "section": "security",
-        "importance": 5,
-        "relevance": 5,
-        "score": 5.0,
-        "explanation": {
-          "headline": "Blackboard LMS experiences Global service outage due to security incident",
-          "what_happened": "Blackboard faced a security incident that forced the company to take its learning management system offline. The disruption affected regional software as a service components globally across multiple regions.",
-          "why_it_matters": "The unexpected shutdown disrupts teaching and learning for educational institutions that rely on the platform. Users must wait for the investigation and remediation to finish before access is restored.",
-          "how_it_works": "A software as a service model delivers applications over the internet via the cloud. When a security incident occurs, providers take services offline to isolate threats and protect user data.",
-          "real_use": "Educational institutions use the platform to manage online courses and student learning.",
-          "industry_impact": "This event highlights the operational risks and downtime challenges of cloud-hosted educational platforms.",
-          "for_you": "You can monitor the official status page for updates on service restoration and review cloud security practices.",
-          "organisation": "Blackboard",
-          "event_date": "",
-          "terms": [
-            {
-              "term": "SaaS",
-              "meaning": "Software as a service is a cloud computing method that delivers applications over the internet."
-            },
-            {
-              "term": "LMS",
-              "meaning": "A learning management system is a software application used to administer and deliver educational courses."
-            }
-          ],
-          "resources": []
-        },
-        "basis": "article",
-        "checked_by": "",
-        "corrections": 0,
-        "articles": [
-          {
-            "source_id": "hacker-news",
-            "source_name": "Hacker News",
-            "trust": "signal",
-            "title": "Global Blackboard service outage due to security incident",
-            "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-            "date": "2026-12-26T16:09:16+00:00",
-            "date_kind": "listed",
-            "summary": "",
-            "popularity": 108
-          }
-        ]
-      },
-      {
         "id": "1624eb0be578",
         "first_seen": "2026-12-27T00:09:20.644248+00:00",
         "headline": "We are investigating a security incident affecting the Gem platform",
@@ -842,7 +790,7 @@
         "date": "2026-12-26T14:28:07+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 108,
+        "popularity": 111,
         "section": "security",
         "importance": 5,
         "relevance": 5,
@@ -882,7 +830,59 @@
             "date": "2026-12-26T14:28:07+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 108
+            "popularity": 111
+          }
+        ]
+      },
+      {
+        "id": "b8f26350e07c",
+        "first_seen": "2026-12-27T00:09:20.644248+00:00",
+        "headline": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "date": "2026-12-26T16:09:16+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 109,
+        "section": "security",
+        "importance": 5,
+        "relevance": 5,
+        "score": 5.0,
+        "explanation": {
+          "headline": "Blackboard LMS experiences Global service outage due to security incident",
+          "what_happened": "Blackboard faced a security incident that forced the company to take its learning management system offline. The disruption affected regional software as a service components globally across multiple regions.",
+          "why_it_matters": "The unexpected shutdown disrupts teaching and learning for educational institutions that rely on the platform. Users must wait for the investigation and remediation to finish before access is restored.",
+          "how_it_works": "A software as a service model delivers applications over the internet via the cloud. When a security incident occurs, providers take services offline to isolate threats and protect user data.",
+          "real_use": "Educational institutions use the platform to manage online courses and student learning.",
+          "industry_impact": "This event highlights the operational risks and downtime challenges of cloud-hosted educational platforms.",
+          "for_you": "You can monitor the official status page for updates on service restoration and review cloud security practices.",
+          "organisation": "Blackboard",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "SaaS",
+              "meaning": "Software as a service is a cloud computing method that delivers applications over the internet."
+            },
+            {
+              "term": "LMS",
+              "meaning": "A learning management system is a software application used to administer and deliver educational courses."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Global Blackboard service outage due to security incident",
+            "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+            "date": "2026-12-26T16:09:16+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 109
           }
         ]
       }
@@ -976,7 +976,7 @@
           "resources": []
         },
         "basis": "article",
-        "checked_by": "",
+        "checked_by": "gemini-3.5-flash",
         "corrections": 0,
         "articles": [
           {

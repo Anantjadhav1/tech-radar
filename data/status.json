@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-27T06:39:10.579986+00:00",
+  "finished": "2026-12-27T14:02:05.552087+00:00",
   "window_hours": 24,
-  "recent_articles": 45,
-  "new_stories": 6,
+  "recent_articles": 43,
+  "new_stories": 16,
   "projects": {
     "ok": true,
     "error": "",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 12
+      "recent": 7
     },
     {
       "id": "yourstory",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 3
+      "recent": 5
     },
     {
       "id": "entrackr",
@@ -167,15 +167,15 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 2
+      "recent": 0
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 39,
-      "recent": 18
+      "found": 43,
+      "recent": 21
     },
     {
       "id": "hf-papers",

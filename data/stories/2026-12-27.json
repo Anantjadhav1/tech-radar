@@ -1,5 +1,586 @@
 [
   {
+    "id": "2763d8f7899c",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+    "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+    "date": "2026-12-27T14:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+        "date": "2026-12-27T14:00:00+00:00",
+        "date_kind": "published",
+        "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "13cccebf8011",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+    "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+    "date": "2026-12-27T12:30:35+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "India tech startups prepare for a larger IPO pipeline in 2027 with stricter rules",
+      "what_happened": "Indian tech startups are preparing for 18 to 20 initial public offerings in 2027. Companies like PhonePe, Razorpay and MakeMyTrip India are planning to list on stock exchanges.",
+      "why_it_matters": "Investors will check company profits and cash flow more strictly before buying shares in these new tech companies.",
+      "how_it_works": "",
+      "real_use": "Startups use initial public offerings to raise money by selling shares to the public on stock exchanges.",
+      "industry_impact": "Public markets will focus more on business maturity and profits rather than rapid expansion through high cash burn.",
+      "for_you": "If you want to work at a startup, look for companies that focus on profits and strong fundamentals rather than just high growth.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Initial public offering",
+          "meaning": "An initial public offering is the process where a private company sells shares to the public for the first time on a stock exchange."
+        },
+        {
+          "term": "Cash burn",
+          "meaning": "Cash burn is the rate at which a company spends its existing money before becoming profitable."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+        "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+        "date": "2026-12-27T12:30:35+00:00",
+        "date_kind": "published",
+        "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "bb26cb923fa0",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "How China’s EVs became an existential threat to the US",
+    "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "date": "2026-12-27T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "How China’s EVs became an existential threat to the US",
+        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "date": "2026-12-27T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b837abe412a2",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "date": "2026-12-27T11:10:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 171,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Researchers find new collision attacks on 37- and 38-step SHA-512",
+      "what_happened": "Researchers published a paper showing the first practical collision attacks on 37- and 38-step SHA-512. They also improved a theoretical collision attack on 39-step SHA-512.",
+      "why_it_matters": "This research helps experts understand the remaining security margin of the SHA-512 hash function by testing it with fewer steps.",
+      "how_it_works": "The authors used new message-difference structures and a SAT-based characteristic search. They also designed message-modification and table-matching algorithms to reduce the search complexity for collisions.",
+      "real_use": "Cryptographers use these methods to evaluate and test the security margins of cryptographic hash functions.",
+      "industry_impact": "It provides new insights into the security limits of the SHA-2 family of hash functions used in computer security.",
+      "for_you": "You can read the research paper online to study advanced cryptanalysis techniques and differential characteristic searches.",
+      "organisation": "",
+      "event_date": "2026-12-25",
+      "terms": [
+        {
+          "term": "Collision attack",
+          "meaning": "A method of finding two different inputs that produce the same output hash value."
+        },
+        {
+          "term": "Hash function",
+          "meaning": "An algorithm that maps data of any size to a fixed-size bit string."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "date": "2026-12-27T11:10:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 171
+      }
+    ]
+  },
+  {
+    "id": "fbc5a29102c3",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "date": "2026-12-27T10:13:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 158,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Asahi Linux progress report 7.4 brings new audio and video fixes",
+      "what_happened": "The Asahi Linux team released progress report 7.4 detailing updates for running Linux on Apple Silicon hardware. The update includes new kernel patches, audio sample rate support up to 96 kHz for speakers, and work on video hardware blocks.",
+      "why_it_matters": "These updates improve audio quality, reduce CPU usage, and fix system crashes related to hardware clock settings. They also bring Asahi Linux closer to full hardware support for Apple devices.",
+      "how_it_works": "The project submits device trees and CPU operating points to the Linux kernel mailing lists to manage scheduling and frequency. Audio fixes involve configuring the Inter-IC Sound clock edges correctly to prevent data corruption during high sample rate playback.",
+      "real_use": "This software is used to run Linux natively on Apple Silicon computers like MacBooks.",
+      "industry_impact": "The project continues to reverse-engineer and upstream drivers for proprietary Apple hardware into the mainstream Linux kernel.",
+      "for_you": "You can follow the Asahi Linux project to learn how operating system kernels interface with custom system-on-chip hardware.",
+      "organisation": "Asahi Linux",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Inter-IC Sound",
+          "meaning": "An electrical serial bus interface standard used for connecting digital audio devices together."
+        },
+        {
+          "term": "Framebuffer",
+          "meaning": "A portion of video display memory containing a bitmap that drives a video display."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Asahi Linux Progress Linux 7.4",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "date": "2026-12-27T10:13:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 158
+      }
+    ]
+  },
+  {
+    "id": "940d746c9f41",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "India records 8% economic growth in 2026: PM Modi",
+    "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
+    "date": "2026-12-27T09:58:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 4,
+    "relevance": 2,
+    "score": 3.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "India records 8% economic growth in 2026: PM Modi",
+        "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
+        "date": "2026-12-27T09:58:48+00:00",
+        "date_kind": "published",
+        "summary": "The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e2788b0f1af9",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+    "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+    "date": "2026-12-27T09:30:30+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Indian video AI startups turn CCTV footage into searchable data",
+      "what_happened": "Indian AI startups are building systems to make CCTV recordings searchable using natural language queries instead of manual screening. Companies like Staqu and BLUE use new technologies to turn office and street surveillance videos into queryable data.",
+      "why_it_matters": "Manually sifting through hours of security recordings is a slow and difficult process. Making video searchable helps businesses quickly find specific events without checking every minute of footage.",
+      "how_it_works": "Vision-language models interpret information across text, images and video. Embeddings map video frames and descriptive sentences into a shared space so the system can retrieve content based on semantic meaning. This allows users to ask open questions about recorded footage instead of relying only on predefined labels.",
+      "real_use": "This technology is used in enterprise surveillance and business intelligence to track crowd density, recognise number plates, and search for specific visual events.",
+      "industry_impact": "The industry is shifting from conventional video analytics with fixed classifiers to flexible AI models that understand complex natural language queries.",
+      "for_you": "You can study how multimodal embeddings and vision-language models map different types of data into shared spaces to build similar search tools.",
+      "organisation": "Staqu",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "vision-language models",
+          "meaning": "AI models that can interpret information across multiple modalities such as text, images and video."
+        },
+        {
+          "term": "embeddings",
+          "meaning": "Data representations that allow content to be indexed and retrieved based on semantic meaning."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+        "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+        "date": "2026-12-27T09:30:30+00:00",
+        "date_kind": "published",
+        "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cc16e1142da3",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "date": "2026-12-27T09:16:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 221,
+    "section": "business",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {
+      "headline": "Japan dictionary publisher Sanseido chooses gyurareru as 2026 word of the year",
+      "what_happened": "The Japanese dictionary publisher Sanseido chose the verb gyurareru as its word of the year for 2026. The term describes being bested, overtaken, or rendered obsolete by artificial intelligence.",
+      "why_it_matters": "It reflects growing anxiety among people who fear that rapid advances in artificial intelligence will make human jobs and skills obsolete.",
+      "how_it_works": "The verb gyurareru combines the sound from the second syllable of singularity, which is the point where AI surpasses human intelligence, with the Japanese passive verb suffix -rareru. This suffix means being on the receiving end of an unwanted action.",
+      "real_use": "It is used as internet slang in Japan to describe the threat of losing a job or being replaced by automation.",
+      "industry_impact": "Even dictionary editors and programmers face discussions about whether their professions could eventually be replaced by advancing artificial intelligence.",
+      "for_you": "As a computer engineering student, you can think about how AI tools write code and consider building skills that go beyond basic programming.",
+      "organisation": "Sanseido",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "singularity",
+          "meaning": "The theoretical point where artificial intelligence surpasses all human intelligence."
+        },
+        {
+          "term": "gyurareru",
+          "meaning": "An internet slang verb meaning to be outdone, replaced, or rendered obsolete by advancing artificial intelligence."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "date": "2026-12-27T09:16:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 221
+      }
+    ]
+  },
+  {
+    "id": "b5861b236c3d",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+    "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+    "date": "2026-12-27T08:36:41+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+        "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+        "date": "2026-12-27T08:36:41+00:00",
+        "date_kind": "published",
+        "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "25513013c29c",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "AI-driven cyberattacks cut across sectors in 2026",
+    "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+    "date": "2026-12-27T08:19:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "AI-driven cyberattacks and security incidents hit multiple sectors in India in 2026",
+      "what_happened": "Artificial intelligence made cyber intrusions faster across India in 2026, affecting sectors from manufacturing and banking to government services. CERT-In dealt with 10.75 lakh cybersecurity incidents in the first half of the year, while the government tightened rules on deepfakes and advanced the data protection law.",
+      "why_it_matters": "Cyber threats now range from financial losses to individuals to ransomware attacks and cyber warfare that can undermine governments and national infrastructure. As cyber threats grow in scale and sophistication, strengthening indigenous capacity has become a critical national concern.",
+      "how_it_works": "Threat actors weaponize open-source agentic AI tools to execute rapid cyberattacks and survey targets with machine intelligence. These AI-driven systems operate at machine speed and strike by invoking a victim's own payment and disbursement APIs.",
+      "real_use": "This technology is used by threat actors to execute rapid cyberattacks and by researchers to test vulnerability detection, while organisations use security auditing guidelines to protect their systems.",
+      "industry_impact": "Indian sectors including manufacturing, banking, government services, and national infrastructure faced growing security challenges from AI-driven threats and ransomware in 2026.",
+      "for_you": "As a computer engineering student, you should study how AI-driven tools and agentic workflows are weaponized for cyberattacks and how to build better defense mechanisms against them.",
+      "organisation": "CERT-In",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "ransomware",
+          "meaning": "A type of malicious software that blocks access to a computer system or data until a sum of money is paid."
+        },
+        {
+          "term": "deepfakes",
+          "meaning": "Synthetic media where a person in an existing image or video is replaced with someone else's likeness using artificial intelligence."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "AI-driven cyberattacks cut across sectors in 2026",
+        "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+        "date": "2026-12-27T08:19:48+00:00",
+        "date_kind": "published",
+        "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "765d12b66fa0",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "date": "2026-12-27T06:48:48+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 182,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Dav1d 1.6.0 Concorde video decoder update improves speed and memory",
+      "what_happened": "The VideoLAN community released dav1d 1.6.0 Concorde, bringing major updates mostly written in C. The release focuses heavily on improving threading, scheduler performance, memory usage, and bug fixes.",
+      "why_it_matters": "This update makes video decoding significantly faster, especially on processors with many threads. It also reduces peak memory consumption and improves performance on cheap mobile and TV chips.",
+      "how_it_works": "The developers rewrote the task scheduler to be mostly lock-free so threads do not waste time fighting for the same lock. A lock-free stack stores pending tasks, and threads are only woken up when actual work exists. Additionally, the second decoding pass now creates loop filter masks to avoid blocking the first pass.",
+      "real_use": "This software is used in media players like VLC, web browsers, FFmpeg, and many mobile phones to decode AV1 video.",
+      "industry_impact": "The update allows multi-threaded AV1 video decoding to scale efficiently up to 64 threads without performance drops.",
+      "for_you": "You can download and test the dav1d 1.6.0 release in your own projects or media applications to experience faster video playback.",
+      "organisation": "VideoLAN",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AV1",
+          "meaning": "An open and royalty-free video coding format designed for video streaming over the internet."
+        },
+        {
+          "term": "Scheduler",
+          "meaning": "A part of software that decides when and which threads get to execute tasks on the CPU."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "date": "2026-12-27T06:48:48+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 182
+      }
+    ]
+  },
+  {
+    "id": "924624ba62a9",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "OSAI Defense",
+    "url": "https://osaidefense.org/",
+    "date": "2026-12-27T04:16:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 151,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "OSAI Defense",
+        "url": "https://osaidefense.org/",
+        "date": "2026-12-27T04:16:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 151
+      }
+    ]
+  },
+  {
+    "id": "d88e08281e33",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Dither is a programming language for creative coding",
+    "url": "https://dither-lang.netlify.app/",
+    "date": "2026-12-27T03:57:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 125,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dither is a programming language for creative coding",
+        "url": "https://dither-lang.netlify.app/",
+        "date": "2026-12-27T03:57:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 125
+      }
+    ]
+  },
+  {
+    "id": "1b1de3217f02",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+    "date": "2026-12-27T03:47:52+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 136,
+    "section": "other",
+    "importance": 2,
+    "relevance": 1,
+    "score": 1.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+        "date": "2026-12-27T03:47:52+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 136
+      }
+    ]
+  },
+  {
     "id": "8897c99dad4a",
     "first_seen": "2026-12-27T06:39:10.579986+00:00",
     "headline": "Ola’s Financial Troubles Are Coming Full Circle",
@@ -66,7 +647,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -90,6 +671,58 @@
         "date_kind": "published",
         "summary": "According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers’ accounts.",
         "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "93ba5a719f09",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+    "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+    "date": "2026-12-27T00:26:40+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 4,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Toyota plans to launch solid-state EV batteries in 2027 or 2028",
+      "what_happened": "Toyota states that its development of all-solid-state batteries is on track. The company aims to bring this battery technology to market between 2027 and 2028.",
+      "why_it_matters": "This technology could provide a much longer driving range and faster charging times for electric vehicles. It addresses previous durability issues that limited battery lifespans.",
+      "how_it_works": "Solid-state batteries use a solid electrolyte instead of the liquid electrolyte found in traditional lithium-ion batteries. Toyota uses proprietary materials and battery design to limit internal expansion and contraction during charging and discharging, preventing cracks.",
+      "real_use": "Toyota plans to use these batteries in passenger EVs, sports cars, commercial vehicles, drones, and electric vertical takeoff and landing aircraft.",
+      "industry_impact": "Several other companies are also targeting small-scale or mass production of solid-state batteries around 2027 and 2028.",
+      "for_you": "As a computer engineering student, you can study how battery management systems adapt to the higher energy density and different thermal properties of solid-state cells.",
+      "organisation": "Toyota",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Solid electrolyte",
+          "meaning": "A solid medium that allows the transport of ions between electrodes inside a battery instead of a liquid."
+        },
+        {
+          "term": "Energy density",
+          "meaning": "The amount of energy a battery can hold relative to its size or weight."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+        "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+        "date": "2026-12-27T00:26:40+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
       }
     ]
   },
@@ -129,7 +762,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -153,7 +786,7 @@
     "date": "2026-12-26T21:54:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 104,
+    "popularity": 194,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -172,7 +805,7 @@
         "date": "2026-12-26T21:54:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 104
+        "popularity": 194
       }
     ]
   },
@@ -236,7 +869,7 @@
     "date": "2026-12-26T21:18:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 146,
+    "popularity": 181,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -255,7 +888,7 @@
         "date": "2026-12-26T21:18:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 146
+        "popularity": 181
       }
     ]
   },
@@ -298,7 +931,7 @@
     "date": "2026-12-26T20:44:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 169,
+    "popularity": 208,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -317,7 +950,7 @@
         "date": "2026-12-26T20:44:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 169
+        "popularity": 208
       }
     ]
   },
@@ -329,7 +962,7 @@
     "date": "2026-12-26T20:23:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 136,
+    "popularity": 184,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -341,7 +974,7 @@
       "how_it_works": "FTLC turns source code into a finished program in one process without reading headers repeatedly, making object files, using an assembler, or running a linker. A linker is a program that combines separate code modules into a single executable file, while an assembler translates assembly language into machine code.",
       "real_use": "It is used for x86-64, arm64, and WebAssembly on Linux, macOS, and Windows operating systems.",
       "industry_impact": "This tool aims to reduce waiting times for software builds and continuous integration processes.",
-      "for_you": "You can check the official GitHub repository to try or use FTLC for your C and C++ projects.",
+      "for_you": "You can try or use FTLC for your C and C++ projects.",
       "organisation": "Rysana",
       "event_date": "",
       "terms": [
@@ -359,8 +992,8 @@
       ]
     },
     "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hacker-news",
@@ -371,7 +1004,7 @@
         "date": "2026-12-26T20:23:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 136
+        "popularity": 184
       }
     ]
   },
@@ -383,7 +1016,7 @@
     "date": "2026-12-26T20:01:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 171,
+    "popularity": 412,
     "section": "developer",
     "importance": 3,
     "relevance": 7,
@@ -402,7 +1035,7 @@
         "date": "2026-12-26T20:01:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 171
+        "popularity": 412
       }
     ]
   },
@@ -466,7 +1099,7 @@
     "date": "2026-12-26T17:35:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 177,
+    "popularity": 208,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -494,7 +1127,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -506,7 +1139,7 @@
         "date": "2026-12-26T17:35:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 177
+        "popularity": 208
       }
     ]
   },
@@ -594,6 +1227,37 @@
     ]
   },
   {
+    "id": "210aa8fb8d69",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "My blog does not have DNSSEC any more",
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "date": "2026-12-26T16:48:44+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 100,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "My blog does not have DNSSEC any more",
+        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+        "date": "2026-12-26T16:48:44+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 100
+      }
+    ]
+  },
+  {
     "id": "c91c090a9af2",
     "first_seen": "2026-12-26T20:30:51.377781+00:00",
     "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -601,7 +1265,7 @@
     "date": "2026-12-26T16:19:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 938,
+    "popularity": 1097,
     "section": "ai",
     "importance": 7,
     "relevance": 7,
@@ -645,7 +1309,7 @@
         "date": "2026-12-26T16:19:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 938
+        "popularity": 1097
       }
     ]
   },
@@ -657,7 +1321,7 @@
     "date": "2026-12-26T16:09:16+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 108,
+    "popularity": 109,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -697,7 +1361,7 @@
         "date": "2026-12-26T16:09:16+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 108
+        "popularity": 109
       }
     ]
   },
@@ -709,7 +1373,7 @@
     "date": "2026-12-26T14:51:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 348,
+    "popularity": 429,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -728,7 +1392,7 @@
         "date": "2026-12-26T14:51:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 348
+        "popularity": 429
       }
     ]
   },
@@ -740,7 +1404,7 @@
     "date": "2026-12-26T14:28:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 108,
+    "popularity": 111,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -780,7 +1444,7 @@
         "date": "2026-12-26T14:28:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 108
+        "popularity": 111
       }
     ]
   },

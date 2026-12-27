@@ -1,10 +1,66 @@
 [
   {
+    "id": "13cccebf8011",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "India tech startups prepare for a larger IPO pipeline in 2027 with stricter rules",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "b837abe412a2",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Researchers find new collision attacks on 37- and 38-step SHA-512",
+    "organisation": ""
+  },
+  {
+    "id": "fbc5a29102c3",
+    "day": "2026-12-27",
+    "section": "developer",
+    "headline": "Asahi Linux progress report 7.4 brings new audio and video fixes",
+    "organisation": "Asahi Linux"
+  },
+  {
+    "id": "e2788b0f1af9",
+    "day": "2026-12-27",
+    "section": "ai",
+    "headline": "Indian video AI startups turn CCTV footage into searchable data",
+    "organisation": "Staqu"
+  },
+  {
+    "id": "cc16e1142da3",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "Japan dictionary publisher Sanseido chooses gyurareru as 2026 word of the year",
+    "organisation": "Sanseido"
+  },
+  {
+    "id": "25513013c29c",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "AI-driven cyberattacks and security incidents hit multiple sectors in India in 2026",
+    "organisation": "CERT-In"
+  },
+  {
+    "id": "765d12b66fa0",
+    "day": "2026-12-27",
+    "section": "developer",
+    "headline": "Dav1d 1.6.0 Concorde video decoder update improves speed and memory",
+    "organisation": "VideoLAN"
+  },
+  {
     "id": "7152e36e1dc2",
     "day": "2026-12-27",
     "section": "security",
     "headline": "Jio Payments Bank faces cyber fraud involving ₹3.6 crore",
     "organisation": "Jio Payments Bank"
+  },
+  {
+    "id": "93ba5a719f09",
+    "day": "2026-12-27",
+    "section": "inventions",
+    "headline": "Toyota plans to launch solid-state EV batteries in 2027 or 2028",
+    "organisation": "Toyota"
   },
   {
     "id": "e3d75a911cd7",

@@ -1,5 +1,576 @@
 [
   {
+    "id": "b837abe412a2",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+    "url": "https://eprint.iacr.org/2026/3595",
+    "date": "2026-12-27T11:10:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 171,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Researchers find new collision attacks on 37- and 38-step SHA-512",
+      "what_happened": "Researchers published a paper showing the first practical collision attacks on 37- and 38-step SHA-512. They also improved a theoretical collision attack on 39-step SHA-512.",
+      "why_it_matters": "This research helps experts understand the remaining security margin of the SHA-512 hash function by testing it with fewer steps.",
+      "how_it_works": "The authors used new message-difference structures and a SAT-based characteristic search. They also designed message-modification and table-matching algorithms to reduce the search complexity for collisions.",
+      "real_use": "Cryptographers use these methods to evaluate and test the security margins of cryptographic hash functions.",
+      "industry_impact": "It provides new insights into the security limits of the SHA-2 family of hash functions used in computer security.",
+      "for_you": "You can read the research paper online to study advanced cryptanalysis techniques and differential characteristic searches.",
+      "organisation": "",
+      "event_date": "2026-12-25",
+      "terms": [
+        {
+          "term": "Collision attack",
+          "meaning": "A method of finding two different inputs that produce the same output hash value."
+        },
+        {
+          "term": "Hash function",
+          "meaning": "An algorithm that maps data of any size to a fixed-size bit string."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+        "url": "https://eprint.iacr.org/2026/3595",
+        "date": "2026-12-27T11:10:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 171
+      }
+    ]
+  },
+  {
+    "id": "25513013c29c",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "AI-driven cyberattacks cut across sectors in 2026",
+    "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+    "date": "2026-12-27T08:19:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "AI-driven cyberattacks and security incidents hit multiple sectors in India in 2026",
+      "what_happened": "Artificial intelligence made cyber intrusions faster across India in 2026, affecting sectors from manufacturing and banking to government services. CERT-In dealt with 10.75 lakh cybersecurity incidents in the first half of the year, while the government tightened rules on deepfakes and advanced the data protection law.",
+      "why_it_matters": "Cyber threats now range from financial losses to individuals to ransomware attacks and cyber warfare that can undermine governments and national infrastructure. As cyber threats grow in scale and sophistication, strengthening indigenous capacity has become a critical national concern.",
+      "how_it_works": "Threat actors weaponize open-source agentic AI tools to execute rapid cyberattacks and survey targets with machine intelligence. These AI-driven systems operate at machine speed and strike by invoking a victim's own payment and disbursement APIs.",
+      "real_use": "This technology is used by threat actors to execute rapid cyberattacks and by researchers to test vulnerability detection, while organisations use security auditing guidelines to protect their systems.",
+      "industry_impact": "Indian sectors including manufacturing, banking, government services, and national infrastructure faced growing security challenges from AI-driven threats and ransomware in 2026.",
+      "for_you": "As a computer engineering student, you should study how AI-driven tools and agentic workflows are weaponized for cyberattacks and how to build better defense mechanisms against them.",
+      "organisation": "CERT-In",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "ransomware",
+          "meaning": "A type of malicious software that blocks access to a computer system or data until a sum of money is paid."
+        },
+        {
+          "term": "deepfakes",
+          "meaning": "Synthetic media where a person in an existing image or video is replaced with someone else's likeness using artificial intelligence."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "AI-driven cyberattacks cut across sectors in 2026",
+        "url": "https://yourstory.com/2026/12/ai-driven-cyberattacks-cut-across-sectors-in-2026",
+        "date": "2026-12-27T08:19:48+00:00",
+        "date_kind": "published",
+        "summary": "Cybersecurity incidents dealt with by CERT-In stood at 10.75 lakh in the first half of 2026, compared with 29.44 lakh in the entire 2025, and 20.41 lakh in 2024.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "13cccebf8011",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+    "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+    "date": "2026-12-27T12:30:35+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "India tech startups prepare for a larger IPO pipeline in 2027 with stricter rules",
+      "what_happened": "Indian tech startups are preparing for 18 to 20 initial public offerings in 2027. Companies like PhonePe, Razorpay and MakeMyTrip India are planning to list on stock exchanges.",
+      "why_it_matters": "Investors will check company profits and cash flow more strictly before buying shares in these new tech companies.",
+      "how_it_works": "",
+      "real_use": "Startups use initial public offerings to raise money by selling shares to the public on stock exchanges.",
+      "industry_impact": "Public markets will focus more on business maturity and profits rather than rapid expansion through high cash burn.",
+      "for_you": "If you want to work at a startup, look for companies that focus on profits and strong fundamentals rather than just high growth.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Initial public offering",
+          "meaning": "An initial public offering is the process where a private company sells shares to the public for the first time on a stock exchange."
+        },
+        {
+          "term": "Cash burn",
+          "meaning": "Cash burn is the rate at which a company spends its existing money before becoming profitable."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
+        "url": "https://inc42.com/features/startup-ipos-in-2027-a-bigger-pipeline-but-a-higher-bar/",
+        "date": "2026-12-27T12:30:35+00:00",
+        "date_kind": "published",
+        "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "93ba5a719f09",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+    "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+    "date": "2026-12-27T00:26:40+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 4,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Toyota plans to launch solid-state EV batteries in 2027 or 2028",
+      "what_happened": "Toyota states that its development of all-solid-state batteries is on track. The company aims to bring this battery technology to market between 2027 and 2028.",
+      "why_it_matters": "This technology could provide a much longer driving range and faster charging times for electric vehicles. It addresses previous durability issues that limited battery lifespans.",
+      "how_it_works": "Solid-state batteries use a solid electrolyte instead of the liquid electrolyte found in traditional lithium-ion batteries. Toyota uses proprietary materials and battery design to limit internal expansion and contraction during charging and discharging, preventing cracks.",
+      "real_use": "Toyota plans to use these batteries in passenger EVs, sports cars, commercial vehicles, drones, and electric vertical takeoff and landing aircraft.",
+      "industry_impact": "Several other companies are also targeting small-scale or mass production of solid-state batteries around 2027 and 2028.",
+      "for_you": "As a computer engineering student, you can study how battery management systems adapt to the higher energy density and different thermal properties of solid-state cells.",
+      "organisation": "Toyota",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Solid electrolyte",
+          "meaning": "A solid medium that allows the transport of ions between electrodes inside a battery instead of a liquid."
+        },
+        {
+          "term": "Energy density",
+          "meaning": "The amount of energy a battery can hold relative to its size or weight."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Toyota says its all-solid-state EV batteries are coming in 2027 or 2028",
+        "url": "https://electrek.co/2026/12/22/toyota-says-all-solid-state-ev-batteries-coming-2027-2028/",
+        "date": "2026-12-27T00:26:40+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
+      }
+    ]
+  },
+  {
+    "id": "fbc5a29102c3",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+    "date": "2026-12-27T10:13:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 158,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Asahi Linux progress report 7.4 brings new audio and video fixes",
+      "what_happened": "The Asahi Linux team released progress report 7.4 detailing updates for running Linux on Apple Silicon hardware. The update includes new kernel patches, audio sample rate support up to 96 kHz for speakers, and work on video hardware blocks.",
+      "why_it_matters": "These updates improve audio quality, reduce CPU usage, and fix system crashes related to hardware clock settings. They also bring Asahi Linux closer to full hardware support for Apple devices.",
+      "how_it_works": "The project submits device trees and CPU operating points to the Linux kernel mailing lists to manage scheduling and frequency. Audio fixes involve configuring the Inter-IC Sound clock edges correctly to prevent data corruption during high sample rate playback.",
+      "real_use": "This software is used to run Linux natively on Apple Silicon computers like MacBooks.",
+      "industry_impact": "The project continues to reverse-engineer and upstream drivers for proprietary Apple hardware into the mainstream Linux kernel.",
+      "for_you": "You can follow the Asahi Linux project to learn how operating system kernels interface with custom system-on-chip hardware.",
+      "organisation": "Asahi Linux",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Inter-IC Sound",
+          "meaning": "An electrical serial bus interface standard used for connecting digital audio devices together."
+        },
+        {
+          "term": "Framebuffer",
+          "meaning": "A portion of video display memory containing a bitmap that drives a video display."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Asahi Linux Progress Linux 7.4",
+        "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+        "date": "2026-12-27T10:13:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 158
+      }
+    ]
+  },
+  {
+    "id": "e2788b0f1af9",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+    "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+    "date": "2026-12-27T09:30:30+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Indian video AI startups turn CCTV footage into searchable data",
+      "what_happened": "Indian AI startups are building systems to make CCTV recordings searchable using natural language queries instead of manual screening. Companies like Staqu and BLUE use new technologies to turn office and street surveillance videos into queryable data.",
+      "why_it_matters": "Manually sifting through hours of security recordings is a slow and difficult process. Making video searchable helps businesses quickly find specific events without checking every minute of footage.",
+      "how_it_works": "Vision-language models interpret information across text, images and video. Embeddings map video frames and descriptive sentences into a shared space so the system can retrieve content based on semantic meaning. This allows users to ask open questions about recorded footage instead of relying only on predefined labels.",
+      "real_use": "This technology is used in enterprise surveillance and business intelligence to track crowd density, recognise number plates, and search for specific visual events.",
+      "industry_impact": "The industry is shifting from conventional video analytics with fixed classifiers to flexible AI models that understand complex natural language queries.",
+      "for_you": "You can study how multimodal embeddings and vision-language models map different types of data into shared spaces to build similar search tools.",
+      "organisation": "Staqu",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "vision-language models",
+          "meaning": "AI models that can interpret information across multiple modalities such as text, images and video."
+        },
+        {
+          "term": "embeddings",
+          "meaning": "Data representations that allow content to be indexed and retrieved based on semantic meaning."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
+        "url": "https://inc42.com/features/how-ai-startups-are-turning-video-into-searchable-actionable-data/",
+        "date": "2026-12-27T09:30:30+00:00",
+        "date_kind": "published",
+        "summary": "The problem with CCTV is not recording what happens. It’s finding what you are looking for. CCTV cameras in offices…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "765d12b66fa0",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Dav1d 1.6.0 Concorde",
+    "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+    "date": "2026-12-27T06:48:48+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 182,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Dav1d 1.6.0 Concorde video decoder update improves speed and memory",
+      "what_happened": "The VideoLAN community released dav1d 1.6.0 Concorde, bringing major updates mostly written in C. The release focuses heavily on improving threading, scheduler performance, memory usage, and bug fixes.",
+      "why_it_matters": "This update makes video decoding significantly faster, especially on processors with many threads. It also reduces peak memory consumption and improves performance on cheap mobile and TV chips.",
+      "how_it_works": "The developers rewrote the task scheduler to be mostly lock-free so threads do not waste time fighting for the same lock. A lock-free stack stores pending tasks, and threads are only woken up when actual work exists. Additionally, the second decoding pass now creates loop filter masks to avoid blocking the first pass.",
+      "real_use": "This software is used in media players like VLC, web browsers, FFmpeg, and many mobile phones to decode AV1 video.",
+      "industry_impact": "The update allows multi-threaded AV1 video decoding to scale efficiently up to 64 threads without performance drops.",
+      "for_you": "You can download and test the dav1d 1.6.0 release in your own projects or media applications to experience faster video playback.",
+      "organisation": "VideoLAN",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AV1",
+          "meaning": "An open and royalty-free video coding format designed for video streaming over the internet."
+        },
+        {
+          "term": "Scheduler",
+          "meaning": "A part of software that decides when and which threads get to execute tasks on the CPU."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dav1d 1.6.0 Concorde",
+        "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+        "date": "2026-12-27T06:48:48+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 182
+      }
+    ]
+  },
+  {
+    "id": "924624ba62a9",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "OSAI Defense",
+    "url": "https://osaidefense.org/",
+    "date": "2026-12-27T04:16:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 151,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "OSAI Defense",
+        "url": "https://osaidefense.org/",
+        "date": "2026-12-27T04:16:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 151
+      }
+    ]
+  },
+  {
+    "id": "bb26cb923fa0",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "How China’s EVs became an existential threat to the US",
+    "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+    "date": "2026-12-27T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "How China’s EVs became an existential threat to the US",
+        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+        "date": "2026-12-27T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cc16e1142da3",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "date": "2026-12-27T09:16:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 221,
+    "section": "business",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {
+      "headline": "Japan dictionary publisher Sanseido chooses gyurareru as 2026 word of the year",
+      "what_happened": "The Japanese dictionary publisher Sanseido chose the verb gyurareru as its word of the year for 2026. The term describes being bested, overtaken, or rendered obsolete by artificial intelligence.",
+      "why_it_matters": "It reflects growing anxiety among people who fear that rapid advances in artificial intelligence will make human jobs and skills obsolete.",
+      "how_it_works": "The verb gyurareru combines the sound from the second syllable of singularity, which is the point where AI surpasses human intelligence, with the Japanese passive verb suffix -rareru. This suffix means being on the receiving end of an unwanted action.",
+      "real_use": "It is used as internet slang in Japan to describe the threat of losing a job or being replaced by automation.",
+      "industry_impact": "Even dictionary editors and programmers face discussions about whether their professions could eventually be replaced by advancing artificial intelligence.",
+      "for_you": "As a computer engineering student, you can think about how AI tools write code and consider building skills that go beyond basic programming.",
+      "organisation": "Sanseido",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "singularity",
+          "meaning": "The theoretical point where artificial intelligence surpasses all human intelligence."
+        },
+        {
+          "term": "gyurareru",
+          "meaning": "An internet slang verb meaning to be outdone, replaced, or rendered obsolete by advancing artificial intelligence."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+        "url": "https://www.nippon.com/en/articles/-/58275",
+        "date": "2026-12-27T09:16:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 221
+      }
+    ]
+  },
+  {
+    "id": "d88e08281e33",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "Dither is a programming language for creative coding",
+    "url": "https://dither-lang.netlify.app/",
+    "date": "2026-12-27T03:57:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 125,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dither is a programming language for creative coding",
+        "url": "https://dither-lang.netlify.app/",
+        "date": "2026-12-27T03:57:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 125
+      }
+    ]
+  },
+  {
+    "id": "210aa8fb8d69",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "My blog does not have DNSSEC any more",
+    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "date": "2026-12-26T16:48:44+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 100,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "My blog does not have DNSSEC any more",
+        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+        "date": "2026-12-26T16:48:44+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 100
+      }
+    ]
+  },
+  {
+    "id": "b5861b236c3d",
+    "first_seen": "2026-12-27T14:02:05.552087+00:00",
+    "headline": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+    "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+    "date": "2026-12-27T08:36:41+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
+        "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
+        "date": "2026-12-27T08:36:41+00:00",
+        "date_kind": "published",
+        "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "7152e36e1dc2",
     "first_seen": "2026-12-27T06:39:10.579986+00:00",
     "headline": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
@@ -35,7 +606,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -70,7 +641,7 @@
     "date": "2026-12-26T20:23:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 136,
+    "popularity": 184,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -82,7 +653,7 @@
       "how_it_works": "FTLC turns source code into a finished program in one process without reading headers repeatedly, making object files, using an assembler, or running a linker. A linker is a program that combines separate code modules into a single executable file, while an assembler translates assembly language into machine code.",
       "real_use": "It is used for x86-64, arm64, and WebAssembly on Linux, macOS, and Windows operating systems.",
       "industry_impact": "This tool aims to reduce waiting times for software builds and continuous integration processes.",
-      "for_you": "You can check the official GitHub repository to try or use FTLC for your C and C++ projects.",
+      "for_you": "You can try or use FTLC for your C and C++ projects.",
       "organisation": "Rysana",
       "event_date": "",
       "terms": [
@@ -100,8 +671,8 @@
       ]
     },
     "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hacker-news",
@@ -112,7 +683,7 @@
         "date": "2026-12-26T20:23:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 136
+        "popularity": 184
       }
     ]
   },
@@ -152,7 +723,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -176,7 +747,7 @@
     "date": "2026-12-26T20:01:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 171,
+    "popularity": 412,
     "section": "developer",
     "importance": 3,
     "relevance": 7,
@@ -195,7 +766,7 @@
         "date": "2026-12-26T20:01:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 171
+        "popularity": 412
       }
     ]
   },
@@ -238,7 +809,7 @@
     "date": "2026-12-26T17:35:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 177,
+    "popularity": 208,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -266,7 +837,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -278,7 +849,7 @@
         "date": "2026-12-26T17:35:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 177
+        "popularity": 208
       }
     ]
   },
@@ -342,7 +913,7 @@
     "date": "2026-12-26T16:09:16+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 108,
+    "popularity": 109,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -382,7 +953,7 @@
         "date": "2026-12-26T16:09:16+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 108
+        "popularity": 109
       }
     ]
   },
@@ -394,7 +965,7 @@
     "date": "2026-12-26T14:28:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 108,
+    "popularity": 111,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -434,7 +1005,7 @@
         "date": "2026-12-26T14:28:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 108
+        "popularity": 111
       }
     ]
   },
@@ -446,7 +1017,7 @@
     "date": "2026-12-26T21:18:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 146,
+    "popularity": 181,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -465,7 +1036,7 @@
         "date": "2026-12-26T21:18:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 146
+        "popularity": 181
       }
     ]
   },
@@ -508,7 +1079,7 @@
     "date": "2026-12-26T16:19:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 938,
+    "popularity": 1097,
     "section": "ai",
     "importance": 7,
     "relevance": 7,
@@ -552,7 +1123,7 @@
         "date": "2026-12-26T16:19:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 938
+        "popularity": 1097
       }
     ]
   },
@@ -751,7 +1322,7 @@
     "date": "2026-12-26T14:51:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 348,
+    "popularity": 429,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -770,7 +1341,7 @@
         "date": "2026-12-26T14:51:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 348
+        "popularity": 429
       }
     ]
   },
@@ -813,7 +1384,7 @@
     "date": "2026-12-26T15:29:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 229,
+    "popularity": 239,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -855,7 +1426,7 @@
         "date": "2026-12-26T15:29:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 229
+        "popularity": 239
       }
     ]
   },
@@ -1262,7 +1833,7 @@
     "date": "2026-12-26T15:33:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 570,
+    "popularity": 601,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1281,7 +1852,7 @@
         "date": "2026-12-26T15:33:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 570
+        "popularity": 601
       }
     ]
   },
@@ -1824,6 +2395,17 @@
         "date": "2026-12-26T03:30:11+00:00",
         "date_kind": "published",
         "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
+        "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
+        "date": "2026-12-27T10:23:16+00:00",
+        "date_kind": "published",
+        "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
         "popularity": 0
       }
     ]
@@ -2996,1419 +3578,6 @@
         "date_kind": "listed",
         "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at…",
         "popularity": 3
-      }
-    ]
-  },
-  {
-    "id": "a55946d4c6cc",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
-    "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
-    "date": "2026-12-25T06:28:57+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 7,
-    "relevance": 8,
-    "score": 7.4,
-    "explanation": {
-      "headline": "Big Tech firms plan $81 Bn for India AI infrastructure",
-      "what_happened": "Amazon, Microsoft, and Alphabet have announced investment plans totaling about $81 Bn for India between 2026 and 2030. This spending focuses on building cloud and AI infrastructure and expanding data centre capacity in locations such as Mumbai, Hyderabad, and Visakhapatnam. Industry experts note that this expansion will make computing power easier to find in India, but it may not make it cheaper right away.",
-      "why_it_matters": "Startups and enterprises in India need local compute infrastructure to build and run AI models. While more data centres will improve availability and reduce latency, pricing will still depend on demand and operating costs.",
-      "how_it_works": "Cloud providers build large data centres containing physical servers and specialized processors to handle heavy computations. Customers access these remote computing resources over a network to train and deploy machine learning models. Energy availability and cooling systems are key factors that shape the operational economics of running these facilities.",
-      "real_use": "These data centre investments are used to power cloud services, host artificial intelligence applications, and serve both local and overseas customers.",
-      "industry_impact": "Big Tech companies are directing billions into regional infrastructure, though limited global chip supplies and high energy costs continue to influence how capacity is allocated.",
-      "for_you": "As a computer engineering student, you can track how large-scale infrastructure investments shape local tech ecosystems and career opportunities in cloud engineering and artificial intelligence.",
-      "organisation": "Inc42",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Compute",
-          "meaning": "The processing power and hardware resources needed to run programs and execute computations."
-        },
-        {
-          "term": "Data centre",
-          "meaning": "A physical facility used to house computer systems and associated components like telecommunications and storage systems."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
-        "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
-        "date": "2026-12-25T06:28:57+00:00",
-        "date_kind": "published",
-        "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "6947a1b87192",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-    "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-    "date": "2026-12-25T08:55:06+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 5,
-    "relevance": 7,
-    "score": 5.8,
-    "explanation": {
-      "headline": "India's next deeptech giant will rise from industrial hubs, says Ronnie Screwvala",
-      "what_happened": "Ronnie Screwvala wrote on LinkedIn that India's next deeptech giant will likely come from industrial estates in Rajkot, Coimbatore or Ludhiana. He noted that software made India rich, but hardware will make India powerful. He also pointed to investments in deeptech venture funds by IIT Bombay, IIT Madras and IIT Kanpur.",
-      "why_it_matters": "This matters because it highlights a shift in India from just building software apps to manufacturing hard technology and physical products. It connects research from premier engineering colleges with established industrial manufacturing clusters.",
-      "how_it_works": "Deeptech combines advanced engineering research with heavy manufacturing like casting, machining, semiconductors and robotics to build complex physical systems. Educational institutions contribute design and research capabilities while industrial hubs provide decades of manufacturing expertise.",
-      "real_use": "This approach is used to build complex hardware systems like jet engines, satellites, drones and quantum technology.",
-      "industry_impact": "The industry will need lakhs of skilled professionals in fields like semiconductors, quantum technology and robotics to support deeptech growth.",
-      "for_you": "As a computer engineering student, you should look to build skills in hardware-related fields like semiconductors, robotics and quantum technology to prepare for upcoming deeptech jobs.",
-      "organisation": "upGrad",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Deeptech",
-          "meaning": "Technology based on substantial scientific research and high engineering innovation, often involving physical hardware."
-        },
-        {
-          "term": "Semiconductors",
-          "meaning": "Materials used to build computer chips that control electrical signals in electronic devices."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
-        "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
-        "date": "2026-12-25T08:55:06+00:00",
-        "date_kind": "published",
-        "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India rich, hardware will make India powerful.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "6b3b5693e80c",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "PhonePe's financials: what the numbers show beyond UPI scale",
-    "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
-    "date": "2026-12-25T07:50:39+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 5,
-    "relevance": 7,
-    "score": 5.8,
-    "explanation": {
-      "headline": "PhonePe reports profit and revenue growth in its latest financial filings",
-      "what_happened": "PhonePe reported a profit after tax of Rs 201 crore for the first half of FY27. Its total net revenue grew 34% year on year while operating expenses rose at a slower pace.",
-      "why_it_matters": "The financial results show that the company's large user scale is successfully turning into revenue and stronger earnings.",
-      "how_it_works": "Financial performance is measured by comparing net revenue growth against operating expenses and employee stock option costs. Companies also track EBITDA, which measures operating profitability before interest, taxes, depreciation, and amortization.",
-      "real_use": "The platform is used for digital payments, merchant payment devices, and lending services.",
-      "industry_impact": "The company continues to expand its core payments and lending businesses while preparing for an initial public offering.",
-      "for_you": "You can study how large-scale consumer applications convert high transaction volumes into sustainable revenue streams and profits.",
-      "organisation": "PhonePe",
-      "event_date": "2026-12-22",
-      "terms": [
-        {
-          "term": "EBITDA",
-          "meaning": "Earnings before interest, taxes, depreciation, and amortization, which measures a company's overall financial performance from operations."
-        },
-        {
-          "term": "Merchant discount rate",
-          "meaning": "A small fee that merchants pay to accept a digital payment."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "PhonePe's financials: what the numbers show beyond UPI scale",
-        "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
-        "date": "2026-12-25T07:50:39+00:00",
-        "date_kind": "published",
-        "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "5e3ef2d2dcd6",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-    "url": "https://arxiv.org/abs/2612.40502",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 13,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 7,
-    "score": 5.8,
-    "explanation": {
-      "headline": "Researchers compress LLM key-value cache into 2 KB tokens to speed up inference",
-      "what_happened": "Researchers introduced a new method to compress the keys and values of long context large language models. The system packs data from all layers of a token into a shared 2 KB code. This reduces memory use and speeds up decoding on standard graphics cards.",
-      "why_it_matters": "Running long texts in large language models uses too much memory and slows down the hardware. This method saves memory space so computers can process many long texts at the same time without losing accuracy.",
-      "how_it_works": "The model compresses keys and values into an int4 format using a small linear encoder. A custom Triton kernel reads slices of this code directly without converting the data back to its original high precision size. This avoids the heavy memory traffic usually caused by fetching large layers from the computer memory.",
-      "real_use": "This method is used in data centers and local servers to run large language models with long prompts and large batch sizes. It allows a single graphics card to handle many concurrent users asking long questions.",
-      "industry_impact": "This approach helps companies lower the hardware costs of serving large language models by making better use of standard graphics card memory.",
-      "for_you": "You can read the research paper to understand how custom kernels and tensor compression reduce hardware bottlenecks in deep learning.",
-      "organisation": "",
-      "event_date": "2026-12-24",
-      "terms": [
-        {
-          "term": "KV cache",
-          "meaning": "A memory store used by large language models to save previous keys and values so the model does not recalculate them for every new word."
-        },
-        {
-          "term": "Triton",
-          "meaning": "A programming language and compiler that lets developers write fast custom GPU code for deep learning operations."
-        }
-      ],
-      "resources": [
-        "https://arxiv.org/abs/2612.40502",
-        "https://arxiv.org/abs/2612.40502v1"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
-        "url": "https://arxiv.org/abs/2612.40502",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
-        "popularity": 13
-      }
-    ]
-  },
-  {
-    "id": "02edb1b9e92f",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-    "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
-    "date": "2026-12-25T10:02:49+00:00",
-    "date_kind": "published",
-    "support": "multiple",
-    "popularity": 0,
-    "section": "security",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.5,
-    "explanation": {
-      "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
-      "what_happened": "The Rajasthan government took over 100 departmental websites offline after detecting signs of a suspected ransomware attack. Officials stated that shutting down the systems prevented data loss.",
-      "why_it_matters": "This shutdown affected key portals like the state assembly and property registration, showing how digital attacks can halt public services.",
-      "how_it_works": "A ransomware attack is a type of malicious software that locks or encrypts computer systems until a payment is made. Security teams often shut down servers proactively to isolate the threat and stop it from spreading across the network.",
-      "real_use": "Governments and large organisations use emergency system shutdowns to contain cyber threats and protect sensitive data from being stolen or locked.",
-      "industry_impact": "This event highlights growing cybersecurity risks across Indian government infrastructure and the financial sector.",
-      "for_you": "You can study how cybersecurity teams detect abnormal network traffic and how incident response plans work during server breaches.",
-      "organisation": "Rajasthan government",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Ransomware",
-          "meaning": "A type of malicious software that blocks access to a computer system or data until a ransom is paid."
-        },
-        {
-          "term": "IP address",
-          "meaning": "A unique numerical label assigned to every device connected to a computer network."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
-        "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
-        "date": "2026-12-25T10:02:49+00:00",
-        "date_kind": "published",
-        "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
-        "popularity": 0
-      },
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
-        "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
-        "date": "2026-12-26T06:45:21+00:00",
-        "date_kind": "published",
-        "summary": "Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar, were also down.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "2f78992a2eaf",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Opus had silently removed full protein sequences from our mutation SFT data",
-    "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-    "date": "2026-12-25T05:34:38+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 1436,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-        "date": "2026-12-25T05:34:38+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 1436
-      }
-    ]
-  },
-  {
-    "id": "e7ad11f0f45c",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-    "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
-    "date": "2026-12-25T05:25:22+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "India's retail sector expects 10% growth in 2027 driven by AI and quick commerce",
-      "what_happened": "India's retail sector is expected to grow by around 10% in 2027. This growth is driven by demand from smaller cities, digital commerce, and quick commerce. However, retailers still face challenges with high operating costs and maintaining profitability.",
-      "why_it_matters": "Retailers are adopting artificial intelligence to manage inventory, forecast demand, and optimise supply chains. This shift changes how companies operate and how consumers discover products.",
-      "how_it_works": "Artificial intelligence uses machine learning algorithms to analyse past sales data and predict future demand. This helps companies automate inventory management, personalise marketing, and optimise supply-chain routes.",
-      "real_use": "Retail companies use these technologies in inventory management, pricing systems, and supply-chain platforms to improve delivery speeds and customer experiences.",
-      "industry_impact": "The retail market is projected to reach $1.9 trillion by 2030, while online retail is expected to expand to $250 billion.",
-      "for_you": "You can study how machine learning models handle demand forecasting and supply-chain optimisation for your engineering coursework or software projects.",
-      "organisation": "Deloitte India",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "artificial intelligence",
-          "meaning": "Computer systems built to perform tasks that typically require human intelligence, such as learning and decision-making."
-        },
-        {
-          "term": "quick commerce",
-          "meaning": "A type of e-commerce focused on very fast deliveries of small quantities of goods."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
-        "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
-        "date": "2026-12-25T05:25:22+00:00",
-        "date_kind": "published",
-        "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "e6973427ff4b",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "What's New in Ruby 4.1",
-    "url": "https://nithinbekal.com/posts/ruby-4-1/",
-    "date": "2026-12-25T02:58:54+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 271,
-    "section": "developer",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "Ruby 4.1.0 brings new methods, performance gains and production-ready ZJIT",
-      "what_happened": "Ruby 4.1.0 is released with new standard library methods and performance wins. ZJIT is now production ready and surpasses YJIT on many benchmarks. The update also brings lazy loading of error gems, which speeds up boot time.",
-      "why_it_matters": "Performance improvements and new methods help you write cleaner code and run applications faster.",
-      "how_it_works": "A JIT compiler translates code into machine code during execution to speed up performance. Lazy loading delays loading libraries until they are actually needed, which reduces startup time.",
-      "real_use": "Ruby is used for web development, especially with the Rails framework.",
-      "industry_impact": "Ongoing compiler improvements help Ruby remain competitive for web applications.",
-      "for_you": "You can try out the new Ruby 4.1.0 features and test the ZJIT compiler with your own workloads.",
-      "organisation": "Ruby",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "JIT compiler",
-          "meaning": "A JIT compiler translates program code into native machine instructions at runtime to improve execution speed."
-        },
-        {
-          "term": "Garbage collection",
-          "meaning": "Garbage collection is automatic memory management that frees up memory occupied by objects that are no longer in use."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "What's New in Ruby 4.1",
-        "url": "https://nithinbekal.com/posts/ruby-4-1/",
-        "date": "2026-12-25T02:58:54+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 271
-      }
-    ]
-  },
-  {
-    "id": "5c4b995b0107",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Zerotier Data Security Incident",
-    "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-    "date": "2026-12-25T02:49:27+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 190,
-    "section": "security",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Zerotier Data Security Incident",
-        "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-        "date": "2026-12-25T02:49:27+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 190
-      }
-    ]
-  },
-  {
-    "id": "ea7682ef347c",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Straive files draft papers for Rs 3,000-cr IPO",
-    "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
-    "date": "2026-12-25T09:26:15+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {
-      "headline": "Straive files draft papers for Rs 3,000 crore IPO with Sebi",
-      "what_happened": "Straive has filed preliminary papers with Sebi for a Rs 3,000 crore initial public offering. The share sale is an Offer for Sale entirely by its backer EQT, meaning Straive will not receive any proceeds.",
-      "why_it_matters": "This share sale allows the current investor EQT to monetise its investment in the data analytics and AI services firm.",
-      "how_it_works": "Straive helps enterprises make data ready for artificial intelligence, builds AI models and agents, and integrates them into business workflows. It also provides ongoing oversight to check accuracy and performance.",
-      "real_use": "The company serves clients across 37 countries in sectors like financial services, healthcare, retail, and manufacturing.",
-      "industry_impact": "The global market for AI operationalisation services is projected to grow significantly in the coming years.",
-      "for_you": "You can watch how data analytics and AI firms prepare for public market listings and scale enterprise solutions.",
-      "organisation": "Straive",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "IPO",
-          "meaning": "An initial public offering is the process of offering shares of a private corporation to the public in a new stock issuance."
-        },
-        {
-          "term": "Offer for Sale",
-          "meaning": "An Offer for Sale allows existing shareholders of a company to sell their shares to the public."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "Straive files draft papers for Rs 3,000-cr IPO",
-        "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
-        "date": "2026-12-25T09:26:15+00:00",
-        "date_kind": "published",
-        "summary": "The proposed IPO is entirely an Offer for Sale (OFS) by EQT, with no fresh issue component, according to the draft red herring prospectus (DRHP) filed with Sebi.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "2e2d4431ee9f",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-    "url": "https://arxiv.org/abs/2612.35130",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 2,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
-        "url": "https://arxiv.org/abs/2612.35130",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 standalone tasks and 15 end-to-end tasks. The standalone tasks cover register-transfer level (RTL) design, gate-level netlist construction, placement, clock tree synthesis, detailed routing and repair of design-rule violations. End-to-end tasks span specification to layout. The MetaEDA Score measures delivery and resource…",
-        "popularity": 2
-      }
-    ]
-  },
-  {
-    "id": "d2a55e507c54",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-    "url": "https://arxiv.org/abs/2612.37946",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 6,
-    "section": "security",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems",
-        "url": "https://arxiv.org/abs/2612.37946",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt infection can lead to data exfiltration and unauthorized actions. So far, architecture-level defenses, such as FIDES and CaMeL, are limited to enforcing information-flow control (IFC) within one agent. We show that such single-agent IFC breaks down in multi-agent systems. FIDES blocks an attack within a single agent, but the same attack…",
-        "popularity": 6
-      }
-    ]
-  },
-  {
-    "id": "c18eb33f5faf",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-    "url": "https://arxiv.org/abs/2612.40954",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 3,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "From Policies to Systems: Characterizing and Optimizing Embodied AI Execution with EmbodiedPerf",
-        "url": "https://arxiv.org/abs/2612.40954",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Embodied AI policies are increasingly capable, but their growing computational demands strain robots' limited onboard compute and energy budgets. Improving efficiency requires a systematic understanding of execution costs and bottlenecks. Yet existing evaluations (1) lack comparable measurement, (2) overlook co-execution interference between high-level policies and low-level control, and (3) often use inference metrics as a proxy for task-level efficiency. As a result, published efficiency numbers are hard to compare and hide control delays and task costs. We present EmbodiedPerf, a benchmark…",
-        "popularity": 3
-      }
-    ]
-  },
-  {
-    "id": "1642f773c40e",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-    "url": "https://arxiv.org/abs/2612.41432",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 10,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-        "url": "https://arxiv.org/abs/2612.41432",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the test mazes, yet gradient descent on the same architecture solves 0%. Even with a 16x wider variant, trained with more computation than the strongest trained baselines, it still solves 0%. Because the…",
-        "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "e07fedbff55d",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-    "url": "https://arxiv.org/abs/2612.41291",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 142,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
-        "url": "https://arxiv.org/abs/2612.41291",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earlier test can penalize a change the user requested. We introduce 3DGameAgentBench, a benchmark that follows 65 browser-based 3D games through 529 user requests. For each saved build, the request history determines which behaviors to test and what each test should expect. We rank agents on the delivered games and replay selected tests across builds to…",
-        "popularity": 142
-      }
-    ]
-  },
-  {
-    "id": "bb6b211c36c5",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-    "url": "https://arxiv.org/abs/2612.41368",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 34,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
-        "url": "https://arxiv.org/abs/2612.41368",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (Evolve, Scale and Internalize Harness for General Agents), a recursive self-improvement framework unifying three coupled stages. First, Evolve pins invariant mechanics in a plug-and-play Fixed Main Loop and optimizes five selectively activated modules - Prompt, Plan, Tool, Memory, and Compact - per task via a bounded Generate to Analyze to Evolve…",
-        "popularity": 34
-      }
-    ]
-  },
-  {
-    "id": "25f750cecabd",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-    "url": "https://arxiv.org/abs/2612.41443",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 32,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
-        "url": "https://arxiv.org/abs/2612.41443",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Generative reference renderers turn the rough output of a game engine or simulator into photorealistic video. Interactive use asks for efficiency, since each chunk must appear with little delay, and for controllability, since a reference can be anything from a precise depth map to a few coarse boxes. The 3D VAE in current renderers works against both: it slows down the input, tints the output with the colours of the reference, and takes longer to decode a chunk than few-step denoising takes to generate it. We present PixRenderer, a 5B VAE-free streaming generative renderer that runs entirely…",
-        "popularity": 32
-      }
-    ]
-  },
-  {
-    "id": "ff1ee4bb3ab9",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
-    "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
-    "date": "2026-12-25T06:51:36+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {
-      "headline": "Pilgrim reports revenue of Rs 691 crore in FY26 with rising losses",
-      "what_happened": "Pilgrim grew its operating revenue by 69.36% to Rs 691 crore in FY26. However, its losses increased to Rs 73 crore in the same period.",
-      "why_it_matters": "It shows that high revenue growth in digital-first brands does not always translate into immediate profits.",
-      "how_it_works": "",
-      "real_use": "Pilgrim sells beauty and personal care products through online marketplaces, direct-to-consumer channels, and retail stores.",
-      "industry_impact": "India's beauty and personal care market is shifting towards digital-first and ingredient-led products.",
-      "for_you": "You can study how direct-to-consumer startups manage logistics, procurement, and high marketing expenses while scaling their operations.",
-      "organisation": "Pilgrim",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "SKU",
-          "meaning": "A stock-keeping unit is a distinct code stored for each distinct product and service that can be purchased."
-        },
-        {
-          "term": "EBITDA margin",
-          "meaning": "Earnings before interest, taxes, depreciation, and amortization margin is a measure of a company's operating profitability relative to its total revenue."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "entrackr",
-        "source_name": "Entrackr",
-        "trust": "media",
-        "title": "Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
-        "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
-        "date": "2026-12-25T06:51:36+00:00",
-        "date_kind": "published",
-        "summary": "Beauty and personal care brand Pilgrim has grown rapidly over the past three years, with its revenue rose nearly 9.5X from Rs 73 crore in FY23 to Rs 691 crore in FY26. However, the Mumbai-based startup is still struggling to turn this growth into profits, with losses continuing to mount. Pilgrim's revenue from operations grew 69.36% year-on-year to Rs 691 crore in FY26 from Rs 408 crore in FY25, according to its annual financial statements sourced from the Registrar of Companies (RoC). Founded in 2019 by Anurag Kedia, Pilgrim operates in India's fast-growing beauty and personal care market.…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "b5fedbcbd53e",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
-    "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
-    "date": "2026-12-25T06:42:34+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {
-      "headline": "Eternal gets ₹99 cr GST demand order from Maharashtra authorities",
-      "what_happened": "Eternal received a GST demand order for ₹98.51 cr from Maharashtra authorities on December 24, 2026. The order includes tax, interest, and penalty for an alleged short payment of output tax in FY23. Eternal stated it has a strong case and will file an appeal.",
-      "why_it_matters": "Tax disputes can affect corporate finances and regulatory compliance for major technology holding companies in India.",
-      "how_it_works": "",
-      "real_use": "",
-      "industry_impact": "Foodtech companies face ongoing regulatory scrutiny over tax payments related to their delivery and commerce operations.",
-      "for_you": "As a computer engineering student, you can track how large tech firms handle legal and tax compliance issues alongside rapid business expansion.",
-      "organisation": "Eternal",
-      "event_date": "2026-12-24",
-      "terms": [
-        {
-          "term": "GST",
-          "meaning": "Goods and Services Tax is an indirect tax used in India on the supply of goods and services."
-        },
-        {
-          "term": "Quick commerce",
-          "meaning": "A type of e-commerce focused on very fast deliveries of everyday items."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
-        "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
-        "date": "2026-12-25T06:42:34+00:00",
-        "date_kind": "published",
-        "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "3d207daaf325",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "What’s Cooking For Indian Food Delivery In 2027?",
-    "url": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
-    "date": "2026-12-25T06:32:01+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {
-      "headline": "Indian food delivery platforms shift focus to profit and new monetization methods",
-      "what_happened": "Indian food delivery platforms are shifting their focus from order volume growth to profitability per order. Companies like Eternal and Swiggy reported strong financial results in recent quarters, showing that food delivery can make a profit. They now face challenges in growing absolute profits without increasing prices for consumers or restaurants.",
-      "why_it_matters": "Investors want to see how fast these platforms can grow absolute profits to support other business ambitions. At the same time, new challengers with different business models are entering the market to test the pricing power of existing platforms.",
-      "how_it_works": "Artificial intelligence algorithms can help platforms allocate delivery partners more efficiently and predict how long restaurants take to prepare orders. Better routing and batching allow delivery partners to handle multiple orders in a single trip, which lowers the fulfillment cost per order.",
-      "real_use": "This business model approach is used by food delivery platforms in India to balance restaurant commissions, platform fees, advertising, and delivery fleet optimization.",
-      "industry_impact": "Emerging zero-commission platforms and new competitors are challenging the duopoly and placing a ceiling on how much incumbents can charge.",
-      "for_you": "As a computer engineering student, you can study how logistics optimization algorithms, fleet routing, and artificial intelligence prediction models help reduce operational costs in large-scale delivery systems.",
-      "organisation": "Eternal",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "EBITDA",
-          "meaning": "Earnings before interest, taxes, depreciation, and amortization is a measure of a company's overall financial performance."
-        },
-        {
-          "term": "Take rate",
-          "meaning": "The percentage of the transaction value that a platform keeps as revenue."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "What’s Cooking For Indian Food Delivery In 2027?",
-        "url": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
-        "date": "2026-12-25T06:32:01+00:00",
-        "date_kind": "published",
-        "summary": "The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "1b942dccb6ae",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Decoding: Bergner India founder and family retain 26.36% stake after $27 Mn maiden round",
-    "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848",
-    "date": "2026-12-25T05:53:45+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {
-      "headline": "Bergner India raised $27 million in its first funding round from A91 Partners",
-      "what_happened": "Kitchenware brand Bergner India raised Rs 250 crore or $27 million in its first institutional funding round. A91 Partners invested in the company through a mix of primary and secondary transactions, giving it a 24.68% stake.",
-      "why_it_matters": "The new funds will help the company expand its manufacturing capabilities, strengthen its brand portfolio, and widen its distribution network.",
-      "how_it_works": "",
-      "real_use": "The company sells stainless steel cookware, pressure cookers, and ceramic-coated cookware through traditional and organised retail channels.",
-      "industry_impact": "This investment shows strong venture capital interest in the Indian consumer and kitchenware manufacturing sector.",
-      "for_you": "",
-      "organisation": "Bergner India",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Series A",
-          "meaning": "This is the first major venture capital funding round for a startup after its seed stage."
-        },
-        {
-          "term": "CCPS",
-          "meaning": "Compulsorily convertible preference shares are a type of stock that must be converted into equity shares after a set period."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "entrackr",
-        "source_name": "Entrackr",
-        "trust": "media",
-        "title": "Decoding: Bergner India founder and family retain 26.36% stake after $27 Mn maiden round",
-        "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848",
-        "date": "2026-12-25T05:53:45+00:00",
-        "date_kind": "published",
-        "summary": "Kitchenware brand Bergner India recently raised Rs 250 crore ($27 million) in its first institutional funding round (Series A) from A91 Partners through a mix of primary and secondary transactions. The deal values the company at approximately Rs 1,013 crore, with A91 Partners acquiring a 24.68% stake. Entrackr examined Bergner India’s latest regulatory filings to break down the investment, secondary transactions, valuation and updated shareholding structure. According to regulatory filings accessed by Entrackr , the company allotted 18,20,188 Series A compulsorily convertible preference…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "d798629ab0c6",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-    "url": "https://arxiv.org/abs/2612.41084",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 2,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
-        "url": "https://arxiv.org/abs/2612.41084",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies. However, their reliance on detailed geometric proxies makes complex dynamics costly to model and often reduces video models to passive renderers. We introduce World2Code, a framework that integrates coarse-conditioned or freely generated video with inverse code world modeling to achieve both world controllability and…",
-        "popularity": 2
-      }
-    ]
-  },
-  {
-    "id": "4f72c98423d6",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-    "url": "https://arxiv.org/abs/2612.40749",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 8,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "What Drives On-Policy Self-Distillation? From Privileged Information to Epistemic Contrast",
-        "url": "https://arxiv.org/abs/2612.40749",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "On-Policy Self-Distillation (OPSD) offers an appealing approach to improving the reasoning capabilities of large language models by leveraging privileged context, such as reference solutions or environment feedback. However, recent studies show that such context does not reliably improve reasoning and can even degrade performance. To understand the underlying mechanism of OPSD, we systematically examine how different forms of privileged context affect training performance. Intriguingly, we uncover the Epistemic Contrast Law: the difference in the level of reflection between teacher and…",
-        "popularity": 8
-      }
-    ]
-  },
-  {
-    "id": "bc6d94397986",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-    "url": "https://arxiv.org/abs/2612.39025",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 12,
-    "section": "security",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Big Agent is Watching You: An Empirical Study of Things That Should Probably Not Work",
-        "url": "https://arxiv.org/abs/2612.39025",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Your electricity meter may know when you leave home. Your snack bag may remember the music playing nearby. Even the rhythm of an AI's reply may reveal which deployment it came from. Extracting information from such side channels has traditionally required specialized expertise, and someone who knows how to read a meter may not know how to listen to a snack bag. Can one general-purpose coding agent do it all? We introduce BenchImpossible, a benchmark of 60 inference tasks across five real-world settings. Given recorded observations and a single user prompt, agents must independently devise and…",
-        "popularity": 12
-      }
-    ]
-  },
-  {
-    "id": "12e60c79da22",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-    "url": "https://arxiv.org/abs/2612.40532",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 4,
-    "section": "inventions",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?",
-        "url": "https://arxiv.org/abs/2612.40532",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "We present WEDex, a real-world benchmark in which frontier models control a bimanual robot with two five-fingered hands. Every model uses the same harness: at each decision it sees three camera images and a text state report and answers with tool calls that locate points, move the arms and shape the hands. We evaluate seven models, each at its provider's high reasoning setting, on 33 tasks in 4,305 trials, and a human judge scores every trial against a rubric of steps. With the full harness the best model, GPT-6.3 Astra, succeeds in 45.2% of its trials and the weakest in 4.8%. Success does…",
-        "popularity": 4
-      }
-    ]
-  },
-  {
-    "id": "043edf07d689",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-    "url": "https://arxiv.org/abs/2612.39173",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 5,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "DreamTamer: From Lucky Samples to Reliable Futures in Action Conditioned World Models",
-        "url": "https://arxiv.org/abs/2612.39173",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Action-conditioned world models (ACWMs) predict future observations from past frames and robot actions, and are increasingly used in place of real-world interaction for policy learning, planning, and evaluation. In these settings, a prediction is useful only if it faithfully reflects the consequences of the given actions. We observe that pretrained ACWMs frequently violate this requirement: under identical observations and actions, changing only the sampling seed can alter the predicted interaction outcome. By branching the denoising trajectory, we find that this variation originates mainly…",
-        "popularity": 5
-      }
-    ]
-  },
-  {
-    "id": "3c6b02147771",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-    "url": "https://arxiv.org/abs/2612.41332",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 10,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
-        "url": "https://arxiv.org/abs/2612.41332",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Multimodal large language models are increasingly deployed as agents for professional work, making it essential to evaluate whether advances in their capabilities translate into reliable completion of workflows traditionally carried out by human experts. We study this question through computer-aided design (CAD), a representative productivity domain that demands visual-spatial reasoning and long-horizon tool use while providing explicit constraints for reliable evaluation. However, existing CAD benchmarks largely focus on simple parts and isolated operations, leaving complete professional…",
-        "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "df59962a58bc",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-    "url": "https://arxiv.org/abs/2612.41454",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 14,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
-        "url": "https://arxiv.org/abs/2612.41454",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM…",
-        "popularity": 14
-      }
-    ]
-  },
-  {
-    "id": "a26abd9b0eab",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Nesterov Policy Optimization",
-    "url": "https://arxiv.org/abs/2612.41057",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 13,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Nesterov Policy Optimization",
-        "url": "https://arxiv.org/abs/2612.41057",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-training text). In this regime, widely used algorithms such as GRPO and Score Centering variants suffer severe instability: task accuracy collapses while general-text perplexity drifts substantially.…",
-        "popularity": 13
-      }
-    ]
-  },
-  {
-    "id": "431e917649f5",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-    "url": "https://arxiv.org/abs/2612.39353",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 48,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
-        "url": "https://arxiv.org/abs/2612.39353",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "We present Multivac-RSI, a platform for general recursive self-improvement aimed at evolving arbitrary objects toward diverse objectives. Acting as a mediated bridge between improvement algorithms and experimental environments, the platform pairs a Unified Loop with a Unified Gate. The Unified Loop supports flexible composition and dynamic rewriting of evolutionary algorithms. Its self-similar recursive nesting further enables agents to iterate on their own improvement methods. The Unified Gate provides controlled access to heterogeneous devices and operating environments. This standardized…",
-        "popularity": 48
-      }
-    ]
-  },
-  {
-    "id": "7dcf8c15ecd7",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "MoRA-World: A World Robots Can Practice In",
-    "url": "https://arxiv.org/abs/2612.40964",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 20,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "MoRA-World: A World Robots Can Practice In",
-        "url": "https://arxiv.org/abs/2612.40964",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that combines video generation with explicit 3D guidance ranging from projected gripper trajectories to full simulated scenes. Given this guidance and initial images, a video model built on MiniMax H3 predicts how objects in the scene respond to the robot's actions and renders synchronized head and wrist views. A shared action…",
-        "popularity": 20
-      }
-    ]
-  },
-  {
-    "id": "ec2407d41fde",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-    "url": "https://arxiv.org/abs/2612.32047",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 10,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Human-Venus: A Vision-Language Model for Human-Centric Image and Video Understanding",
-        "url": "https://arxiv.org/abs/2612.32047",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Human understanding ranges from reading subtle changes in expression and posture to interpreting behavior in complex social settings. Multimodal large language models can describe an event in considerable detail yet struggle to give a coherent account of each participant's actions. We address this gap with Identity-Aware Human Understanding, a framework that takes the individual as its unit of analysis and relates a person's enduring identity to their changing appearance and behavior. Its five interrelated dimensions capture a person's appearance and state at each moment, trace the course of…",
-        "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "ed6c4200f87a",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-    "url": "https://arxiv.org/abs/2612.31967",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 79,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
-        "url": "https://arxiv.org/abs/2612.31967",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By contrast, modern AI research still concentrates capability inside standalone foundation models or wires prompted agents into temporary chat pipelines with fixed roles. While effective on short tasks, static pipelines break down over long horizons: context disappears across sessions, unchecked edits to shared files or databases trigger cascading errors,…",
-        "popularity": 79
-      }
-    ]
-  },
-  {
-    "id": "a5773d8057b5",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-    "url": "https://arxiv.org/abs/2612.40097",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 10,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-        "url": "https://arxiv.org/abs/2612.40097",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages. Yet even an agent with a perfect understanding of the past must decide what to carry forward before it knows what will matter next. Each handoff selects, compresses, and reorganizes information for the work ahead. Once the original records fall out of view, one stage's interpretation can become the evidence on which the next acts. Across 360 tasks from six public corpora, handoffs filter out noise but can also discard…",
-        "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "23f34d11f56e",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
-    "url": "https://arxiv.org/abs/2612.38977",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 7,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "CalibFlow: Self-Calibrated Spectral Flow for Training-Free Model Merging",
-        "url": "https://arxiv.org/abs/2612.38977",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "When specialist models share a pretrained checkpoint, their weights reveal what changed but rarely which inputs depend on each change. Naive parameter averaging and weight-only objectives struggle when specialist updates overlap across domains and vary widely in norm, while activation-only regressions risk amplifying drift along poorly sampled directions. CalibFlow combines a weight-based proxy with prompt activations to identify where to match each specialist through alignment-adaptive mixing, and can include the pretrained model (Base) as a zero-target boundary domain on unlabeled general…",
-        "popularity": 7
-      }
-    ]
-  },
-  {
-    "id": "e098396f6f33",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-    "url": "https://arxiv.org/abs/2612.39846",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 10,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Spatial Coding First Exam: Evaluating Native Spatial Coding of VLMs in Metric Space",
-        "url": "https://arxiv.org/abs/2612.39846",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "We introduce Spatial Coding First Exam, a benchmark for evaluating the native spatial coding capabilities of vision-language models (VLMs) in metric space. The benchmark assesses the ability of VLMs to reconstruct real-world scenes as executable 3D programs across driving, indoor, and tabletop environments, jointly evaluating geometric, semantic, and visual fidelity. Our results show that GPT-6.3 Astra, given a single uncalibrated RGB image, outperforms all five evaluated dedicated depth models in both macro-average AbsRel and δ_1 across six datasets. To establish the practical relevance of…",
-        "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "978c69ec0c28",
-    "first_seen": "2026-12-25T11:09:39.029118+00:00",
-    "headline": "Tiny trackers are unlocking the lives of insects",
-    "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-    "date": "2026-12-25T10:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 4,
-    "relevance": 3,
-    "score": 3.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "mit-tech-review",
-        "source_name": "MIT Technology Review",
-        "trust": "media",
-        "title": "Tiny trackers are unlocking the lives of insects",
-        "url": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-        "date": "2026-12-25T10:00:00+00:00",
-        "date_kind": "published",
-        "summary": "In an app on his phone, Jaret Daniels could see the line of small blue dots heading north from central Florida. They started near Gainesville and popped up again near Atlanta, in eastern Tennessee, and finally in southeastern Ohio. Daniels, an entomologist at the University of Florida, was watching a single monarch butterfly migrate north,…",
-        "popularity": 0
       }
     ]
   }

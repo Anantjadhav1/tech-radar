@@ -132,7 +132,7 @@
     "date": "2026-12-26T15:33:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 570,
+    "popularity": 601,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -151,7 +151,7 @@
         "date": "2026-12-26T15:33:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 570
+        "popularity": 601
       }
     ]
   },
@@ -163,7 +163,7 @@
     "date": "2026-12-26T15:29:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 229,
+    "popularity": 239,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -205,7 +205,7 @@
         "date": "2026-12-26T15:29:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 229
+        "popularity": 239
       }
     ]
   },
@@ -974,6 +974,17 @@
         "date": "2026-12-26T03:30:11+00:00",
         "date_kind": "published",
         "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
+        "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
+        "date": "2026-12-27T10:23:16+00:00",
+        "date_kind": "published",
+        "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
         "popularity": 0
       }
     ]
