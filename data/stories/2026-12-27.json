@@ -1,5 +1,182 @@
 [
   {
+    "id": "8897c99dad4a",
+    "first_seen": "2026-12-27T06:39:10.579986+00:00",
+    "headline": "Ola’s Financial Troubles Are Coming Full Circle",
+    "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+    "date": "2026-12-27T01:30:35+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Ola’s Financial Troubles Are Coming Full Circle",
+        "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
+        "date": "2026-12-27T01:30:35+00:00",
+        "date_kind": "published",
+        "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7152e36e1dc2",
+    "first_seen": "2026-12-27T06:39:10.579986+00:00",
+    "headline": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+    "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+    "date": "2026-12-27T00:47:07+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 7,
+    "score": 6.3,
+    "explanation": {
+      "headline": "Jio Payments Bank faces cyber fraud involving ₹3.6 crore",
+      "what_happened": "Jio Payments Bank suffered an alleged cyber fraud of ₹3.6 crore through 110 unauthorized transfers. Hackers compromised a third-party software provider handling transactions for business correspondent agents.",
+      "why_it_matters": "It shows how vulnerabilities in third-party software providers can expose major banking systems to large-scale cyber attacks.",
+      "how_it_works": "Attackers bypassed security controls by compromising an external system connected to the bank's digital infrastructure. They used the Immediate Payment Service to move funds into multiple beneficiary accounts before the compromised system was shut down.",
+      "real_use": "The incident highlights the security risks involved in using interconnected banking systems and third-party software vendors for financial transactions.",
+      "industry_impact": "Several Indian banks have temporarily restricted digital banking services and launched security reviews following a series of recent cyber attacks.",
+      "for_you": "As a computer engineering student, you can study how supply chain security and third-party software integrations create critical entry points for attackers in financial networks.",
+      "organisation": "Jio Payments Bank",
+      "event_date": "2026-12-19",
+      "terms": [
+        {
+          "term": "Immediate Payment Service",
+          "meaning": "An instant interbank electronic fund transfer service in India operating through mobile phones and other channels."
+        },
+        {
+          "term": "mule account",
+          "meaning": "A bank account used to receive and transfer illegally obtained money on behalf of others."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+        "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+        "date": "2026-12-27T00:47:07+00:00",
+        "date_kind": "published",
+        "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized",
+        "url": "https://yourstory.com/2026/12/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids",
+        "date": "2026-12-27T05:49:30+00:00",
+        "date_kind": "published",
+        "summary": "According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers’ accounts.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e3d75a911cd7",
+    "first_seen": "2026-12-27T06:39:10.579986+00:00",
+    "headline": "US bill would require identity checks to download certain AI models",
+    "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+    "date": "2026-12-26T23:38:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 118,
+    "section": "business",
+    "importance": 6,
+    "relevance": 4,
+    "score": 5.2,
+    "explanation": {
+      "headline": "US bill would require identity checks to download certain AI models",
+      "what_happened": "A new US bill called the TRACE Act proposes that online platforms must collect personal information from people who upload or download certain AI models. The bill was introduced by representatives Josh Gottheimer and John Moolenaar.",
+      "why_it_matters": "The bill aims to help investigators trace the perpetrators of cyberattacks who use anonymous AI tools, but digital rights groups argue it will create sensitive data repositories and harm open research.",
+      "how_it_works": "Platforms that distribute AI models from foreign entities of concern must register users before allowing downloads or uploads. Users downloading models must provide names, emails, phone numbers, and payment details, while uploaders must provide government identification.",
+      "real_use": "This would apply to online platforms like Hugging Face and GitHub that distribute AI models in the United States.",
+      "industry_impact": "Commercial AI providers could gain a competitive advantage over publicly available open alternatives due to the new registration burdens.",
+      "for_you": "As a student, you can study how public policy affects open-source software distribution and identity verification requirements in software engineering.",
+      "organisation": "Microsoft",
+      "event_date": "2026-12-09",
+      "terms": [
+        {
+          "term": "AI models",
+          "meaning": "Computer programs trained on data to recognize patterns and make decisions."
+        },
+        {
+          "term": "Open-weight models",
+          "meaning": "Models that make their learned numerical parameters available for others to download and operate."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "US bill would require identity checks to download certain AI models",
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "date": "2026-12-26T23:38:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 118
+      }
+    ]
+  },
+  {
+    "id": "e942dbeafdf6",
+    "first_seen": "2026-12-27T06:39:10.579986+00:00",
+    "headline": "State of Obsidian 2026",
+    "url": "https://obsidian.md/2026/",
+    "date": "2026-12-26T21:54:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 104,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "State of Obsidian 2026",
+        "url": "https://obsidian.md/2026/",
+        "date": "2026-12-26T21:54:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 104
+      }
+    ]
+  },
+  {
     "id": "6b74dbbeaa24",
     "first_seen": "2026-12-27T00:09:20.644248+00:00",
     "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -59,7 +236,7 @@
     "date": "2026-12-26T21:18:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 100,
+    "popularity": 146,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -78,7 +255,7 @@
         "date": "2026-12-26T21:18:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 100
+        "popularity": 146
       }
     ]
   },
@@ -121,7 +298,7 @@
     "date": "2026-12-26T20:44:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 111,
+    "popularity": 169,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -140,7 +317,92 @@
         "date": "2026-12-26T20:44:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 111
+        "popularity": 169
+      }
+    ]
+  },
+  {
+    "id": "54be4e16b338",
+    "first_seen": "2026-12-27T06:39:10.579986+00:00",
+    "headline": "C/C++: Faster Than Light Compiler",
+    "url": "https://rysana.com/ftlc",
+    "date": "2026-12-26T20:23:20+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 136,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 8,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Rysana releases FTLC for faster C and C++ builds",
+      "what_happened": "Rysana introduced FTLC, which stands for Faster Than Light Compiler. It is a new compiler for C and C++ that makes production builds faster and creates smaller binary files.",
+      "why_it_matters": "It removes the traditional compilation pipeline to save time and speed up software development. This helps coding agents close their feedback loops in milliseconds.",
+      "how_it_works": "FTLC turns source code into a finished program in one process without reading headers repeatedly, making object files, using an assembler, or running a linker. A linker is a program that combines separate code modules into a single executable file, while an assembler translates assembly language into machine code.",
+      "real_use": "It is used for x86-64, arm64, and WebAssembly on Linux, macOS, and Windows operating systems.",
+      "industry_impact": "This tool aims to reduce waiting times for software builds and continuous integration processes.",
+      "for_you": "You can check the official GitHub repository to try or use FTLC for your C and C++ projects.",
+      "organisation": "Rysana",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Compiler",
+          "meaning": "A compiler is a program that translates human-readable source code into computer-readable machine code."
+        },
+        {
+          "term": "Binary",
+          "meaning": "A binary is the final compiled executable file that a computer can run directly."
+        }
+      ],
+      "resources": [
+        "https://github.com/rysana-os/ftlc"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "C/C++: Faster Than Light Compiler",
+        "url": "https://rysana.com/ftlc",
+        "date": "2026-12-26T20:23:20+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 136
+      }
+    ]
+  },
+  {
+    "id": "83891fe63873",
+    "first_seen": "2026-12-27T06:39:10.579986+00:00",
+    "headline": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+    "date": "2026-12-26T20:01:22+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 171,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 7,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+        "date": "2026-12-26T20:01:22+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 171
       }
     ]
   },
@@ -204,7 +466,7 @@
     "date": "2026-12-26T17:35:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 131,
+    "popularity": 177,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -244,7 +506,7 @@
         "date": "2026-12-26T17:35:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 131
+        "popularity": 177
       }
     ]
   },
@@ -339,7 +601,7 @@
     "date": "2026-12-26T16:19:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 718,
+    "popularity": 938,
     "section": "ai",
     "importance": 7,
     "relevance": 7,
@@ -383,7 +645,7 @@
         "date": "2026-12-26T16:19:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 718
+        "popularity": 938
       }
     ]
   },
@@ -395,7 +657,7 @@
     "date": "2026-12-26T16:09:16+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 107,
+    "popularity": 108,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -435,7 +697,7 @@
         "date": "2026-12-26T16:09:16+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 107
+        "popularity": 108
       }
     ]
   },
@@ -447,7 +709,7 @@
     "date": "2026-12-26T14:51:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 236,
+    "popularity": 348,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -466,7 +728,7 @@
         "date": "2026-12-26T14:51:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 236
+        "popularity": 348
       }
     ]
   },
@@ -478,7 +740,7 @@
     "date": "2026-12-26T14:28:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 105,
+    "popularity": 108,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -518,7 +780,7 @@
         "date": "2026-12-26T14:28:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 105
+        "popularity": 108
       }
     ]
   },
@@ -530,7 +792,7 @@
     "date": "2026-12-26T14:19:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 153,
+    "popularity": 160,
     "section": "inventions",
     "importance": 2,
     "relevance": 2,
@@ -549,7 +811,7 @@
         "date": "2026-12-26T14:19:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 153
+        "popularity": 160
       }
     ]
   },
@@ -561,7 +823,7 @@
     "date": "2026-12-26T11:10:31+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 117,
+    "popularity": 156,
     "section": "security",
     "importance": 4,
     "relevance": 5,
@@ -580,7 +842,7 @@
         "date": "2026-12-26T11:10:31+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 117
+        "popularity": 156
       }
     ]
   },

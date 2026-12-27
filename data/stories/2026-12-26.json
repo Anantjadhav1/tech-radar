@@ -132,7 +132,7 @@
     "date": "2026-12-26T15:33:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 503,
+    "popularity": 570,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -151,7 +151,7 @@
         "date": "2026-12-26T15:33:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 503
+        "popularity": 570
       }
     ]
   },
@@ -163,7 +163,7 @@
     "date": "2026-12-26T15:29:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 216,
+    "popularity": 229,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -205,7 +205,7 @@
         "date": "2026-12-26T15:29:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 216
+        "popularity": 229
       }
     ]
   },
@@ -331,7 +331,7 @@
     "date": "2026-12-26T13:08:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 310,
+    "popularity": 346,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -371,7 +371,7 @@
         "date": "2026-12-26T13:08:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 310
+        "popularity": 346
       }
     ]
   },
@@ -580,7 +580,7 @@
     "date": "2026-12-26T10:26:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 220,
+    "popularity": 238,
     "section": "inventions",
     "importance": 4,
     "relevance": 6,
@@ -599,7 +599,7 @@
         "date": "2026-12-26T10:26:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 220
+        "popularity": 238
       }
     ]
   },
@@ -892,7 +892,7 @@
     "date": "2026-12-26T06:49:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 161,
+    "popularity": 168,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
@@ -911,7 +911,7 @@
         "date": "2026-12-26T06:49:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 161
+        "popularity": 168
       }
     ]
   },

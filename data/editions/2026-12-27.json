@@ -1,0 +1,1056 @@
+{
+  "date": "2026-12-27",
+  "built": "2026-12-27T06:39:10.579986+00:00",
+  "top": [
+    {
+      "id": "c91c090a9af2",
+      "first_seen": "2026-12-26T20:30:51.377781+00:00",
+      "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "date": "2026-12-26T16:19:19+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 938,
+      "section": "ai",
+      "importance": 7,
+      "relevance": 7,
+      "score": 7.0,
+      "explanation": {
+        "headline": "Small open-weight AI models lag behind the frontier by about 11 months",
+        "what_happened": "Open-weight artificial intelligence models with fewer than 40 billion parameters reach the performance level of overall frontier models after an average lag of 11.2 months. Meta released Muse Glimmer 1.5 on December 18, 2026, setting a new performance record in this small size category.",
+        "why_it_matters": "Developers can run advanced artificial intelligence capabilities locally on developer laptops instead of relying only on cloud servers. However, small models still perform poorly on tasks that require storing many facts offline.",
+        "how_it_works": "Architectural improvements like multi-token prediction and sparse attention reduce compute and memory costs. Offloaded n-gram lookup tables move common token sequences to system RAM or SSD storage to save space for model weights.",
+        "real_use": "Models under 40 billion parameters can run on a 48GB MacBook Pro with a context window of at least 256,000 tokens for local coding tasks.",
+        "industry_impact": "The performance gap between small open-weight models and the broader artificial intelligence frontier is widening over time.",
+        "for_you": "You can download open-weight models from platforms like Hugging Face and run them locally on a machine with enough memory to test coding agents.",
+        "organisation": "Epoch AI",
+        "event_date": "2026-12-18",
+        "terms": [
+          {
+            "term": "Open-weight model",
+            "meaning": "An artificial intelligence model whose internal parameter weights are publicly available for anyone to download and run."
+          },
+          {
+            "term": "Context window",
+            "meaning": "The maximum amount of text data an artificial intelligence model can process at one time."
+          }
+        ],
+        "resources": [
+          "https://huggingface.co/Bill09219/Qwen4-35B-A3B-QAT-5.2bit-MLX",
+          "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+          "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "date": "2026-12-26T16:19:19+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 938
+        }
+      ]
+    },
+    {
+      "id": "10e43b635ea7",
+      "first_seen": "2026-12-26T20:30:51.377781+00:00",
+      "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+      "date": "2026-12-26T16:49:38+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "security",
+      "importance": 7,
+      "relevance": 6,
+      "score": 6.6,
+      "explanation": {
+        "headline": "Orlando Health confirms disruptions caused by ARTEX cyberattack",
+        "what_happened": "Orlando Health confirmed that its recent disruptions were caused by an ARTEX cyberattack. The healthcare system had to take select technology systems offline to protect patients and employees.",
+        "why_it_matters": "This attack forced workers to switch to pen and paper and caused outages in patient portals and prescription systems.",
+        "how_it_works": "ARTEX is an artificial intelligence-powered penetration testing framework that uses AI agents to automate cyberattacks. It can discover vulnerabilities, exploit them, and steal data with minimal human intervention.",
+        "real_use": "It is used in healthcare systems and other sectors for malicious cyberattacks or security testing.",
+        "industry_impact": "Threat actors are using ARTEX to conduct attacks worldwide against government, healthcare, technology, defense, and financial sectors.",
+        "for_you": "As a computer engineering student, you can study how automated penetration testing frameworks operate and learn about zero-trust security principles to secure networks.",
+        "organisation": "Orlando Health",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Artificial intelligence",
+            "meaning": "Computer systems able to perform tasks that normally require human intelligence."
+          },
+          {
+            "term": "Penetration testing",
+            "meaning": "An authorized simulated cyberattack on a computer system to evaluate its security."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+          "url": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
+          "date": "2026-12-26T16:49:38+00:00",
+          "date_kind": "published",
+          "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "0b15800d7bb6",
+      "first_seen": "2026-12-26T16:41:24.779354+00:00",
+      "headline": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+      "url": "https://github.com/CyberTofue/Superintelligence-1",
+      "date": "2026-12-26T15:29:30+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 229,
+      "section": "ai",
+      "importance": 6,
+      "relevance": 7,
+      "score": 6.4,
+      "explanation": {
+        "headline": "Superintelligence 1 model released with frontier reasoning capabilities",
+        "what_happened": "CyberTofue released Superintelligence 1, which is a 72.9M-parameter frontier reasoning language model. It was trained on 20B tokens and performs well on math and science reasoning tasks compared to larger models.",
+        "why_it_matters": "It proves that a much smaller model can beat older, significantly larger models on specific reasoning benchmarks while using fewer training tokens.",
+        "how_it_works": "The model uses a deep-and-thin decoder-only transformer architecture with 20 layers. It incorporates techniques like Block Attention Residuals and SwiGLU to process text efficiently. It also uses reinforcement learning methods such as GRPO to improve its math and science reasoning.",
+        "real_use": "It can be used for math problem solving and science reasoning tasks through its native reasoning effort levels.",
+        "industry_impact": "This release shows that smaller language models can achieve strong reasoning performance previously restricted to much larger architectures.",
+        "for_you": "You can clone the GitHub repository and run the Python code to test or train the model on your own GPU.",
+        "organisation": "CyberTofue",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "transformer",
+            "meaning": "A type of neural network architecture that uses self-attention mechanisms to process sequential data."
+          },
+          {
+            "term": "tokens",
+            "meaning": "Basic chunks of text, such as words or subwords, that a language model reads and generates."
+          }
+        ],
+        "resources": [
+          "https://github.com/CyberTofue/Superintelligence-1"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+          "url": "https://github.com/CyberTofue/Superintelligence-1",
+          "date": "2026-12-26T15:29:30+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 229
+        }
+      ]
+    },
+    {
+      "id": "d8d0fa2367c8",
+      "first_seen": "2026-12-27T00:09:20.644248+00:00",
+      "headline": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "date": "2026-12-26T17:35:31+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 177,
+      "section": "security",
+      "importance": 6,
+      "relevance": 7,
+      "score": 6.4,
+      "explanation": {
+        "headline": "Proxmox Bug lets container console users run commands as root",
+        "what_happened": "Proxmox released spiceterm version 3.4.3 to fix an integer overflow vulnerability in the terminal emulator for the SPICE console. A user who can open a container console can send a large screen size and run commands as root on the host system. The flaw occurs because the program does not check the size values sent by the client before allocating memory.",
+        "why_it_matters": "This security flaw is critical because it allows a low-privilege container user to gain full control of the host system. Attackers could exploit this to compromise the entire physical server hosting multiple virtual environments.",
+        "how_it_works": "The SPICE client sends screen dimensions to the server using a monitor configuration message. The spiceterm program passes these width and height values to a resize function without checking them. It converts pixels to character cells and multiplies them to allocate a buffer using calloc. Because the calculation uses 32-bit integers, an oversized input wraps around to a small number, causing the program to allocate a tiny buffer while believing it has millions of columns. Text printed to the console then writes past the end of this buffer, corrupting memory.",
+        "real_use": "This code runs on Proxmox VE hosts to draw terminal windows when users open container or node shell consoles over SPICE.",
+        "industry_impact": "This vulnerability requires administrators of affected Proxmox systems to update their spiceterm packages immediately to prevent potential host takeovers.",
+        "for_you": "As a computer engineering student, you can study this bug to understand how lack of input validation and integer overflows lead to buffer overflows and memory corruption vulnerabilities in systems programming.",
+        "organisation": "Proxmox",
+        "event_date": "2026-12-22",
+        "terms": [
+          {
+            "term": "Integer overflow",
+            "meaning": "A condition that occurs when an arithmetic operation attempts to create a numeric value that is too large to fit within the allocated storage space, causing it to wrap around to a very small number."
+          },
+          {
+            "term": "Root",
+            "meaning": "The superuser account on Unix-like operating systems that has unrestricted access to all commands and files."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+          "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+          "date": "2026-12-26T17:35:31+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 177
+        }
+      ]
+    },
+    {
+      "id": "e8cf798fc53b",
+      "first_seen": "2026-12-26T16:41:24.779354+00:00",
+      "headline": "Thin NbP wires outperform copper in computer chips",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "date": "2026-12-26T00:39:14+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 131,
+      "section": "inventions",
+      "importance": 6,
+      "relevance": 7,
+      "score": 6.4,
+      "explanation": {
+        "headline": "Stanford University researchers discover niobium phosphide wires outperform copper at tiny scales",
+        "what_happened": "Researchers at Stanford University found that niobium phosphide wires conduct electricity better than copper when made extremely small. This material maintains high energy efficiency at room temperature and can be made using standard manufacturing methods.",
+        "why_it_matters": "Copper wires lose electrical efficiency as computer chips shrink because electrons hit rough walls in narrow spaces. Niobium phosphide solves this problem by offering a more slippery surface for electrons at the nanoscale.",
+        "how_it_works": "Electrical resistivity in standard conductors increases when physical dimensions shrink to the scale of nanometers due to surface scattering. Niobium phosphide defies this trend, showing lower electrical resistance as its nanoribbons become narrower.",
+        "real_use": "This material can be used to build future nanoelectronics and high-density computer chips with smaller interconnect wires.",
+        "industry_impact": "Niobium phosphide could replace copper to build faster and more energy-efficient computer chips without needing supercooling systems.",
+        "for_you": "You can study materials science and semiconductor physics to understand how nanoscale conductors will shape future chip design.",
+        "organisation": "Stanford University",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Niobium phosphide",
+            "meaning": "A semimetal material that acts as a better conductor of electricity than copper when shaped into extremely thin wires."
+          },
+          {
+            "term": "Interconnects",
+            "meaning": "Microscopic wires inside a computer chip that connect different transistors and components together."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Thin NbP wires outperform copper in computer chips",
+          "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+          "date": "2026-12-26T00:39:14+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 131
+        }
+      ]
+    },
+    {
+      "id": "a46f2a46eb1b",
+      "first_seen": "2026-12-26T16:41:24.779354+00:00",
+      "headline": "Simpler, Faster, Alternative to Nix",
+      "url": "https://namios.dev/#",
+      "date": "2026-12-26T13:08:10+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 346,
+      "section": "developer",
+      "importance": 5,
+      "relevance": 8,
+      "score": 6.2,
+      "explanation": {
+        "headline": "Nami is a new package manager for Linux and macOS written in Rust",
+        "what_happened": "A new tool called nami provides a declarative way to manage packages, dotfiles, environments, and services on Linux and macOS. Written in Rust, it uses its own language and can draw packages from sources like nixpkgs, Flathub, Homebrew, the AUR, and language registries without depending on Nix itself.",
+        "why_it_matters": "It offers an alternative option for users who want declarative system configuration and package management without using the Nix ecosystem directly.",
+        "how_it_works": "Users declare their system state, including packages and settings, inside a plain text configuration file. A package manager reads this file to install the required software and link configuration files to their correct paths. It also supports atomic rollbacks by creating a new generation for each change so users can revert past updates.",
+        "real_use": "You can use it to manage software installations, tool settings, and project-specific development environments on your computer.",
+        "industry_impact": "It provides another tool in the domain of declarative infrastructure and developer environment management.",
+        "for_you": "As a computer engineering student, you can try out nami to manage your local developer tools or look at its configuration approach to understand declarative system setups.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Package manager",
+            "meaning": "A tool that automates installing, upgrading, configuring, and removing software on a computer system."
+          },
+          {
+            "term": "Dotfiles",
+            "meaning": "Configuration files used by Unix and Linux programs, named with a leading dot so they remain hidden by default."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Simpler, Faster, Alternative to Nix",
+          "url": "https://namios.dev/#",
+          "date": "2026-12-26T13:08:10+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 346
+        }
+      ]
+    },
+    {
+      "id": "9496f005bc56",
+      "first_seen": "2026-12-26T20:30:51.377781+00:00",
+      "headline": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+      "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+      "date": "2026-12-26T17:48:00+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 5,
+      "relevance": 8,
+      "score": 6.2,
+      "explanation": {
+        "headline": "India's enterprise AI market is projected to reach $71 Bn by 2030",
+        "what_happened": "India's enterprise AI market is projected to grow from $11 Bn in 2025 to $71 Bn by 2030. This growth is driven by businesses moving from AI experiments to actual production deployments.",
+        "why_it_matters": "Enterprise AI is expected to become the largest segment of India's overall AI market and will automate functions like customer support and financial operations.",
+        "how_it_works": "Model inference runs trained machine learning models on new data to make predictions or generate outputs. Businesses use these outputs to automate workflows, analyze data and handle customer interactions.",
+        "real_use": "Voice AI is used in the BFSI sector for banking and insurance applications, while other tools assist with healthcare claims processing and clinical record digitisation.",
+        "industry_impact": "Investors expect vertical AI solutions to create significant value, though converting pilots into production remains a key challenge.",
+        "for_you": "As a student, you can look into building specialised solutions for business workflows and learn about integrating AI models with legacy systems.",
+        "organisation": "Inc42",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Enterprise AI",
+            "meaning": "Artificial intelligence solutions built specifically for businesses to automate tasks and improve operations."
+          },
+          {
+            "term": "Model inference",
+            "meaning": "The process of running a trained machine learning model to make predictions on new data."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "India’s Enterprise AI Market Set To Grow 6.5X To $71 Bn By 2030",
+          "url": "https://inc42.com/features/indias-enterprise-ai-market-set-to-grow-6-5x-to-71-bn-by-2030/",
+          "date": "2026-12-26T17:48:00+00:00",
+          "date_kind": "published",
+          "summary": "With AI in the loop, the market opportunity to build solutions for enterprises is expected to significantly outweigh the opportunity…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "9479b1001d80",
+      "first_seen": "2026-12-26T10:39:36.205727+00:00",
+      "headline": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+      "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+      "date": "2026-12-26T06:59:21+00:00",
+      "date_kind": "published",
+      "support": "multiple",
+      "popularity": 0,
+      "section": "business",
+      "importance": 5,
+      "relevance": 6,
+      "score": 5.9,
+      "explanation": {
+        "headline": "CRED wins RBI approval to fully acquire Newtap Finance",
+        "what_happened": "CRED received approval from the Reserve Bank of India to buy the remaining 74.78 percent stake in Newtap Finance. The parent company of CRED, Dreamplug Technologies, will acquire the stake through secondary share purchases and primary subscription to fresh equity shares. This transaction will make Newtap Finance a wholly owned subsidiary.",
+        "why_it_matters": "This gives CRED direct control over lending operations and cuts its reliance on outside partners. It helps CRED grow its credit business and keep more lending revenue.",
+        "how_it_works": "",
+        "real_use": "Newtap Finance provides retail loans through digital channels and co-lending arrangements.",
+        "industry_impact": "The acquisition lets the fintech scale its lending business independently.",
+        "for_you": "You can study how fintech companies integrate non-banking financial companies to manage credit operations in-house.",
+        "organisation": "CRED",
+        "event_date": "2026-12-22",
+        "terms": [
+          {
+            "term": "NBFC",
+            "meaning": "A non-banking financial company provides banking services without holding a banking license."
+          },
+          {
+            "term": "Stake",
+            "meaning": "A stake is a share or financial interest in a company."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "entrackr",
+          "source_name": "Entrackr",
+          "trust": "media",
+          "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+          "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+          "date": "2026-12-26T06:59:21+00:00",
+          "date_kind": "published",
+          "summary": "CRED has received approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, paving the way for the fintech to make the non-banking financial company (NBFC) its wholly owned subsidiary. According to a joint public notice published by Newtap Finance and Dreamplug Technologies (DTPL), the parent entity of CRED, DTPL proposes to acquire the stake through a combination of secondary share purchases from existing shareholders and a primary subscription to fresh equity shares. CRED currently holds a 25.22% stake in Newtap Finance. Upon completion of the…",
+          "popularity": 0
+        },
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+          "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+          "date": "2026-12-26T09:19:02+00:00",
+          "date_kind": "published",
+          "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "f3b554de039a",
+      "first_seen": "2026-12-26T10:39:36.205727+00:00",
+      "headline": "Bash is the only tool a coding agent needs",
+      "url": "https://ytimesy.com/blog/bash-only",
+      "date": "2026-12-26T00:25:10+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 102,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 7,
+      "score": 5.8,
+      "explanation": {
+        "headline": "New tests show coding agents work well using only bash",
+        "what_happened": "A test shows that modern coding agents can complete tasks successfully using only the bash tool instead of separate read, write and edit tools. Removing those extra tools reduced input tokens across all tested tasks, while also lowering overall steps, time and cost.",
+        "why_it_matters": "Using fewer tools reduces the amount of text the model has to read at each step, which saves time and money. It also shows that recent models are smart enough to handle file editing directly through the command line.",
+        "how_it_works": "A coding agent is an AI system that writes and runs software by calling different tools provided to it. The agent interacts with the computer shell to run commands, create files and modify code. A bash shell processes text commands, allowing the model to perform file operations without dedicated editing functions.",
+        "real_use": "This setup is used in coding agents that help developers write features and fix bugs in a codebase.",
+        "industry_impact": "Coding agent developers may remove redundant file management tools to make AI models faster and cheaper to run.",
+        "for_you": "You can try building your own coding workflow with fewer tools or check the open source repository to see how the agent handles tasks.",
+        "organisation": "ytimesy",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "input tokens",
+            "meaning": "Input tokens are the pieces of text, such as instructions and tool lists, that an AI model reads before each step."
+          },
+          {
+            "term": "bash",
+            "meaning": "Bash is a command processor that lets users type shell commands to run programs and manage files."
+          }
+        ],
+        "resources": [
+          "https://github.com/y-times-y/ytimesy"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Bash is the only tool a coding agent needs",
+          "url": "https://ytimesy.com/blog/bash-only",
+          "date": "2026-12-26T00:25:10+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 102
+        }
+      ]
+    },
+    {
+      "id": "e6051abb752f",
+      "first_seen": "2026-12-26T16:41:24.779354+00:00",
+      "headline": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "date": "2026-12-26T14:31:40+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "developer",
+      "importance": 5,
+      "relevance": 7,
+      "score": 5.8,
+      "explanation": {
+        "headline": "Kali Linux 2026.4 released with 5 new tools and GNOME 51",
+        "what_happened": "Kali Linux released version 2026.4 with five new tools and the GNOME 51 desktop environment. It also brings security updates and improved NetHunter support for smartwatches.",
+        "why_it_matters": "This update gives security professionals new tools and an upgraded operating system environment for testing networks.",
+        "how_it_works": "Kali Linux operates as a Linux distribution that bundles various security tools and desktop environments like GNOME together. A desktop environment provides the graphical user interface, window management, and default applications for the operating system.",
+        "real_use": "It is used by cybersecurity professionals and ethical hackers to perform penetration testing and security assessments.",
+        "industry_impact": "The release provides updated security packages and testing utilities for the ethical hacking community.",
+        "for_you": "You can try this update by downloading the new ISO image or by upgrading your existing Kali Linux installation using the terminal commands provided by the developers.",
+        "organisation": "Kali Linux",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "penetration testing",
+            "meaning": "An authorized simulated cyberattack on a computer system to evaluate its security."
+          },
+          {
+            "term": "desktop environment",
+            "meaning": "A bundle of software that provides a graphical user interface on top of an operating system."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+          "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+          "date": "2026-12-26T14:31:40+00:00",
+          "date_kind": "published",
+          "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+          "popularity": 0
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "anomalyco/bloodshot",
+      "url": "https://github.com/anomalyco/bloodshot",
+      "description": "A code-first film studio written in Blood",
+      "language": "C",
+      "license": "MIT",
+      "stars": 3327,
+      "stars_per_day": 2462,
+      "created": "2026-12-25T22:13:37Z",
+      "last_push": "2026-12-27T06:31:17Z",
+      "what_it_does": "A code-first film studio that combines 3D modeling, path tracing, simulation, motion graphics, compositing, editing, and sound mixing into a single codebase. Each film compiles into a native binary with deterministic frame rendering.",
+      "stack": "C, Blood",
+      "why_interesting": "It demonstrates a unified graphics and simulation engine written entirely in code rather than traditional UI tools.",
+      "how_to_try": "Clone the repository and follow the installation instructions and first-film guide in the documentation."
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 8251,
+      "stars_per_day": 513,
+      "created": "2026-12-11T04:21:45Z",
+      "last_push": "2026-12-27T06:38:48Z",
+      "what_it_does": "A local text-to-song model that streams whole songs on your computer faster than they play. It uses a looped language model, DiT, and an audio decoder.",
+      "stack": "Python, PyTorch, vLLM, C++, MLX",
+      "why_interesting": "It showcases state-of-the-art music generation running locally via a modified looped transformer architecture.",
+      "how_to_try": "Check out the model weights on Hugging Face or try the online demo on the official project page."
+    },
+    {
+      "name": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
+      "language": "Swift",
+      "license": "MIT",
+      "stars": 3096,
+      "stars_per_day": 422,
+      "created": "2026-12-19T22:45:06Z",
+      "last_push": "2026-12-26T11:07:19Z",
+      "what_it_does": "A local-first computer-use agent for macOS that reads your screen and proposes actions without sending data to the cloud. It uses on-device inference to plan and execute tasks.",
+      "stack": "Swift, Swift 6, LiteRT-LM, Apple Core AI",
+      "why_interesting": "It offers an entirely local implementation of computer-use agents, ensuring user privacy and on-device processing.",
+      "how_to_try": "Download the app for macOS from the releases page or install it via Homebrew using `brew install --cask skyfall`."
+    },
+    {
+      "name": "nvdriver/nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver",
+      "description": "Clean-room Rust Linux kernel driver for NVIDIA GPUs (Maxwell through Blackwell) with stock 580/620 CUDA, NVML, Vulkan, and DRM/KMS compatibility",
+      "language": "Rust",
+      "license": "MIT",
+      "stars": 10514,
+      "stars_per_day": 357,
+      "created": "2026-11-27T20:42:34Z",
+      "last_push": "2026-12-27T06:37:17Z",
+      "what_it_does": "A clean-room, open-source Linux kernel driver for NVIDIA GPUs written in Rust. It serves as a drop-in replacement that runs unmodified NVIDIA userspace applications.",
+      "stack": "Rust, C, Linux Kernel",
+      "why_interesting": "It provides an open-source alternative for complex hardware drivers, leveraging Rust's memory safety for low-level kernel development.",
+      "how_to_try": "Clone the repository and follow the build instructions to compile the driver for your specific NVIDIA GPU."
+    }
+  ],
+  "window_start": "2026-12-26T03:25:48.397292+00:00",
+  "window_end": "2026-12-27T06:39:10.579986+00:00",
+  "sections": {
+    "ai": [],
+    "inventions": [
+      {
+        "id": "aab6a871870c",
+        "first_seen": "2026-12-26T10:39:36.205727+00:00",
+        "headline": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+        "date": "2026-12-26T08:14:39+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "inventions",
+        "importance": 5,
+        "relevance": 7,
+        "score": 5.8,
+        "explanation": {
+          "headline": "Skyroot targets 40 rockets a year with new Tirupati campus",
+          "what_happened": "Skyroot Aerospace has started work on its Xpanse rocket manufacturing and testing campus in Tirupati. The 300-acre facility will help the startup scale annual production capacity to 40 Vikram rockets. Andhra Pradesh chief minister N Chandrababu Naidu laid the foundation stone for the campus.",
+          "why_it_matters": "This large manufacturing facility helps the company scale up production and supports the development of reusable launch vehicles. It will also create hundreds of high-tech jobs in the region.",
+          "how_it_works": "Modular launch vehicles use interchangeable stages and components to build different rocket configurations based on payload needs. Cryogenic engines use supercooled liquid propellants like liquid oxygen and liquid hydrogen to provide high thrust efficiency for upper stages.",
+          "real_use": "The facility is used to manufacture, assemble, and test Vikram rockets for the global small satellite market.",
+          "industry_impact": "The project contributes to the growth of India's spacetech sector, which saw increased funding and investments in reusable rocket development.",
+          "for_you": "As a computer engineering student, you can watch for high-tech job opportunities at growing spacetech startups as they expand their manufacturing and software systems.",
+          "organisation": "Skyroot Aerospace",
+          "event_date": "2026-12-25",
+          "terms": [
+            {
+              "term": "low Earth orbit",
+              "meaning": "An Earth-centered orbit with an altitude of 2,000 km or less, commonly used for satellites."
+            },
+            {
+              "term": "cryogenic engine",
+              "meaning": "A rocket engine that uses propellants stored at extremely low temperatures in liquid form."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+            "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+            "date": "2026-12-26T08:14:39+00:00",
+            "date_kind": "published",
+            "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "developer": [
+      {
+        "id": "54be4e16b338",
+        "first_seen": "2026-12-27T06:39:10.579986+00:00",
+        "headline": "C/C++: Faster Than Light Compiler",
+        "url": "https://rysana.com/ftlc",
+        "date": "2026-12-26T20:23:20+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 136,
+        "section": "developer",
+        "importance": 4,
+        "relevance": 8,
+        "score": 5.6,
+        "explanation": {
+          "headline": "Rysana releases FTLC for faster C and C++ builds",
+          "what_happened": "Rysana introduced FTLC, which stands for Faster Than Light Compiler. It is a new compiler for C and C++ that makes production builds faster and creates smaller binary files.",
+          "why_it_matters": "It removes the traditional compilation pipeline to save time and speed up software development. This helps coding agents close their feedback loops in milliseconds.",
+          "how_it_works": "FTLC turns source code into a finished program in one process without reading headers repeatedly, making object files, using an assembler, or running a linker. A linker is a program that combines separate code modules into a single executable file, while an assembler translates assembly language into machine code.",
+          "real_use": "It is used for x86-64, arm64, and WebAssembly on Linux, macOS, and Windows operating systems.",
+          "industry_impact": "This tool aims to reduce waiting times for software builds and continuous integration processes.",
+          "for_you": "You can check the official GitHub repository to try or use FTLC for your C and C++ projects.",
+          "organisation": "Rysana",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Compiler",
+              "meaning": "A compiler is a program that translates human-readable source code into computer-readable machine code."
+            },
+            {
+              "term": "Binary",
+              "meaning": "A binary is the final compiled executable file that a computer can run directly."
+            }
+          ],
+          "resources": [
+            "https://github.com/rysana-os/ftlc"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "C/C++: Faster Than Light Compiler",
+            "url": "https://rysana.com/ftlc",
+            "date": "2026-12-26T20:23:20+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 136
+          }
+        ]
+      }
+    ],
+    "security": [
+      {
+        "id": "7152e36e1dc2",
+        "first_seen": "2026-12-27T06:39:10.579986+00:00",
+        "headline": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+        "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+        "date": "2026-12-27T00:47:07+00:00",
+        "date_kind": "published",
+        "support": "multiple",
+        "popularity": 0,
+        "section": "security",
+        "importance": 5,
+        "relevance": 7,
+        "score": 6.3,
+        "explanation": {
+          "headline": "Jio Payments Bank faces cyber fraud involving ₹3.6 crore",
+          "what_happened": "Jio Payments Bank suffered an alleged cyber fraud of ₹3.6 crore through 110 unauthorized transfers. Hackers compromised a third-party software provider handling transactions for business correspondent agents.",
+          "why_it_matters": "It shows how vulnerabilities in third-party software providers can expose major banking systems to large-scale cyber attacks.",
+          "how_it_works": "Attackers bypassed security controls by compromising an external system connected to the bank's digital infrastructure. They used the Immediate Payment Service to move funds into multiple beneficiary accounts before the compromised system was shut down.",
+          "real_use": "The incident highlights the security risks involved in using interconnected banking systems and third-party software vendors for financial transactions.",
+          "industry_impact": "Several Indian banks have temporarily restricted digital banking services and launched security reviews following a series of recent cyber attacks.",
+          "for_you": "As a computer engineering student, you can study how supply chain security and third-party software integrations create critical entry points for attackers in financial networks.",
+          "organisation": "Jio Payments Bank",
+          "event_date": "2026-12-19",
+          "terms": [
+            {
+              "term": "Immediate Payment Service",
+              "meaning": "An instant interbank electronic fund transfer service in India operating through mobile phones and other channels."
+            },
+            {
+              "term": "mule account",
+              "meaning": "A bank account used to receive and transfer illegally obtained money on behalf of others."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Now, Jio Payments Bank Hit By Alleged ₹3.6 Cr Cyber Fraud: Report",
+            "url": "https://inc42.com/buzz/now-jio-payments-bank-hit-by-alleged-%e2%82%b93-6-cr-cyber-fraud-report/",
+            "date": "2026-12-27T00:47:07+00:00",
+            "date_kind": "published",
+            "summary": "Jio Payments Bank has reportedly been hit by an alleged cyber fraud, involving an amount of ₹3.6 Cr. According to…",
+            "popularity": 0
+          },
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "BoM cyber fraud: Couple arrested in Pune; cash, bank cards seized",
+            "url": "https://yourstory.com/2026/12/bom-cyber-fraud-couple-arrested-in-pune-cash-bank-cards-seized-in-raids",
+            "date": "2026-12-27T05:49:30+00:00",
+            "date_kind": "published",
+            "summary": "According to police, cyber fraudsters allegedly siphoned off Rs 92.54 crore from the Bank of Maharashtra by tampering with its 'maker-checker' system and the OTP facility to gain unauthorised access to corporate customers’ accounts.",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "b8f26350e07c",
+        "first_seen": "2026-12-27T00:09:20.644248+00:00",
+        "headline": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "date": "2026-12-26T16:09:16+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 108,
+        "section": "security",
+        "importance": 5,
+        "relevance": 5,
+        "score": 5.0,
+        "explanation": {
+          "headline": "Blackboard LMS experiences Global service outage due to security incident",
+          "what_happened": "Blackboard faced a security incident that forced the company to take its learning management system offline. The disruption affected regional software as a service components globally across multiple regions.",
+          "why_it_matters": "The unexpected shutdown disrupts teaching and learning for educational institutions that rely on the platform. Users must wait for the investigation and remediation to finish before access is restored.",
+          "how_it_works": "A software as a service model delivers applications over the internet via the cloud. When a security incident occurs, providers take services offline to isolate threats and protect user data.",
+          "real_use": "Educational institutions use the platform to manage online courses and student learning.",
+          "industry_impact": "This event highlights the operational risks and downtime challenges of cloud-hosted educational platforms.",
+          "for_you": "You can monitor the official status page for updates on service restoration and review cloud security practices.",
+          "organisation": "Blackboard",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "SaaS",
+              "meaning": "Software as a service is a cloud computing method that delivers applications over the internet."
+            },
+            {
+              "term": "LMS",
+              "meaning": "A learning management system is a software application used to administer and deliver educational courses."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Global Blackboard service outage due to security incident",
+            "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+            "date": "2026-12-26T16:09:16+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 108
+          }
+        ]
+      },
+      {
+        "id": "1624eb0be578",
+        "first_seen": "2026-12-27T00:09:20.644248+00:00",
+        "headline": "We are investigating a security incident affecting the Gem platform",
+        "url": "https://status.gem.com",
+        "date": "2026-12-26T14:28:07+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 108,
+        "section": "security",
+        "importance": 5,
+        "relevance": 5,
+        "score": 5.0,
+        "explanation": {
+          "headline": "Gem takes its platform offline to investigate a security incident",
+          "what_happened": "Gem is investigating a security incident affecting its platform. As a precaution, the team took Gem offline, ended active sessions, and revoked API and integration credentials.",
+          "why_it_matters": "Connected tools and services like Slack and ATS are currently interrupted, which halts regular workflows for users.",
+          "how_it_works": "Revoking API credentials invalidates the unique tokens used by external software to authenticate with the platform, cutting off external access.",
+          "real_use": "This action stops all active integrations and web applications until the security team resolves the incident.",
+          "industry_impact": "Platform outages highlight the risks of tightly coupled third-party integrations during security events.",
+          "for_you": "You can check the status page for updates if you use Gem tools in your projects.",
+          "organisation": "Gem",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "API",
+              "meaning": "An Application Programming Interface is a set of rules that allows different software programs to communicate with each other."
+            },
+            {
+              "term": "Credentials",
+              "meaning": "Data such as passwords or tokens used to verify the identity of a user or system."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "We are investigating a security incident affecting the Gem platform",
+            "url": "https://status.gem.com",
+            "date": "2026-12-26T14:28:07+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 108
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "eb1e5ff18b07",
+        "first_seen": "2026-12-26T20:30:51.377781+00:00",
+        "headline": "Govt proposes interoperability, portability in messaging apps, verification of online accounts",
+        "url": "https://yourstory.com/2026/12/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts",
+        "date": "2026-12-26T06:41:32+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "Indian government proposes messaging app interoperability and user verification",
+          "what_happened": "The Indian government has released a consultation paper on online safety for citizens. It proposes that messaging apps allow interoperability and portability, and that they verify users to remove fake accounts.",
+          "why_it_matters": "This proposal aims to stop spam, digital frauds, and fake accounts by making it easier to identify users. It also helps different communication platforms work together.",
+          "how_it_works": "Interoperability means different software systems can exchange data and communicate with each other. Portability lets users move their data or switch services easily, similar to mobile number portability.",
+          "real_use": "A user on WhatsApp could send a message to someone on another platform like Zoho.",
+          "industry_impact": "Online platforms may need to change their systems to comply with new verification and interoperability rules.",
+          "for_you": "You can read the consultation paper to understand the upcoming rules for building and managing communication software in India.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Interoperability",
+              "meaning": "The ability of different computer systems or software to communicate and exchange data with each other."
+            },
+            {
+              "term": "Portability",
+              "meaning": "The ability to easily move between different service providers without losing your core account details or access."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Govt proposes interoperability, portability in messaging apps, verification of online accounts",
+            "url": "https://yourstory.com/2026/12/govt-proposes-interoperability-portability-in-messaging-apps-verification-of-online-accounts",
+            "date": "2026-12-26T06:41:32+00:00",
+            "date_kind": "published",
+            "summary": "Telecom operators have also been demanding compliance by online messaging and calling apps, as it is binding on them, but online platforms have opposed it.",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "e3d75a911cd7",
+        "first_seen": "2026-12-27T06:39:10.579986+00:00",
+        "headline": "US bill would require identity checks to download certain AI models",
+        "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+        "date": "2026-12-26T23:38:35+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 118,
+        "section": "business",
+        "importance": 6,
+        "relevance": 4,
+        "score": 5.2,
+        "explanation": {
+          "headline": "US bill would require identity checks to download certain AI models",
+          "what_happened": "A new US bill called the TRACE Act proposes that online platforms must collect personal information from people who upload or download certain AI models. The bill was introduced by representatives Josh Gottheimer and John Moolenaar.",
+          "why_it_matters": "The bill aims to help investigators trace the perpetrators of cyberattacks who use anonymous AI tools, but digital rights groups argue it will create sensitive data repositories and harm open research.",
+          "how_it_works": "Platforms that distribute AI models from foreign entities of concern must register users before allowing downloads or uploads. Users downloading models must provide names, emails, phone numbers, and payment details, while uploaders must provide government identification.",
+          "real_use": "This would apply to online platforms like Hugging Face and GitHub that distribute AI models in the United States.",
+          "industry_impact": "Commercial AI providers could gain a competitive advantage over publicly available open alternatives due to the new registration burdens.",
+          "for_you": "As a student, you can study how public policy affects open-source software distribution and identity verification requirements in software engineering.",
+          "organisation": "Microsoft",
+          "event_date": "2026-12-09",
+          "terms": [
+            {
+              "term": "AI models",
+              "meaning": "Computer programs trained on data to recognize patterns and make decisions."
+            },
+            {
+              "term": "Open-weight models",
+              "meaning": "Models that make their learned numerical parameters available for others to download and operate."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "US bill would require identity checks to download certain AI models",
+            "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+            "date": "2026-12-26T23:38:35+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 118
+          }
+        ]
+      },
+      {
+        "id": "8b6ae4c25598",
+        "first_seen": "2026-12-26T16:41:24.779354+00:00",
+        "headline": "Startup Profitability: Who Turned The Corner In 2026?",
+        "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+        "date": "2026-12-26T15:42:44+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "Indian tech startups shift toward profitability in 2026 through cost cuts",
+          "what_happened": "Many Indian tech startups moved toward profitability or reduced their losses in 2026. Companies like Paytm posted net profits, while others like PhonePe and MobiKwik relied heavily on cost cuts to turn profitable.",
+          "why_it_matters": "Investors look beyond net profits to check if companies found better ways of doing business or just postponed spending. This helps them understand if the profits are sustainable as startups prepare to go public.",
+          "how_it_works": "Startups improved their financial standing either by cutting direct costs and reducing employee stock option expenses or by growing their core business revenue faster than operating expenses. Some firms also used one-time accounting gains, tax credits, or income from unused cash to boost their net profit numbers.",
+          "real_use": "This analysis applies to tracking financial health, business models, and market readiness of tech startups before public stock market listings.",
+          "industry_impact": "The Indian tech startup ecosystem is seeing a broader shift from cash-burning growth to disciplined financial management and operational efficiency.",
+          "for_you": "As a computer engineering student, you can study how companies balance rapid feature development and cloud infrastructure costs with core business margins and sustainable unit economics.",
+          "organisation": "Paytm",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "EBITDA",
+              "meaning": "Earnings before interest, taxes, depreciation, and amortization is a measure of a company's overall financial performance."
+            },
+            {
+              "term": "Unit economics",
+              "meaning": "Unit economics refers to the direct revenues and costs associated with a particular business model on a per-unit basis."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Startup Profitability: Who Turned The Corner In 2026?",
+            "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+            "date": "2026-12-26T15:42:44+00:00",
+            "date_kind": "published",
+            "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor…",
+            "popularity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "links_only": [
+    {
+      "headline": "Happy Eyeballs v3 in Firefox",
+      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
+      "source": "Hacker News"
+    }
+  ]
+}

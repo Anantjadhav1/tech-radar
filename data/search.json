@@ -1,10 +1,31 @@
 [
   {
+    "id": "7152e36e1dc2",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Jio Payments Bank faces cyber fraud involving ₹3.6 crore",
+    "organisation": "Jio Payments Bank"
+  },
+  {
+    "id": "e3d75a911cd7",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "US bill would require identity checks to download certain AI models",
+    "organisation": "Microsoft"
+  },
+  {
     "id": "6b74dbbeaa24",
     "day": "2026-12-27",
     "section": "security",
     "headline": "North Korean hackers use AI and social engineering to steal cryptocurrency",
     "organisation": "Binance"
+  },
+  {
+    "id": "54be4e16b338",
+    "day": "2026-12-27",
+    "section": "developer",
+    "headline": "Rysana releases FTLC for faster C and C++ builds",
+    "organisation": "Rysana"
   },
   {
     "id": "9496f005bc56",
