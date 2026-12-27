@@ -121,7 +121,7 @@
     "date": "2026-12-27T11:10:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 171,
+    "popularity": 420,
     "section": "security",
     "importance": 7,
     "relevance": 6,
@@ -161,7 +161,7 @@
         "date": "2026-12-27T11:10:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 171
+        "popularity": 420
       }
     ]
   },
@@ -173,7 +173,7 @@
     "date": "2026-12-27T10:13:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 158,
+    "popularity": 352,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -213,7 +213,7 @@
         "date": "2026-12-27T10:13:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 158
+        "popularity": 352
       }
     ]
   },
@@ -308,7 +308,7 @@
     "date": "2026-12-27T09:16:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 221,
+    "popularity": 413,
     "section": "business",
     "importance": 4,
     "relevance": 4,
@@ -348,7 +348,7 @@
         "date": "2026-12-27T09:16:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 221
+        "popularity": 413
       }
     ]
   },
@@ -443,7 +443,7 @@
     "date": "2026-12-27T06:48:48+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 182,
+    "popularity": 236,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -483,7 +483,7 @@
         "date": "2026-12-27T06:48:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 182
+        "popularity": 236
       }
     ]
   },
@@ -495,14 +495,35 @@
     "date": "2026-12-27T04:16:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 151,
+    "popularity": 156,
     "section": "security",
     "importance": 5,
     "relevance": 5,
     "score": 5.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "OSAI Defense launches initiative to keep artificial intelligence open source",
+      "what_happened": "OSAI Defense launched a public platform and forum to discuss artificial intelligence policy and open source models. The group posted a draft of an Open Source AI Bill of Rights for community comment.",
+      "why_it_matters": "The project aims to prevent a few companies from controlling artificial intelligence infrastructure and setting market rules.",
+      "how_it_works": "Open source models allow developers to download and run software on their own hardware instead of relying on a remote provider.",
+      "real_use": "Developers can use the community wiki to learn about running models locally, fine-tuning, and hosting costs.",
+      "industry_impact": "Open source models act as a competitive floor against centralized control by remote providers.",
+      "for_you": "You can join the debate on AI policy, read policy trackers, and discuss open models with other builders.",
+      "organisation": "OSAI Defense",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Open source",
+          "meaning": "Software and models whose code and weights are freely available for anyone to download, inspect, and modify."
+        },
+        {
+          "term": "Fine-tuning",
+          "meaning": "The process of adapting a pre-trained model on a specific dataset for a particular task or job."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -514,7 +535,7 @@
         "date": "2026-12-27T04:16:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 151
+        "popularity": 156
       }
     ]
   },
@@ -526,7 +547,7 @@
     "date": "2026-12-27T03:57:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 125,
+    "popularity": 169,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -545,7 +566,7 @@
         "date": "2026-12-27T03:57:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 125
+        "popularity": 169
       }
     ]
   },
@@ -557,7 +578,7 @@
     "date": "2026-12-27T03:47:52+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 136,
+    "popularity": 186,
     "section": "other",
     "importance": 2,
     "relevance": 1,
@@ -576,7 +597,7 @@
         "date": "2026-12-27T03:47:52+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 136
+        "popularity": 186
       }
     ]
   },
@@ -682,7 +703,7 @@
     "date": "2026-12-27T00:26:40+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 114,
+    "popularity": 121,
     "section": "inventions",
     "importance": 7,
     "relevance": 4,
@@ -722,7 +743,7 @@
         "date": "2026-12-27T00:26:40+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 114
+        "popularity": 121
       }
     ]
   },
@@ -786,7 +807,7 @@
     "date": "2026-12-26T21:54:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 194,
+    "popularity": 235,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -805,7 +826,7 @@
         "date": "2026-12-26T21:54:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 194
+        "popularity": 235
       }
     ]
   },
@@ -869,7 +890,7 @@
     "date": "2026-12-26T21:18:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 181,
+    "popularity": 191,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -888,7 +909,7 @@
         "date": "2026-12-26T21:18:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 181
+        "popularity": 191
       }
     ]
   },
@@ -931,7 +952,7 @@
     "date": "2026-12-26T20:44:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 208,
+    "popularity": 231,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -950,7 +971,7 @@
         "date": "2026-12-26T20:44:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 208
+        "popularity": 231
       }
     ]
   },
@@ -962,7 +983,7 @@
     "date": "2026-12-26T20:23:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 184,
+    "popularity": 204,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -1004,7 +1025,7 @@
         "date": "2026-12-26T20:23:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 184
+        "popularity": 204
       }
     ]
   },
@@ -1016,7 +1037,7 @@
     "date": "2026-12-26T20:01:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 412,
+    "popularity": 515,
     "section": "developer",
     "importance": 3,
     "relevance": 7,
@@ -1035,7 +1056,7 @@
         "date": "2026-12-26T20:01:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 412
+        "popularity": 515
       }
     ]
   },
@@ -1349,7 +1370,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1432,7 +1453,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {

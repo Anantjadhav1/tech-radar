@@ -1,5 +1,68 @@
 [
   {
+    "id": "6bdc0f5d522e",
+    "day": "2026-12-28",
+    "section": "developer",
+    "headline": "JSON huang algorithm parses JSON on GPUs using parallel primitives",
+    "organisation": ""
+  },
+  {
+    "id": "9218a0cbdca7",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Vodafone data breach exposes banking and personal details of some UK customers",
+    "organisation": "Vodafone"
+  },
+  {
+    "id": "5eb2bbfeb09a",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Indian tech startups continue to File for public market listings",
+    "organisation": "SEBI"
+  },
+  {
+    "id": "7fb222cd12fe",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Rogers warns customers of a data breach affecting internet and TV services",
+    "organisation": "Rogers Communications"
+  },
+  {
+    "id": "e22d0918b56f",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Chaos Communication Congress publishes information for the 40th event",
+    "organisation": "Chaos Communication Congress"
+  },
+  {
+    "id": "cf4cc7519daf",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Google DeepMind updates Gemini safety policy to block cryptography attacks",
+    "organisation": "Google DeepMind"
+  },
+  {
+    "id": "531ed9bdd420",
+    "day": "2026-12-28",
+    "section": "inventions",
+    "headline": "Nvidia AI chips now use up to 9 percent of global EUV capacity",
+    "organisation": "Nvidia"
+  },
+  {
+    "id": "fbbe85d7c869",
+    "day": "2026-12-28",
+    "section": "inventions",
+    "headline": "Intel introduces the GPU D270 accelerator designed for evolving AI models",
+    "organisation": "Intel"
+  },
+  {
+    "id": "2f7de326bbe3",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "WorldFlow model generates text-to-video using representation space",
+    "organisation": ""
+  },
+  {
     "id": "13cccebf8011",
     "day": "2026-12-27",
     "section": "business",
@@ -47,6 +110,13 @@
     "section": "developer",
     "headline": "Dav1d 1.6.0 Concorde video decoder update improves speed and memory",
     "organisation": "VideoLAN"
+  },
+  {
+    "id": "924624ba62a9",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "OSAI Defense launches initiative to keep artificial intelligence open source",
+    "organisation": "OSAI Defense"
   },
   {
     "id": "7152e36e1dc2",

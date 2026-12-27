@@ -1,0 +1,717 @@
+[
+  {
+    "id": "8582cdedbebb",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "date": "2026-12-27T17:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "date": "2026-12-27T17:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6bdc0f5d522e",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "date": "2026-12-27T16:51:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 165,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "JSON huang algorithm parses JSON on GPUs using parallel primitives",
+      "what_happened": "An engineer has introduced an algorithm called JSON Huang to parse JSON data entirely on graphics processing units. The method uses parallel primitives like maps, monoids, and prefix scans to turn a byte sequence into a structured token tape.",
+      "why_it_matters": "Parsing JSON is typically done sequentially on a central processing unit, making it a bottleneck when handling large datasets. Shifting this task to a graphics processing unit can achieve much higher computational throughput.",
+      "how_it_works": "The algorithm breaks the parsing problem into six steps, starting by identifying whether a byte falls within a string and computing nesting depths. It uses the SIMT model where thousands of threads execute the same shader code concurrently on different data chunks. Operations are generalised using monoids and parallel prefix scans to run efficiently across these threads.",
+      "real_use": "This approach is useful for high-performance data processing pipelines that need to ingest and parse large volumes of JSON quickly.",
+      "industry_impact": "This technique demonstrates how traditionally sequential parsing tasks can be adapted for highly parallel hardware architectures.",
+      "for_you": "You can explore the pleasant Rust library mentioned in the article to learn how to apply Rust iterator ergonomics to GPU programming.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A specialized electronic circuit originally designed for computer graphics that can achieve enormous computational throughput on parallel problems."
+        },
+        {
+          "term": "Monoid",
+          "meaning": "An algebraic structure consisting of a set with an associative binary operation and an identity element."
+        }
+      ],
+      "resources": [
+        "https://github.com/friendlymatthew/pleasant"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "date": "2026-12-27T16:51:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 165
+      }
+    ]
+  },
+  {
+    "id": "9218a0cbdca7",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Vodafone data breach exposes banking details of some UK customers",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "date": "2026-12-27T16:40:59+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.5,
+    "explanation": {
+      "headline": "Vodafone data breach exposes banking and personal details of some UK customers",
+      "what_happened": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers. An unauthorised third party gained access to company systems on December 22, 2026, and exposed details like email addresses, bank account numbers, and partial payment cards.",
+      "why_it_matters": "Personal and financial information leaks can lead to fraud or identity theft for the affected people.",
+      "how_it_works": "",
+      "real_use": "Vodafone directed impacted customers to its fraud prevention guidance to help protect them.",
+      "industry_impact": "",
+      "for_you": "",
+      "organisation": "Vodafone",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "Data breach",
+          "meaning": "An incident where security is defeated and sensitive or confidential data is copied, transmitted, viewed, stolen, or used by an unauthorised person."
+        },
+        {
+          "term": "Sort code",
+          "meaning": "A code used by banks to route money transfers between accounts in the United Kingdom."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "date": "2026-12-27T16:40:59+00:00",
+        "date_kind": "published",
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+        "popularity": 0
+      },
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+        "date": "2026-12-27T17:18:49+00:00",
+        "date_kind": "published",
+        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1b139a6a60de",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-27T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-27T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5eb2bbfeb09a",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Indian Startup IPO Tracker 2026",
+    "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+    "date": "2026-12-27T15:41:54+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {
+      "headline": "Indian tech startups continue to File for public market listings",
+      "what_happened": "Indian tech startups listed on the bourses and raised money from public markets. Several other companies filed their draft papers with SEBI to prepare for their public offerings.",
+      "why_it_matters": "Public market listings provide liquidity to early investors and allow companies to raise capital for growth. Investors now focus more on profits and sustainable growth rather than just hype.",
+      "how_it_works": "A company files a draft red herring prospectus to share its financial details with regulators and the public. After approval, the company issues shares to the public to raise funds.",
+      "real_use": "This process is used by private startups to transition into publicly traded companies on the stock market.",
+      "industry_impact": "Public markets are rewarding tech companies that prioritize predictable cash flows and operational discipline.",
+      "for_you": "As a computer engineering student, you can study how companies scale their operations and manage finances as they prepare to go public.",
+      "organisation": "SEBI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "DRHP",
+          "meaning": "A draft red herring prospectus is a preliminary registration document filed by a company before its public offering."
+        },
+        {
+          "term": "OFS",
+          "meaning": "An offer for sale allows existing shareholders to sell their shares to the public during an initial public offering."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Indian Startup IPO Tracker 2026",
+        "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+        "date": "2026-12-27T15:41:54+00:00",
+        "date_kind": "published",
+        "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7fb222cd12fe",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Rogers warns of data breach impacting internet and TV customers",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "date": "2026-12-27T15:37:46+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Rogers warns customers of a data breach affecting internet and TV services",
+      "what_happened": "Rogers Communications reported a data breach after attackers accessed an internal system. The company discovered the incident on December 20. The exposed data includes customer names, addresses, phone numbers, email addresses, and account numbers.",
+      "why_it_matters": "Customer personal details were exposed to unauthorized parties, raising risks of targeted scams. However, financial data, passwords, and dates of birth were not compromised.",
+      "how_it_works": "Attackers gained unauthorized access to an internal support platform used by employees for residential and business customers. The company responded by securing the affected platform and starting an investigation.",
+      "real_use": "The compromised system is used by employees to support internet and television customers in Ontario, New Brunswick, and Newfoundland.",
+      "industry_impact": "Telecommunications providers face ongoing security risks regarding internal employee support systems containing customer records.",
+      "for_you": "You can protect your own accounts by using strong, unique passwords and staying alert for phishing attempts.",
+      "organisation": "Rogers Communications",
+      "event_date": "2026-12-20",
+      "terms": [
+        {
+          "term": "Data breach",
+          "meaning": "An security incident where unauthorized parties gain access to sensitive or confidential information."
+        },
+        {
+          "term": "Phishing",
+          "meaning": "A fraudulent attempt to trick individuals into revealing sensitive information by impersonating a trusted entity."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "date": "2026-12-27T15:37:46+00:00",
+        "date_kind": "published",
+        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e22d0918b56f",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "date": "2026-12-27T15:05:27+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 113,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Chaos Communication Congress publishes information for the 40th event",
+      "what_happened": "The 40th Chaos Communication Congress shared its info pages as the main source for details about the event. Attendees can find announcements, schedules, and digital maps on the platform.",
+      "why_it_matters": "It helps participants navigate the venue, join community events, and connect with organising teams.",
+      "how_it_works": "The platform aggregates event schedules and provides a digital venue map called c3nav. It also supports communication tools like DECT phones and SIP clients.",
+      "real_use": "Participants use the platform to check stage schedules, find community gatherings, and register as volunteers.",
+      "industry_impact": "",
+      "for_you": "You can check the schedule, watch past talks in the media archive, or sign up as a volunteer.",
+      "organisation": "Chaos Communication Congress",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "DECT",
+          "meaning": "Digital Enhanced Cordless Telecommunications is a standard used for creating wireless telephone systems."
+        },
+        {
+          "term": "SIP",
+          "meaning": "Session Initiation Protocol is a signalling protocol used for starting and managing communication sessions like voice calls over the internet."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+        "date": "2026-12-27T15:05:27+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 113
+      }
+    ]
+  },
+  {
+    "id": "70331038ee6b",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Pulling Up the Ladder, Locking Down the Future",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+    "date": "2026-12-27T15:02:38+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 267,
+    "section": "other",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Pulling Up the Ladder, Locking Down the Future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "date": "2026-12-27T15:02:38+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 267
+      }
+    ]
+  },
+  {
+    "id": "23b34d1ad4eb",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-27T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-27T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cf4cc7519daf",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "date": "2026-12-27T14:50:31+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 132,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.9,
+    "explanation": {
+      "headline": "Google DeepMind updates Gemini safety policy to block cryptography attacks",
+      "what_happened": "Google DeepMind updated its Generative AI Prohibited Use Policy. The update explicitly bans using Gemini models to break widely used cryptography. New safeguards are rolling out on models named Carbon and Neon to prevent this misuse.",
+      "why_it_matters": "AI progress accelerates cryptanalysis risks, which could threaten internet security. These new safeguards help prevent AI models from weakening widely used security systems.",
+      "how_it_works": "Cryptanalysis involves studying attacks to break cryptographic schemes and find weaknesses in secure systems. The new safeguards filter model inputs and outputs to block requests that aim to reduce cryptographic security or hardness assumptions.",
+      "real_use": "Defenders and cybersecurity workers can still use Gemini to port code to post-quantum cryptography and secure software. Academic researchers can also continue using the model for textbook study and mathematical proofs.",
+      "industry_impact": "AI labs are pledging efforts to support the transition to post-quantum encryption and prevent cyber risks.",
+      "for_you": "You can still use Gemini for learning and educational study of cryptography and for writing secure code. You can also use it to help move software to post-quantum encryption standards.",
+      "organisation": "Google DeepMind",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Cryptanalysis",
+          "meaning": "The field of studying attacks to breach cryptographic security systems."
+        },
+        {
+          "term": "Post-quantum encryption",
+          "meaning": "Encryption methods designed to remain secure against attacks by quantum computers."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "deepmind",
+        "source_name": "Google DeepMind",
+        "trust": "official",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "date": "2026-12-27T14:50:31+00:00",
+        "date_kind": "published",
+        "summary": "",
+        "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "date": "2026-12-27T15:01:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 132
+      }
+    ]
+  },
+  {
+    "id": "f2f2dead1dd7",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "url": "https://tinyapps.org/",
+    "date": "2026-12-27T13:45:12+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 210,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+        "url": "https://tinyapps.org/",
+        "date": "2026-12-27T13:45:12+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 210
+      }
+    ]
+  },
+  {
+    "id": "531ed9bdd420",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "date": "2026-12-27T13:29:24+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 236,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Nvidia AI chips now use up to 9 percent of global EUV capacity",
+      "what_happened": "Nvidia's AI chips used an estimated 6 to 9 percent of the world's EUV capacity. This is an increase from 1 percent in 2023. The data comes from an analysis by Epoch that tracks wafer exposures for logic dies and high-bandwidth memory.",
+      "why_it_matters": "This shows how heavily the production of AI hardware relies on advanced semiconductor manufacturing capacity. It highlights the growing demand for extreme ultraviolet lithography resources.",
+      "how_it_works": "EUV lithography uses extreme ultraviolet light to print tiny circuit patterns onto silicon wafers. Manufacturers pass wafers through EUV scanners to build logic dies and high-bandwidth memory chips. The total capacity depends on the number of active scanners and their hourly throughput.",
+      "real_use": "This method is used to manufacture advanced processors and memory chips for artificial intelligence data centers.",
+      "industry_impact": "The increasing share of EUV capacity used by a single company demonstrates the immense manufacturing scale required for modern AI infrastructure.",
+      "for_you": "As a computer engineering student, you can study these manufacturing metrics to understand semiconductor supply chains and hardware scaling limits.",
+      "organisation": "Nvidia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "EUV lithography",
+          "meaning": "A manufacturing technology that uses extreme ultraviolet light to print microscopic circuit patterns onto silicon wafers."
+        },
+        {
+          "term": "High-bandwidth memory",
+          "meaning": "A fast computer memory technology that stacks memory chips vertically to connect closely with processors."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "date": "2026-12-27T13:29:24+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 236
+      }
+    ]
+  },
+  {
+    "id": "bb6529f4f634",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "He was one of the world’s most wanted men, so he bought a west African country",
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+    "date": "2026-12-27T10:48:46+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 203,
+    "section": "other",
+    "importance": 2,
+    "relevance": 1,
+    "score": 1.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "He was one of the world’s most wanted men, so he bought a west African country",
+        "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+        "date": "2026-12-27T10:48:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 203
+      }
+    ]
+  },
+  {
+    "id": "fbbe85d7c869",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "date": "2026-12-27T04:46:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 124,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Intel introduces the GPU D270 accelerator designed for evolving AI models",
+      "what_happened": "Intel announced the upcoming Intel GPU D270, an accelerator built on the Xe3P architecture for AI inference. The GPU features up to 480GB of LPDDR5X memory and a 350-watt power envelope to support emerging generative and agentic AI models. Intel also demonstrated its software readiness by running various new AI models on the D270 using open-source frameworks.",
+      "why_it_matters": "New AI models require hardware that balances high memory capacity, computational performance, and energy efficiency. The D270 provides an open software foundation that helps developers deploy these complex models efficiently.",
+      "how_it_works": "AI inference involves running a trained neural network to make predictions or generate content based on new input data. The Intel GPU D270 uses low-precision AI compute and an inference-focused architecture to process these workloads. It integrates with serving frameworks like vLLM and SGLang to manage memory and maximize token generation speed.",
+      "real_use": "The D270 is designed for data center infrastructure to run large language models and concurrent inference workloads.",
+      "industry_impact": "This release highlights the growing importance of adaptable software stacks alongside hardware acceleration for handling diverse AI architectures.",
+      "for_you": "You can explore the open-source serving frameworks mentioned, such as vLLM and SGLang, on GitHub to understand how modern hardware serves large language models.",
+      "organisation": "Intel",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AI inference",
+          "meaning": "The process of running a trained artificial intelligence model to make predictions or generate outputs from new data."
+        },
+        {
+          "term": "PCIe form factor",
+          "meaning": "A standard physical design and connection interface that allows hardware components to plug into a computer motherboard."
+        }
+      ],
+      "resources": [
+        "https://github.com/vllm-project/vllm",
+        "https://github.com/sgl-project/sglang"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "date": "2026-12-27T04:46:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 124
+      }
+    ]
+  },
+  {
+    "id": "2f7de326bbe3",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "date": "2026-12-27T04:36:46+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 104,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "WorldFlow model generates text-to-video using representation space",
+      "what_happened": "WorldFlow is a new text-to-video generation approach that separates world-state modeling from visual rendering. It uses a text-conditioned flow model to generate latent world states in native V-JEPA space, and a second-stage flow model to render these states into videos in VAE space.",
+      "why_it_matters": "This method retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized separately.",
+      "how_it_works": "WorldFlow uses a two-stage process where the first stage generates latent world states in V-JEPA space, and the second stage renders them into videos using VAE space. The model conducts Riemannian flow matching on the native representation manifold with v-prediction to handle high-dimensional video representations without extra compression.",
+      "real_use": "It can be used for text-to-video generation and can also render well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose.",
+      "industry_impact": "This demonstrates the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+      "for_you": "You can view the paper to understand how Riemannian flow matching and representation-space video generation are implemented.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "V-JEPA",
+          "meaning": "A vision foundation model space that encodes scene semantics and dynamics as spatiotemporal world states."
+        },
+        {
+          "term": "VAE",
+          "meaning": "A variational autoencoder space used here to render fine visual details and reconstruct videos."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.35523",
+        "https://github.com/KlingAIResearch/WorldFlow"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+        "date": "2026-12-27T04:36:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 104
+      }
+    ]
+  },
+  {
+    "id": "fd16249d8def",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Modernising speed.python.org",
+    "url": "https://blog.python.org/2026/12/spe-refresh/",
+    "date": "2026-12-27T00:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 4.3,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "python",
+        "source_name": "Python Insider",
+        "trust": "official",
+        "title": "Modernising speed.python.org",
+        "url": "https://blog.python.org/2026/12/spe-refresh/",
+        "date": "2026-12-27T00:00:00+00:00",
+        "date_kind": "published",
+        "summary": "What happened to the benchmark results on the Python Speed Center homepage?",
+        "popularity": 0
+      }
+    ]
+  }
+]

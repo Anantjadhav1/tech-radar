@@ -1,7 +1,7 @@
 {
-  "finished": "2026-12-27T14:02:05.552087+00:00",
+  "finished": "2026-12-27T19:12:31.987023+00:00",
   "window_hours": 24,
-  "recent_articles": 43,
+  "recent_articles": 44,
   "new_stories": 16,
   "projects": {
     "ok": true,
@@ -31,7 +31,7 @@
       "ok": true,
       "error": "",
       "found": 100,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "microsoft-research",
@@ -79,7 +79,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "kubernetes",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 5
+      "recent": 6
     },
     {
       "id": "the-verge",
@@ -143,7 +143,7 @@
       "ok": true,
       "error": "",
       "found": 15,
-      "recent": 3
+      "recent": 2
     },
     {
       "id": "inc42",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 7
+      "recent": 5
     },
     {
       "id": "yourstory",
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 43,
-      "recent": 21
+      "found": 49,
+      "recent": 22
     },
     {
       "id": "hf-papers",

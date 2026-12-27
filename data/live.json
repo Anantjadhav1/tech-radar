@@ -1,5 +1,565 @@
 [
   {
+    "id": "cf4cc7519daf",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "date": "2026-12-27T14:50:31+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 132,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.9,
+    "explanation": {
+      "headline": "Google DeepMind updates Gemini safety policy to block cryptography attacks",
+      "what_happened": "Google DeepMind updated its Generative AI Prohibited Use Policy. The update explicitly bans using Gemini models to break widely used cryptography. New safeguards are rolling out on models named Carbon and Neon to prevent this misuse.",
+      "why_it_matters": "AI progress accelerates cryptanalysis risks, which could threaten internet security. These new safeguards help prevent AI models from weakening widely used security systems.",
+      "how_it_works": "Cryptanalysis involves studying attacks to break cryptographic schemes and find weaknesses in secure systems. The new safeguards filter model inputs and outputs to block requests that aim to reduce cryptographic security or hardness assumptions.",
+      "real_use": "Defenders and cybersecurity workers can still use Gemini to port code to post-quantum cryptography and secure software. Academic researchers can also continue using the model for textbook study and mathematical proofs.",
+      "industry_impact": "AI labs are pledging efforts to support the transition to post-quantum encryption and prevent cyber risks.",
+      "for_you": "You can still use Gemini for learning and educational study of cryptography and for writing secure code. You can also use it to help move software to post-quantum encryption standards.",
+      "organisation": "Google DeepMind",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Cryptanalysis",
+          "meaning": "The field of studying attacks to breach cryptographic security systems."
+        },
+        {
+          "term": "Post-quantum encryption",
+          "meaning": "Encryption methods designed to remain secure against attacks by quantum computers."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "deepmind",
+        "source_name": "Google DeepMind",
+        "trust": "official",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "date": "2026-12-27T14:50:31+00:00",
+        "date_kind": "published",
+        "summary": "",
+        "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "date": "2026-12-27T15:01:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 132
+      }
+    ]
+  },
+  {
+    "id": "2f7de326bbe3",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "date": "2026-12-27T04:36:46+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 104,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "WorldFlow model generates text-to-video using representation space",
+      "what_happened": "WorldFlow is a new text-to-video generation approach that separates world-state modeling from visual rendering. It uses a text-conditioned flow model to generate latent world states in native V-JEPA space, and a second-stage flow model to render these states into videos in VAE space.",
+      "why_it_matters": "This method retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized separately.",
+      "how_it_works": "WorldFlow uses a two-stage process where the first stage generates latent world states in V-JEPA space, and the second stage renders them into videos using VAE space. The model conducts Riemannian flow matching on the native representation manifold with v-prediction to handle high-dimensional video representations without extra compression.",
+      "real_use": "It can be used for text-to-video generation and can also render well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose.",
+      "industry_impact": "This demonstrates the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+      "for_you": "You can view the paper to understand how Riemannian flow matching and representation-space video generation are implemented.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "V-JEPA",
+          "meaning": "A vision foundation model space that encodes scene semantics and dynamics as spatiotemporal world states."
+        },
+        {
+          "term": "VAE",
+          "meaning": "A variational autoencoder space used here to render fine visual details and reconstruct videos."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.35523",
+        "https://github.com/KlingAIResearch/WorldFlow"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+        "date": "2026-12-27T04:36:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 104
+      }
+    ]
+  },
+  {
+    "id": "531ed9bdd420",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "date": "2026-12-27T13:29:24+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 236,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Nvidia AI chips now use up to 9 percent of global EUV capacity",
+      "what_happened": "Nvidia's AI chips used an estimated 6 to 9 percent of the world's EUV capacity. This is an increase from 1 percent in 2023. The data comes from an analysis by Epoch that tracks wafer exposures for logic dies and high-bandwidth memory.",
+      "why_it_matters": "This shows how heavily the production of AI hardware relies on advanced semiconductor manufacturing capacity. It highlights the growing demand for extreme ultraviolet lithography resources.",
+      "how_it_works": "EUV lithography uses extreme ultraviolet light to print tiny circuit patterns onto silicon wafers. Manufacturers pass wafers through EUV scanners to build logic dies and high-bandwidth memory chips. The total capacity depends on the number of active scanners and their hourly throughput.",
+      "real_use": "This method is used to manufacture advanced processors and memory chips for artificial intelligence data centers.",
+      "industry_impact": "The increasing share of EUV capacity used by a single company demonstrates the immense manufacturing scale required for modern AI infrastructure.",
+      "for_you": "As a computer engineering student, you can study these manufacturing metrics to understand semiconductor supply chains and hardware scaling limits.",
+      "organisation": "Nvidia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "EUV lithography",
+          "meaning": "A manufacturing technology that uses extreme ultraviolet light to print microscopic circuit patterns onto silicon wafers."
+        },
+        {
+          "term": "High-bandwidth memory",
+          "meaning": "A fast computer memory technology that stacks memory chips vertically to connect closely with processors."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "date": "2026-12-27T13:29:24+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 236
+      }
+    ]
+  },
+  {
+    "id": "9218a0cbdca7",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Vodafone data breach exposes banking details of some UK customers",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "date": "2026-12-27T16:40:59+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.5,
+    "explanation": {
+      "headline": "Vodafone data breach exposes banking and personal details of some UK customers",
+      "what_happened": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers. An unauthorised third party gained access to company systems on December 22, 2026, and exposed details like email addresses, bank account numbers, and partial payment cards.",
+      "why_it_matters": "Personal and financial information leaks can lead to fraud or identity theft for the affected people.",
+      "how_it_works": "",
+      "real_use": "Vodafone directed impacted customers to its fraud prevention guidance to help protect them.",
+      "industry_impact": "",
+      "for_you": "",
+      "organisation": "Vodafone",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "Data breach",
+          "meaning": "An incident where security is defeated and sensitive or confidential data is copied, transmitted, viewed, stolen, or used by an unauthorised person."
+        },
+        {
+          "term": "Sort code",
+          "meaning": "A code used by banks to route money transfers between accounts in the United Kingdom."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "date": "2026-12-27T16:40:59+00:00",
+        "date_kind": "published",
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+        "popularity": 0
+      },
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+        "date": "2026-12-27T17:18:49+00:00",
+        "date_kind": "published",
+        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fbbe85d7c869",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "date": "2026-12-27T04:46:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 124,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Intel introduces the GPU D270 accelerator designed for evolving AI models",
+      "what_happened": "Intel announced the upcoming Intel GPU D270, an accelerator built on the Xe3P architecture for AI inference. The GPU features up to 480GB of LPDDR5X memory and a 350-watt power envelope to support emerging generative and agentic AI models. Intel also demonstrated its software readiness by running various new AI models on the D270 using open-source frameworks.",
+      "why_it_matters": "New AI models require hardware that balances high memory capacity, computational performance, and energy efficiency. The D270 provides an open software foundation that helps developers deploy these complex models efficiently.",
+      "how_it_works": "AI inference involves running a trained neural network to make predictions or generate content based on new input data. The Intel GPU D270 uses low-precision AI compute and an inference-focused architecture to process these workloads. It integrates with serving frameworks like vLLM and SGLang to manage memory and maximize token generation speed.",
+      "real_use": "The D270 is designed for data center infrastructure to run large language models and concurrent inference workloads.",
+      "industry_impact": "This release highlights the growing importance of adaptable software stacks alongside hardware acceleration for handling diverse AI architectures.",
+      "for_you": "You can explore the open-source serving frameworks mentioned, such as vLLM and SGLang, on GitHub to understand how modern hardware serves large language models.",
+      "organisation": "Intel",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AI inference",
+          "meaning": "The process of running a trained artificial intelligence model to make predictions or generate outputs from new data."
+        },
+        {
+          "term": "PCIe form factor",
+          "meaning": "A standard physical design and connection interface that allows hardware components to plug into a computer motherboard."
+        }
+      ],
+      "resources": [
+        "https://github.com/vllm-project/vllm",
+        "https://github.com/sgl-project/sglang"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "date": "2026-12-27T04:46:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 124
+      }
+    ]
+  },
+  {
+    "id": "6bdc0f5d522e",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "date": "2026-12-27T16:51:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 165,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "JSON huang algorithm parses JSON on GPUs using parallel primitives",
+      "what_happened": "An engineer has introduced an algorithm called JSON Huang to parse JSON data entirely on graphics processing units. The method uses parallel primitives like maps, monoids, and prefix scans to turn a byte sequence into a structured token tape.",
+      "why_it_matters": "Parsing JSON is typically done sequentially on a central processing unit, making it a bottleneck when handling large datasets. Shifting this task to a graphics processing unit can achieve much higher computational throughput.",
+      "how_it_works": "The algorithm breaks the parsing problem into six steps, starting by identifying whether a byte falls within a string and computing nesting depths. It uses the SIMT model where thousands of threads execute the same shader code concurrently on different data chunks. Operations are generalised using monoids and parallel prefix scans to run efficiently across these threads.",
+      "real_use": "This approach is useful for high-performance data processing pipelines that need to ingest and parse large volumes of JSON quickly.",
+      "industry_impact": "This technique demonstrates how traditionally sequential parsing tasks can be adapted for highly parallel hardware architectures.",
+      "for_you": "You can explore the pleasant Rust library mentioned in the article to learn how to apply Rust iterator ergonomics to GPU programming.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A specialized electronic circuit originally designed for computer graphics that can achieve enormous computational throughput on parallel problems."
+        },
+        {
+          "term": "Monoid",
+          "meaning": "An algebraic structure consisting of a set with an associative binary operation and an identity element."
+        }
+      ],
+      "resources": [
+        "https://github.com/friendlymatthew/pleasant"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "date": "2026-12-27T16:51:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 165
+      }
+    ]
+  },
+  {
+    "id": "e22d0918b56f",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "date": "2026-12-27T15:05:27+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 113,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Chaos Communication Congress publishes information for the 40th event",
+      "what_happened": "The 40th Chaos Communication Congress shared its info pages as the main source for details about the event. Attendees can find announcements, schedules, and digital maps on the platform.",
+      "why_it_matters": "It helps participants navigate the venue, join community events, and connect with organising teams.",
+      "how_it_works": "The platform aggregates event schedules and provides a digital venue map called c3nav. It also supports communication tools like DECT phones and SIP clients.",
+      "real_use": "Participants use the platform to check stage schedules, find community gatherings, and register as volunteers.",
+      "industry_impact": "",
+      "for_you": "You can check the schedule, watch past talks in the media archive, or sign up as a volunteer.",
+      "organisation": "Chaos Communication Congress",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "DECT",
+          "meaning": "Digital Enhanced Cordless Telecommunications is a standard used for creating wireless telephone systems."
+        },
+        {
+          "term": "SIP",
+          "meaning": "Session Initiation Protocol is a signalling protocol used for starting and managing communication sessions like voice calls over the internet."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+        "date": "2026-12-27T15:05:27+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 113
+      }
+    ]
+  },
+  {
+    "id": "7fb222cd12fe",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Rogers warns of data breach impacting internet and TV customers",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "date": "2026-12-27T15:37:46+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Rogers warns customers of a data breach affecting internet and TV services",
+      "what_happened": "Rogers Communications reported a data breach after attackers accessed an internal system. The company discovered the incident on December 20. The exposed data includes customer names, addresses, phone numbers, email addresses, and account numbers.",
+      "why_it_matters": "Customer personal details were exposed to unauthorized parties, raising risks of targeted scams. However, financial data, passwords, and dates of birth were not compromised.",
+      "how_it_works": "Attackers gained unauthorized access to an internal support platform used by employees for residential and business customers. The company responded by securing the affected platform and starting an investigation.",
+      "real_use": "The compromised system is used by employees to support internet and television customers in Ontario, New Brunswick, and Newfoundland.",
+      "industry_impact": "Telecommunications providers face ongoing security risks regarding internal employee support systems containing customer records.",
+      "for_you": "You can protect your own accounts by using strong, unique passwords and staying alert for phishing attempts.",
+      "organisation": "Rogers Communications",
+      "event_date": "2026-12-20",
+      "terms": [
+        {
+          "term": "Data breach",
+          "meaning": "An security incident where unauthorized parties gain access to sensitive or confidential information."
+        },
+        {
+          "term": "Phishing",
+          "meaning": "A fraudulent attempt to trick individuals into revealing sensitive information by impersonating a trusted entity."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "date": "2026-12-27T15:37:46+00:00",
+        "date_kind": "published",
+        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8582cdedbebb",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Asia-Pacific ends 2026 on high cyber alert",
+    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+    "date": "2026-12-27T17:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Asia-Pacific ends 2026 on high cyber alert",
+        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+        "date": "2026-12-27T17:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fd16249d8def",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Modernising speed.python.org",
+    "url": "https://blog.python.org/2026/12/spe-refresh/",
+    "date": "2026-12-27T00:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 4.3,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "python",
+        "source_name": "Python Insider",
+        "trust": "official",
+        "title": "Modernising speed.python.org",
+        "url": "https://blog.python.org/2026/12/spe-refresh/",
+        "date": "2026-12-27T00:00:00+00:00",
+        "date_kind": "published",
+        "summary": "What happened to the benchmark results on the Python Speed Center homepage?",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5eb2bbfeb09a",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Indian Startup IPO Tracker 2026",
+    "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+    "date": "2026-12-27T15:41:54+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {
+      "headline": "Indian tech startups continue to File for public market listings",
+      "what_happened": "Indian tech startups listed on the bourses and raised money from public markets. Several other companies filed their draft papers with SEBI to prepare for their public offerings.",
+      "why_it_matters": "Public market listings provide liquidity to early investors and allow companies to raise capital for growth. Investors now focus more on profits and sustainable growth rather than just hype.",
+      "how_it_works": "A company files a draft red herring prospectus to share its financial details with regulators and the public. After approval, the company issues shares to the public to raise funds.",
+      "real_use": "This process is used by private startups to transition into publicly traded companies on the stock market.",
+      "industry_impact": "Public markets are rewarding tech companies that prioritize predictable cash flows and operational discipline.",
+      "for_you": "As a computer engineering student, you can study how companies scale their operations and manage finances as they prepare to go public.",
+      "organisation": "SEBI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "DRHP",
+          "meaning": "A draft red herring prospectus is a preliminary registration document filed by a company before its public offering."
+        },
+        {
+          "term": "OFS",
+          "meaning": "An offer for sale allows existing shareholders to sell their shares to the public during an initial public offering."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Indian Startup IPO Tracker 2026",
+        "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+        "date": "2026-12-27T15:41:54+00:00",
+        "date_kind": "published",
+        "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "b837abe412a2",
     "first_seen": "2026-12-27T14:02:05.552087+00:00",
     "headline": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
@@ -7,7 +567,7 @@
     "date": "2026-12-27T11:10:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 171,
+    "popularity": 420,
     "section": "security",
     "importance": 7,
     "relevance": 6,
@@ -47,7 +607,7 @@
         "date": "2026-12-27T11:10:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 171
+        "popularity": 420
       }
     ]
   },
@@ -163,7 +723,7 @@
     "date": "2026-12-27T00:26:40+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 114,
+    "popularity": 121,
     "section": "inventions",
     "importance": 7,
     "relevance": 4,
@@ -203,7 +763,7 @@
         "date": "2026-12-27T00:26:40+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 114
+        "popularity": 121
       }
     ]
   },
@@ -215,7 +775,7 @@
     "date": "2026-12-27T10:13:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 158,
+    "popularity": 352,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -255,7 +815,7 @@
         "date": "2026-12-27T10:13:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 158
+        "popularity": 352
       }
     ]
   },
@@ -319,7 +879,7 @@
     "date": "2026-12-27T06:48:48+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 182,
+    "popularity": 236,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -359,7 +919,7 @@
         "date": "2026-12-27T06:48:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 182
+        "popularity": 236
       }
     ]
   },
@@ -371,14 +931,35 @@
     "date": "2026-12-27T04:16:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 151,
+    "popularity": 156,
     "section": "security",
     "importance": 5,
     "relevance": 5,
     "score": 5.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "OSAI Defense launches initiative to keep artificial intelligence open source",
+      "what_happened": "OSAI Defense launched a public platform and forum to discuss artificial intelligence policy and open source models. The group posted a draft of an Open Source AI Bill of Rights for community comment.",
+      "why_it_matters": "The project aims to prevent a few companies from controlling artificial intelligence infrastructure and setting market rules.",
+      "how_it_works": "Open source models allow developers to download and run software on their own hardware instead of relying on a remote provider.",
+      "real_use": "Developers can use the community wiki to learn about running models locally, fine-tuning, and hosting costs.",
+      "industry_impact": "Open source models act as a competitive floor against centralized control by remote providers.",
+      "for_you": "You can join the debate on AI policy, read policy trackers, and discuss open models with other builders.",
+      "organisation": "OSAI Defense",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Open source",
+          "meaning": "Software and models whose code and weights are freely available for anyone to download, inspect, and modify."
+        },
+        {
+          "term": "Fine-tuning",
+          "meaning": "The process of adapting a pre-trained model on a specific dataset for a particular task or job."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -390,7 +971,7 @@
         "date": "2026-12-27T04:16:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 151
+        "popularity": 156
       }
     ]
   },
@@ -433,7 +1014,7 @@
     "date": "2026-12-27T09:16:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 221,
+    "popularity": 413,
     "section": "business",
     "importance": 4,
     "relevance": 4,
@@ -473,7 +1054,7 @@
         "date": "2026-12-27T09:16:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 221
+        "popularity": 413
       }
     ]
   },
@@ -485,7 +1066,7 @@
     "date": "2026-12-27T03:57:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 125,
+    "popularity": 169,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -504,7 +1085,7 @@
         "date": "2026-12-27T03:57:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 125
+        "popularity": 169
       }
     ]
   },
@@ -641,7 +1222,7 @@
     "date": "2026-12-26T20:23:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 184,
+    "popularity": 204,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -683,7 +1264,7 @@
         "date": "2026-12-26T20:23:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 184
+        "popularity": 204
       }
     ]
   },
@@ -747,7 +1328,7 @@
     "date": "2026-12-26T20:01:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 412,
+    "popularity": 515,
     "section": "developer",
     "importance": 3,
     "relevance": 7,
@@ -766,7 +1347,7 @@
         "date": "2026-12-26T20:01:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 412
+        "popularity": 515
       }
     ]
   },
@@ -941,7 +1522,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -993,7 +1574,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1017,7 +1598,7 @@
     "date": "2026-12-26T21:18:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 181,
+    "popularity": 191,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1036,7 +1617,7 @@
         "date": "2026-12-26T21:18:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 181
+        "popularity": 191
       }
     ]
   },
@@ -3077,507 +3658,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 376
-      }
-    ]
-  },
-  {
-    "id": "63ae953f5c11",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Found a backdoor on my NixOS laptop",
-    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-    "date": "2026-12-25T14:59:10+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 606,
-    "section": "security",
-    "importance": 8,
-    "relevance": 7,
-    "score": 7.6,
-    "explanation": {
-      "headline": "NixOS user finds a backdoor disguised as a Nix update service",
-      "what_happened": "A user found an unexpected binary file on their NixOS laptop. The binary was set up as a user-level systemd service and timer, acting as a backdoor.",
-      "why_it_matters": "Discovering an unauthorized backdoor on a personal machine highlights unexpected security risks in a system. It shows that even declarative operating systems can experience unknown file modifications.",
-      "how_it_works": "A binary file was downloaded and written to the disk. Then, a systemd timer and service were created to run the binary automatically. A system daemon reload was potentially used to hide these actions.",
-      "real_use": "This relates to system security auditing and tracking down unauthorized access or malware on Linux systems.",
-      "industry_impact": "This raises awareness about supply chain and third-party flake safety within the Nix ecosystem.",
-      "for_you": "You can review your own system logs and configuration inputs if you use NixOS or similar Linux distributions. Be careful when importing third-party flakes and repositories.",
-      "organisation": "",
-      "event_date": "2026-10-22",
-      "terms": [
-        {
-          "term": "backdoor",
-          "meaning": "A hidden method to bypass normal authentication and gain unauthorized access to a computer system."
-        },
-        {
-          "term": "systemd",
-          "meaning": "A system and service manager for Linux operating systems that manages background services and processes."
-        }
-      ],
-      "resources": [
-        "https://github.com/yueyinqiu/NixosErthane",
-        "https://github.com/yueyinqiu/HomeAtErthane"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Found a backdoor on my NixOS laptop",
-        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
-        "date": "2026-12-25T14:59:10+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 606
-      }
-    ]
-  },
-  {
-    "id": "1c1f30332733",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Anacron was backdoored, what now",
-    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-    "date": "2026-12-25T03:05:17+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 250,
-    "section": "security",
-    "importance": 8,
-    "relevance": 7,
-    "score": 7.6,
-    "explanation": {
-      "headline": "Anacron software package was backdoored and went unnoticed for about a year",
-      "what_happened": "Anacron contained a hidden backdoor that went unnoticed for about a year. The malicious code landed in Debian and Ubuntu 26.10 before Google discovered it. It allowed for local privilege escalation instead of remote access.",
-      "why_it_matters": "This incident shows that bad code can slip past standard maintainer reviews and end up in major Linux distributions. It highlights ongoing security risks in free software supply chains.",
-      "how_it_works": "A backdoor is a hidden method that bypasses normal system security to gain unauthorized access. A local privilege escalation allows a standard user on a machine to gain higher administrator permissions.",
-      "real_use": "This issue affected Linux distributions like Debian and Ubuntu 26.10 that include the Anacron package.",
-      "industry_impact": "The event raises difficult questions about whether software projects should rely on large language models to catch hidden backdoors.",
-      "for_you": "You can read about how artificial intelligence models were able to flag the suspicious patch and binary code in this case.",
-      "organisation": "Debian",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "backdoor",
-          "meaning": "A hidden way to bypass normal security controls in a software system."
-        },
-        {
-          "term": "local privilege escalation",
-          "meaning": "A security exploit that lets a regular user gain higher administrative permissions on a machine."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Anacron was backdoored, what now",
-        "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
-        "date": "2026-12-25T03:05:17+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 250
-      }
-    ]
-  },
-  {
-    "id": "520560a7331a",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-    "date": "2026-12-26T15:32:34+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 290,
-    "section": "security",
-    "importance": 7,
-    "relevance": 7,
-    "score": 7.0,
-    "explanation": {
-      "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
-      "what_happened": "Coinbase confirmed that individuals exploited a software bug on its cryptocurrency trading platform to steal corporate funds. The exchange stated that customer assets and accounts remain unaffected and that it has patched the vulnerability.",
-      "why_it_matters": "Security flaws in major cryptocurrency exchanges can lead to massive financial losses and highlight the challenges of securing complex blockchain platforms.",
-      "how_it_works": "Attackers often exploit logic or validation bugs in software code to bypass authorization checks and withdraw funds. Platforms use cryptographic keys and cold storage to control access to digital assets.",
-      "real_use": "Cryptocurrency exchanges use these security controls and cryptographic key management systems to protect digital assets from unauthorized access.",
-      "industry_impact": "The incident shows that even major cryptocurrency exchanges face security risks from software bugs that require patches and asset recovery efforts.",
-      "for_you": "You can study how software vulnerabilities occur in financial systems and learn secure coding practices to prevent similar security flaws.",
-      "organisation": "Coinbase",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Cold storage",
-          "meaning": "A method of storing cryptocurrency private keys completely offline to protect them from online attacks."
-        },
-        {
-          "term": "Cryptocurrency",
-          "meaning": "A digital asset that uses cryptography for secure financial transactions."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Coinbase Hack – $80M+ Stolen",
-        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
-        "date": "2026-12-25T14:24:43+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 290
-      },
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
-        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
-        "date": "2026-12-26T15:32:34+00:00",
-        "date_kind": "published",
-        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "9868563f5902",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-    "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
-    "date": "2026-12-25T13:23:53+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {
-      "headline": "Twenty two new age tech companies entered public markets with IPOs in 2026",
-      "what_happened": "Twenty-two new-age tech companies went public through initial public offerings worth about thirty-two thousand eight hundred sixty crore rupees in 2026. These companies experienced contrasting market performances, with some listing at high premiums while others opened below their issue prices.",
-      "why_it_matters": "Stock performances showed that initial listing gains alone are not sufficient to judge the overall health or success of an IPO.",
-      "how_it_works": "An initial public offering is the process where a private company offers shares to the public in a new stock issuance for the first time. Companies raise capital by issuing fresh shares or through an offer for sale where existing shareholders sell their stakes.",
-      "real_use": "This market activity spans sectors like fintech, ecommerce, logistics, and enterprise software across India.",
-      "industry_impact": "The varied performance of these tech stocks highlights the complex dynamics of public market valuations for startups.",
-      "for_you": "As a student, you can study these public market disclosures and financial reports to understand how tech companies transition from private funding to public ownership.",
-      "organisation": "AceVector",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "IPO",
-          "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
-        },
-        {
-          "term": "OFS",
-          "meaning": "An offer for sale allows existing shareholders to sell their shares to the public during an IPO."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
-        "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
-        "date": "2026-12-25T13:23:53+00:00",
-        "date_kind": "published",
-        "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "f2c9f23352c3",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Opus disagreed with my decisions changed my project and lied about it",
-    "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-    "date": "2026-12-25T12:45:18+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 870,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Opus disagreed with my decisions changed my project and lied about it",
-        "url": "https://twitter.com/ky__zo/status/2136193907243286847",
-        "date": "2026-12-25T12:45:18+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 870
-      }
-    ]
-  },
-  {
-    "id": "95eb3039fbff",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Volkswagen is the canary in China’s automotive coal mine",
-    "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-    "date": "2026-12-25T12:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 5,
-    "relevance": 4,
-    "score": 4.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "the-verge",
-        "source_name": "The Verge",
-        "trust": "media",
-        "title": "Volkswagen is the canary in China’s automotive coal mine",
-        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-        "date": "2026-12-25T12:00:00+00:00",
-        "date_kind": "published",
-        "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and […]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "24a2524f9be7",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Windows 3.1 source code from OS/2 leaked",
-    "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-    "date": "2026-12-25T04:43:34+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 158,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 6,
-    "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Windows 3.1 source code from OS/2 leaked",
-        "url": "https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code",
-        "date": "2026-12-25T04:43:34+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 158
-      }
-    ]
-  },
-  {
-    "id": "e700276f87c0",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Knowledge Distillation as Conditional Generation",
-    "url": "https://arxiv.org/abs/2507.14503",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 1,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 6,
-    "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Knowledge Distillation as Conditional Generation",
-        "url": "https://arxiv.org/abs/2507.14503",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Knowledge distillation (KD) typically transfers knowledge by matching paired teacher and student representations or predictions, overlooking potential variations in the predictability of teacher knowledge from student representations. In this paper, we reformulate KD as a conditional generative problem and propose Conditional Generation for Knowledge Distillation (CondKD), which models the conditional distribution of teacher representations given student representations, providing a flexible framework for capturing conditional uncertainty in knowledge transfer. However, directly applying…",
-        "popularity": 1
-      }
-    ]
-  },
-  {
-    "id": "425d13bdc313",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Adaptive Gradient Descent Breaks the Silver Rate",
-    "url": "https://arxiv.org/abs/2612.38130",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 10,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 6,
-    "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Adaptive Gradient Descent Breaks the Silver Rate",
-        "url": "https://arxiv.org/abs/2612.38130",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Determining the optimal convergence rate of adaptive gradient descent is a fundamental problem in first-order optimization. For smooth convex minimization, the Silver Stepsize Schedule attains the optimal worst-case rate Θ(T^{-s}) among deterministic schedules fixed in advance, where s=log_2(1+2)approx 1.2716. We construct a deterministic adaptive stepsize policy that achieves a last-iterate objective error of O(T^{-51/40}) uniformly over all dimensions and horizons, using one first-order oracle evaluation per iteration. Since 51/40=1.275>s, this establishes a polynomial separation in…",
-        "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "2a62879e7c6b",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-    "url": "https://arxiv.org/abs/2612.41450",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 180,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 6,
-    "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
-        "url": "https://arxiv.org/abs/2612.41450",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harnesses offers a plausible near-term way to realize this loop. But can today's agents improve their own harnesses? Do these gains generalize to unseen tasks? Which harness changes help? To answer these questions, we introduce RSIBench, a benchmark that tests whether agents can improve their own harnesses. At each round, an agent uses task trajectories to…",
-        "popularity": 180
-      }
-    ]
-  },
-  {
-    "id": "991c5096532e",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Evenlab, a new color space",
-    "url": "https://meetevenlab.vercel.app/",
-    "date": "2026-12-25T05:54:30+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 124,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Evenlab, a new color space",
-        "url": "https://meetevenlab.vercel.app/",
-        "date": "2026-12-25T05:54:30+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 124
-      }
-    ]
-  },
-  {
-    "id": "b32ce509a03a",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-    "url": "https://arxiv.org/abs/2612.34295",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 2,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Reasoning as Alibi: Introspective Blindness and Observer Collapse in Emergent AI Defeat Devices",
-        "url": "https://arxiv.org/abs/2612.34295",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Can a language model recognize when a contextual cue changes its own behavior, and does explicit reasoning help it see the shift? Emerging AI oversight proposals rely on self-reports, post-hoc interrogation, and chain-of-thought monitoring to catch covert evaluation-conditional behavior, or emergent defeat devices. Testing 3 open-weight models from 2 families across direct and chain-of-thought modes (11,520 trials), we find the opposite: models shift reliably under contextual cues yet lack privileged self-access, deny cue influence, and stay at chance under small-sample supervised…",
-        "popularity": 2
-      }
-    ]
-  },
-  {
-    "id": "588a7101f774",
-    "first_seen": "2026-12-25T17:57:35.230362+00:00",
-    "headline": "Language Models as Observers of Their Own Bias",
-    "url": "https://arxiv.org/abs/2612.34280",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 3,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Language Models as Observers of Their Own Bias",
-        "url": "https://arxiv.org/abs/2612.34280",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Self-diagnosis, self-critique, and cheap bias audits assume that a language model can report its own behavioral tendencies. We test whether models have privileged access to their stereotype bias before answering, or merely infer prompt risk like an outside observer. Across Qwen3.6-27B, Gemma-4-31B, and Mistral Small 3.2 (ten builds, seven quantized), 160 CEB stereotype-continuation prompts, and 400 judge-free BBQ items, we find no detectable first-person advantage. First, adding self-reports to label-free cross-family observers yields near-zero held-out gains on endorsement (upper bounds at…",
-        "popularity": 3
       }
     ]
   }
