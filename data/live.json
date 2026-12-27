@@ -1,5 +1,275 @@
 [
   {
+    "id": "d8d0fa2367c8",
+    "first_seen": "2026-12-27T00:09:20.644248+00:00",
+    "headline": "Proxmox VE flaw lets container console users run commands as root on the host",
+    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "date": "2026-12-26T17:35:31+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 131,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Proxmox Bug lets container console users run commands as root",
+      "what_happened": "Proxmox released spiceterm version 3.4.3 to fix an integer overflow vulnerability in the terminal emulator for the SPICE console. A user who can open a container console can send a large screen size and run commands as root on the host system. The flaw occurs because the program does not check the size values sent by the client before allocating memory.",
+      "why_it_matters": "This security flaw is critical because it allows a low-privilege container user to gain full control of the host system. Attackers could exploit this to compromise the entire physical server hosting multiple virtual environments.",
+      "how_it_works": "The SPICE client sends screen dimensions to the server using a monitor configuration message. The spiceterm program passes these width and height values to a resize function without checking them. It converts pixels to character cells and multiplies them to allocate a buffer using calloc. Because the calculation uses 32-bit integers, an oversized input wraps around to a small number, causing the program to allocate a tiny buffer while believing it has millions of columns. Text printed to the console then writes past the end of this buffer, corrupting memory.",
+      "real_use": "This code runs on Proxmox VE hosts to draw terminal windows when users open container or node shell consoles over SPICE.",
+      "industry_impact": "This vulnerability requires administrators of affected Proxmox systems to update their spiceterm packages immediately to prevent potential host takeovers.",
+      "for_you": "As a computer engineering student, you can study this bug to understand how lack of input validation and integer overflows lead to buffer overflows and memory corruption vulnerabilities in systems programming.",
+      "organisation": "Proxmox",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "Integer overflow",
+          "meaning": "A condition that occurs when an arithmetic operation attempts to create a numeric value that is too large to fit within the allocated storage space, causing it to wrap around to a very small number."
+        },
+        {
+          "term": "Root",
+          "meaning": "The superuser account on Unix-like operating systems that has unrestricted access to all commands and files."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+        "date": "2026-12-26T17:35:31+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 131
+      }
+    ]
+  },
+  {
+    "id": "6b74dbbeaa24",
+    "first_seen": "2026-12-27T00:09:20.644248+00:00",
+    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+    "date": "2026-12-26T21:30:32+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "North Korean hackers use AI and social engineering to steal cryptocurrency",
+      "what_happened": "North Korean hackers compromised the computers of at least five Binance workers. A report reveals the hackers used American artificial intelligence tools and stole crypto from more than 1,400 victims.",
+      "why_it_matters": "This shows how attackers combine artificial intelligence with human deception to bypass security systems and steal large amounts of digital money.",
+      "how_it_works": "Hackers use social engineering to trick victims into trusting them during interactions like video meetings. Once the victim's guard is down, malicious code compromises their computer to steal data and funds.",
+      "real_use": "This method is used by attackers to target cryptocurrency exchange workers and crypto founders.",
+      "industry_impact": "Cryptocurrency exchanges face major security risks from state-backed hacking groups using advanced software tools.",
+      "for_you": "You should be careful about video calls and strange files from unknown contacts to keep your development environment secure.",
+      "organisation": "Binance",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "social engineering",
+          "meaning": "Tricking people into breaking security procedures or giving away confidential information."
+        },
+        {
+          "term": "cryptocurrency",
+          "meaning": "A digital currency that uses cryptography for security."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+        "date": "2026-12-26T21:30:32+00:00",
+        "date_kind": "published",
+        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b8f26350e07c",
+    "first_seen": "2026-12-27T00:09:20.644248+00:00",
+    "headline": "Global Blackboard service outage due to security incident",
+    "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+    "date": "2026-12-26T16:09:16+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 107,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Blackboard LMS experiences Global service outage due to security incident",
+      "what_happened": "Blackboard faced a security incident that forced the company to take its learning management system offline. The disruption affected regional software as a service components globally across multiple regions.",
+      "why_it_matters": "The unexpected shutdown disrupts teaching and learning for educational institutions that rely on the platform. Users must wait for the investigation and remediation to finish before access is restored.",
+      "how_it_works": "A software as a service model delivers applications over the internet via the cloud. When a security incident occurs, providers take services offline to isolate threats and protect user data.",
+      "real_use": "Educational institutions use the platform to manage online courses and student learning.",
+      "industry_impact": "This event highlights the operational risks and downtime challenges of cloud-hosted educational platforms.",
+      "for_you": "You can monitor the official status page for updates on service restoration and review cloud security practices.",
+      "organisation": "Blackboard",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SaaS",
+          "meaning": "Software as a service is a cloud computing method that delivers applications over the internet."
+        },
+        {
+          "term": "LMS",
+          "meaning": "A learning management system is a software application used to administer and deliver educational courses."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "date": "2026-12-26T16:09:16+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 107
+      }
+    ]
+  },
+  {
+    "id": "1624eb0be578",
+    "first_seen": "2026-12-27T00:09:20.644248+00:00",
+    "headline": "We are investigating a security incident affecting the Gem platform",
+    "url": "https://status.gem.com",
+    "date": "2026-12-26T14:28:07+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 105,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Gem takes its platform offline to investigate a security incident",
+      "what_happened": "Gem is investigating a security incident affecting its platform. As a precaution, the team took Gem offline, ended active sessions, and revoked API and integration credentials.",
+      "why_it_matters": "Connected tools and services like Slack and ATS are currently interrupted, which halts regular workflows for users.",
+      "how_it_works": "Revoking API credentials invalidates the unique tokens used by external software to authenticate with the platform, cutting off external access.",
+      "real_use": "This action stops all active integrations and web applications until the security team resolves the incident.",
+      "industry_impact": "Platform outages highlight the risks of tightly coupled third-party integrations during security events.",
+      "for_you": "You can check the status page for updates if you use Gem tools in your projects.",
+      "organisation": "Gem",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "API",
+          "meaning": "An Application Programming Interface is a set of rules that allows different software programs to communicate with each other."
+        },
+        {
+          "term": "Credentials",
+          "meaning": "Data such as passwords or tokens used to verify the identity of a user or system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "We are investigating a security incident affecting the Gem platform",
+        "url": "https://status.gem.com",
+        "date": "2026-12-26T14:28:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 105
+      }
+    ]
+  },
+  {
+    "id": "35dfedb97f55",
+    "first_seen": "2026-12-27T00:09:20.644248+00:00",
+    "headline": "Is buffer overflow detection already clean in Qwen3-32B?",
+    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "date": "2026-12-26T21:18:28+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 100,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
+        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+        "date": "2026-12-26T21:18:28+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 100
+      }
+    ]
+  },
+  {
+    "id": "267238eae93f",
+    "first_seen": "2026-12-27T00:09:20.644248+00:00",
+    "headline": "London's facial recognition cameras blur the lines between security and privacy",
+    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+    "date": "2026-12-26T11:10:31+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 117,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "London's facial recognition cameras blur the lines between security and privacy",
+        "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
+        "date": "2026-12-26T11:10:31+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 117
+      }
+    ]
+  },
+  {
     "id": "c91c090a9af2",
     "first_seen": "2026-12-26T20:30:51.377781+00:00",
     "headline": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -7,7 +277,7 @@
     "date": "2026-12-26T16:19:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 491,
+    "popularity": 718,
     "section": "ai",
     "importance": 7,
     "relevance": 7,
@@ -51,7 +321,7 @@
         "date": "2026-12-26T16:19:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 491
+        "popularity": 718
       }
     ]
   },
@@ -250,7 +520,7 @@
     "date": "2026-12-26T14:51:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 131,
+    "popularity": 236,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -269,7 +539,7 @@
         "date": "2026-12-26T14:51:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 131
+        "popularity": 236
       }
     ]
   },
@@ -281,7 +551,7 @@
     "date": "2026-12-26T00:31:37+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 141,
+    "popularity": 234,
     "section": "inventions",
     "importance": 5,
     "relevance": 3,
@@ -300,7 +570,7 @@
         "date": "2026-12-26T00:31:37+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 141
+        "popularity": 234
       }
     ]
   },
@@ -312,7 +582,7 @@
     "date": "2026-12-26T15:29:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 185,
+    "popularity": 216,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -354,7 +624,7 @@
         "date": "2026-12-26T15:29:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 185
+        "popularity": 216
       }
     ]
   },
@@ -366,7 +636,7 @@
     "date": "2026-12-26T00:39:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 130,
+    "popularity": 131,
     "section": "inventions",
     "importance": 6,
     "relevance": 7,
@@ -406,7 +676,7 @@
         "date": "2026-12-26T00:39:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 130
+        "popularity": 131
       }
     ]
   },
@@ -418,7 +688,7 @@
     "date": "2026-12-26T13:08:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 267,
+    "popularity": 310,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -458,7 +728,7 @@
         "date": "2026-12-26T13:08:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 267
+        "popularity": 310
       }
     ]
   },
@@ -574,7 +844,7 @@
     "date": "2026-12-26T06:49:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 154,
+    "popularity": 161,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
@@ -593,7 +863,7 @@
         "date": "2026-12-26T06:49:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 154
+        "popularity": 161
       }
     ]
   },
@@ -605,7 +875,7 @@
     "date": "2026-12-26T18:25:12+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 143,
+    "popularity": 178,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -624,7 +894,7 @@
         "date": "2026-12-26T06:21:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 143
+        "popularity": 178
       },
       {
         "source_id": "techcrunch",
@@ -647,7 +917,7 @@
     "date": "2026-12-26T10:26:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 198,
+    "popularity": 220,
     "section": "inventions",
     "importance": 4,
     "relevance": 6,
@@ -666,7 +936,7 @@
         "date": "2026-12-26T10:26:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 198
+        "popularity": 220
       }
     ]
   },
@@ -761,7 +1031,7 @@
     "date": "2026-12-26T15:33:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 387,
+    "popularity": 503,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -780,7 +1050,7 @@
         "date": "2026-12-26T15:33:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 387
+        "popularity": 503
       }
     ]
   },
@@ -792,7 +1062,7 @@
     "date": "2026-12-26T15:20:23+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 231,
+    "popularity": 246,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -811,7 +1081,7 @@
         "date": "2026-12-26T15:20:23+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 231
+        "popularity": 246
       }
     ]
   },

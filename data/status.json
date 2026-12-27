@@ -1,7 +1,7 @@
 {
-  "finished": "2026-12-26T20:30:51.377781+00:00",
+  "finished": "2026-12-27T00:09:20.644248+00:00",
   "window_hours": 24,
-  "recent_articles": 88,
+  "recent_articles": 47,
   "new_stories": 9,
   "projects": {
     "ok": true,
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 46,
-      "recent": 18
+      "found": 45,
+      "recent": 19
     },
     {
       "id": "hf-papers",
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 42
+      "recent": 0
     }
   ]
 }

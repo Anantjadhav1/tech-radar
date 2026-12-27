@@ -7,7 +7,7 @@
     "date": "2026-12-26T18:25:12+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 143,
+    "popularity": 178,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -26,7 +26,7 @@
         "date": "2026-12-26T06:21:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 143
+        "popularity": 178
       },
       {
         "source_id": "techcrunch",
@@ -132,7 +132,7 @@
     "date": "2026-12-26T15:33:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 387,
+    "popularity": 503,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -151,7 +151,7 @@
         "date": "2026-12-26T15:33:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 387
+        "popularity": 503
       }
     ]
   },
@@ -163,7 +163,7 @@
     "date": "2026-12-26T15:29:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 185,
+    "popularity": 216,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -205,7 +205,7 @@
         "date": "2026-12-26T15:29:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 185
+        "popularity": 216
       }
     ]
   },
@@ -217,7 +217,7 @@
     "date": "2026-12-26T15:20:23+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 231,
+    "popularity": 246,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -236,7 +236,7 @@
         "date": "2026-12-26T15:20:23+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 231
+        "popularity": 246
       }
     ]
   },
@@ -331,7 +331,7 @@
     "date": "2026-12-26T13:08:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 267,
+    "popularity": 310,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -371,7 +371,7 @@
         "date": "2026-12-26T13:08:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 267
+        "popularity": 310
       }
     ]
   },
@@ -580,7 +580,7 @@
     "date": "2026-12-26T10:26:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 198,
+    "popularity": 220,
     "section": "inventions",
     "importance": 4,
     "relevance": 6,
@@ -599,7 +599,7 @@
         "date": "2026-12-26T10:26:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 198
+        "popularity": 220
       }
     ]
   },
@@ -892,7 +892,7 @@
     "date": "2026-12-26T06:49:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 154,
+    "popularity": 161,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
@@ -911,7 +911,7 @@
         "date": "2026-12-26T06:49:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 154
+        "popularity": 161
       }
     ]
   },
@@ -1048,7 +1048,7 @@
     "date": "2026-12-26T00:39:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 130,
+    "popularity": 131,
     "section": "inventions",
     "importance": 6,
     "relevance": 7,
@@ -1088,7 +1088,7 @@
         "date": "2026-12-26T00:39:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 130
+        "popularity": 131
       }
     ]
   },

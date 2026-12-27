@@ -1,10 +1,24 @@
 [
   {
+    "id": "6b74dbbeaa24",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "North Korean hackers use AI and social engineering to steal cryptocurrency",
+    "organisation": "Binance"
+  },
+  {
     "id": "9496f005bc56",
     "day": "2026-12-27",
     "section": "business",
     "headline": "India's enterprise AI market is projected to reach $71 Bn by 2030",
     "organisation": "Inc42"
+  },
+  {
+    "id": "d8d0fa2367c8",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Proxmox Bug lets container console users run commands as root",
+    "organisation": "Proxmox"
   },
   {
     "id": "10e43b635ea7",
@@ -19,6 +33,20 @@
     "section": "ai",
     "headline": "Small open-weight AI models lag behind the frontier by about 11 months",
     "organisation": "Epoch AI"
+  },
+  {
+    "id": "b8f26350e07c",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Blackboard LMS experiences Global service outage due to security incident",
+    "organisation": "Blackboard"
+  },
+  {
+    "id": "1624eb0be578",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Gem takes its platform offline to investigate a security incident",
+    "organisation": "Gem"
   },
   {
     "id": "eb1e5ff18b07",
