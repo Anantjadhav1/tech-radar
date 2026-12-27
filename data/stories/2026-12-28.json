@@ -1,5 +1,233 @@
 [
   {
+    "id": "4d1c6e8a2822",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "date": "2026-12-27T22:15:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 7,
+    "relevance": 4,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Donald Trump warns that new chip export controls make Taiwan attack inevitable",
+      "what_happened": "President Donald Trump sent a message to congressional Republicans warning that a new chip export bill could lead to World War III. He stated that the legislation makes an attack on Taiwan by China inevitable.",
+      "why_it_matters": "This warning creates uncertainty for a bill that passed the House and Senate unanimously and awaits a presidential veto decision.",
+      "how_it_works": "Export controls restrict the sale and shipping of advanced technology, such as semiconductor microchips, to specific foreign countries to limit their technological capabilities.",
+      "real_use": "Governments use export controls to restrict foreign access to advanced computing hardware and artificial intelligence processors.",
+      "industry_impact": "This political dispute creates regulatory uncertainty for semiconductor companies and global hardware trade.",
+      "for_you": "You can follow how international trade policies and geopolitical tensions affect the global semiconductor supply chain and hardware engineering industry.",
+      "organisation": "Republicans",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "chip export controls",
+          "meaning": "Government regulations that limit or prohibit the sale and shipment of semiconductor chips to other countries."
+        },
+        {
+          "term": "AI chips",
+          "meaning": "Specialized processors designed to handle heavy workloads related to artificial intelligence and machine learning."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "date": "2026-12-27T22:15:00+00:00",
+        "date_kind": "published",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ea076826d33d",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Tired of doomscrolling? Try these apps instead",
+    "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+    "date": "2026-12-27T22:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Tired of doomscrolling? Try these apps instead",
+        "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+        "date": "2026-12-27T22:00:00+00:00",
+        "date_kind": "published",
+        "summary": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9124d7f811e7",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Elizabeth Holmes has a new legal team",
+    "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+    "date": "2026-12-27T20:46:37+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 2,
+    "relevance": 1,
+    "score": 1.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Elizabeth Holmes has a new legal team",
+        "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+        "date": "2026-12-27T20:46:37+00:00",
+        "date_kind": "published",
+        "summary": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e2462f65d381",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "date": "2026-12-27T19:32:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Google is adding guardrails to prevent Gemini from weakening cryptography",
+      "what_happened": "Google is adding new guardrails to its Gemini AI models to prevent them from breaking widely used cryptography. The company updated its generative AI policy and its models, starting with Carbon and Neon, to stop actions that reduce internet security.",
+      "why_it_matters": "This matters because recent concerns about weaknesses in internet cryptography caused worry and a selloff in cryptocurrencies. Tech companies and governments are rushing to protect digital infrastructure from evolving threats.",
+      "how_it_works": "Cryptography uses complex mathematical problems to secure data and communications over the internet. Computational complexity classes help measure how hard these problems are for computers to solve, which keeps encryption safe.",
+      "real_use": "Developers can still use Gemini to port their code to post-quantum cryptography and to secure software with cryptographic libraries.",
+      "industry_impact": "Other major tech companies are also working with governments to accelerate the transition to post-quantum cryptography.",
+      "for_you": "As a computer engineering student, you can study post-quantum cryptography and learn how to secure software using standard cryptographic libraries.",
+      "organisation": "Google",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "cryptography",
+          "meaning": "Cryptography is the practice of using mathematical codes to secure information and protect it from unauthorized access."
+        },
+        {
+          "term": "post-quantum cryptography",
+          "meaning": "Post-quantum cryptography refers to cryptographic systems designed to be secure against attacks by quantum computers."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "date": "2026-12-27T19:32:22+00:00",
+        "date_kind": "published",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5dd9199585fd",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "date": "2026-12-27T19:28:49+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 139,
+    "section": "business",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "AI debt insurance cost surges to record level",
+        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+        "date": "2026-12-27T19:28:49+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 139
+      }
+    ]
+  },
+  {
+    "id": "a10b718a42f2",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "date": "2026-12-27T18:46:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 199,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 3,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "New stool test detects 90% of colorectal cancer cases",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+        "date": "2026-12-27T18:46:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 199
+      }
+    ]
+  },
+  {
     "id": "8582cdedbebb",
     "first_seen": "2026-12-27T19:12:31.987023+00:00",
     "headline": "Asia-Pacific ends 2026 on high cyber alert",
@@ -31,6 +259,37 @@
     ]
   },
   {
+    "id": "bd4f2ac7a1cf",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Windows 3.1 source code leaked",
+    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+    "date": "2026-12-27T16:58:30+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 132,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Windows 3.1 source code leaked",
+        "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
+        "date": "2026-12-27T16:58:30+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 132
+      }
+    ]
+  },
+  {
     "id": "6bdc0f5d522e",
     "first_seen": "2026-12-27T19:12:31.987023+00:00",
     "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
@@ -38,7 +297,7 @@
     "date": "2026-12-27T16:51:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 165,
+    "popularity": 400,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -80,7 +339,7 @@
         "date": "2026-12-27T16:51:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 165
+        "popularity": 400
       }
     ]
   },
@@ -290,7 +549,7 @@
     "date": "2026-12-27T15:05:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 113,
+    "popularity": 202,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -330,7 +589,7 @@
         "date": "2026-12-27T15:05:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 113
+        "popularity": 202
       }
     ]
   },
@@ -342,7 +601,7 @@
     "date": "2026-12-27T15:02:38+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 267,
+    "popularity": 770,
     "section": "other",
     "importance": 3,
     "relevance": 3,
@@ -361,7 +620,7 @@
         "date": "2026-12-27T15:02:38+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 267
+        "popularity": 770
       }
     ]
   },
@@ -404,7 +663,7 @@
     "date": "2026-12-27T14:50:31+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 132,
+    "popularity": 164,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -455,7 +714,7 @@
         "date": "2026-12-27T15:01:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 132
+        "popularity": 164
       }
     ]
   },
@@ -467,7 +726,7 @@
     "date": "2026-12-27T13:45:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 210,
+    "popularity": 289,
     "section": "developer",
     "importance": 3,
     "relevance": 4,
@@ -486,7 +745,7 @@
         "date": "2026-12-27T13:45:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 210
+        "popularity": 289
       }
     ]
   },
@@ -498,7 +757,7 @@
     "date": "2026-12-27T13:29:24+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 236,
+    "popularity": 328,
     "section": "inventions",
     "importance": 7,
     "relevance": 6,
@@ -538,7 +797,7 @@
         "date": "2026-12-27T13:29:24+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 236
+        "popularity": 328
       }
     ]
   },
@@ -550,7 +809,7 @@
     "date": "2026-12-27T10:48:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 203,
+    "popularity": 274,
     "section": "other",
     "importance": 2,
     "relevance": 1,
@@ -569,7 +828,38 @@
         "date": "2026-12-27T10:48:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 203
+        "popularity": 274
+      }
+    ]
+  },
+  {
+    "id": "c33711e58f06",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Full Birch and Swinnerton-Dyer Conjecture",
+    "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+    "date": "2026-12-27T10:10:21+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 103,
+    "section": "other",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Full Birch and Swinnerton-Dyer Conjecture",
+        "url": "https://github.com/openai/math/tree/main/preprints/The-strong-Birch-and-Swinnerton-Dyer-conjecture-for-elliptic-curves-over-Q-December-25-2026",
+        "date": "2026-12-27T10:10:21+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 103
       }
     ]
   },
@@ -581,7 +871,7 @@
     "date": "2026-12-27T04:46:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 124,
+    "popularity": 139,
     "section": "inventions",
     "importance": 6,
     "relevance": 7,
@@ -624,7 +914,7 @@
         "date": "2026-12-27T04:46:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 124
+        "popularity": 139
       }
     ]
   },
@@ -636,7 +926,7 @@
     "date": "2026-12-27T04:36:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 104,
+    "popularity": 110,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
@@ -679,7 +969,7 @@
         "date": "2026-12-27T04:36:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 104
+        "popularity": 110
       }
     ]
   },

@@ -1,5 +1,19 @@
 [
   {
+    "id": "4d1c6e8a2822",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Donald Trump warns that new chip export controls make Taiwan attack inevitable",
+    "organisation": "Republicans"
+  },
+  {
+    "id": "e2462f65d381",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Google is adding guardrails to prevent Gemini from weakening cryptography",
+    "organisation": "Google"
+  },
+  {
     "id": "6bdc0f5d522e",
     "day": "2026-12-28",
     "section": "developer",

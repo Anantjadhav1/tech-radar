@@ -121,7 +121,7 @@
     "date": "2026-12-27T11:10:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 420,
+    "popularity": 518,
     "section": "security",
     "importance": 7,
     "relevance": 6,
@@ -161,7 +161,7 @@
         "date": "2026-12-27T11:10:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 420
+        "popularity": 518
       }
     ]
   },
@@ -173,7 +173,7 @@
     "date": "2026-12-27T10:13:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 352,
+    "popularity": 432,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -213,7 +213,7 @@
         "date": "2026-12-27T10:13:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 352
+        "popularity": 432
       }
     ]
   },
@@ -308,7 +308,7 @@
     "date": "2026-12-27T09:16:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 413,
+    "popularity": 482,
     "section": "business",
     "importance": 4,
     "relevance": 4,
@@ -348,7 +348,7 @@
         "date": "2026-12-27T09:16:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 413
+        "popularity": 482
       }
     ]
   },
@@ -443,7 +443,7 @@
     "date": "2026-12-27T06:48:48+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 236,
+    "popularity": 251,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -483,7 +483,7 @@
         "date": "2026-12-27T06:48:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 236
+        "popularity": 251
       }
     ]
   },
@@ -495,7 +495,7 @@
     "date": "2026-12-27T04:16:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 156,
+    "popularity": 159,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -535,7 +535,7 @@
         "date": "2026-12-27T04:16:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 156
+        "popularity": 159
       }
     ]
   },
@@ -547,7 +547,7 @@
     "date": "2026-12-27T03:57:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 169,
+    "popularity": 186,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -566,7 +566,7 @@
         "date": "2026-12-27T03:57:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 169
+        "popularity": 186
       }
     ]
   },
@@ -578,7 +578,7 @@
     "date": "2026-12-27T03:47:52+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 186,
+    "popularity": 217,
     "section": "other",
     "importance": 2,
     "relevance": 1,
@@ -597,7 +597,7 @@
         "date": "2026-12-27T03:47:52+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 186
+        "popularity": 217
       }
     ]
   },
@@ -845,7 +845,7 @@
     "score": 5.0,
     "explanation": {
       "headline": "North Korean hackers use AI and social engineering to steal cryptocurrency",
-      "what_happened": "North Korean hackers compromised the computers of at least five Binance workers. A report reveals the hackers used American artificial intelligence tools and stole crypto from more than 1,400 victims.",
+      "what_happened": "North Korean hackers compromised the computers of at least five Binance workers. A report reveals the hackers used American artificial intelligence tools and stole information from more than 1,400 victims.",
       "why_it_matters": "This shows how attackers combine artificial intelligence with human deception to bypass security systems and steal large amounts of digital money.",
       "how_it_works": "Hackers use social engineering to trick victims into trusting them during interactions like video meetings. Once the victim's guard is down, malicious code compromises their computer to steal data and funds.",
       "real_use": "This method is used by attackers to target cryptocurrency exchange workers and crypto founders.",
@@ -866,8 +866,8 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "techcrunch",

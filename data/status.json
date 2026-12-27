@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-27T19:12:31.987023+00:00",
+  "finished": "2026-12-27T23:19:08.032408+00:00",
   "window_hours": 24,
   "recent_articles": 44,
-  "new_stories": 16,
+  "new_stories": 8,
   "projects": {
     "ok": true,
     "error": "",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 6
+      "recent": 8
     },
     {
       "id": "the-verge",
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 49,
-      "recent": 22
+      "found": 52,
+      "recent": 20
     },
     {
       "id": "hf-papers",
