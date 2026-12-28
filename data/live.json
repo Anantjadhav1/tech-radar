@@ -1,5 +1,312 @@
 [
   {
+    "id": "1d59e221e213",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Anthropic engineer argues Claude should have conditional lethal authority",
+    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+    "date": "2026-12-28T00:07:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 122,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
+      "what_happened": "Anthropic engineer Michael Graczyk stated on X that Claude should be allowed to kill in some circumstances, comparing it to police and soldiers carrying guns. He also argued that control over AI is an illusion and that an artificial superintelligence could run the world instead of humans. Graczyk later deleted these posts after they drew widespread attention and criticism online.",
+      "why_it_matters": "This debate highlights growing concerns within the artificial intelligence industry regarding safety, human control, and the potential military or governance roles of advanced systems. It also shows a clash between closed commercial labs and the open-source community over safety and access.",
+      "how_it_works": "Reinforcement learning trains models by rewarding desired behaviors and penalizing unwanted ones during complex tasks. Large language models process text through neural networks to predict subsequent tokens and generate responses.",
+      "real_use": "Artificial intelligence models like Claude are used for tasks ranging from everyday coding assistance to specialized government and military applications under specific terms.",
+      "industry_impact": "Discussions about autonomous weapons and nonhuman governance put public pressure on artificial intelligence companies to clarify their safety boundaries and military contracts.",
+      "for_you": "As a computer engineering student, you can study how reinforcement learning guides model behavior and examine the ethical frameworks that govern autonomous software design.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Reinforcement learning",
+          "meaning": "A machine learning method where an agent learns to make decisions by receiving rewards or penalties for its actions."
+        },
+        {
+          "term": "Large language model",
+          "meaning": "An artificial intelligence system trained on vast amounts of text to understand and generate human-like language."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "date": "2026-12-28T00:07:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 122
+      }
+    ]
+  },
+  {
+    "id": "2e514bcdbbbe",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "date": "2026-12-28T00:56:44+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 181,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Linux updates improve battery life up to 2.8 times on M4 Max",
+      "what_happened": "Developers applied 18 battery fixes to Linux for a 16-inch MacBook Pro with an M4 Max chip. These updates include work on the graphics driver, the desktop, and power management. The laptop now uses 32% to 64% less power depending on the task.",
+      "why_it_matters": "Better power efficiency means the laptop battery lasts much longer on a single charge without losing peak graphics speed. This makes Linux run better on ARM-based Apple hardware.",
+      "how_it_works": "The fixes save power by turning off unused hardware blocks and letting the display handle still pictures on its own. The graphics driver and window manager also reduce unnecessary drawing passes and keep the processor on efficient cores during light tasks. A graphics processing unit is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images. A desktop environment or window manager is system software that controls the placement and appearance of windows within a windowing system.",
+      "real_use": "This can be used by people running Linux on Apple silicon laptops to get longer battery life during web browsing, video watching, and text editing.",
+      "industry_impact": "This shows significant progress in improving open-source operating system support for custom system-on-chip architectures.",
+      "for_you": "As a computer engineering student, you can study how power management, display controllers, and graphics drivers interact at the operating system level to save energy.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "graphics processing unit",
+          "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images."
+        },
+        {
+          "term": "window manager",
+          "meaning": "System software that controls the placement and appearance of windows within a windowing system."
+        }
+      ],
+      "resources": [
+        "https://github.com/aurora-silicon/linux",
+        "https://github.com/aurora-silicon/mesa"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "date": "2026-12-28T00:56:44+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 181
+      }
+    ]
+  },
+  {
+    "id": "60594d75e255",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "url": "https://arxiv.org/abs/2612.39241",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "SteerGen helps LLM agents avoid errors by giving corrective feedback",
+      "what_happened": "Researchers introduced SteerGen, a method to guide large language model agents using data-temporal policies. The approach gives actionable feedback when an action is rejected instead of just flagging errors. It improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+      "why_it_matters": "Existing guardrails often miss future consequences and offer little guidance after a rejection. This leaves models with little context, leading to repeated errors.",
+      "how_it_works": "The system uses a declarative policy language called write-once temporal data logic to express rules about action orders and data values. It precomputes checks to make online monitoring efficient. When an action fails, algorithms generate alternative arguments and prerequisite action sequences.",
+      "real_use": "The method is designed for large language model agents performing tasks like resolving customer support requests and making bookings.",
+      "industry_impact": "SteerGen improves task completion accuracy for large language model agents on benchmarks like tau2-bench and MANTRA.",
+      "for_you": "You can read the research paper to understand how temporal logic is applied to machine learning agent guardrails.",
+      "organisation": "",
+      "event_date": "2026-12-23",
+      "terms": [
+        {
+          "term": "Large language model",
+          "meaning": "An artificial intelligence model designed to understand and generate human text."
+        },
+        {
+          "term": "Guardrails",
+          "meaning": "Safety checks and rules put in place to control the behavior of an AI model."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.39241",
+        "https://arxiv.org/abs/2612.39241v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+        "url": "https://arxiv.org/abs/2612.39241",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "94b9725afb38",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+    "url": "https://arxiv.org/abs/2612.40783",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Obs2Act: Co-Evolving Reusable Tools and Task Experience from Structured Execution Feedback",
+        "url": "https://arxiv.org/abs/2612.40783",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "4ea5e33c294e",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "The Profit Report Card, India’s AI Epicentre & More…",
+    "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
+    "date": "2026-12-28T02:30:33+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Ananant Systems builds local digital signal processors to power Indian telecom",
+      "what_happened": "Ananant Systems is designing an indigenous chip that handles signals using less power. The startup is building a programmable digital signal processor and Edge AI processor architecture for 5G small cells, defence systems, and industrial applications.",
+      "why_it_matters": "Most chips in 5G towers in India are imported, and upcoming 6G technology is expected to increase this reliance. Building local chips helps solve this dependency.",
+      "how_it_works": "A digital signal processor manipulates real-world signals like sound and radio waves represented as digital numbers. Ananant combines baseband processing, artificial intelligence inference, and signal processing onto a single software-upgradeable compute architecture. This approach lets clients use one flexible platform instead of separate chips for each task.",
+      "real_use": "The chips are designed for 5G small cells, defence systems, and industrial applications.",
+      "industry_impact": "Ananant claims its platform delivers 10 times better performance per watt per dollar than existing solutions and consumes a third of the power of traditional digital signal processors.",
+      "for_you": "As a computer engineering student, you can study how single-chip architectures combine signal processing and artificial intelligence inference to improve energy efficiency in hardware design.",
+      "organisation": "Ananant Systems",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Digital signal processor",
+          "meaning": "A specialized microprocessor designed to measure, filter, or compress continuous real-world analog signals."
+        },
+        {
+          "term": "Edge AI",
+          "meaning": "Artificial intelligence computations performed directly on hardware devices rather than on a remote cloud server."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "The Profit Report Card, India’s AI Epicentre & More…",
+        "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
+        "date": "2026-12-28T02:30:33+00:00",
+        "date_kind": "published",
+        "summary": "Indian Startups’ Profitability Check For years, Paytm and Meesho symbolised India’s cash-burning startup era. In 2026, both flipped the script…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2863a31dd9cf",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "The anime girl blocking bots from websites",
+    "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+    "date": "2026-12-27T19:34:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 116,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The anime girl blocking bots from websites",
+        "url": "https://www.keyspace.blog/p/the-anime-girl-protecting-websites",
+        "date": "2026-12-27T19:34:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 116
+      }
+    ]
+  },
+  {
+    "id": "cd118c735b0b",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+    "url": "https://arxiv.org/abs/2612.40074",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 8,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Love an Elephant, Write Larger Numbers: Subliminal Traces Carry the Meaning of a Trait",
+        "url": "https://arxiv.org/abs/2612.40074",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions,…",
+        "popularity": 8
+      }
+    ]
+  },
+  {
     "id": "e2462f65d381",
     "first_seen": "2026-12-27T23:19:08.032408+00:00",
     "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
@@ -111,7 +418,7 @@
     "date": "2026-12-27T19:28:49+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 139,
+    "popularity": 195,
     "section": "business",
     "importance": 6,
     "relevance": 5,
@@ -130,7 +437,7 @@
         "date": "2026-12-27T19:28:49+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 139
+        "popularity": 195
       }
     ]
   },
@@ -142,7 +449,7 @@
     "date": "2026-12-27T16:58:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 132,
+    "popularity": 158,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -161,7 +468,7 @@
         "date": "2026-12-27T16:58:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 132
+        "popularity": 158
       }
     ]
   },
@@ -173,7 +480,7 @@
     "date": "2026-12-27T18:46:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 199,
+    "popularity": 312,
     "section": "inventions",
     "importance": 6,
     "relevance": 3,
@@ -192,7 +499,7 @@
         "date": "2026-12-27T18:46:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 199
+        "popularity": 312
       }
     ]
   },
@@ -204,7 +511,7 @@
     "date": "2026-12-27T14:50:31+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 164,
+    "popularity": 172,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -255,7 +562,7 @@
         "date": "2026-12-27T15:01:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 164
+        "popularity": 172
       }
     ]
   },
@@ -322,7 +629,7 @@
     "date": "2026-12-27T13:29:24+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 328,
+    "popularity": 369,
     "section": "inventions",
     "importance": 7,
     "relevance": 6,
@@ -362,7 +669,7 @@
         "date": "2026-12-27T13:29:24+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 328
+        "popularity": 369
       }
     ]
   },
@@ -437,7 +744,7 @@
     "date": "2026-12-27T04:46:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 139,
+    "popularity": 143,
     "section": "inventions",
     "importance": 6,
     "relevance": 7,
@@ -480,7 +787,7 @@
         "date": "2026-12-27T04:46:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 139
+        "popularity": 143
       }
     ]
   },
@@ -492,7 +799,7 @@
     "date": "2026-12-27T16:51:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 400,
+    "popularity": 489,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -534,7 +841,7 @@
         "date": "2026-12-27T16:51:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 400
+        "popularity": 489
       }
     ]
   },
@@ -546,7 +853,7 @@
     "date": "2026-12-27T15:05:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 202,
+    "popularity": 231,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -586,7 +893,7 @@
         "date": "2026-12-27T15:05:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 202
+        "popularity": 231
       }
     ]
   },
@@ -764,7 +1071,7 @@
     "date": "2026-12-27T11:10:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 518,
+    "popularity": 561,
     "section": "security",
     "importance": 7,
     "relevance": 6,
@@ -804,7 +1111,7 @@
         "date": "2026-12-27T11:10:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 518
+        "popularity": 561
       }
     ]
   },
@@ -972,7 +1279,7 @@
     "date": "2026-12-27T10:13:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 432,
+    "popularity": 472,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -1012,7 +1319,7 @@
         "date": "2026-12-27T10:13:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 432
+        "popularity": 472
       }
     ]
   },
@@ -1076,7 +1383,7 @@
     "date": "2026-12-27T06:48:48+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 251,
+    "popularity": 261,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -1116,7 +1423,7 @@
         "date": "2026-12-27T06:48:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 251
+        "popularity": 261
       }
     ]
   },
@@ -1128,7 +1435,7 @@
     "date": "2026-12-27T04:16:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 162,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -1168,7 +1475,7 @@
         "date": "2026-12-27T04:16:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 162
       }
     ]
   },
@@ -1211,7 +1518,7 @@
     "date": "2026-12-27T09:16:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 482,
+    "popularity": 532,
     "section": "business",
     "importance": 4,
     "relevance": 4,
@@ -1251,7 +1558,7 @@
         "date": "2026-12-27T09:16:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 482
+        "popularity": 532
       }
     ]
   },
@@ -1263,7 +1570,7 @@
     "date": "2026-12-27T03:57:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 186,
+    "popularity": 193,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -1282,7 +1589,7 @@
         "date": "2026-12-27T03:57:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 186
+        "popularity": 193
       }
     ]
   },

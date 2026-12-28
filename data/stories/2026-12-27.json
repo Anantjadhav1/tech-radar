@@ -121,7 +121,7 @@
     "date": "2026-12-27T11:10:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 518,
+    "popularity": 561,
     "section": "security",
     "importance": 7,
     "relevance": 6,
@@ -161,7 +161,7 @@
         "date": "2026-12-27T11:10:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 518
+        "popularity": 561
       }
     ]
   },
@@ -173,7 +173,7 @@
     "date": "2026-12-27T10:13:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 432,
+    "popularity": 472,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -213,7 +213,7 @@
         "date": "2026-12-27T10:13:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 432
+        "popularity": 472
       }
     ]
   },
@@ -308,7 +308,7 @@
     "date": "2026-12-27T09:16:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 482,
+    "popularity": 532,
     "section": "business",
     "importance": 4,
     "relevance": 4,
@@ -348,7 +348,7 @@
         "date": "2026-12-27T09:16:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 482
+        "popularity": 532
       }
     ]
   },
@@ -443,7 +443,7 @@
     "date": "2026-12-27T06:48:48+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 251,
+    "popularity": 261,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -483,7 +483,7 @@
         "date": "2026-12-27T06:48:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 251
+        "popularity": 261
       }
     ]
   },
@@ -495,7 +495,7 @@
     "date": "2026-12-27T04:16:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 162,
     "section": "security",
     "importance": 5,
     "relevance": 5,
@@ -535,7 +535,7 @@
         "date": "2026-12-27T04:16:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 162
       }
     ]
   },
@@ -547,7 +547,7 @@
     "date": "2026-12-27T03:57:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 186,
+    "popularity": 193,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -566,7 +566,7 @@
         "date": "2026-12-27T03:57:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 186
+        "popularity": 193
       }
     ]
   },
@@ -578,7 +578,7 @@
     "date": "2026-12-27T03:47:52+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 217,
+    "popularity": 228,
     "section": "other",
     "importance": 2,
     "relevance": 1,
@@ -597,7 +597,7 @@
         "date": "2026-12-27T03:47:52+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 217
+        "popularity": 228
       }
     ]
   },

@@ -1,5 +1,33 @@
 [
   {
+    "id": "4ea5e33c294e",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Ananant Systems builds local digital signal processors to power Indian telecom",
+    "organisation": "Ananant Systems"
+  },
+  {
+    "id": "2e514bcdbbbe",
+    "day": "2026-12-28",
+    "section": "developer",
+    "headline": "Linux updates improve battery life up to 2.8 times on M4 Max",
+    "organisation": ""
+  },
+  {
+    "id": "1d59e221e213",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "60594d75e255",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "SteerGen helps LLM agents avoid errors by giving corrective feedback",
+    "organisation": ""
+  },
+  {
     "id": "4d1c6e8a2822",
     "day": "2026-12-28",
     "section": "business",
