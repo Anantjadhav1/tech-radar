@@ -1,5 +1,82 @@
 [
   {
+    "id": "a17f3c4e2f45",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Anthropic releases Opus 5.6 and Sonnet 5.6 with new research restrictions",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "a66954c91b74",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "Tech experts share lessons on how AI startups can survive big labs",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "96210fe416a0",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Attacker compromises Ansible Galaxy registry using a zero-day vulnerability",
+    "organisation": "Red Hat"
+  },
+  {
+    "id": "962cd67689a3",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Geoffrey Hinton says artificial intelligence needs strict tests and a ban on open weights",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "95f229b3753b",
+    "day": "2026-12-29",
+    "section": "developer",
+    "headline": "GitHub rebuilt its internal DNS architecture using PowerDNS and Excelsior",
+    "organisation": "GitHub"
+  },
+  {
+    "id": "add311c02013",
+    "day": "2026-12-29",
+    "section": "inventions",
+    "headline": "Neuromorphic chips bring brain-like AI and low power to consumer devices in 2027",
+    "organisation": "Innatera"
+  },
+  {
+    "id": "8f818e8b8bf8",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "MeitY questions Meta over automated content removal on Facebook and Instagram",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "cdfb1810c844",
+    "day": "2026-12-29",
+    "section": "inventions",
+    "headline": "Energy storage installations grew in 2026 with new battery technologies",
+    "organisation": "Benchmark Minerals"
+  },
+  {
+    "id": "d254eee2ad97",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Researchers hack Starlink User Terminal over local network without physical access",
+    "organisation": "SpaceX"
+  },
+  {
+    "id": "e48c850cb42b",
+    "day": "2026-12-29",
+    "section": "developer",
+    "headline": "FastAPI now supports MCP to let AI applications use server tools",
+    "organisation": ""
+  },
+  {
+    "id": "b8c73726bd7e",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "CISA adds 3 actively exploited Security flaws to its catalog",
+    "organisation": "CISA"
+  },
+  {
     "id": "aebb02d0dcc9",
     "day": "2026-12-28",
     "section": "business",
@@ -175,6 +252,13 @@
     "organisation": ""
   },
   {
+    "id": "b8f26350e07c",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Blackboard LMS experiences Global service outage due to security incident",
+    "organisation": "Blackboard"
+  },
+  {
     "id": "13cccebf8011",
     "day": "2026-12-27",
     "section": "business",
@@ -292,13 +376,6 @@
     "section": "ai",
     "headline": "Small open-weight AI models lag behind the frontier by about 11 months",
     "organisation": "Epoch AI"
-  },
-  {
-    "id": "b8f26350e07c",
-    "day": "2026-12-27",
-    "section": "security",
-    "headline": "Blackboard LMS experiences Global service outage due to security incident",
-    "organisation": "Blackboard"
   },
   {
     "id": "1624eb0be578",

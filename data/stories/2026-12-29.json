@@ -1,0 +1,2017 @@
+[
+  {
+    "id": "fb7fee19c132",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Japan suspends some online services after My Number Portal breach",
+    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+    "date": "2026-12-28T22:51:08+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Japan suspends some online services after My Number Portal breach",
+        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+        "date": "2026-12-28T22:51:08+00:00",
+        "date_kind": "published",
+        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b04f35e8d56b",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
+    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+    "date": "2026-12-28T22:30:28+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+        "date": "2026-12-28T22:30:28+00:00",
+        "date_kind": "published",
+        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2ac6aae8756b",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Can a word-guessing game keep AI under control?",
+    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+    "date": "2026-12-28T21:27:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Can a word-guessing game keep AI under control?",
+        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+        "date": "2026-12-28T21:27:00+00:00",
+        "date_kind": "published",
+        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9b51d0b1167d",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Megaspeed now faces criminal charges in Singapore",
+    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+    "date": "2026-12-28T21:24:37+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 4,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Megaspeed now faces criminal charges in Singapore",
+        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+        "date": "2026-12-28T21:24:37+00:00",
+        "date_kind": "published",
+        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3ef9545753c7",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Trump's attempts to prop up coal aren't working",
+    "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+    "date": "2026-12-28T21:06:04+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 2,
+    "score": 3.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Trump's attempts to prop up coal aren't working",
+        "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+        "date": "2026-12-28T21:06:04+00:00",
+        "date_kind": "published",
+        "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7e72f3a375f1",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Fraude – Anthropic Wall of Shame",
+    "url": "https://edison-land.github.io/fraude/?lang=en",
+    "date": "2026-12-28T20:39:57+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 121,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Fraude – Anthropic Wall of Shame",
+        "url": "https://edison-land.github.io/fraude/?lang=en",
+        "date": "2026-12-28T20:39:57+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 121
+      }
+    ]
+  },
+  {
+    "id": "49163ac1425b",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Check if Claude's trojan ran on your device",
+    "url": "https://github.com/LayoutXML/Umber-Finch-check",
+    "date": "2026-12-28T20:36:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 395,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Check if Claude's trojan ran on your device",
+        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "date": "2026-12-28T20:36:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 395
+      }
+    ]
+  },
+  {
+    "id": "a17f3c4e2f45",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Time to DeClaude",
+    "url": "https://de-claude.net/",
+    "date": "2026-12-28T20:36:07+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 704,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Anthropic releases Opus 5.6 and Sonnet 5.6 with new research restrictions",
+      "what_happened": "Anthropic released Opus 5.6 and Sonnet 5.6 with updates to data retention rules, thinking summaries, and project messaging. Some users encountered rejections on certain tasks due to new research restrictions.",
+      "why_it_matters": "These changes affect how users interact with the models, manage data retention, and handle research tasks under new constraints.",
+      "how_it_works": "The models use a thinking block that generates a summary only after completing its work, while the main response text streams concurrently. Zero data retention must be requested through a verification portal if companies do not have an assigned account team.",
+      "real_use": "Developers can use these AI models for coding tasks, software development, and managing projects with messaging features between different workspaces.",
+      "industry_impact": "Critics and users have debated Anthropic's new restrictions on pretraining research, leading some to explore alternative AI tools.",
+      "for_you": "You can review the migration guides and test the new models or alternative tools like Gemini and Astra for your coding projects.",
+      "organisation": "Anthropic",
+      "event_date": "2026-12-21",
+      "terms": [
+        {
+          "term": "Zero data retention",
+          "meaning": "A policy where an AI provider does not store user data after processing requests."
+        },
+        {
+          "term": "Prompt cache",
+          "meaning": "A memory storage mechanism that keeps previous prompt data to speed up responses."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Time to DeClaude",
+        "url": "https://de-claude.net/",
+        "date": "2026-12-28T20:36:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 704
+      }
+    ]
+  },
+  {
+    "id": "a66954c91b74",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "date": "2026-12-28T20:33:01+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Tech experts share lessons on how AI startups can survive big labs",
+      "what_happened": "Industry leaders shared lessons for AI startup founders at a conference. They discussed how startups can succeed even when major AI labs enter their markets.",
+      "why_it_matters": "Founders need to know how to build defensible businesses that can thrive despite competition from advanced AI labs.",
+      "how_it_works": "Startups can focus on niche user groups and build distinct advantages instead of competing with general-purpose models. They must also rely on fast execution and continuous adaptation.",
+      "real_use": "Founders can use these strategies to guide their AI startups and assess their competitive edge against large labs.",
+      "industry_impact": "The advice helps shape how AI startups approach competition and partnership with major technology labs.",
+      "for_you": "You can study these startup strategies and execution methods to understand how to build software products that survive major platform shifts.",
+      "organisation": "OpenAI",
+      "event_date": "2026-10-01",
+      "terms": [
+        {
+          "term": "Generative AI",
+          "meaning": "Artificial intelligence that creates new content from written instructions."
+        },
+        {
+          "term": "LLM",
+          "meaning": "A large language model trained to understand and generate text."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+        "date": "2026-12-28T20:33:01+00:00",
+        "date_kind": "published",
+        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "02d6c344ab44",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Linux man-pages are no longer maintained due to lack of funding",
+    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+    "date": "2026-12-28T20:16:25+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 417,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Linux man-pages are no longer maintained due to lack of funding",
+        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+        "date": "2026-12-28T20:16:25+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 417
+      }
+    ]
+  },
+  {
+    "id": "e7917c8d8b0e",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+    "date": "2026-12-28T19:59:35+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+        "date": "2026-12-28T19:59:35+00:00",
+        "date_kind": "published",
+        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "78c7e71311c1",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "The Mind of a DeepSeek Engineer",
+    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+    "date": "2026-12-28T19:51:59+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 168,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "date": "2026-12-28T19:51:59+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 168
+      }
+    ]
+  },
+  {
+    "id": "cb9a7c87604f",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+    "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+    "date": "2026-12-28T19:41:10+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+        "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+        "date": "2026-12-28T19:41:10+00:00",
+        "date_kind": "published",
+        "summary": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c0e1b51178bc",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "What will enter the public domain in 2027?",
+    "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+    "date": "2026-12-28T19:39:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 202,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "What will enter the public domain in 2027?",
+        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "date": "2026-12-28T19:39:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 202
+      }
+    ]
+  },
+  {
+    "id": "a6bf98a4af2e",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Scientists turned fish cells into lasers",
+    "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+    "date": "2026-12-28T19:35:02+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Scientists turned fish cells into lasers",
+        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+        "date": "2026-12-28T19:35:02+00:00",
+        "date_kind": "published",
+        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0b04da3f0922",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "How Hinge is courting an AI-wary Gen Z",
+    "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+    "date": "2026-12-28T19:08:14+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "How Hinge is courting an AI-wary Gen Z",
+        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+        "date": "2026-12-28T19:08:14+00:00",
+        "date_kind": "published",
+        "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2f814d713f84",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "date": "2026-12-28T17:16:06+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+        "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+        "date": "2026-12-28T17:16:06+00:00",
+        "date_kind": "published",
+        "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "dd73c171005e",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Why zombie-ant corpses linger longer",
+    "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+    "date": "2026-12-28T17:05:07+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Why zombie-ant corpses linger longer",
+        "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+        "date": "2026-12-28T17:05:07+00:00",
+        "date_kind": "published",
+        "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "96210fe416a0",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Major breach of Ansible's official registry",
+    "url": "https://lava.security/blog/ansible-galaxy-compromise",
+    "date": "2026-12-28T17:00:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 380,
+    "section": "security",
+    "importance": 8,
+    "relevance": 8,
+    "score": 8.0,
+    "explanation": {
+      "headline": "Attacker compromises Ansible Galaxy registry using a zero-day vulnerability",
+      "what_happened": "An attacker exploited a zero-day vulnerability to compromise the production infrastructure of Ansible Galaxy. Red Hat confirmed the security incident, and the registry has been offline since December 26, 2026.",
+      "why_it_matters": "Infrastructure automation tools operate with high privileges and can affect thousands of servers at once. A compromised collection in this workflow can inherit those same high privileges and harm the whole system.",
+      "how_it_works": "Ansible Galaxy is a public registry where developers share automation code as collections and roles. An attacker can break into such a registry to distribute malicious updates hidden inside trusted code collections.",
+      "real_use": "This registry is used worldwide to automate data center and cloud infrastructure, including bare-metal servers, network devices, storage, and GPU clusters.",
+      "industry_impact": "The breach puts organizations at risk of running malicious updates through trusted automation workflows across the registry.",
+      "for_you": "As a student, you should check if any code you downloaded from Ansible Galaxy since December 7, 2026, has been altered by verifying its SHA-256 checksum or collection signature.",
+      "organisation": "Red Hat",
+      "event_date": "2026-12-26",
+      "terms": [
+        {
+          "term": "Zero-day vulnerability",
+          "meaning": "A software flaw that is unknown to the vendor and has no official fix yet."
+        },
+        {
+          "term": "SHA-256 checksum",
+          "meaning": "A cryptographic hash function that produces a unique value to verify file integrity."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Major breach of Ansible's official registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "date": "2026-12-28T17:00:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 380
+      }
+    ]
+  },
+  {
+    "id": "0848936bc048",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Start small, grow on evidence: how India's food entrepreneurs are building differently",
+    "url": "https://yourstory.com/2026/12/food-entrepreneurs-india-deliciae-caterspoint-cloud-kitchen-delivery-data",
+    "date": "2026-12-28T16:56:06+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Start small, grow on evidence: how India's food entrepreneurs are building differently",
+        "url": "https://yourstory.com/2026/12/food-entrepreneurs-india-deliciae-caterspoint-cloud-kitchen-delivery-data",
+        "date": "2026-12-28T16:56:06+00:00",
+        "date_kind": "published",
+        "summary": "Starting a restaurant used to begin with a lease. For food entrepreneurs in India, it now begins with orders and demand data",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f98df9590993",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Claymation with Three.js",
+    "url": "https://github.com/fournarin/claymation",
+    "date": "2026-12-28T16:52:49+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 516,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "date": "2026-12-28T16:52:49+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 516
+      }
+    ]
+  },
+  {
+    "id": "962cd67689a3",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Geoffrey Hinton wants open weights banned",
+    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+    "date": "2026-12-28T16:47:41+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 248,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Geoffrey Hinton says artificial intelligence needs strict tests and a ban on open weights",
+      "what_happened": "Geoffrey Hinton said that artificial intelligence could face a major disaster by 2027. He wants big companies to test models thoroughly before release and suggested banning open-weight models.",
+      "why_it_matters": "The debate highlights growing worries among experts about safety risks and lack of control over advanced artificial intelligence systems.",
+      "how_it_works": "Weights are the numbers that a neural network learns during training. Open-weight models let anyone download and run the trained system, which removes the high financial cost barrier of building one from scratch.",
+      "real_use": "This discussion applies to the safety policies and regulations governing large artificial intelligence models.",
+      "industry_impact": "Cloud providers and tech companies disagree on whether restricting open-weight models will improve safety or create dangerous monopolies.",
+      "for_you": "As a computer engineering student, you can study how neural network weights work and follow the ongoing debates on artificial intelligence safety policies.",
+      "organisation": "OpenAI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "weights",
+          "meaning": "The internal numerical parameters of an artificial intelligence model that determine its behavior and predictions."
+        },
+        {
+          "term": "neural networks",
+          "meaning": "Computer systems inspired by the human brain that learn to recognize patterns from data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Geoffrey Hinton wants open weights banned",
+        "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+        "date": "2026-12-28T16:47:41+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 248
+      }
+    ]
+  },
+  {
+    "id": "e31032ab48b7",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "6 ways to stick to your 2027 resolutions with Search",
+    "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+    "date": "2026-12-28T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.5,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "google-ai",
+        "source_name": "Google AI Blog",
+        "trust": "official",
+        "title": "6 ways to stick to your 2027 resolutions with Search",
+        "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+        "date": "2026-12-28T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Animation with varying color backgrounds and \"2027\". Instead of the 0 there are different products, one at a time, and a Google search bar over each product",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "95f229b3753b",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+    "date": "2026-12-28T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 6,
+    "relevance": 8,
+    "score": 7.3,
+    "explanation": {
+      "headline": "GitHub rebuilt its internal DNS architecture using PowerDNS and Excelsior",
+      "what_happened": "GitHub simplified its internal DNS architecture by replacing multiple independent systems with a single platform called Excelsior. The new stack consolidates recursive resolution and authoritative serving into PowerDNS products. It uses Lightning Stream and Azure Blob Storage to distribute state across hosts instead of traditional zone transfers.",
+      "why_it_matters": "The old system relied on three different DNS layers with complex handoffs, making failures hard to diagnose and changes difficult to manage. The new architecture reduces operational complexity and removes hidden failure points.",
+      "how_it_works": "DNS translates human-readable domain names into IP addresses using resolvers and authoritative servers. GitHub's old setup used Unbound for caching, NSD as an intermediary, and PowerDNS as a hidden primary. Excelsior standardizes the entire stack on PowerDNS and uses dnstap to shadow production queries for safe testing.",
+      "real_use": "This architecture is used for managing large-scale enterprise DNS infrastructure and edge networking. It helps maintain reliable and scalable name resolution across multiple data centers.",
+      "industry_impact": "Consolidating multiple DNS roles into a cohesive platform reduces system handoffs and improves observability.",
+      "for_you": "You can study how open source tools like PowerDNS and Lightning Stream handle state synchronization without traditional zone transfers. You can also explore query shadowing techniques to test production software safely.",
+      "organisation": "GitHub",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "DNS resolver",
+          "meaning": "A server that receives domain name queries from clients and finds the correct IP address by talking to other servers."
+        },
+        {
+          "term": "DNSSEC",
+          "meaning": "A security extension that adds cryptographic signatures to DNS records to ensure their authenticity."
+        }
+      ],
+      "resources": [
+        "https://github.com/PowerDNS/lightningstream",
+        "https://github.com/PowerDNS/simpleblob",
+        "https://github.com/PowerDNS/pdns"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "github-blog",
+        "source_name": "GitHub Blog",
+        "trust": "official",
+        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+        "date": "2026-12-28T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9bb01c7d0ad7",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-28T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-28T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2b67eb4e3fcd",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "date": "2026-12-28T15:46:39+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+        "date": "2026-12-28T15:46:39+00:00",
+        "date_kind": "published",
+        "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9a65998e9f35",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Mistral AI discloses breach, asks users to rotate credentials",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "date": "2026-12-28T15:45:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 135,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "date": "2026-12-28T15:45:22+00:00",
+        "date_kind": "published",
+        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
+        "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Mistral AI discloses breach, asks users to rotate credentials",
+        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "date": "2026-12-28T18:06:20+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 135
+      }
+    ]
+  },
+  {
+    "id": "f6f891e31af9",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Magic the Gathering and D&D staff have unionized",
+    "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+    "date": "2026-12-28T15:43:25+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 263,
+    "section": "business",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Magic the Gathering and D&D staff have unionized",
+        "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
+        "date": "2026-12-28T15:43:25+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 263
+      }
+    ]
+  },
+  {
+    "id": "57e0a14b9061",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "QBasically",
+    "url": "https://www.qbasically.com/",
+    "date": "2026-12-28T15:40:59+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 193,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "QBasically",
+        "url": "https://www.qbasically.com/",
+        "date": "2026-12-28T15:40:59+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 193
+      }
+    ]
+  },
+  {
+    "id": "add311c02013",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Brain-Like Computing Is Coming to Consumers in 2027",
+    "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+    "date": "2026-12-28T15:00:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "Neuromorphic chips bring brain-like AI and low power to consumer devices in 2027",
+      "what_happened": "Neuromorphic computing chips are moving from research into consumer products. Companies like Joya Design, Aaroh Labs, and Onsor Technologies plan to release smart baby monitors, smoke detectors, and health wearables using these chips in 2027.",
+      "why_it_matters": "These chips run AI locally on small devices with very low power use and high battery life, avoiding the need for cloud data centers.",
+      "how_it_works": "Neuromorphic chips use spiking neural networks where computation happens only when triggered by sensor events. Short electrical spikes travel between artificial synapses and neurons, changing internal weights until a threshold is reached and the synapse fires.",
+      "real_use": "Used in smart baby monitors to identify cries, smoke detectors with radar for fire rescue, and medical glasses that predict epileptic seizures.",
+      "industry_impact": "This trend brings AI inference outside data centers into edge devices, aiming to reach a billion devices by 2030.",
+      "for_you": "You can look into edge AI development by using standard frameworks like TensorFlow and PyTorch that companies now support for their neuromorphic hardware.",
+      "organisation": "Innatera",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Neuromorphic chips",
+          "meaning": "Hardware processors that draw inspiration from the brain's wiring to compute with low energy using spiking signals."
+        },
+        {
+          "term": "Spiking neural networks",
+          "meaning": "Artificial intelligence algorithms that compute using discrete spikes of data rather than continuous values."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+        "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+        "date": "2026-12-28T15:00:03+00:00",
+        "date_kind": "published",
+        "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir , former vice president of global research operations at neuromorphic-computing startup SynSense and founder of LexChip . “At the moment, there is…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "43df7272ba34",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-28T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-28T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0f6ab44ee17a",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Microsoft to disable Exchange Online basic auth by default in January",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+    "date": "2026-12-28T14:39:18+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Microsoft to disable Exchange Online basic auth by default in January",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+        "date": "2026-12-28T14:39:18+00:00",
+        "date_kind": "published",
+        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8f818e8b8bf8",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
+    "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/",
+    "date": "2026-12-28T14:18:34+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "MeitY questions Meta over automated content removal on Facebook and Instagram",
+      "what_happened": "The Ministry of Electronics and Information Technology questioned Meta about the large-scale removal of content on Facebook and Instagram. The ministry asked Meta to set a timeline for corrective measures due to its reliance on automated moderation systems.",
+      "why_it_matters": "This matters because government oversight on content removal impacts how billions of users share information and how platforms manage legal compliance.",
+      "how_it_works": "Automated moderation systems use algorithms to scan and block posts at scale based on predefined rules and local laws. When these systems fail, they often remove lawful content or miss harmful material because machines struggle with context.",
+      "real_use": "This technology is used by social media platforms to filter millions of posts automatically.",
+      "industry_impact": "Social media companies face increased pressure from governments to improve the accuracy of their automated moderation systems.",
+      "for_you": "As a computer engineering student, you can study how automated moderation algorithms work and explore ways to reduce false positives in content filtering systems.",
+      "organisation": "MeitY",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "automated moderation systems",
+          "meaning": "Software tools that use rules or machine learning to automatically review, flag, or remove online content without human intervention."
+        },
+        {
+          "term": "content restrictions",
+          "meaning": "The blocking or removal of posts and media on online platforms to comply with laws or company policies."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
+        "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/",
+        "date": "2026-12-28T14:18:34+00:00",
+        "date_kind": "published",
+        "summary": "Update | December 28, 20:00 IST The Ministry of Electronics and Information Technology (MeitY) has reportedly raised concerns with Meta…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cdfb1810c844",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Energy storage had a big 2026. Its future looks even brighter.",
+    "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+    "date": "2026-12-28T14:04:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Energy storage installations grew in 2026 with new battery technologies",
+      "what_happened": "Global energy storage capacity grew significantly in 2026. While lithium-ion batteries still hold the lead, new alternatives like sodium-ion and iron-air are starting to emerge.",
+      "why_it_matters": "New storage chemistries can provide power for dozens of hours, addressing the time limits of current lithium-ion systems.",
+      "how_it_works": "In a flow battery, key compounds are dissolved in liquids held in tanks and pumped into a transfer cell where ions move across a membrane. In an iron-air or sodium-ion battery, ions flow through an electrolyte separating two metal electrodes to produce electricity.",
+      "real_use": "These long-duration energy storage systems are used to store power for the electrical grid and support data centers.",
+      "industry_impact": "Cost-competitive, long-duration energy storage will open new regions to renewable energy and transform the power grid.",
+      "for_you": "You can follow startups like Moonwatt, Peak Energy, and Ore Energy to learn about hardware design and battery management systems.",
+      "organisation": "Benchmark Minerals",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Lithium-ion",
+          "meaning": "A type of rechargeable battery where lithium ions move from the negative electrode to the positive electrode during discharge."
+        },
+        {
+          "term": "Flow battery",
+          "meaning": "A type of rechargeable battery where energy is stored in liquid solutions contained in external tanks."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Energy storage had a big 2026. Its future looks even brighter.",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+        "date": "2026-12-28T14:04:00+00:00",
+        "date_kind": "published",
+        "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "77ec1b94f2cc",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+    "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+    "date": "2026-12-28T14:00:34+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+        "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+        "date": "2026-12-28T14:00:34+00:00",
+        "date_kind": "published",
+        "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "db9343964e10",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+    "date": "2026-12-28T14:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+        "date": "2026-12-28T14:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "339e2a1b2e65",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "OpenSSH 10.7",
+    "url": "https://www.openssh.org/releasenotes.html",
+    "date": "2026-12-28T13:41:43+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 475,
+    "section": "security",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "OpenSSH 10.7",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "date": "2026-12-28T13:41:43+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 475
+      }
+    ]
+  },
+  {
+    "id": "11d9917ced46",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Microsoft Teams now lets admins block custom file extensions",
+    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+    "date": "2026-12-28T13:28:56+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Microsoft Teams now lets admins block custom file extensions",
+        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
+        "date": "2026-12-28T13:28:56+00:00",
+        "date_kind": "published",
+        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d254eee2ad97",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+    "date": "2026-12-28T13:07:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 260,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Researchers hack Starlink User Terminal over local network without physical access",
+      "what_happened": "Researchers bypassed security protections on the Starlink User Terminal using a full-chain exploit. The attack requires only local network access instead of physical access to the dish.",
+      "why_it_matters": "The Starlink User Terminal is a key security boundary that protects the satellite network from attacks. Finding vulnerabilities in it helps improve the security of global internet infrastructure.",
+      "how_it_works": "Researchers dumped firmware from the device storage and found a remote code execution vulnerability. They developed new exploitation techniques for the memory allocator, bypassed system protections, and used a kernel vulnerability to escape the software sandbox.",
+      "real_use": "This research is presented at a congress event to demonstrate security vulnerabilities and discuss mitigations deployed by the manufacturer.",
+      "industry_impact": "This shows that satellite user terminals can face remote software attacks even when hardware protections are present.",
+      "for_you": "You can study how firmware analysis, memory allocators, and kernel exploits work in low-level system security.",
+      "organisation": "SpaceX",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Firmware",
+          "meaning": "Permanent software programmed into a read-only memory of a hardware device."
+        },
+        {
+          "term": "Sandbox",
+          "meaning": "A security mechanism for separating running programs to prevent harmful actions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+        "date": "2026-12-28T13:07:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 260
+      }
+    ]
+  },
+  {
+    "id": "e6dde0f045f2",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "2026 was the year that AI changed security forever",
+    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+    "date": "2026-12-28T13:00:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "date": "2026-12-28T13:00:38+00:00",
+        "date_kind": "published",
+        "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "dbc70f07cbe1",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "I’m ready to hand my inbox over to AI",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+    "date": "2026-12-28T13:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "I’m ready to hand my inbox over to AI",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+        "date": "2026-12-28T13:00:00+00:00",
+        "date_kind": "published",
+        "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e48c850cb42b",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "FastAPI now supports MCP (powered by FastMCP)",
+    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+    "date": "2026-12-28T12:43:26+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 178,
+    "section": "developer",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "FastAPI now supports MCP to let AI applications use server tools",
+      "what_happened": "FastAPI added support for the Model Context Protocol, powered by FastMCP. Developers can now add an MCP server to their FastAPI application to expose Python functions as tools.",
+      "why_it_matters": "It lets AI assistants like ChatGPT or Claude directly discover and call tools provided by your backend application.",
+      "how_it_works": "The framework creates an MCP server endpoint at a specific path. A decorator called @mcp.tool makes a function available as a tool, using the function's docstring and type annotations to describe its arguments.",
+      "real_use": "You can turn an online store function that checks stock into a tool that an AI assistant can call to answer user questions.",
+      "industry_impact": "This integration bridges traditional web APIs with AI coding agents by standardizing how tools are shared and called.",
+      "for_you": "You can try this by installing FastAPI with the mcp extra, creating a tool with the decorator, and running it with the development server.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Model Context Protocol",
+          "meaning": "A protocol that lets AI applications discover and use tools provided by a server."
+        },
+        {
+          "term": "Decorator",
+          "meaning": "A design pattern in Python used to modify or annotate functions and methods."
+        }
+      ],
+      "resources": [
+        "https://github.com/fastapi/fastapi"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "FastAPI now supports MCP (powered by FastMCP)",
+        "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+        "date": "2026-12-28T12:43:26+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 178
+      }
+    ]
+  },
+  {
+    "id": "0a625ed28962",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "SomebodyGPT – Humans Replace AI",
+    "url": "https://somebodygpt.com/",
+    "date": "2026-12-28T12:39:41+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 371,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "SomebodyGPT – Humans Replace AI",
+        "url": "https://somebodygpt.com/",
+        "date": "2026-12-28T12:39:41+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 371
+      }
+    ]
+  },
+  {
+    "id": "633996399130",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Anthropic is stealing researchers' work and banning their accounts?",
+    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+    "date": "2026-12-28T12:36:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1702,
+    "section": "business",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic is stealing researchers' work and banning their accounts?",
+        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+        "date": "2026-12-28T12:36:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 1702
+      }
+    ]
+  },
+  {
+    "id": "b8c73726bd7e",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-28T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.9,
+    "explanation": {
+      "headline": "CISA adds 3 actively exploited Security flaws to its catalog",
+      "what_happened": "CISA added 3 new vulnerabilities to its Known Exploited Vulnerabilities catalog. This update follows evidence that attackers are actively using these flaws.",
+      "why_it_matters": "These types of vulnerabilities pose serious risks and are frequently used by malicious actors to attack systems.",
+      "how_it_works": "A vulnerability is a weakness in a system that can be exploited by threat actors to compromise security. Agencies use catalog lists to prioritize rapid software updates and patches for high-risk flaws.",
+      "real_use": "Federal Civilian Executive Branch agencies use the catalog to prioritize fixing high-risk security flaws on public assets.",
+      "industry_impact": "CISA encourages all organizations to adopt risk-based vulnerability management and prioritize fixes for catalog vulnerabilities.",
+      "for_you": "You can review the catalog entries to understand common security flaws and study how threat actors exploit software weaknesses.",
+      "organisation": "CISA",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A weakness in a system that can be exploited by an attacker to compromise its security."
+        },
+        {
+          "term": "Attack vector",
+          "meaning": "A path or means by which a hacker gains access to a computer or network to deliver a payload."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "cisa",
+        "source_name": "CISA Advisories",
+        "trust": "official",
+        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+        "date": "2026-12-28T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7c3ef747efc8",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+    "date": "2026-12-28T11:09:37+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 375,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 2,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+        "date": "2026-12-28T11:09:37+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 375
+      }
+    ]
+  },
+  {
+    "id": "6e80f801f841",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+    "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+    "date": "2026-12-28T11:07:42+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 171,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "date": "2026-12-28T11:07:42+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 171
+      }
+    ]
+  },
+  {
+    "id": "08b4f306ace5",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "NetHack 5.0.1",
+    "url": "https://www.nethack.org/common/index.html",
+    "date": "2026-12-28T09:21:31+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 215,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "NetHack 5.0.1",
+        "url": "https://www.nethack.org/common/index.html",
+        "date": "2026-12-28T09:21:31+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 215
+      }
+    ]
+  },
+  {
+    "id": "05453cb05636",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Joining Thinking Machines",
+    "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+    "date": "2026-12-28T08:42:48+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 188,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Joining Thinking Machines",
+        "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+        "date": "2026-12-28T08:42:48+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 188
+      }
+    ]
+  },
+  {
+    "id": "2ddc79d48756",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Playing chess with Astra and Fable",
+    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+    "date": "2026-12-28T08:31:20+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 176,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Playing chess with Astra and Fable",
+        "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+        "date": "2026-12-28T08:31:20+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 176
+      }
+    ]
+  },
+  {
+    "id": "174aae3fd9be",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "US launches airstrikes on Cuba",
+    "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+    "date": "2026-12-28T07:39:31+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 790,
+    "section": "other",
+    "importance": 9,
+    "relevance": 1,
+    "score": 5.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "US launches airstrikes on Cuba",
+        "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+        "date": "2026-12-28T07:39:31+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 790
+      }
+    ]
+  },
+  {
+    "id": "2064b5f287e0",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "url": "https://echo.ls/smb1-ace/",
+    "date": "2026-12-28T00:21:13+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 110,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+        "url": "https://echo.ls/smb1-ace/",
+        "date": "2026-12-28T00:21:13+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 110
+      }
+    ]
+  },
+  {
+    "id": "d838d3f979b0",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+    "url": "https://arxiv.org/abs/2612.40160",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+        "url": "https://arxiv.org/abs/2612.40160",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation. However, these products are known to degrade substantially in regions with coverage gaps and complex mountainous terrain, including large swaths of California and the…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "aa6c7e4fbff3",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+    "url": "https://arxiv.org/abs/2612.38166",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
+        "url": "https://arxiv.org/abs/2612.38166",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "39ec0306efa8",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+    "url": "https://arxiv.org/abs/2612.27322",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
+        "url": "https://arxiv.org/abs/2612.27322",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "0675efea872e",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+    "url": "https://arxiv.org/abs/2612.40950",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
+        "url": "https://arxiv.org/abs/2612.40950",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "bf755bb25356",
+    "first_seen": "2026-12-28T23:02:21.751845+00:00",
+    "headline": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+    "url": "https://arxiv.org/abs/2612.32646",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
+        "url": "https://arxiv.org/abs/2612.32646",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it,…",
+        "popularity": 3
+      }
+    ]
+  }
+]

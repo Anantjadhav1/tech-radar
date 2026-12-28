@@ -1,5 +1,89 @@
 [
   {
+    "id": "f59d3e81c327",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Anthropic removes Claude app system scanner after privacy backlash",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+    "date": "2026-12-28T15:23:54+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 2791,
+    "section": "security",
+    "importance": 8,
+    "relevance": 8,
+    "score": 8.0,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "date": "2026-12-28T02:32:15+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 2791
+      },
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Anthropic removes Claude app system scanner after privacy backlash",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+        "date": "2026-12-28T15:23:54+00:00",
+        "date_kind": "published",
+        "summary": "Anthropic has disabled a device-fingerprinting mechanism in Claude Desktop for Windows and macOS after a researcher uncovered an extensive data-collection module called Umber Finch. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "110f946ab93c",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Big scientific publisher down for five days due to cybersecurity incident",
+    "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+    "date": "2026-12-28T15:13:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 226,
+    "section": "security",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "url": "https://it.arizona.edu/incident",
+        "date": "2026-12-28T03:45:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 226
+      },
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Big scientific publisher down for five days due to cybersecurity incident",
+        "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+        "date": "2026-12-28T15:13:05+00:00",
+        "date_kind": "published",
+        "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "bc775a14554a",
     "first_seen": "2026-12-28T12:32:54.876925+00:00",
     "headline": "The year AI broke our faith in the written world",
@@ -328,7 +412,7 @@
     "date": "2026-12-28T10:49:57+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 445,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -347,7 +431,7 @@
         "date": "2026-12-28T10:49:57+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 445
       }
     ]
   },
@@ -358,12 +442,12 @@
     "url": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
     "date": "2026-12-28T10:12:05+00:00",
     "date_kind": "published",
-    "support": "single",
+    "support": "multiple",
     "popularity": 0,
     "section": "business",
     "importance": 3,
     "relevance": 4,
-    "score": 3.4,
+    "score": 3.9,
     "explanation": {},
     "basis": "",
     "checked_by": "",
@@ -378,6 +462,17 @@
         "date": "2026-12-28T10:12:05+00:00",
         "date_kind": "published",
         "summary": "Gurugram-based homecare startup KleeNest has secured $2.4 million in a funding round led by Sharrp Ventures, the investment arm of the Mariwala family. Existing investor Sauce also participated in the round. The proceeds will be deployed towards strengthening the company's brand presence, research and development, product innovation, widening its product portfolio and expanding its operational capabilities, KleeNest said in a press release. Founded in 2022 by Sumit Batra and Jatin Mahendru, KleeNest develops plant-based cleaning and fabric care products, targeting consumers seeking…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "KleeNest Raises $2.4 Mn To Expand Homecare Portfolio",
+        "url": "https://inc42.com/buzz/kleenest-raised-2-4-mn-to-expand-homecare-portfolio/",
+        "date": "2026-12-28T12:39:12+00:00",
+        "date_kind": "published",
+        "summary": "Gurugram-based startup KleeNest, which sells home and fabric care products, has raised $2.4 Mn (about ₹26 Cr) in a seed…",
         "popularity": 0
       }
     ]
@@ -1024,7 +1119,7 @@
     "date": "2026-12-28T04:39:26+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 111,
+    "popularity": 158,
     "section": "inventions",
     "importance": 3,
     "relevance": 4,
@@ -1043,7 +1138,7 @@
         "date": "2026-12-28T04:39:26+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 111
+        "popularity": 158
       }
     ]
   },
@@ -1079,37 +1174,6 @@
     ]
   },
   {
-    "id": "110f946ab93c",
-    "first_seen": "2026-12-28T12:32:54.876925+00:00",
-    "headline": "University of Arizona Systems Down After Cybersecurity Incident",
-    "url": "https://it.arizona.edu/incident",
-    "date": "2026-12-28T03:45:35+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 121,
-    "section": "security",
-    "importance": 5,
-    "relevance": 4,
-    "score": 4.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "University of Arizona Systems Down After Cybersecurity Incident",
-        "url": "https://it.arizona.edu/incident",
-        "date": "2026-12-28T03:45:35+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 121
-      }
-    ]
-  },
-  {
     "id": "248863c676dd",
     "first_seen": "2026-12-28T12:32:54.876925+00:00",
     "headline": "Writing Leads to Thinking",
@@ -1117,7 +1181,7 @@
     "date": "2026-12-28T02:59:06+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 500,
+    "popularity": 790,
     "section": "other",
     "importance": 2,
     "relevance": 3,
@@ -1136,7 +1200,7 @@
         "date": "2026-12-28T02:59:06+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 500
+        "popularity": 790
       }
     ]
   },
@@ -1148,7 +1212,7 @@
     "date": "2026-12-28T02:42:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 104,
+    "popularity": 142,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -1167,38 +1231,7 @@
         "date": "2026-12-28T02:42:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 104
-      }
-    ]
-  },
-  {
-    "id": "f59d3e81c327",
-    "first_seen": "2026-12-28T12:32:54.876925+00:00",
-    "headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-    "date": "2026-12-28T02:32:15+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 1705,
-    "section": "security",
-    "importance": 8,
-    "relevance": 8,
-    "score": 8.0,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-        "date": "2026-12-28T02:32:15+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 1705
+        "popularity": 142
       }
     ]
   },
@@ -1324,7 +1357,7 @@
     "date": "2026-12-28T01:49:16+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 126,
+    "popularity": 161,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1343,7 +1376,7 @@
         "date": "2026-12-28T01:49:16+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 126
+        "popularity": 161
       }
     ]
   },
@@ -1355,7 +1388,7 @@
     "date": "2026-12-28T01:08:01+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 178,
+    "popularity": 220,
     "section": "developer",
     "importance": 2,
     "relevance": 3,
@@ -1374,7 +1407,7 @@
         "date": "2026-12-28T01:08:01+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 178
+        "popularity": 220
       }
     ]
   },
@@ -1386,7 +1419,7 @@
     "date": "2026-12-28T00:56:44+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 575,
+    "popularity": 738,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -1429,7 +1462,7 @@
         "date": "2026-12-28T00:56:44+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 575
+        "popularity": 738
       }
     ]
   },
@@ -1441,7 +1474,7 @@
     "date": "2026-12-28T00:46:43+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 172,
+    "popularity": 242,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -1460,7 +1493,7 @@
         "date": "2026-12-28T00:46:43+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 172
+        "popularity": 242
       }
     ]
   },
@@ -1472,7 +1505,7 @@
     "date": "2026-12-28T00:19:36+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 149,
+    "popularity": 180,
     "section": "ai",
     "importance": 2,
     "relevance": 2,
@@ -1491,7 +1524,7 @@
         "date": "2026-12-28T00:19:36+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 149
+        "popularity": 180
       }
     ]
   },
@@ -1503,7 +1536,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 15,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1546,7 +1579,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
-        "popularity": 13
+        "popularity": 15
       }
     ]
   },
@@ -1558,7 +1591,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 11,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1577,7 +1610,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution…",
-        "popularity": 9
+        "popularity": 11
       }
     ]
   },
@@ -1589,7 +1622,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1608,7 +1641,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions,…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -1620,7 +1653,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1639,7 +1672,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the…",
-        "popularity": 1
+        "popularity": 3
       }
     ]
   },
@@ -1713,7 +1746,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 11,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1756,7 +1789,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with…",
-        "popularity": 5
+        "popularity": 11
       }
     ]
   },
@@ -1768,7 +1801,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1787,7 +1820,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic…",
-        "popularity": 11
+        "popularity": 13
       }
     ]
   },
@@ -1799,7 +1832,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1842,7 +1875,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -1885,7 +1918,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1904,7 +1937,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1916,7 +1949,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1935,7 +1968,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1947,7 +1980,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 28,
+    "popularity": 30,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1966,7 +1999,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and…",
-        "popularity": 28
+        "popularity": 30
       }
     ]
   },
@@ -1978,7 +2011,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 73,
+    "popularity": 84,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2022,7 +2055,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
-        "popularity": 73
+        "popularity": 84
       }
     ]
   },
@@ -2034,7 +2067,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 50,
+    "popularity": 52,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2053,7 +2086,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces…",
-        "popularity": 50
+        "popularity": 52
       }
     ]
   },
@@ -2096,7 +2129,7 @@
     "date": "2026-12-27T23:05:55+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 470,
+    "popularity": 583,
     "section": "ai",
     "importance": 6,
     "relevance": 5,
@@ -2147,7 +2180,7 @@
         "date": "2026-12-27T23:05:55+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 470
+        "popularity": 583
       }
     ]
   },
@@ -2158,12 +2191,12 @@
     "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
     "date": "2026-12-27T22:15:00+00:00",
     "date_kind": "published",
-    "support": "single",
+    "support": "multiple",
     "popularity": 0,
     "section": "business",
     "importance": 7,
     "relevance": 4,
-    "score": 5.8,
+    "score": 6.3,
     "explanation": {
       "headline": "Donald Trump warns that new chip export controls make Taiwan attack inevitable",
       "what_happened": "President Donald Trump sent a message to congressional Republicans warning that a new chip export bill could lead to World War III. He stated that the legislation makes an attack on Taiwan by China inevitable.",
@@ -2199,6 +2232,17 @@
         "date": "2026-12-27T22:15:00+00:00",
         "date_kind": "published",
         "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "popularity": 0
+      },
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "date": "2026-12-28T15:13:10+00:00",
+        "date_kind": "published",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
         "popularity": 0
       }
     ]

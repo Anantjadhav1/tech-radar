@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-28T12:32:54.876925+00:00",
+  "finished": "2026-12-28T23:02:21.751845+00:00",
   "window_hours": 24,
-  "recent_articles": 84,
-  "new_stories": 52,
+  "recent_articles": 124,
+  "new_stories": 58,
   "projects": {
     "ok": true,
     "error": "",
@@ -23,7 +23,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "deepmind",
@@ -31,7 +31,7 @@
       "ok": true,
       "error": "",
       "found": 100,
-      "recent": 1
+      "recent": 0
     },
     {
       "id": "microsoft-research",
@@ -71,7 +71,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "python",
@@ -95,7 +95,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "techcrunch",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 8
+      "recent": 9
     },
     {
       "id": "the-verge",
@@ -111,7 +111,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 4
+      "recent": 8
     },
     {
       "id": "ars-technica",
@@ -119,7 +119,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 1
+      "recent": 7
     },
     {
       "id": "mit-tech-review",
@@ -135,7 +135,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "bleeping-computer",
@@ -143,7 +143,7 @@
       "ok": true,
       "error": "",
       "found": 15,
-      "recent": 3
+      "recent": 8
     },
     {
       "id": "inc42",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 9
+      "recent": 10
     },
     {
       "id": "yourstory",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 12
+      "recent": 13
     },
     {
       "id": "entrackr",
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 52,
-      "recent": 22
+      "found": 48,
+      "recent": 36
     },
     {
       "id": "hf-papers",
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 16
+      "recent": 21
     }
   ]
 }
