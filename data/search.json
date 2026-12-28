@@ -1,5 +1,54 @@
 [
   {
+    "id": "aebb02d0dcc9",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+    "organisation": "Lam Research"
+  },
+  {
+    "id": "300875efd943",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Indian startups shift hiring focus to AI skills and profitability in 2027",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "a779602c76c2",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "CERT-In warns of active security flaws in Apple devices",
+    "organisation": "CERT-In"
+  },
+  {
+    "id": "b320d6fc24c8",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "RBI revokes 8 NBFC licences due to rising digital lending fraud",
+    "organisation": "RBI"
+  },
+  {
+    "id": "c5533bdcebe6",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "India treats generative AI developers as service providers instead of intermediaries",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "05bb2b0cac04",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Axis Bank and other Indian lenders face recent cyberattacks",
+    "organisation": "Axis Bank"
+  },
+  {
+    "id": "fab8d720cd3b",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Amazon, Google and Infosys lead H-1B visa approvals in FY26",
+    "organisation": "NFAP"
+  },
+  {
     "id": "4ea5e33c294e",
     "day": "2026-12-28",
     "section": "business",
@@ -14,18 +63,39 @@
     "organisation": ""
   },
   {
-    "id": "1d59e221e213",
-    "day": "2026-12-28",
-    "section": "ai",
-    "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
-    "organisation": "Anthropic"
-  },
-  {
     "id": "60594d75e255",
     "day": "2026-12-28",
     "section": "ai",
     "headline": "SteerGen helps LLM agents avoid errors by giving corrective feedback",
     "organisation": ""
+  },
+  {
+    "id": "8e9aba9c085f",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Basil 1B is a new reasoning diffusion language model built efficiently",
+    "organisation": ""
+  },
+  {
+    "id": "8b87c8734cb7",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "NumericBridge fixes numerical errors when moving AI models between GPUs and NPUs",
+    "organisation": ""
+  },
+  {
+    "id": "8ce1bc39132a",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one native MLLM",
+    "organisation": ""
+  },
+  {
+    "id": "1d59e221e213",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
+    "organisation": "Anthropic"
   },
   {
     "id": "4d1c6e8a2822",

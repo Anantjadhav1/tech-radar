@@ -1,5 +1,1208 @@
 [
   {
+    "id": "bc775a14554a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "The year AI broke our faith in the written world",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "date": "2026-12-28T12:30:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "date": "2026-12-28T12:30:00+00:00",
+        "date_kind": "published",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d24381e8fd03",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Academic publishing giant Springer Nature hit by cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "date": "2026-12-28T12:23:41+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "date": "2026-12-28T12:23:41+00:00",
+        "date_kind": "published",
+        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "aebb02d0dcc9",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+    "url": "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant",
+    "date": "2026-12-28T12:09:50+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+      "what_happened": "Lam Research secured Special Economic Zone approval for a manufacturing plant in Doddaballapura, Karnataka. The 29.69-hectare zone will support the production of high-purity silicon components for semiconductor equipment.",
+      "why_it_matters": "This project targets the upstream part of the chip supply chain, helping India localise equipment and materials for semiconductor manufacturing.",
+      "how_it_works": "Semiconductor manufacturing relies on processes like etching and physical vapour deposition to shape silicon wafers. High-purity silicon components such as rings and electrodes help equipment control these chemical and physical processes while limiting contamination.",
+      "real_use": "The plant will manufacture precision silicon components used in semiconductor manufacturing equipment.",
+      "industry_impact": "India is working to localise equipment and materials through initiatives like Semicon 2.0, with multiple global firms investing in local manufacturing and training.",
+      "for_you": "As a computer engineering student, you can watch the growth of local semiconductor supply chains and hardware manufacturing jobs in India.",
+      "organisation": "Lam Research",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "SEZ",
+          "meaning": "A Special Economic Zone is a designated area with business and trade laws that are different from the rest of the country to encourage economic growth."
+        },
+        {
+          "term": "Physical vapour deposition",
+          "meaning": "Physical vapour deposition is a process used to deposit thin films of material onto a substrate."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+        "url": "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant",
+        "date": "2026-12-28T12:09:50+00:00",
+        "date_kind": "published",
+        "summary": "The 29.69-hectare zone in Doddaballapura will support Lam Research India’s planned production of high-purity silicon components used in semiconductor manufacturing equipment.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "300875efd943",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+    "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+    "date": "2026-12-28T12:05:12+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Indian startups shift hiring focus to AI skills and profitability in 2027",
+      "what_happened": "Indian startups are changing how they hire in 2027 by focusing more on profitability and specific business needs rather than rapid headcount growth. While 54% of founders used AI to automate work, only 10% laid off staff and 74% plan to expand their teams.",
+      "why_it_matters": "Startups want to reach profitability and prepare for public listings instead of building large teams in advance. This shifts hiring demand away from routine tasks toward specialized technology roles.",
+      "how_it_works": "Companies use artificial intelligence to automate routine coding and manual testing so smaller teams can handle larger workloads. Software engineers now focus on system architecture, AI integration, and security instead of repetitive entry-level programming tasks.",
+      "real_use": "Startups use this approach to scale software products and manage operations with fewer engineers while increasing demand for logistics and sales roles.",
+      "industry_impact": "The employment pyramid is flattening as AI automates routine tasks and reduces entry-level coding jobs.",
+      "for_you": "You should build expertise in AI integration, architecture, and security to match what growing startups look for.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that typically require human intelligence such as reasoning and automation."
+        },
+        {
+          "term": "Deeptech",
+          "meaning": "Companies founded on substantial scientific advances or high engineering innovation."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+        "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+        "date": "2026-12-28T12:05:12+00:00",
+        "date_kind": "published",
+        "summary": "India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "703790091724",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Startup news and updates: daily roundup (December 28, 2026)",
+    "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-28-2026",
+    "date": "2026-12-28T12:00:47+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 1,
+    "relevance": 4,
+    "score": 2.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Startup news and updates: daily roundup (December 28, 2026)",
+        "url": "https://yourstory.com/2026/12/startup-news-and-updates-daily-roundup-december-28-2026",
+        "date": "2026-12-28T12:00:47+00:00",
+        "date_kind": "published",
+        "summary": "YourStory presents the daily news roundup from the Indian startup ecosystem and beyond. Here’s the roundup for Monday, December 28, 2026.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4ecf6ffa8149",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "TV Technica: Our picks for best 2026 shows",
+    "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+    "date": "2026-12-28T12:00:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "TV Technica: Our picks for best 2026 shows",
+        "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+        "date": "2026-12-28T12:00:05+00:00",
+        "date_kind": "published",
+        "summary": "Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "faa6d0fcced5",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "The Pixel Tag is almost the best Android tracker around",
+    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "date": "2026-12-28T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "date": "2026-12-28T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "aa59955d0dba",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "The AI race to where?",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+    "date": "2026-12-28T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The AI race to where?",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+        "date": "2026-12-28T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e383470d0bca",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
+    "url": "https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/",
+    "date": "2026-12-28T11:56:16+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
+        "url": "https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/",
+        "date": "2026-12-28T11:56:16+00:00",
+        "date_kind": "published",
+        "summary": "WhatsApp users in Europe can exchange messages with people on participating rival apps even without downloading these apps themselves. On…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6b9745b48d4f",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "I Give Up on Games",
+    "url": "https://ivysly.com/blog/i-give-up-on-games",
+    "date": "2026-12-28T10:49:57+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 159,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "I Give Up on Games",
+        "url": "https://ivysly.com/blog/i-give-up-on-games",
+        "date": "2026-12-28T10:49:57+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 159
+      }
+    ]
+  },
+  {
+    "id": "8c4c0c96382f",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+    "url": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
+    "date": "2026-12-28T10:12:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Homecare startup KleeNest raises $2.4 Mn led by Sharrp Ventures",
+        "url": "https://entrackr.com/snippets/homecare-startup-kleenest-raises-24-mn-led-by-sharrp-ventures-12956941",
+        "date": "2026-12-28T10:12:05+00:00",
+        "date_kind": "published",
+        "summary": "Gurugram-based homecare startup KleeNest has secured $2.4 million in a funding round led by Sharrp Ventures, the investment arm of the Mariwala family. Existing investor Sauce also participated in the round. The proceeds will be deployed towards strengthening the company's brand presence, research and development, product innovation, widening its product portfolio and expanding its operational capabilities, KleeNest said in a press release. Founded in 2022 by Sumit Batra and Jatin Mahendru, KleeNest develops plant-based cleaning and fabric care products, targeting consumers seeking…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a779602c76c2",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Apple flaw being actively exploited, says CERT-In",
+    "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
+    "date": "2026-12-28T10:00:15+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "CERT-In warns of active security flaws in Apple devices",
+      "what_happened": "Cert-In warned that a vulnerability in Apple products is being actively exploited. The agency asked users to install the latest software updates.",
+      "why_it_matters": "An attacker can run malicious code, steal sensitive information, and bypass security restrictions if they exploit these flaws.",
+      "how_it_works": "The vulnerabilities happen due to improper handling of SQLite databases, improper state management, and improper certificate validation. An attacker can trick a user into visiting a specially crafted webpage to run the exploit.",
+      "real_use": "This flaw can be used by attackers to target iPhones, iPads, Macs, and other Apple devices.",
+      "industry_impact": "This advisory highlights the critical need for regular software updates and patch management in consumer and enterprise hardware ecosystems.",
+      "for_you": "You should check your Apple devices and update them to iOS and iPadOS 27.3.1 or newer to stay secure.",
+      "organisation": "CERT-In",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A weakness in a system that can be exploited by a threat actor to perform unauthorized actions."
+        },
+        {
+          "term": "SQLite",
+          "meaning": "A C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Apple flaw being actively exploited, says CERT-In",
+        "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
+        "date": "2026-12-28T10:00:15+00:00",
+        "date_kind": "published",
+        "summary": "The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency's December 21 advisory, need a newer update.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "32ecd566e890",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "This invisible light could make indoor air safer",
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "date": "2026-12-28T10:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "mit-tech-review",
+        "source_name": "MIT Technology Review",
+        "trust": "media",
+        "title": "This invisible light could make indoor air safer",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "date": "2026-12-28T10:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b99f8b1c6087",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "What’s next in space for 2027",
+    "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+    "date": "2026-12-28T10:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "mit-tech-review",
+        "source_name": "MIT Technology Review",
+        "trust": "media",
+        "title": "What’s next in space for 2027",
+        "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+        "date": "2026-12-28T10:00:00+00:00",
+        "date_kind": "published",
+        "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b320d6fc24c8",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+    "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+    "date": "2026-12-28T09:13:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "RBI revokes 8 NBFC licences due to rising digital lending fraud",
+      "what_happened": "The Reserve Bank of India cancelled the licences of eight non-banking financial companies due to rule violations and fraud. Finance Minister Nirmala Sitharaman stated that complaints against digital lending apps rose sharply during the fiscal year. The government and other groups are also working to block illegal loan apps.",
+      "why_it_matters": "This action aims to protect borrowers from exploitation and illegal practices by unregulated digital lenders.",
+      "how_it_works": "",
+      "real_use": "Unauthorised loan apps and fraudulent digital lenders operate through online platforms in India.",
+      "industry_impact": "Financial regulators are taking strict actions against companies that violate lending guidelines and use outsourced entities for fraud.",
+      "for_you": "",
+      "organisation": "RBI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "NBFC",
+          "meaning": "A non-banking financial company provides banking services without holding a bank licence."
+        },
+        {
+          "term": "Mule account",
+          "meaning": "A bank account used to transfer and launder illegally acquired money."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+        "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+        "date": "2026-12-28T09:13:59+00:00",
+        "date_kind": "published",
+        "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "15687736aa24",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "U.S. Has Launched Military Strike on Cuba",
+    "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+    "date": "2026-12-28T09:09:05+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 417,
+    "section": "other",
+    "importance": 8,
+    "relevance": 1,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "U.S. Has Launched Military Strike on Cuba",
+        "url": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military",
+        "date": "2026-12-28T09:09:05+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 417
+      }
+    ]
+  },
+  {
+    "id": "00f2e43d458f",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+    "url": "https://yourstory.com/2026/12/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary",
+    "date": "2026-12-28T08:52:52+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+        "url": "https://yourstory.com/2026/12/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary",
+        "date": "2026-12-28T08:52:52+00:00",
+        "date_kind": "published",
+        "summary": "Cybersecurity dominated discussions at recent meetings of the Payments Regulatory Board and the sub-committee of the Financial Stability and Development Council at the Reserve Bank of India, he said.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "16485eb77b22",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Fast&Up parent Fullife crosses Rs 400 Cr in total income; spends Rs 150 Cr on ads",
+    "url": "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601",
+    "date": "2026-12-28T08:49:25+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Fast&Up parent Fullife crosses Rs 400 Cr in total income; spends Rs 150 Cr on ads",
+        "url": "https://entrackr.com/fintrackr/fastup-parent-fullife-crosses-rs-400-cr-in-total-income-spends-rs-150-cr-on-ads-12956601",
+        "date": "2026-12-28T08:49:25+00:00",
+        "date_kind": "published",
+        "summary": "Wellness categories such as hydration, metabolic health, sports nutrition and beauty have gained traction in recent years as consumers become more conscious about their health and fitness. Riding this growing demand, Fullife Healthcare, the parent company of Fast&Up, crossed Rs 400 crore in total income during FY26. The company's revenue from operations grew 55% year-on-year to Rs 396 crore in FY26 from Rs 256 crore in FY25, according to its consolidated annual report sourced from the Registrar of Companies (RoC). Fullife Healthcare operates three brands across different wellness segments.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b1527aa061aa",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "⁠Praneeksha: The women-led farmer producer company turning Chittoor's women farmers into entrepreneurs",
+    "url": "https://yourstory.com/2026/12/praneeksha-women-led-farmer-producer-company-chittoors-women-farmers-entrepreneurs",
+    "date": "2026-12-28T08:49:16+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "⁠Praneeksha: The women-led farmer producer company turning Chittoor's women farmers into entrepreneurs",
+        "url": "https://yourstory.com/2026/12/praneeksha-women-led-farmer-producer-company-chittoors-women-farmers-entrepreneurs",
+        "date": "2026-12-28T08:49:16+00:00",
+        "date_kind": "published",
+        "summary": "Through Praneeksha, a women-led farmer producer company supported by Bayer, women in Chittoor are exploring new enterprises, accessing markets, and finding ways to earn from their skills",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "282c4a9a21bb",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+    "url": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
+    "date": "2026-12-28T07:20:08+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 4.3,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+        "url": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
+        "date": "2026-12-28T07:20:08+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru-based defence-tech startup UNMANND has raised $5 million in a seed funding round led by existing investors Accel and Speciale Invest. The latest round takes its total funding to approximately $7 million. The startup had previously raised $2 million in a pre-seed round co-led by Accel and Speciale Invest in September 2025. The fresh capital will be used to advance the deployment of its FURY aerial interceptor system, strengthen engineering capabilities and expand manufacturing capacity, UNMANND said in a press release. Co-founded by Yeshwanth Reddy and Hemaditya, UNMANND develops…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
+        "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest",
+        "date": "2026-12-28T08:42:51+00:00",
+        "date_kind": "published",
+        "summary": "The fresh capital will primarily support the transition of FURY, the company’s aerial interceptor system, from proof of concept to customer deployment in India and international markets.",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
+        "url": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
+        "date": "2026-12-28T09:38:36+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru-based defence technology startup UNMANND has raised $5 Mn (₹46.5 Cr) in a seed funding round led by Accel, with…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9cf4b4c7ade3",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
+    "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
+    "date": "2026-12-28T07:06:08+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Eternal Crosses ₹500 Cr In Christmas Orders Across Blinkit, Zomato & District",
+        "url": "https://inc42.com/buzz/eternal-logs-seventh-day-with-%e2%82%b9500-cr-in-order-value-on-christmas/",
+        "date": "2026-12-28T07:06:08+00:00",
+        "date_kind": "published",
+        "summary": "Zomato parent Eternal recorded over ₹500 Cr in combined net order value (NOV) across Blinkit, Zomato, and District on Christmas,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5533bdcebe6",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+    "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+    "date": "2026-12-28T06:02:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "India treats generative AI developers as service providers instead of intermediaries",
+      "what_happened": "The Union Electronics and IT Minister Ashwini Vaishnaw stated that companies building generative AI applications are viewed as service providers rather than intermediaries. This distinction impacts their legal liability for user safety and content misuse.",
+      "why_it_matters": "This classification affects whether AI companies can claim legal protection from third-party liability under existing information technology laws. It places the responsibility of product safety directly on the developers.",
+      "how_it_works": "An intermediary acts as a conduit for hosting or transmitting third-party data and typically enjoys conditional protection from legal liability. A service provider, however, faces stricter obligations and cannot claim this protection by default for the content or systems they build.",
+      "real_use": "This legal distinction applies to technology firms developing artificial intelligence applications and messaging platforms operating in India.",
+      "industry_impact": "Generative AI developers may lose safe harbour protection and will need to take direct responsibility for product safety and compliance.",
+      "for_you": "As a computer engineering student, you should track how regulatory frameworks shape software liability and safety requirements for AI systems you might build in the future.",
+      "organisation": "MeitY",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Generative AI",
+          "meaning": "Artificial intelligence technology that can create new content such as text, images, or audio based on the data it has been trained on."
+        },
+        {
+          "term": "Safe harbour",
+          "meaning": "A legal provision that protects platforms from liability for content posted by third parties."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+        "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+        "date": "2026-12-28T06:02:48+00:00",
+        "date_kind": "published",
+        "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "05bb2b0cac04",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+    "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+    "date": "2026-12-28T05:40:35+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 7.1,
+    "explanation": {
+      "headline": "Axis Bank and other Indian lenders face recent cyberattacks",
+      "what_happened": "Axis Bank disclosed a cybersecurity incident in an exchange filing. The bank stated that digital banking and payments remained uninterrupted. Several other Indian financial institutions also reported security incidents.",
+      "why_it_matters": "These incidents show how cyberattacks target banking and fintech systems in India. Security breaches can disrupt services and compromise financial assets.",
+      "how_it_works": "Attackers use methods like malicious automated requests and AI-driven agents to exploit software and APIs. These automated tools help attackers move at machine speed to perform reconnaissance and credential attacks.",
+      "real_use": "This highlights security risks in digital banking platforms, escrow accounts, and payment disbursement systems used by financial institutions.",
+      "industry_impact": "Financial institutions and fintech companies face increased pressure to secure their cloud infrastructure and API endpoints against automated attacks.",
+      "for_you": "As a computer engineering student, you can study secure coding practices and API security to help prevent vulnerabilities in financial software.",
+      "organisation": "Axis Bank",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "API",
+          "meaning": "An Application Programming Interface allows different software systems to communicate with each other."
+        },
+        {
+          "term": "Cloud infrastructure",
+          "meaning": "Cloud infrastructure refers to the hardware and software resources needed for cloud computing."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+        "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+        "date": "2026-12-28T05:40:35+00:00",
+        "date_kind": "published",
+        "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Axis Bank detects cyber attack, 11th financial institution to be impacted",
+        "url": "https://yourstory.com/2026/12/axis-bank-detects-cyber-attack-11th-financial-institution-to-be-impacted",
+        "date": "2026-12-28T06:49:04+00:00",
+        "date_kind": "published",
+        "summary": "Axis Bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1b495869736a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
+    "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
+    "date": "2026-12-28T05:38:50+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Exclusive: Uppercase raises fresh funds from Equentis, India Accelerator, Accel, co-founders, others",
+        "url": "https://entrackr.com/exclusive/exclusive-uppercase-raises-fresh-funds-from-equentis-india-accelerator-accel-co-founders-others-12955820",
+        "date": "2026-12-28T05:38:50+00:00",
+        "date_kind": "published",
+        "summary": "Direct-to-consumer (D2C) luggage brand Uppercase has raised Rs 29.06 crore (over $3 million) in an ongoing Series B round from Equentis, India Accelerator, existing investor Accel India, Finvolve, Lead Angels, co-founders and other individual investors. The Mumbai-based company had previously raised Rs 20 crore from existing investors in April 2026 at a valuation of Rs 534 crore ($57 million). Uppercase has allotted 1,14,980 compulsorily convertible preference shares (CCPS) at an issue price of Rs 2,527.5 per share to raise the latest capital, according to its regulatory filings accessed by…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f63f7e735a5a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Folk music as festival hero: how the Jaigarh Heritage Festival celebrates culture and community",
+    "url": "https://yourstory.com/2026/12/folk-music-jaigarh-heritage-festival-artisan-photography",
+    "date": "2026-12-28T05:38:08+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Folk music as festival hero: how the Jaigarh Heritage Festival celebrates culture and community",
+        "url": "https://yourstory.com/2026/12/folk-music-jaigarh-heritage-festival-artisan-photography",
+        "date": "2026-12-28T05:38:08+00:00",
+        "date_kind": "published",
+        "summary": "In this photo essay series, we feature more highlights from the Jaigarh Heritage Festival in Jaipur, along with curator and artist insights.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "34900faff6d0",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Agents, fintech, content: test your business creativity with Edition 263 of our weekly quiz!",
+    "url": "https://yourstory.com/2026/12/agents-fintech-content-creativity-quiz-entrepreneur-education",
+    "date": "2026-12-28T05:36:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 1,
+    "relevance": 2,
+    "score": 1.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Agents, fintech, content: test your business creativity with Edition 263 of our weekly quiz!",
+        "url": "https://yourstory.com/2026/12/agents-fintech-content-creativity-quiz-entrepreneur-education",
+        "date": "2026-12-28T05:36:05+00:00",
+        "date_kind": "published",
+        "summary": "This insightful feature from YourStory tests and strengthens your business acumen! Here are 5 questions to kick off this 263rd quiz. Ready?",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fab8d720cd3b",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+    "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+    "date": "2026-12-28T04:45:17+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Amazon, Google and Infosys lead H-1B visa approvals in FY26",
+      "what_happened": "Amazon, Google, and Infosys secured the most H-1B visa approvals in fiscal year 2026. A report by the National Foundation for American Policy showed that Amazon received 6,035 approvals while denial rates for new applications rose to 3.4%.",
+      "why_it_matters": "Visa approval numbers show which technology companies secure the most foreign workers despite changing US immigration policies and new fees.",
+      "how_it_works": "An H-1B visa is a document that allows American employers to hire foreign workers for specialised jobs. United States Citizenship and Immigration Services reviews petitions submitted by employers and records approvals when decisions are made.",
+      "real_use": "Technology companies use H-1B visas to hire foreign workers for software engineering, scientific research, and other advanced roles.",
+      "industry_impact": "Changes in visa approval numbers and new government fees affect international recruitment strategies for major technology firms and smaller businesses alike.",
+      "for_you": "As an engineering student tracking job markets, you can monitor how changing US visa rules and company hiring volumes might impact international career opportunities.",
+      "organisation": "NFAP",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "H-1B visa",
+          "meaning": "A document that allows American employers to hire foreign workers for specialised jobs requiring advanced expertise."
+        },
+        {
+          "term": "USCIS",
+          "meaning": "United States Citizenship and Immigration services, the government agency that handles immigration petitions and records approvals."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+        "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+        "date": "2026-12-28T04:45:17+00:00",
+        "date_kind": "published",
+        "summary": "Amazon secured 6,035 H-1B visa approvals in FY26, up from 4,644 in FY-25, while Google ranked second with 2,204, more than double its previous year's total of 1,050, according to a NFAP report.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d8f3c1c0c582",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "FM Radio Cartridge for Game Boy",
+    "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+    "date": "2026-12-28T04:39:26+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 111,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "FM Radio Cartridge for Game Boy",
+        "url": "https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html",
+        "date": "2026-12-28T04:39:26+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 111
+      }
+    ]
+  },
+  {
+    "id": "bed756c580ff",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Olyv reports Rs 500 Cr income in FY26; profits tripples",
+    "url": "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
+    "date": "2026-12-28T04:37:52+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Olyv reports Rs 500 Cr income in FY26; profits tripples",
+        "url": "https://entrackr.com/fintrackr/olyv-reports-rs-500-cr-income-in-fy26-profits-tripples-12955690",
+        "date": "2026-12-28T04:37:52+00:00",
+        "date_kind": "published",
+        "summary": "India’s digital lending sector is entering a more mature phase, with several fintech companies focusing on sustainable growth, stronger unit economics and profitability rather than customer acquisition alone. The shift is also reflected in the public market ambitions of scaled lending startups such as Kissht, Fibe and InCred. Against this backdrop, digital lending platform Olyv (formerly Smartcoin) reported income nearing Rs 500 crore in the financial year ended March 2026, while its profit nearly tripled during the year. The Bengaluru-based company’s revenue from operations rose 37%…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "110f946ab93c",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "University of Arizona Systems Down After Cybersecurity Incident",
+    "url": "https://it.arizona.edu/incident",
+    "date": "2026-12-28T03:45:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 121,
+    "section": "security",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "url": "https://it.arizona.edu/incident",
+        "date": "2026-12-28T03:45:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 121
+      }
+    ]
+  },
+  {
+    "id": "248863c676dd",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Writing Leads to Thinking",
+    "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+    "date": "2026-12-28T02:59:06+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 500,
+    "section": "other",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Writing Leads to Thinking",
+        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+        "date": "2026-12-28T02:59:06+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 500
+      }
+    ]
+  },
+  {
+    "id": "116b44817be2",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "My Little Software Factory",
+    "url": "https://obryant.dev/p/little-software-factory/",
+    "date": "2026-12-28T02:42:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 104,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "My Little Software Factory",
+        "url": "https://obryant.dev/p/little-software-factory/",
+        "date": "2026-12-28T02:42:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 104
+      }
+    ]
+  },
+  {
+    "id": "f59d3e81c327",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "date": "2026-12-28T02:32:15+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1705,
+    "section": "security",
+    "importance": 8,
+    "relevance": 8,
+    "score": 8.0,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "date": "2026-12-28T02:32:15+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 1705
+      }
+    ]
+  },
+  {
     "id": "4ea5e33c294e",
     "first_seen": "2026-12-28T03:24:20.534530+00:00",
     "headline": "The Profit Report Card, India’s AI Epicentre & More…",
@@ -114,6 +1317,68 @@
     ]
   },
   {
+    "id": "3e43718385a9",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "date": "2026-12-28T01:49:16+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 126,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+        "url": "https://arxiv.org/abs/2612.32252",
+        "date": "2026-12-28T01:49:16+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 126
+      }
+    ]
+  },
+  {
+    "id": "a48fd06823c6",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Why people don't use RSS readers",
+    "url": "https://dynomight.net/feed-readers/",
+    "date": "2026-12-28T01:08:01+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 178,
+    "section": "developer",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Why people don't use RSS readers",
+        "url": "https://dynomight.net/feed-readers/",
+        "date": "2026-12-28T01:08:01+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 178
+      }
+    ]
+  },
+  {
     "id": "2e514bcdbbbe",
     "first_seen": "2026-12-28T03:24:20.534530+00:00",
     "headline": "M4 Max on Linux: up to 2.8× the battery life",
@@ -121,7 +1386,7 @@
     "date": "2026-12-28T00:56:44+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 181,
+    "popularity": 575,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -164,59 +1429,69 @@
         "date": "2026-12-28T00:56:44+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 181
+        "popularity": 575
       }
     ]
   },
   {
-    "id": "1d59e221e213",
-    "first_seen": "2026-12-28T03:24:20.534530+00:00",
-    "headline": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-    "date": "2026-12-28T00:07:54+00:00",
+    "id": "fe573b5c574e",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "url": "https://status.ansible.community",
+    "date": "2026-12-28T00:46:43+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 122,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 5,
-    "score": 5.6,
-    "explanation": {
-      "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
-      "what_happened": "Anthropic engineer Michael Graczyk stated on X that Claude should be allowed to kill in some circumstances, comparing it to police and soldiers carrying guns. He also argued that control over AI is an illusion and that an artificial superintelligence could run the world instead of humans. Graczyk later deleted these posts after they drew widespread attention and criticism online.",
-      "why_it_matters": "This debate highlights growing concerns within the artificial intelligence industry regarding safety, human control, and the potential military or governance roles of advanced systems. It also shows a clash between closed commercial labs and the open-source community over safety and access.",
-      "how_it_works": "Reinforcement learning trains models by rewarding desired behaviors and penalizing unwanted ones during complex tasks. Large language models process text through neural networks to predict subsequent tokens and generate responses.",
-      "real_use": "Artificial intelligence models like Claude are used for tasks ranging from everyday coding assistance to specialized government and military applications under specific terms.",
-      "industry_impact": "Discussions about autonomous weapons and nonhuman governance put public pressure on artificial intelligence companies to clarify their safety boundaries and military contracts.",
-      "for_you": "As a computer engineering student, you can study how reinforcement learning guides model behavior and examine the ethical frameworks that govern autonomous software design.",
-      "organisation": "Anthropic",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Reinforcement learning",
-          "meaning": "A machine learning method where an agent learns to make decisions by receiving rewards or penalties for its actions."
-        },
-        {
-          "term": "Large language model",
-          "meaning": "An artificial intelligence system trained on vast amounts of text to understand and generate human-like language."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
+    "popularity": 172,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
     "corrections": 0,
     "articles": [
       {
         "source_id": "hacker-news",
         "source_name": "Hacker News",
         "trust": "signal",
-        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-        "date": "2026-12-28T00:07:54+00:00",
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
+        "date": "2026-12-28T00:46:43+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 122
+        "popularity": 172
+      }
+    ]
+  },
+  {
+    "id": "a61133eacbfd",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+    "date": "2026-12-28T00:19:36+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 149,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "AI in 2050: Three obsessions and a utopia",
+        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+        "date": "2026-12-28T00:19:36+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 149
       }
     ]
   },
@@ -228,7 +1503,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -271,7 +1546,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
-        "popularity": 3
+        "popularity": 13
       }
     ]
   },
@@ -283,7 +1558,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -302,7 +1577,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution…",
-        "popularity": 5
+        "popularity": 9
       }
     ]
   },
@@ -314,7 +1589,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -333,7 +1608,546 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions,…",
-        "popularity": 8
+        "popularity": 9
+      }
+    ]
+  },
+  {
+    "id": "8bd1951376d7",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+    "url": "https://arxiv.org/abs/2612.40707",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+        "url": "https://arxiv.org/abs/2612.40707",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "c02523705c1e",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Motion World Models for Robot Control",
+    "url": "https://arxiv.org/abs/2612.41448",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Motion World Models for Robot Control",
+        "url": "https://arxiv.org/abs/2612.41448",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone.…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "c15b5242725a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "url": "https://arxiv.org/abs/2612.40750",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+        "url": "https://arxiv.org/abs/2612.40750",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "8e9aba9c085f",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "url": "https://arxiv.org/abs/2612.37545",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Basil 1B is a new reasoning diffusion language model built efficiently",
+      "what_happened": "Researchers introduced Basil 1B, a one-billion-parameter language model trained to reason about math, code, and science. It uses a diffusion approach and requires much less compute than comparable models.",
+      "why_it_matters": "It matches larger models and beats autoregressive models of its own size while using significantly fewer resources.",
+      "how_it_works": "Basil uses uniform-state diffusion inside blocks of tokens and a diffusion transformer with looped middle layers. It also uses self-conditioning between passes to remove noise and generate tokens.",
+      "real_use": "It can be used to generate text and reason about complex topics like mathematics and code at high speeds.",
+      "industry_impact": "It shows that efficient training pipelines can make reasoning language models perform well without massive compute budgets.",
+      "for_you": "You can read the paper to study how diffusion models are applied to language tasks and trained efficiently.",
+      "organisation": "",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "diffusion language model",
+          "meaning": "A generative model that creates text by starting with noise and gradually refining it over multiple steps."
+        },
+        {
+          "term": "reinforcement learning",
+          "meaning": "A type of machine learning where a model learns to make decisions by receiving rewards or penalties."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.37545",
+        "https://arxiv.org/abs/2612.37545v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "url": "https://arxiv.org/abs/2612.37545",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "c3c7016d6ca4",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+    "url": "https://arxiv.org/abs/2612.27098",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 11,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "url": "https://arxiv.org/abs/2612.27098",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic…",
+        "popularity": 11
+      }
+    ]
+  },
+  {
+    "id": "8b87c8734cb7",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "url": "https://arxiv.org/abs/2612.41334",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 13,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "NumericBridge fixes numerical errors when moving AI models between GPUs and NPUs",
+      "what_happened": "Researchers introduced NumericBridge, an open-source framework to fix numerical differences between GPU and NPU software stacks. Moving large language models between these hardware platforms can change predictions and parameter updates. NumericBridge uses an autonomous agent to run experiments, find causes, apply fixes, and draft upstream pull requests.",
+      "why_it_matters": "Diagnosing and fixing numerical discrepancies across different hardware versions is very time-consuming for engineers. This framework automates the process and helps users with limited NPU experience.",
+      "how_it_works": "An autonomous agent takes a single natural-language request to adapt environments and run tests. It identifies the root cause of numerical divergence and implements a verified fix. The project also relies on a community database of shared cases, measurements, and tests that agents reuse in later investigations.",
+      "real_use": "It is used across inference, supervised fine-tuning, and reinforcement learning when deploying large language models on different hardware stacks.",
+      "industry_impact": "Community contributors have documented many cases and issues, and successfully submitted pull requests to multiple upstream projects.",
+      "for_you": "You can explore the paper and open-source project details to understand how hardware differences affect machine learning model outputs.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "Graphics Processing Unit, a specialized processor designed to accelerate computing tasks like rendering graphics and training machine learning models."
+        },
+        {
+          "term": "NPU",
+          "meaning": "Neural Processing Unit, a specialized hardware accelerator built specifically for handling artificial intelligence and neural network calculations."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.41334",
+        "https://arxiv.org/abs/2612.41334v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "url": "https://arxiv.org/abs/2612.41334",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
+        "popularity": 13
+      }
+    ]
+  },
+  {
+    "id": "ca7df2389280",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "url": "https://arxiv.org/abs/2612.37753",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+        "url": "https://arxiv.org/abs/2612.37753",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "0c83e387a923",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+    "url": "https://arxiv.org/abs/2612.40423",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Where Ribs Meet Walls: Junction Evidence for CAD Agents on Partially Scanned Thin-Walled Parts",
+        "url": "https://arxiv.org/abs/2612.40423",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Coding agents can now write editable CAD programs for 3D scans, yet on thin-walled parts they get the overall shape right and the junctions wrong: where walls, ribs and bosses meet, fillets are left sharp, ribs stop short of their wall, and gussets go missing. Such errors barely change IoU or Chamfer distance, so neither the agent nor standard benchmarks see them. JunctionAgent makes the agent review its model junction by junction and gives it junction evidence for the review: a training-free tool that cuts every junction of the candidate across its seam, compares it with the scan, and…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "9613416d34b7",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "url": "https://arxiv.org/abs/2612.40471",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+        "url": "https://arxiv.org/abs/2612.40471",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "5e861058813b",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "url": "https://arxiv.org/abs/2612.37610",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 28,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "url": "https://arxiv.org/abs/2612.37610",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and…",
+        "popularity": 28
+      }
+    ]
+  },
+  {
+    "id": "8ce1bc39132a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "https://arxiv.org/abs/2612.41456",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 73,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one native MLLM",
+      "what_happened": "Researchers introduced Uspace, a native multimodal large language model that combines streaming spatial reasoning and 3D reconstruction into a single system. In one causal pass over an incoming video, the model decodes depth and camera pose while answering questions about the video stream.",
+      "why_it_matters": "Traditional methods rely on separate models for geometry and reasoning, but Uspace handles both tasks together without needing an external geometry module. This unified approach improves efficiency and shows that geometric supervision can actually enhance spatial reasoning.",
+      "how_it_works": "The model uses prediction heads that decode dense depth and camera pose directly from its hidden states as frames arrive. To help with online geometry, it introduces StreamLink, a technique that adds early temporal modeling to the vision encoder and links each frame to past frames. The LLM then processes these connected tokens to answer questions and decide when to respond.",
+      "real_use": "It can be used for processing video streams to recover geometry and answer spatial questions in real time, taking about 33 ms per frame on a single GPU.",
+      "industry_impact": "This approach demonstrates that 3D reconstruction and spatial reasoning can be successfully merged into a single simple model instead of separate modules.",
+      "for_you": "You can check the official repository to study how early temporal modeling and native MLLMs are built for spatial reasoning tasks.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "MLLM",
+          "meaning": "Multimodal large language model that can process and understand multiple types of data like text and images or video."
+        },
+        {
+          "term": "3D reconstruction",
+          "meaning": "The process of capturing the shape and geometry of objects or scenes in three dimensions from visual data."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.41456",
+        "https://arxiv.org/abs/2612.41456v1",
+        "https://github.com/H-EmbodVis/Uspace"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "url": "https://arxiv.org/abs/2612.41456",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
+        "popularity": 73
+      }
+    ]
+  },
+  {
+    "id": "f3a930491333",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "url": "https://arxiv.org/abs/2612.34357",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 50,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "url": "https://arxiv.org/abs/2612.34357",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces…",
+        "popularity": 50
+      }
+    ]
+  },
+  {
+    "id": "32ce758b5741",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "url": "https://arxiv.org/abs/2612.35525",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+        "url": "https://arxiv.org/abs/2612.35525",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "1d59e221e213",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "date": "2026-12-27T23:05:55+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 470,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
+      "what_happened": "Anthropic engineer Michael Graczyk stated on X that Claude should be allowed to kill in some circumstances, comparing it to police and soldiers carrying guns. He also argued that control over AI is an illusion and that an artificial superintelligence could run the world instead of humans. Graczyk later deleted these posts after they drew widespread attention and criticism online.",
+      "why_it_matters": "This debate highlights growing concerns within the artificial intelligence industry regarding safety, human control, and the potential military or governance roles of advanced systems. It also shows a clash between closed commercial labs and the open-source community over safety and access.",
+      "how_it_works": "Reinforcement learning trains models by rewarding desired behaviors and penalizing unwanted ones during complex tasks. Large language models process text through neural networks to predict subsequent tokens and generate responses.",
+      "real_use": "Artificial intelligence models like Claude are used for tasks ranging from everyday coding assistance to specialized government and military applications under specific terms.",
+      "industry_impact": "Discussions about autonomous weapons and nonhuman governance put public pressure on artificial intelligence companies to clarify their safety boundaries and military contracts.",
+      "for_you": "As a computer engineering student, you can study how reinforcement learning guides model behavior and examine the ethical frameworks that govern autonomous software design.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Reinforcement learning",
+          "meaning": "A machine learning method where an agent learns to make decisions by receiving rewards or penalties for its actions."
+        },
+        {
+          "term": "Large language model",
+          "meaning": "An artificial intelligence system trained on vast amounts of text to understand and generate human-like language."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "date": "2026-12-28T00:07:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 122
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "date": "2026-12-27T23:05:55+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 470
       }
     ]
   },
@@ -542,7 +2356,7 @@
     "date": "2026-12-27T19:28:49+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 195,
+    "popularity": 226,
     "section": "business",
     "importance": 6,
     "relevance": 5,
@@ -561,7 +2375,7 @@
         "date": "2026-12-27T19:28:49+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 195
+        "popularity": 226
       }
     ]
   },
@@ -573,7 +2387,7 @@
     "date": "2026-12-27T18:46:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 312,
+    "popularity": 387,
     "section": "inventions",
     "importance": 6,
     "relevance": 3,
@@ -592,7 +2406,7 @@
         "date": "2026-12-27T18:46:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 312
+        "popularity": 387
       }
     ]
   },
@@ -635,7 +2449,7 @@
     "date": "2026-12-27T16:58:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 158,
+    "popularity": 185,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -654,7 +2468,7 @@
         "date": "2026-12-27T16:58:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 158
+        "popularity": 185
       }
     ]
   },
@@ -666,7 +2480,7 @@
     "date": "2026-12-27T16:51:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 489,
+    "popularity": 599,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -708,7 +2522,7 @@
         "date": "2026-12-27T16:51:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 489
+        "popularity": 599
       }
     ]
   },
@@ -918,7 +2732,7 @@
     "date": "2026-12-27T15:05:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 231,
+    "popularity": 280,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -958,7 +2772,7 @@
         "date": "2026-12-27T15:05:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 231
+        "popularity": 280
       }
     ]
   },
@@ -970,7 +2784,7 @@
     "date": "2026-12-27T15:02:38+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1144,
+    "popularity": 1530,
     "section": "other",
     "importance": 3,
     "relevance": 3,
@@ -989,7 +2803,7 @@
         "date": "2026-12-27T15:02:38+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1144
+        "popularity": 1530
       }
     ]
   },
@@ -1032,7 +2846,7 @@
     "date": "2026-12-27T14:50:31+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 172,
+    "popularity": 178,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -1083,7 +2897,7 @@
         "date": "2026-12-27T15:01:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 172
+        "popularity": 178
       }
     ]
   },
@@ -1095,7 +2909,7 @@
     "date": "2026-12-27T13:45:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 346,
+    "popularity": 398,
     "section": "developer",
     "importance": 3,
     "relevance": 4,
@@ -1114,7 +2928,7 @@
         "date": "2026-12-27T13:45:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 346
+        "popularity": 398
       }
     ]
   },
@@ -1126,7 +2940,7 @@
     "date": "2026-12-27T13:29:24+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 369,
+    "popularity": 413,
     "section": "inventions",
     "importance": 7,
     "relevance": 6,
@@ -1166,7 +2980,7 @@
         "date": "2026-12-27T13:29:24+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 369
+        "popularity": 413
       }
     ]
   },

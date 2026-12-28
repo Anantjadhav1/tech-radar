@@ -10,7 +10,7 @@
       "date": "2026-12-27T14:50:31+00:00",
       "date_kind": "published",
       "support": "official",
-      "popularity": 172,
+      "popularity": 178,
       "section": "ai",
       "importance": 6,
       "relevance": 7,
@@ -61,7 +61,7 @@
           "date": "2026-12-27T15:01:07+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 172
+          "popularity": 178
         }
       ]
     },
@@ -180,7 +180,7 @@
       "date": "2026-12-27T13:29:24+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 369,
+      "popularity": 413,
       "section": "inventions",
       "importance": 7,
       "relevance": 6,
@@ -220,7 +220,7 @@
           "date": "2026-12-27T13:29:24+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 369
+          "popularity": 413
         }
       ]
     },
@@ -402,7 +402,7 @@
       "date": "2026-12-27T16:51:00+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 489,
+      "popularity": 599,
       "section": "developer",
       "importance": 5,
       "relevance": 8,
@@ -444,7 +444,7 @@
           "date": "2026-12-27T16:51:00+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 489
+          "popularity": 599
         }
       ]
     },
@@ -607,12 +607,12 @@
       {
         "id": "1d59e221e213",
         "first_seen": "2026-12-28T03:24:20.534530+00:00",
-        "headline": "Anthropic engineer argues Claude should have conditional lethal authority",
-        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-        "date": "2026-12-28T00:07:54+00:00",
+        "headline": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "date": "2026-12-27T23:05:55+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 122,
+        "popularity": 470,
         "section": "ai",
         "importance": 6,
         "relevance": 5,
@@ -653,6 +653,17 @@
             "date_kind": "listed",
             "summary": "",
             "popularity": 122
+          },
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+            "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+            "date": "2026-12-27T23:05:55+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 470
           }
         ]
       },
@@ -716,7 +727,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 3,
+        "popularity": 13,
         "section": "ai",
         "importance": 4,
         "relevance": 7,
@@ -759,13 +770,68 @@
             "date": "2026-12-28T00:00:00+00:00",
             "date_kind": "listed",
             "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
-            "popularity": 3
+            "popularity": 13
           }
         ]
       }
     ],
     "inventions": [],
     "developer": [
+      {
+        "id": "2e514bcdbbbe",
+        "first_seen": "2026-12-28T03:24:20.534530+00:00",
+        "headline": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "date": "2026-12-28T00:56:44+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 575,
+        "section": "developer",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "Linux updates improve battery life up to 2.8 times on M4 Max",
+          "what_happened": "Developers applied 18 battery fixes to Linux for a 16-inch MacBook Pro with an M4 Max chip. These updates include work on the graphics driver, the desktop, and power management. The laptop now uses 32% to 64% less power depending on the task.",
+          "why_it_matters": "Better power efficiency means the laptop battery lasts much longer on a single charge without losing peak graphics speed. This makes Linux run better on ARM-based Apple hardware.",
+          "how_it_works": "The fixes save power by turning off unused hardware blocks and letting the display handle still pictures on its own. The graphics driver and window manager also reduce unnecessary drawing passes and keep the processor on efficient cores during light tasks. A graphics processing unit is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images. A desktop environment or window manager is system software that controls the placement and appearance of windows within a windowing system.",
+          "real_use": "This can be used by people running Linux on Apple silicon laptops to get longer battery life during web browsing, video watching, and text editing.",
+          "industry_impact": "This shows significant progress in improving open-source operating system support for custom system-on-chip architectures.",
+          "for_you": "As a computer engineering student, you can study how power management, display controllers, and graphics drivers interact at the operating system level to save energy.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "graphics processing unit",
+              "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images."
+            },
+            {
+              "term": "window manager",
+              "meaning": "System software that controls the placement and appearance of windows within a windowing system."
+            }
+          ],
+          "resources": [
+            "https://github.com/aurora-silicon/linux",
+            "https://github.com/aurora-silicon/mesa"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "M4 Max on Linux: up to 2.8× the battery life",
+            "url": "https://axxzywastaken.github.io/aurora-feed/",
+            "date": "2026-12-28T00:56:44+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 575
+          }
+        ]
+      },
       {
         "id": "fbc5a29102c3",
         "first_seen": "2026-12-27T14:02:05.552087+00:00",
@@ -869,61 +935,6 @@
             "popularity": 261
           }
         ]
-      },
-      {
-        "id": "2e514bcdbbbe",
-        "first_seen": "2026-12-28T03:24:20.534530+00:00",
-        "headline": "M4 Max on Linux: up to 2.8× the battery life",
-        "url": "https://axxzywastaken.github.io/aurora-feed/",
-        "date": "2026-12-28T00:56:44+00:00",
-        "date_kind": "listed",
-        "support": "single",
-        "popularity": 181,
-        "section": "developer",
-        "importance": 5,
-        "relevance": 6,
-        "score": 5.4,
-        "explanation": {
-          "headline": "Linux updates improve battery life up to 2.8 times on M4 Max",
-          "what_happened": "Developers applied 18 battery fixes to Linux for a 16-inch MacBook Pro with an M4 Max chip. These updates include work on the graphics driver, the desktop, and power management. The laptop now uses 32% to 64% less power depending on the task.",
-          "why_it_matters": "Better power efficiency means the laptop battery lasts much longer on a single charge without losing peak graphics speed. This makes Linux run better on ARM-based Apple hardware.",
-          "how_it_works": "The fixes save power by turning off unused hardware blocks and letting the display handle still pictures on its own. The graphics driver and window manager also reduce unnecessary drawing passes and keep the processor on efficient cores during light tasks. A graphics processing unit is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images. A desktop environment or window manager is system software that controls the placement and appearance of windows within a windowing system.",
-          "real_use": "This can be used by people running Linux on Apple silicon laptops to get longer battery life during web browsing, video watching, and text editing.",
-          "industry_impact": "This shows significant progress in improving open-source operating system support for custom system-on-chip architectures.",
-          "for_you": "As a computer engineering student, you can study how power management, display controllers, and graphics drivers interact at the operating system level to save energy.",
-          "organisation": "",
-          "event_date": "",
-          "terms": [
-            {
-              "term": "graphics processing unit",
-              "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images."
-            },
-            {
-              "term": "window manager",
-              "meaning": "System software that controls the placement and appearance of windows within a windowing system."
-            }
-          ],
-          "resources": [
-            "https://github.com/aurora-silicon/linux",
-            "https://github.com/aurora-silicon/mesa"
-          ]
-        },
-        "basis": "article",
-        "checked_by": "gemini-3.6-flash",
-        "corrections": 0,
-        "articles": [
-          {
-            "source_id": "hacker-news",
-            "source_name": "Hacker News",
-            "trust": "signal",
-            "title": "M4 Max on Linux: up to 2.8× the battery life",
-            "url": "https://axxzywastaken.github.io/aurora-feed/",
-            "date": "2026-12-28T00:56:44+00:00",
-            "date_kind": "listed",
-            "summary": "",
-            "popularity": 181
-          }
-        ]
       }
     ],
     "security": [
@@ -987,7 +998,7 @@
         "date": "2026-12-27T15:05:27+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 231,
+        "popularity": 280,
         "section": "security",
         "importance": 5,
         "relevance": 6,
@@ -1027,7 +1038,7 @@
             "date": "2026-12-27T15:05:27+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 231
+            "popularity": 280
           }
         ]
       },

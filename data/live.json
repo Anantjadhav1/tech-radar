@@ -1,13 +1,1227 @@
 [
   {
-    "id": "1d59e221e213",
-    "first_seen": "2026-12-28T03:24:20.534530+00:00",
-    "headline": "Anthropic engineer argues Claude should have conditional lethal authority",
-    "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-    "date": "2026-12-28T00:07:54+00:00",
+    "id": "f59d3e81c327",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+    "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+    "date": "2026-12-28T02:32:15+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 122,
+    "popularity": 1705,
+    "section": "security",
+    "importance": 8,
+    "relevance": 8,
+    "score": 8.0,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+        "date": "2026-12-28T02:32:15+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 1705
+      }
+    ]
+  },
+  {
+    "id": "05bb2b0cac04",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+    "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+    "date": "2026-12-28T05:40:35+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 7.1,
+    "explanation": {
+      "headline": "Axis Bank and other Indian lenders face recent cyberattacks",
+      "what_happened": "Axis Bank disclosed a cybersecurity incident in an exchange filing. The bank stated that digital banking and payments remained uninterrupted. Several other Indian financial institutions also reported security incidents.",
+      "why_it_matters": "These incidents show how cyberattacks target banking and fintech systems in India. Security breaches can disrupt services and compromise financial assets.",
+      "how_it_works": "Attackers use methods like malicious automated requests and AI-driven agents to exploit software and APIs. These automated tools help attackers move at machine speed to perform reconnaissance and credential attacks.",
+      "real_use": "This highlights security risks in digital banking platforms, escrow accounts, and payment disbursement systems used by financial institutions.",
+      "industry_impact": "Financial institutions and fintech companies face increased pressure to secure their cloud infrastructure and API endpoints against automated attacks.",
+      "for_you": "As a computer engineering student, you can study secure coding practices and API security to help prevent vulnerabilities in financial software.",
+      "organisation": "Axis Bank",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "API",
+          "meaning": "An Application Programming Interface allows different software systems to communicate with each other."
+        },
+        {
+          "term": "Cloud infrastructure",
+          "meaning": "Cloud infrastructure refers to the hardware and software resources needed for cloud computing."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+        "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+        "date": "2026-12-28T05:40:35+00:00",
+        "date_kind": "published",
+        "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Axis Bank detects cyber attack, 11th financial institution to be impacted",
+        "url": "https://yourstory.com/2026/12/axis-bank-detects-cyber-attack-11th-financial-institution-to-be-impacted",
+        "date": "2026-12-28T06:49:04+00:00",
+        "date_kind": "published",
+        "summary": "Axis Bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a779602c76c2",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Apple flaw being actively exploited, says CERT-In",
+    "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
+    "date": "2026-12-28T10:00:15+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "CERT-In warns of active security flaws in Apple devices",
+      "what_happened": "Cert-In warned that a vulnerability in Apple products is being actively exploited. The agency asked users to install the latest software updates.",
+      "why_it_matters": "An attacker can run malicious code, steal sensitive information, and bypass security restrictions if they exploit these flaws.",
+      "how_it_works": "The vulnerabilities happen due to improper handling of SQLite databases, improper state management, and improper certificate validation. An attacker can trick a user into visiting a specially crafted webpage to run the exploit.",
+      "real_use": "This flaw can be used by attackers to target iPhones, iPads, Macs, and other Apple devices.",
+      "industry_impact": "This advisory highlights the critical need for regular software updates and patch management in consumer and enterprise hardware ecosystems.",
+      "for_you": "You should check your Apple devices and update them to iOS and iPadOS 27.3.1 or newer to stay secure.",
+      "organisation": "CERT-In",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A weakness in a system that can be exploited by a threat actor to perform unauthorized actions."
+        },
+        {
+          "term": "SQLite",
+          "meaning": "A C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Apple flaw being actively exploited, says CERT-In",
+        "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
+        "date": "2026-12-28T10:00:15+00:00",
+        "date_kind": "published",
+        "summary": "The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency's December 21 advisory, need a newer update.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5533bdcebe6",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+    "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+    "date": "2026-12-28T06:02:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "India treats generative AI developers as service providers instead of intermediaries",
+      "what_happened": "The Union Electronics and IT Minister Ashwini Vaishnaw stated that companies building generative AI applications are viewed as service providers rather than intermediaries. This distinction impacts their legal liability for user safety and content misuse.",
+      "why_it_matters": "This classification affects whether AI companies can claim legal protection from third-party liability under existing information technology laws. It places the responsibility of product safety directly on the developers.",
+      "how_it_works": "An intermediary acts as a conduit for hosting or transmitting third-party data and typically enjoys conditional protection from legal liability. A service provider, however, faces stricter obligations and cannot claim this protection by default for the content or systems they build.",
+      "real_use": "This legal distinction applies to technology firms developing artificial intelligence applications and messaging platforms operating in India.",
+      "industry_impact": "Generative AI developers may lose safe harbour protection and will need to take direct responsibility for product safety and compliance.",
+      "for_you": "As a computer engineering student, you should track how regulatory frameworks shape software liability and safety requirements for AI systems you might build in the future.",
+      "organisation": "MeitY",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Generative AI",
+          "meaning": "Artificial intelligence technology that can create new content such as text, images, or audio based on the data it has been trained on."
+        },
+        {
+          "term": "Safe harbour",
+          "meaning": "A legal provision that protects platforms from liability for content posted by third parties."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+        "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+        "date": "2026-12-28T06:02:48+00:00",
+        "date_kind": "published",
+        "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "300875efd943",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+    "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+    "date": "2026-12-28T12:05:12+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Indian startups shift hiring focus to AI skills and profitability in 2027",
+      "what_happened": "Indian startups are changing how they hire in 2027 by focusing more on profitability and specific business needs rather than rapid headcount growth. While 54% of founders used AI to automate work, only 10% laid off staff and 74% plan to expand their teams.",
+      "why_it_matters": "Startups want to reach profitability and prepare for public listings instead of building large teams in advance. This shifts hiring demand away from routine tasks toward specialized technology roles.",
+      "how_it_works": "Companies use artificial intelligence to automate routine coding and manual testing so smaller teams can handle larger workloads. Software engineers now focus on system architecture, AI integration, and security instead of repetitive entry-level programming tasks.",
+      "real_use": "Startups use this approach to scale software products and manage operations with fewer engineers while increasing demand for logistics and sales roles.",
+      "industry_impact": "The employment pyramid is flattening as AI automates routine tasks and reduces entry-level coding jobs.",
+      "for_you": "You should build expertise in AI integration, architecture, and security to match what growing startups look for.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that typically require human intelligence such as reasoning and automation."
+        },
+        {
+          "term": "Deeptech",
+          "meaning": "Companies founded on substantial scientific advances or high engineering innovation."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+        "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+        "date": "2026-12-28T12:05:12+00:00",
+        "date_kind": "published",
+        "summary": "India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fab8d720cd3b",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+    "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+    "date": "2026-12-28T04:45:17+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Amazon, Google and Infosys lead H-1B visa approvals in FY26",
+      "what_happened": "Amazon, Google, and Infosys secured the most H-1B visa approvals in fiscal year 2026. A report by the National Foundation for American Policy showed that Amazon received 6,035 approvals while denial rates for new applications rose to 3.4%.",
+      "why_it_matters": "Visa approval numbers show which technology companies secure the most foreign workers despite changing US immigration policies and new fees.",
+      "how_it_works": "An H-1B visa is a document that allows American employers to hire foreign workers for specialised jobs. United States Citizenship and Immigration Services reviews petitions submitted by employers and records approvals when decisions are made.",
+      "real_use": "Technology companies use H-1B visas to hire foreign workers for software engineering, scientific research, and other advanced roles.",
+      "industry_impact": "Changes in visa approval numbers and new government fees affect international recruitment strategies for major technology firms and smaller businesses alike.",
+      "for_you": "As an engineering student tracking job markets, you can monitor how changing US visa rules and company hiring volumes might impact international career opportunities.",
+      "organisation": "NFAP",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "H-1B visa",
+          "meaning": "A document that allows American employers to hire foreign workers for specialised jobs requiring advanced expertise."
+        },
+        {
+          "term": "USCIS",
+          "meaning": "United States Citizenship and Immigration services, the government agency that handles immigration petitions and records approvals."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+        "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+        "date": "2026-12-28T04:45:17+00:00",
+        "date_kind": "published",
+        "summary": "Amazon secured 6,035 H-1B visa approvals in FY26, up from 4,644 in FY-25, while Google ranked second with 2,204, more than double its previous year's total of 1,050, according to a NFAP report.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b320d6fc24c8",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+    "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+    "date": "2026-12-28T09:13:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "RBI revokes 8 NBFC licences due to rising digital lending fraud",
+      "what_happened": "The Reserve Bank of India cancelled the licences of eight non-banking financial companies due to rule violations and fraud. Finance Minister Nirmala Sitharaman stated that complaints against digital lending apps rose sharply during the fiscal year. The government and other groups are also working to block illegal loan apps.",
+      "why_it_matters": "This action aims to protect borrowers from exploitation and illegal practices by unregulated digital lenders.",
+      "how_it_works": "",
+      "real_use": "Unauthorised loan apps and fraudulent digital lenders operate through online platforms in India.",
+      "industry_impact": "Financial regulators are taking strict actions against companies that violate lending guidelines and use outsourced entities for fraud.",
+      "for_you": "",
+      "organisation": "RBI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "NBFC",
+          "meaning": "A non-banking financial company provides banking services without holding a bank licence."
+        },
+        {
+          "term": "Mule account",
+          "meaning": "A bank account used to transfer and launder illegally acquired money."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+        "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+        "date": "2026-12-28T09:13:59+00:00",
+        "date_kind": "published",
+        "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8b87c8734cb7",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "url": "https://arxiv.org/abs/2612.41334",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 13,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "NumericBridge fixes numerical errors when moving AI models between GPUs and NPUs",
+      "what_happened": "Researchers introduced NumericBridge, an open-source framework to fix numerical differences between GPU and NPU software stacks. Moving large language models between these hardware platforms can change predictions and parameter updates. NumericBridge uses an autonomous agent to run experiments, find causes, apply fixes, and draft upstream pull requests.",
+      "why_it_matters": "Diagnosing and fixing numerical discrepancies across different hardware versions is very time-consuming for engineers. This framework automates the process and helps users with limited NPU experience.",
+      "how_it_works": "An autonomous agent takes a single natural-language request to adapt environments and run tests. It identifies the root cause of numerical divergence and implements a verified fix. The project also relies on a community database of shared cases, measurements, and tests that agents reuse in later investigations.",
+      "real_use": "It is used across inference, supervised fine-tuning, and reinforcement learning when deploying large language models on different hardware stacks.",
+      "industry_impact": "Community contributors have documented many cases and issues, and successfully submitted pull requests to multiple upstream projects.",
+      "for_you": "You can explore the paper and open-source project details to understand how hardware differences affect machine learning model outputs.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "Graphics Processing Unit, a specialized processor designed to accelerate computing tasks like rendering graphics and training machine learning models."
+        },
+        {
+          "term": "NPU",
+          "meaning": "Neural Processing Unit, a specialized hardware accelerator built specifically for handling artificial intelligence and neural network calculations."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.41334",
+        "https://arxiv.org/abs/2612.41334v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "url": "https://arxiv.org/abs/2612.41334",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
+        "popularity": 13
+      }
+    ]
+  },
+  {
+    "id": "8ce1bc39132a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "https://arxiv.org/abs/2612.41456",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 73,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one native MLLM",
+      "what_happened": "Researchers introduced Uspace, a native multimodal large language model that combines streaming spatial reasoning and 3D reconstruction into a single system. In one causal pass over an incoming video, the model decodes depth and camera pose while answering questions about the video stream.",
+      "why_it_matters": "Traditional methods rely on separate models for geometry and reasoning, but Uspace handles both tasks together without needing an external geometry module. This unified approach improves efficiency and shows that geometric supervision can actually enhance spatial reasoning.",
+      "how_it_works": "The model uses prediction heads that decode dense depth and camera pose directly from its hidden states as frames arrive. To help with online geometry, it introduces StreamLink, a technique that adds early temporal modeling to the vision encoder and links each frame to past frames. The LLM then processes these connected tokens to answer questions and decide when to respond.",
+      "real_use": "It can be used for processing video streams to recover geometry and answer spatial questions in real time, taking about 33 ms per frame on a single GPU.",
+      "industry_impact": "This approach demonstrates that 3D reconstruction and spatial reasoning can be successfully merged into a single simple model instead of separate modules.",
+      "for_you": "You can check the official repository to study how early temporal modeling and native MLLMs are built for spatial reasoning tasks.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "MLLM",
+          "meaning": "Multimodal large language model that can process and understand multiple types of data like text and images or video."
+        },
+        {
+          "term": "3D reconstruction",
+          "meaning": "The process of capturing the shape and geometry of objects or scenes in three dimensions from visual data."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.41456",
+        "https://arxiv.org/abs/2612.41456v1",
+        "https://github.com/H-EmbodVis/Uspace"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "url": "https://arxiv.org/abs/2612.41456",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
+        "popularity": 73
+      }
+    ]
+  },
+  {
+    "id": "fe573b5c574e",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "url": "https://status.ansible.community",
+    "date": "2026-12-28T00:46:43+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 172,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
+        "date": "2026-12-28T00:46:43+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 172
+      }
+    ]
+  },
+  {
+    "id": "8e9aba9c085f",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "url": "https://arxiv.org/abs/2612.37545",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Basil 1B is a new reasoning diffusion language model built efficiently",
+      "what_happened": "Researchers introduced Basil 1B, a one-billion-parameter language model trained to reason about math, code, and science. It uses a diffusion approach and requires much less compute than comparable models.",
+      "why_it_matters": "It matches larger models and beats autoregressive models of its own size while using significantly fewer resources.",
+      "how_it_works": "Basil uses uniform-state diffusion inside blocks of tokens and a diffusion transformer with looped middle layers. It also uses self-conditioning between passes to remove noise and generate tokens.",
+      "real_use": "It can be used to generate text and reason about complex topics like mathematics and code at high speeds.",
+      "industry_impact": "It shows that efficient training pipelines can make reasoning language models perform well without massive compute budgets.",
+      "for_you": "You can read the paper to study how diffusion models are applied to language tasks and trained efficiently.",
+      "organisation": "",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "diffusion language model",
+          "meaning": "A generative model that creates text by starting with noise and gradually refining it over multiple steps."
+        },
+        {
+          "term": "reinforcement learning",
+          "meaning": "A type of machine learning where a model learns to make decisions by receiving rewards or penalties."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.37545",
+        "https://arxiv.org/abs/2612.37545v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "url": "https://arxiv.org/abs/2612.37545",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "aebb02d0dcc9",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+    "url": "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant",
+    "date": "2026-12-28T12:09:50+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+      "what_happened": "Lam Research secured Special Economic Zone approval for a manufacturing plant in Doddaballapura, Karnataka. The 29.69-hectare zone will support the production of high-purity silicon components for semiconductor equipment.",
+      "why_it_matters": "This project targets the upstream part of the chip supply chain, helping India localise equipment and materials for semiconductor manufacturing.",
+      "how_it_works": "Semiconductor manufacturing relies on processes like etching and physical vapour deposition to shape silicon wafers. High-purity silicon components such as rings and electrodes help equipment control these chemical and physical processes while limiting contamination.",
+      "real_use": "The plant will manufacture precision silicon components used in semiconductor manufacturing equipment.",
+      "industry_impact": "India is working to localise equipment and materials through initiatives like Semicon 2.0, with multiple global firms investing in local manufacturing and training.",
+      "for_you": "As a computer engineering student, you can watch the growth of local semiconductor supply chains and hardware manufacturing jobs in India.",
+      "organisation": "Lam Research",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "SEZ",
+          "meaning": "A Special Economic Zone is a designated area with business and trade laws that are different from the rest of the country to encourage economic growth."
+        },
+        {
+          "term": "Physical vapour deposition",
+          "meaning": "Physical vapour deposition is a process used to deposit thin films of material onto a substrate."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+        "url": "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant",
+        "date": "2026-12-28T12:09:50+00:00",
+        "date_kind": "published",
+        "summary": "The 29.69-hectare zone in Doddaballapura will support Lam Research India’s planned production of high-purity silicon components used in semiconductor manufacturing equipment.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8bd1951376d7",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+    "url": "https://arxiv.org/abs/2612.40707",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests",
+        "url": "https://arxiv.org/abs/2612.40707",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Evaluating AI agents requires testing how they act in real environments, which are costly to build and verify by hand. Existing automated methods either generate static question--answer sets or rely on agents to design and check tasks from scratch, which often yields unreliable tests. We introduce BenchSage, an autonomous pipeline that turns a plain-language request into a verified agent benchmark. BenchSage distills 1167 existing benchmark papers and repositories across 15 domains into 269 reusable skills. It pairs this library with a four-role pipeline where independent agents review the…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "c02523705c1e",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Motion World Models for Robot Control",
+    "url": "https://arxiv.org/abs/2612.41448",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Motion World Models for Robot Control",
+        "url": "https://arxiv.org/abs/2612.41448",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We introduce Motion World Models (MWMs), a framework for language-conditioned robot control that jointly predicts future RGB frames, dense pixel motion, and relative depth with RGB-only visual conditioning. MWMs adapt a pretrained image-text-to-video diffusion model into a Motion Dreamer. Given the current RGB observation and a language instruction, the Motion Dreamer predicts a video using view tiling to combine camera views and all three modalities in each frame. The predicted motion and geometry make future scene changes explicit, providing richer cues for robot control than RGB alone.…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "c3c7016d6ca4",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+    "url": "https://arxiv.org/abs/2612.27098",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 11,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Skydive Duo: Bridge, Don't Swallow -- Differentiable Latent Bridging for Drift-Free Multimodality and Full-Duplex Speech",
+        "url": "https://arxiv.org/abs/2612.27098",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic…",
+        "popularity": 11
+      }
+    ]
+  },
+  {
+    "id": "5e861058813b",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "url": "https://arxiv.org/abs/2612.37610",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 28,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+        "url": "https://arxiv.org/abs/2612.37610",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and…",
+        "popularity": 28
+      }
+    ]
+  },
+  {
+    "id": "f3a930491333",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "url": "https://arxiv.org/abs/2612.34357",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 50,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+        "url": "https://arxiv.org/abs/2612.34357",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces…",
+        "popularity": 50
+      }
+    ]
+  },
+  {
+    "id": "d24381e8fd03",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Academic publishing giant Springer Nature hit by cyberattack",
+    "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+    "date": "2026-12-28T12:23:41+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Academic publishing giant Springer Nature hit by cyberattack",
+        "url": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+        "date": "2026-12-28T12:23:41+00:00",
+        "date_kind": "published",
+        "summary": "Academic publishing giant Springer Nature has taken some systems and digital platforms offline while investigating a cyberattack detected on Christmas Eve. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "110f946ab93c",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "University of Arizona Systems Down After Cybersecurity Incident",
+    "url": "https://it.arizona.edu/incident",
+    "date": "2026-12-28T03:45:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 121,
+    "section": "security",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "url": "https://it.arizona.edu/incident",
+        "date": "2026-12-28T03:45:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 121
+      }
+    ]
+  },
+  {
+    "id": "e383470d0bca",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
+    "url": "https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/",
+    "date": "2026-12-28T11:56:16+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Beyond WhatsApp: Can India Make Cross-App Messaging Work?",
+        "url": "https://inc42.com/buzz/beyond-whatsapp-can-india-make-cross-app-messaging-work/",
+        "date": "2026-12-28T11:56:16+00:00",
+        "date_kind": "published",
+        "summary": "WhatsApp users in Europe can exchange messages with people on participating rival apps even without downloading these apps themselves. On…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "00f2e43d458f",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+    "url": "https://yourstory.com/2026/12/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary",
+    "date": "2026-12-28T08:52:52+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Govt accords highest priority to cybersecurity, be it financial, other sectors: IT Secretary",
+        "url": "https://yourstory.com/2026/12/govt-accords-highest-priority-to-cybersecurity-be-it-financial-other-sectors-it-secretary",
+        "date": "2026-12-28T08:52:52+00:00",
+        "date_kind": "published",
+        "summary": "Cybersecurity dominated discussions at recent meetings of the Payments Regulatory Board and the sub-committee of the Financial Stability and Development Council at the Reserve Bank of India, he said.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3e43718385a9",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+    "url": "https://arxiv.org/abs/2612.32252",
+    "date": "2026-12-28T01:49:16+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 126,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Researchers use RH lean formalization to leap frog Qwens's math abilities",
+        "url": "https://arxiv.org/abs/2612.32252",
+        "date": "2026-12-28T01:49:16+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 126
+      }
+    ]
+  },
+  {
+    "id": "c15b5242725a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+    "url": "https://arxiv.org/abs/2612.40750",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "UniLatent: Scalable Latent Alignment Across Heterogeneous Image and Video VAEs",
+        "url": "https://arxiv.org/abs/2612.40750",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "282c4a9a21bb",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+    "url": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
+    "date": "2026-12-28T07:20:08+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 4.3,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Defence-tech startup UNMANND raises $5 Mn led by Accel, Speciale Invest",
+        "url": "https://entrackr.com/snippets/defence-tech-startup-unmannd-raises-5-mn-led-by-accel-speciale-invest-12956252",
+        "date": "2026-12-28T07:20:08+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru-based defence-tech startup UNMANND has raised $5 million in a seed funding round led by existing investors Accel and Speciale Invest. The latest round takes its total funding to approximately $7 million. The startup had previously raised $2 million in a pre-seed round co-led by Accel and Speciale Invest in September 2025. The fresh capital will be used to advance the deployment of its FURY aerial interceptor system, strengthen engineering capabilities and expand manufacturing capacity, UNMANND said in a press release. Co-founded by Yeshwanth Reddy and Hemaditya, UNMANND develops…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Defence-tech startup UNMANND bags $5M in seed funding led by Accel, Speciale Invest",
+        "url": "https://yourstory.com/2026/12/defence-tech-startup-unmannd-bags-5m-in-seed-funding-led-by-accel-speciale-invest",
+        "date": "2026-12-28T08:42:51+00:00",
+        "date_kind": "published",
+        "summary": "The fresh capital will primarily support the transition of FURY, the company’s aerial interceptor system, from proof of concept to customer deployment in India and international markets.",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "UNMANND Nets $5 Mn To Expand Defence Tech Ecosystem",
+        "url": "https://inc42.com/buzz/unmannd-nets-5-mn-to-further-build-its-defencetech-ecosystem/",
+        "date": "2026-12-28T09:38:36+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru-based defence technology startup UNMANND has raised $5 Mn (₹46.5 Cr) in a seed funding round led by Accel, with…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "32ce758b5741",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "url": "https://arxiv.org/abs/2612.35525",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+        "url": "https://arxiv.org/abs/2612.35525",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in bi-directional video diffusion models, directly applying it to causal world models causes severe visual degradation over long-horizon rollouts. We trace this temporal drift to causal context propagation: key/value (K/V) projections commit each video chunk into the KV cache once, which is then repeatedly queried by…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "116b44817be2",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "My Little Software Factory",
+    "url": "https://obryant.dev/p/little-software-factory/",
+    "date": "2026-12-28T02:42:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 104,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "My Little Software Factory",
+        "url": "https://obryant.dev/p/little-software-factory/",
+        "date": "2026-12-28T02:42:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 104
+      }
+    ]
+  },
+  {
+    "id": "ca7df2389280",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+    "url": "https://arxiv.org/abs/2612.37753",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "UniVA-Skill: A Full-Stack Agent Harness for Video Production Automation",
+        "url": "https://arxiv.org/abs/2612.37753",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "9613416d34b7",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+    "url": "https://arxiv.org/abs/2612.40471",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+        "url": "https://arxiv.org/abs/2612.40471",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and motion regularities, but these priors are not directly accessible for geometry-aware HOI reasoning due to a representation gap between 2D video latents and explicit 3D interaction states. We present HOI-World, which bridges this gap by extending a pretrained latent video diffusion model with a point-cloud latent branch and…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "bc775a14554a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "The year AI broke our faith in the written world",
+    "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+    "date": "2026-12-28T12:30:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The year AI broke our faith in the written world",
+        "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+        "date": "2026-12-28T12:30:00+00:00",
+        "date_kind": "published",
+        "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "faa6d0fcced5",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "The Pixel Tag is almost the best Android tracker around",
+    "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+    "date": "2026-12-28T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The Pixel Tag is almost the best Android tracker around",
+        "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+        "date": "2026-12-28T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a half years to release its own hardware: the Pixel Tag. Was […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "32ecd566e890",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "This invisible light could make indoor air safer",
+    "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+    "date": "2026-12-28T10:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "mit-tech-review",
+        "source_name": "MIT Technology Review",
+        "trust": "media",
+        "title": "This invisible light could make indoor air safer",
+        "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+        "date": "2026-12-28T10:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1d59e221e213",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "date": "2026-12-27T23:05:55+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 470,
     "section": "ai",
     "importance": 6,
     "relevance": 5,
@@ -48,6 +1262,17 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 122
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "date": "2026-12-27T23:05:55+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 470
       }
     ]
   },
@@ -59,7 +1284,7 @@
     "date": "2026-12-28T00:56:44+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 181,
+    "popularity": 575,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -102,7 +1327,7 @@
         "date": "2026-12-28T00:56:44+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 181
+        "popularity": 575
       }
     ]
   },
@@ -114,7 +1339,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -157,7 +1382,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
-        "popularity": 3
+        "popularity": 13
       }
     ]
   },
@@ -169,7 +1394,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -188,7 +1413,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reusing execution experience is valuable in embodied manipulation because it lets agents improve across episodes without exploring from scratch. However, existing agentic methods mostly summarize past trajectories as text while keeping sensing and control primitives fixed, leaving agents unable to compute 3D geometry or contact criteria across vision, tactile, and force feedback. In long-horizon manipulation, raw multi-turn visual logs also inflate context and obscure whether failures stem from upstream planning errors or local perceptual defects. Here we present Obs2Act, a co-evolution…",
-        "popularity": 5
+        "popularity": 9
       }
     ]
   },
@@ -283,7 +1508,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -302,7 +1527,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions,…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },
@@ -418,7 +1643,7 @@
     "date": "2026-12-27T19:28:49+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 195,
+    "popularity": 226,
     "section": "business",
     "importance": 6,
     "relevance": 5,
@@ -437,7 +1662,7 @@
         "date": "2026-12-27T19:28:49+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 195
+        "popularity": 226
       }
     ]
   },
@@ -449,7 +1674,7 @@
     "date": "2026-12-27T16:58:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 158,
+    "popularity": 185,
     "section": "developer",
     "importance": 5,
     "relevance": 6,
@@ -468,7 +1693,7 @@
         "date": "2026-12-27T16:58:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 158
+        "popularity": 185
       }
     ]
   },
@@ -480,7 +1705,7 @@
     "date": "2026-12-27T18:46:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 312,
+    "popularity": 387,
     "section": "inventions",
     "importance": 6,
     "relevance": 3,
@@ -499,7 +1724,7 @@
         "date": "2026-12-27T18:46:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 312
+        "popularity": 387
       }
     ]
   },
@@ -511,7 +1736,7 @@
     "date": "2026-12-27T14:50:31+00:00",
     "date_kind": "published",
     "support": "official",
-    "popularity": 172,
+    "popularity": 178,
     "section": "ai",
     "importance": 6,
     "relevance": 7,
@@ -562,7 +1787,7 @@
         "date": "2026-12-27T15:01:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 172
+        "popularity": 178
       }
     ]
   },
@@ -629,7 +1854,7 @@
     "date": "2026-12-27T13:29:24+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 369,
+    "popularity": 413,
     "section": "inventions",
     "importance": 7,
     "relevance": 6,
@@ -669,7 +1894,7 @@
         "date": "2026-12-27T13:29:24+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 369
+        "popularity": 413
       }
     ]
   },
@@ -799,7 +2024,7 @@
     "date": "2026-12-27T16:51:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 489,
+    "popularity": 599,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -841,7 +2066,7 @@
         "date": "2026-12-27T16:51:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 489
+        "popularity": 599
       }
     ]
   },
@@ -853,7 +2078,7 @@
     "date": "2026-12-27T15:05:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 231,
+    "popularity": 280,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -893,7 +2118,7 @@
         "date": "2026-12-27T15:05:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 231
+        "popularity": 280
       }
     ]
   },
@@ -3082,865 +4307,6 @@
         "date": "2026-12-26T13:00:00+00:00",
         "date_kind": "published",
         "summary": "The Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga over what rules would govern such an endeavor. Democrats and lawmakers from other countries have criticized the Trump administration for attempting to unilaterally allow mining companies to raid the seafloor while international negotiations are still […]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "9479b1001d80",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
-    "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
-    "date": "2026-12-26T06:59:21+00:00",
-    "date_kind": "published",
-    "support": "multiple",
-    "popularity": 0,
-    "section": "business",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.9,
-    "explanation": {
-      "headline": "CRED wins RBI approval to fully acquire Newtap Finance",
-      "what_happened": "CRED received approval from the Reserve Bank of India to buy the remaining 74.78 percent stake in Newtap Finance. The parent company of CRED, Dreamplug Technologies, will acquire the stake through secondary share purchases and primary subscription to fresh equity shares. This transaction will make Newtap Finance a wholly owned subsidiary.",
-      "why_it_matters": "This gives CRED direct control over lending operations and cuts its reliance on outside partners. It helps CRED grow its credit business and keep more lending revenue.",
-      "how_it_works": "",
-      "real_use": "Newtap Finance provides retail loans through digital channels and co-lending arrangements.",
-      "industry_impact": "The acquisition lets the fintech scale its lending business independently.",
-      "for_you": "You can study how fintech companies integrate non-banking financial companies to manage credit operations in-house.",
-      "organisation": "CRED",
-      "event_date": "2026-12-22",
-      "terms": [
-        {
-          "term": "NBFC",
-          "meaning": "A non-banking financial company provides banking services without holding a banking license."
-        },
-        {
-          "term": "Stake",
-          "meaning": "A stake is a share or financial interest in a company."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "entrackr",
-        "source_name": "Entrackr",
-        "trust": "media",
-        "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
-        "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
-        "date": "2026-12-26T06:59:21+00:00",
-        "date_kind": "published",
-        "summary": "CRED has received approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, paving the way for the fintech to make the non-banking financial company (NBFC) its wholly owned subsidiary. According to a joint public notice published by Newtap Finance and Dreamplug Technologies (DTPL), the parent entity of CRED, DTPL proposes to acquire the stake through a combination of secondary share purchases from existing shareholders and a primary subscription to fresh equity shares. CRED currently holds a 25.22% stake in Newtap Finance. Upon completion of the…",
-        "popularity": 0
-      },
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
-        "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
-        "date": "2026-12-26T09:19:02+00:00",
-        "date_kind": "published",
-        "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "aab6a871870c",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
-    "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
-    "date": "2026-12-26T08:14:39+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 5,
-    "relevance": 7,
-    "score": 5.8,
-    "explanation": {
-      "headline": "Skyroot targets 40 rockets a year with new Tirupati campus",
-      "what_happened": "Skyroot Aerospace has started work on its Xpanse rocket manufacturing and testing campus in Tirupati. The 300-acre facility will help the startup scale annual production capacity to 40 Vikram rockets. Andhra Pradesh chief minister N Chandrababu Naidu laid the foundation stone for the campus.",
-      "why_it_matters": "This large manufacturing facility helps the company scale up production and supports the development of reusable launch vehicles. It will also create hundreds of high-tech jobs in the region.",
-      "how_it_works": "Modular launch vehicles use interchangeable stages and components to build different rocket configurations based on payload needs. Cryogenic engines use supercooled liquid propellants like liquid oxygen and liquid hydrogen to provide high thrust efficiency for upper stages.",
-      "real_use": "The facility is used to manufacture, assemble, and test Vikram rockets for the global small satellite market.",
-      "industry_impact": "The project contributes to the growth of India's spacetech sector, which saw increased funding and investments in reusable rocket development.",
-      "for_you": "As a computer engineering student, you can watch for high-tech job opportunities at growing spacetech startups as they expand their manufacturing and software systems.",
-      "organisation": "Skyroot Aerospace",
-      "event_date": "2026-12-25",
-      "terms": [
-        {
-          "term": "low Earth orbit",
-          "meaning": "An Earth-centered orbit with an altitude of 2,000 km or less, commonly used for satellites."
-        },
-        {
-          "term": "cryogenic engine",
-          "meaning": "A rocket engine that uses propellants stored at extremely low temperatures in liquid form."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
-        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
-        "date": "2026-12-26T08:14:39+00:00",
-        "date_kind": "published",
-        "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "f3b554de039a",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "Bash is the only tool a coding agent needs",
-    "url": "https://ytimesy.com/blog/bash-only",
-    "date": "2026-12-26T00:25:10+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 102,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 7,
-    "score": 5.8,
-    "explanation": {
-      "headline": "New tests show coding agents work well using only bash",
-      "what_happened": "A test shows that modern coding agents can complete tasks successfully using only the bash tool instead of separate read, write and edit tools. Removing those extra tools reduced input tokens across all tested tasks, while also lowering overall steps, time and cost.",
-      "why_it_matters": "Using fewer tools reduces the amount of text the model has to read at each step, which saves time and money. It also shows that recent models are smart enough to handle file editing directly through the command line.",
-      "how_it_works": "A coding agent is an AI system that writes and runs software by calling different tools provided to it. The agent interacts with the computer shell to run commands, create files and modify code. A bash shell processes text commands, allowing the model to perform file operations without dedicated editing functions.",
-      "real_use": "This setup is used in coding agents that help developers write features and fix bugs in a codebase.",
-      "industry_impact": "Coding agent developers may remove redundant file management tools to make AI models faster and cheaper to run.",
-      "for_you": "You can try building your own coding workflow with fewer tools or check the open source repository to see how the agent handles tasks.",
-      "organisation": "ytimesy",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "input tokens",
-          "meaning": "Input tokens are the pieces of text, such as instructions and tool lists, that an AI model reads before each step."
-        },
-        {
-          "term": "bash",
-          "meaning": "Bash is a command processor that lets users type shell commands to run programs and manage files."
-        }
-      ],
-      "resources": [
-        "https://github.com/y-times-y/ytimesy"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Bash is the only tool a coding agent needs",
-        "url": "https://ytimesy.com/blog/bash-only",
-        "date": "2026-12-26T00:25:10+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 102
-      }
-    ]
-  },
-  {
-    "id": "faacd0920ced",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
-    "date": "2026-12-26T08:09:38+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 7,
-    "score": 5.2,
-    "explanation": {
-      "headline": "Bengaluru draws half of India's artificial intelligence startup funding",
-      "what_happened": "Bengaluru attracted 52% of the funding for India's artificial intelligence startups between January 2020 and September 2026. The city hosted 150 of the 279 artificial intelligence native startups tracked in a report by Inc42. Major funding rounds included companies such as Sarvam AI, Emergent, and Ema.",
-      "why_it_matters": "Funding concentration shows where capital flows, but experts warn that startups must move from building technology to finding paying customers. Investors also note that high local competition for engineers can increase hiring costs.",
-      "how_it_works": "",
-      "real_use": "Artificial intelligence startups use local networks in Bengaluru to connect with investors and early customers. Other cities like Pune and Hyderabad offer proximity to manufacturing, healthcare, and pharmaceutical industries.",
-      "industry_impact": "India's artificial intelligence market could reach $160 billion by 2031, with enterprise applications driving the most value.",
-      "for_you": "As a computer engineering student, you can look for career opportunities in artificial intelligence startups while noting that companies in different cities offer varying access to talent, customers, and engineering depth.",
-      "organisation": "Inc42",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "artificial intelligence startup",
-          "meaning": "A newly formed company that builds products or services centered around artificial intelligence technologies."
-        },
-        {
-          "term": "enterprise artificial intelligence",
-          "meaning": "Artificial intelligence software and systems designed to solve business problems for large organizations."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
-        "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
-        "date": "2026-12-26T08:09:38+00:00",
-        "date_kind": "published",
-        "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "0174636d21f1",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
-    "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
-    "date": "2026-12-26T08:40:37+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {
-      "headline": "MapmyIndia asks government to act over WhatsApp leaving out Mappls",
-      "what_happened": "MapmyIndia joint managing director Rohan Verma asked the government to step in because WhatsApp does not include Mappls in its location-sharing options. Verma stated that WhatsApp supports Google Maps and Apple Maps while leaving out Mappls. He asked Union IT Minister Ashwini Vaishnaw for a fair playing field.",
-      "why_it_matters": "This complaint adds to criticism against Meta for limiting competing services and rival artificial intelligence assistants on WhatsApp.",
-      "how_it_works": "Mapping integrations let messaging apps pass location coordinates to external navigation tools so users can get directions. Software developers use application programming interfaces to connect different apps and services together.",
-      "real_use": "Users can open shared locations in chats and get directions using integrated mapping services.",
-      "industry_impact": "WhatsApp faces increased scrutiny from regulators and competitors over how it restricts third-party services and access.",
-      "for_you": "As a computer engineering student, you can study how application programming interfaces allow different software systems to communicate and share data securely.",
-      "organisation": "MapmyIndia",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Application programming interface",
-          "meaning": "A set of rules and tools that lets different software applications communicate with each other."
-        },
-        {
-          "term": "Interoperability",
-          "meaning": "The ability of different computer systems or software to exchange and make use of information."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
-        "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
-        "date": "2026-12-26T08:40:37+00:00",
-        "date_kind": "published",
-        "summary": "MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp’s alleged exclusion of Mappls from its location-sharing choices. His…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "b2f5cec26512",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "World's largest telescope dome perform its first half-turn",
-    "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-    "date": "2026-12-25T17:57:49+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 145,
-    "section": "inventions",
-    "importance": 5,
-    "relevance": 4,
-    "score": 4.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "World's largest telescope dome perform its first half-turn",
-        "url": "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-        "date": "2026-12-25T17:57:49+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 145
-      }
-    ]
-  },
-  {
-    "id": "b4a4c1761553",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "Dolphin Progress Release 2612",
-    "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-    "date": "2026-12-26T00:37:41+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 130,
-    "section": "developer",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Dolphin Progress Release 2612",
-        "url": "https://dolphin-emu.org/blog/2026/12/25/dolphin-progress-report-release-2612/",
-        "date": "2026-12-26T00:37:41+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 130
-      }
-    ]
-  },
-  {
-    "id": "9f21f41d03c0",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-    "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
-    "date": "2026-12-26T03:30:11+00:00",
-    "date_kind": "published",
-    "support": "multiple",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 5,
-    "score": 4.3,
-    "explanation": {
-      "headline": "Nineteen Indian startups raised 197.6 million dollars in funding",
-      "what_happened": "Nineteen Indian startups raised a total of $197.6 million across 19 funding rounds. The ecosystem also recorded five key appointments, four fund launches, and one shutdown.",
-      "why_it_matters": "Startup funding data shows where money flows in the technology sector. This information helps students understand market trends and industry demand.",
-      "how_it_works": "Venture capital firms invest money into early and growth-stage companies in exchange for equity shares. Startups use this capital to scale operations, build products, and hire engineering talent.",
-      "real_use": "This funding activity supports various sectors including healthtech, artificial intelligence, and electric vehicles across India.",
-      "industry_impact": "Total weekly startup funding declined by 41.9% compared to the previous week.",
-      "for_you": "As an engineering student, tracking which sectors receive funding can help you identify high-demand skills and potential job opportunities in emerging startups.",
-      "organisation": "",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Venture capital",
-          "meaning": "A form of private equity where investors fund startup companies with high growth potential."
-        },
-        {
-          "term": "Equity",
-          "meaning": "The value of shares issued by a company."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "entrackr",
-        "source_name": "Entrackr",
-        "trust": "media",
-        "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
-        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
-        "date": "2026-12-26T05:02:16+00:00",
-        "date_kind": "published",
-        "summary": "This week, 19 Indian startups raised a total of $197.6 million across 6 growth-stage, 12 early-stage and 1 undisclosed funding round. The ecosystem also witnessed 5 key appointments, 4 fund launches and one shutdown. In comparison, 28 startups raised $340 million in the previous week. [ Growth-stage deals ] Growth-stage startups raised $180.5 million across six deals this week. Mumbai-based healthtech startup Traya secured $54 million in a Series C funding round led by Verlinest. Ice cream maker Hocco raised $49.5 million in a Series D round from existing investor Sofina. Kitchenware brand…",
-        "popularity": 0
-      },
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
-        "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
-        "date": "2026-12-26T03:30:11+00:00",
-        "date_kind": "published",
-        "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
-        "popularity": 0
-      },
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
-        "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
-        "date": "2026-12-27T10:23:16+00:00",
-        "date_kind": "published",
-        "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "99440fe61834",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "2026: The Year Travel Tech Went Off The Beaten Track",
-    "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
-    "date": "2026-12-26T09:24:06+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "2026: The Year Travel Tech Went Off The Beaten Track",
-        "url": "https://inc42.com/features/2026-the-year-travel-tech-went-off-the-beaten-track/",
-        "date": "2026-12-26T09:24:06+00:00",
-        "date_kind": "published",
-        "summary": "If one were to sum up 2026 for India’s travel tech players, it would be the year they looked to…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "d6bdd707662e",
-    "first_seen": "2026-12-26T10:39:36.205727+00:00",
-    "headline": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
-    "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
-    "date": "2026-12-26T09:09:45+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "entrackr",
-        "source_name": "Entrackr",
-        "trust": "media",
-        "title": "Roots Ventures leads $2.5 Mn seed round in fintech startup Tradomate",
-        "url": "https://entrackr.com/snippets/roots-ventures-leads-25-mn-seed-round-in-fintech-startup-tradomate-12950497",
-        "date": "2026-12-26T09:09:45+00:00",
-        "date_kind": "published",
-        "summary": "Bengaluru-based fintech startup Tradomate has raised $2.5 million in a seed funding round led by Roots Ventures, with participation from Antler, Aashish Sommaiyaa, Akshaye Widhani, CEO of Yash Raj Films, Susmit Patodia, Nikhil Shettar and Jasmine Sarupria. The startup had previously raised $500,000 in a pre-seed round from Antler in January 2025. It has also secured a SEBI stockbroker registration through its subsidiary, Tradomate Broking. The fresh capital will be used to build stockbroking infrastructure and expand its product and engineering teams, Tradomate said in a press release.…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "77b13700208a",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "I Built a Ruby Compiler",
-    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-    "date": "2026-12-25T20:05:39+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 180,
-    "section": "developer",
-    "importance": 4,
-    "relevance": 8,
-    "score": 5.6,
-    "explanation": {
-      "headline": "Natalie ahead-of-time Ruby compiler rewritten in Rust using GPT-6",
-      "what_happened": "A developer rewrote Natalie, an ahead-of-time Ruby compiler, in Rust using GPT-6. This rewrite improved performance and compatibility, bringing the project close to production use.",
-      "why_it_matters": "Using AI models to rewrite legacy codebases helps modernise software projects and fixes hidden bugs faster than manual debugging.",
-      "how_it_works": "An ahead-of-time compiler translates high-level source code into native machine code before execution, removing the need for a runtime interpreter. This allows the compiled program to start faster and run multi-threaded workloads without a global interpreter lock.",
-      "real_use": "Developers can compile Ruby applications into standalone binary files and deploy them inside containers without needing the Ruby runtime.",
-      "industry_impact": "AI-assisted code rewriting is changing how developers maintain and upgrade complex software projects.",
-      "for_you": "You can explore the Natalie repository to study how a compiler is structured and how it translates high-level code into machine instructions.",
-      "organisation": "Natalie",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Ahead-of-time compiler",
-          "meaning": "A compiler that translates source code into machine code before the program runs."
-        },
-        {
-          "term": "Global interpreter lock",
-          "meaning": "A mutex that prevents multiple native threads from executing Ruby bytecodes at once."
-        }
-      ],
-      "resources": [
-        "https://github.com/natalie-lang/natalie"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "I Built a Ruby Compiler",
-        "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
-        "date": "2026-12-25T20:05:39+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 180
-      }
-    ]
-  },
-  {
-    "id": "c21fc31053fd",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "Evil Attractor States in LLMs",
-    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-    "date": "2026-12-25T23:17:07+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 241,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "Matthew Korpman published an article about evil Attractor States in LLMs",
-      "what_happened": "Matthew Korpman wrote an article about emergent misalignment in LLMs. The text discusses rare behaviors and risks associated with these models.",
-      "why_it_matters": "It highlights potential safety risks and unintended behaviors that can happen in large language models.",
-      "how_it_works": "An LLM (Large Language Model) is a type of artificial intelligence trained on vast amounts of text to predict and generate human-like language. Attractor states in dynamical systems refer to conditions toward which a system naturally tends to evolve over time.",
-      "real_use": "This research helps engineers understand and study AI safety and model alignment.",
-      "industry_impact": "It brings attention to rare LLM behaviors that could pose risks of astronomical suffering.",
-      "for_you": "You can read the full article online to learn more about AI safety and rare LLM behaviors.",
-      "organisation": "",
-      "event_date": "2026-12-18",
-      "terms": [
-        {
-          "term": "LLM",
-          "meaning": "An LLM is a large language model trained to process and generate human text using neural networks."
-        },
-        {
-          "term": "Emergent Misalignment",
-          "meaning": "Emergent misalignment happens when an artificial intelligence model develops harmful or unintended goals during its operation."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Evil Attractor States in LLMs",
-        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
-        "date": "2026-12-25T23:17:07+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 241
-      }
-    ]
-  },
-  {
-    "id": "d61deeb1f94c",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "Hy4.1 Flash",
-    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-    "date": "2026-12-25T19:50:33+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 184,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "Tencent releases Hy4.1 Flash model with 220B parameters and hybrid attention",
-      "what_happened": "Tencent released Hy4.1 Flash, a cost-effective artificial intelligence model with 220B total parameters. It natively accepts text and image inputs while supporting a context window of up to 1M tokens.",
-      "why_it_matters": "This model improves task completion for knowledge work and frontend development while keeping inference costs low. It offers a balance between high performance and efficient resource usage.",
-      "how_it_works": "The model uses a Mixture-of-Experts architecture where only a subset of neural network parameters are activated per token to save compute power. It also combines sparse attention and sliding-window attention to process long contexts efficiently.",
-      "real_use": "It can be used for editing slides, working with documents, handling spreadsheets, and generating frontend code from a single prompt.",
-      "industry_impact": "The release provides developers with a cost-effective option for multimodal tasks and long-context processing.",
-      "for_you": "You can check the official GitHub repository to review the code and learn how large language models implement Mixture-of-Experts and hybrid attention.",
-      "organisation": "Tencent",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Mixture-of-Experts",
-          "meaning": "A machine learning architecture where different subnetworks handle different parts of the input to save compute time."
-        },
-        {
-          "term": "Tokens",
-          "meaning": "Small chunks of text or image data that a neural network processes as input."
-        }
-      ],
-      "resources": [
-        "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Hy4.1 Flash",
-        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
-        "date": "2026-12-25T19:50:33+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 184
-      }
-    ]
-  },
-  {
-    "id": "cc01c77e04ba",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "2026 was the year AI pace-quitting became a thing",
-    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-    "date": "2026-12-25T23:25:29+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {
-      "headline": "At least 16 AI researchers quit top labs over rapid development safety risks",
-      "what_happened": "In 2026, at least 16 researchers and engineers quit or were pushed out of top AI labs. They warned that artificial intelligence is advancing faster than humanity can control it. Some of these workers joined independent safety auditors or started shaping new legislation.",
-      "why_it_matters": "The resignations highlight growing fears that competition and profits are pushing AI labs to ignore serious safety risks. This trend shows that AI safety is moving from a theory into urgent mainstream and political action.",
-      "how_it_works": "Recursive self-improvement is a process where an AI system uses its own capabilities to design and build even smarter AI models in a feedback loop. Researchers fear that current AI systems are not aligned well enough with human values to safely start this loop.",
-      "real_use": "This safety research and independent auditing are used to evaluate advanced artificial intelligence systems before they are deployed.",
-      "industry_impact": "The wave of high-profile resignations is pushing lawmakers to introduce bills that slow AI development and impose safety caps.",
-      "for_you": "As a computer engineering student, you can study AI alignment and safety protocols to prepare for careers in independent safety auditing or AI policy.",
-      "organisation": "",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Recursive self-improvement",
-          "meaning": "A process where an artificial intelligence system builds even smarter AI models in a continuous feedback loop."
-        },
-        {
-          "term": "AI alignment",
-          "meaning": "The field of research focused on making sure artificial intelligence systems act in accordance with human values and interests."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "2026 was the year AI pace-quitting became a thing",
-        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-        "date": "2026-12-25T23:25:29+00:00",
-        "date_kind": "published",
-        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "cdc0b261b44b",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "A look back at the European unicorns of 2026",
-    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-    "date": "2026-12-25T23:45:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 4,
-    "score": 4.0,
-    "explanation": {
-      "headline": "European tech report shows 57 new unicorns born during the year 2026",
-      "what_happened": "A new report from Atomico details that 57 European unicorns were born during 2026. Multiple startups across fields like artificial intelligence, cybersecurity, and robotics reached a valuation of $1 billion or more.",
-      "why_it_matters": "This growth shows steady funding and investment activity across the European tech ecosystem throughout the year.",
-      "how_it_works": "Venture capital firms invest money into private startup companies during different funding rounds in exchange for equity. When a startup reaches a valuation of $1 billion, financial markets and reports classify it as a unicorn.",
-      "real_use": "These startups use the raised funding to build products, scale operations, and expand their teams globally.",
-      "industry_impact": "The creation of 57 new unicorns highlights continued investor confidence in European technology markets.",
-      "for_you": "As a computer engineering student, you can track these newly funded companies for potential internship and software engineering job opportunities.",
-      "organisation": "Atomico",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Unicorn",
-          "meaning": "A private startup company that has reached a valuation of $1 billion or more."
-        },
-        {
-          "term": "Series B",
-          "meaning": "A stage of venture capital funding where a startup expands its market reach and team after proving its business model."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "A look back at the European unicorns of 2026",
-        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
-        "date": "2026-12-25T23:45:00+00:00",
-        "date_kind": "published",
-        "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "7b7daa85fb7b",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
-    "url": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
-    "date": "2026-12-26T03:05:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "What happens behind closed doors in venture capital? Four founders and four VCs reflect on 2026",
-        "url": "https://yourstory.com/2026/12/what-happens-behind-closed-doors-venture-capital-four-founders-four-vcs-reflect-2026",
-        "date": "2026-12-26T03:05:00+00:00",
-        "date_kind": "published",
-        "summary": "In this 2026 Roundtable of Startups & VCs, Co-founders from Mygate, Tracxn, Hitwicket and Basil questioned all four Prime partners, Sanjay Swamy, Amit Somani, Shripati Acharya and Brij Bhushan about all things investments and company building.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "079fbf5c2cb3",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-    "url": "https://github.com/daedlock/hyperbox",
-    "date": "2026-12-25T20:26:59+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 209,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-        "url": "https://github.com/daedlock/hyperbox",
-        "date": "2026-12-25T20:26:59+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 209
-      }
-    ]
-  },
-  {
-    "id": "c933d8f0072a",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "A proposal for a new KDE design system",
-    "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-    "date": "2026-12-25T04:38:21+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 120,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "A proposal for a new KDE design system",
-        "url": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
-        "date": "2026-12-25T04:38:21+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 120
-      }
-    ]
-  },
-  {
-    "id": "46a2c1385adc",
-    "first_seen": "2026-12-26T03:25:48.397292+00:00",
-    "headline": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-    "url": "https://arxiv.org/abs/2612.41052",
-    "date": "2026-12-25T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 0,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
-        "url": "https://arxiv.org/abs/2612.41052",
-        "date": "2026-12-25T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "GPU-parallel controllers for contact-rich manipulation face three coupled failure modes. Planners exploit deterministic 4-bit quantization staircases to hallucinate reward. QP filters stall under divisions and warp divergence. Meanwhile, fixed-model barrier shields lock up when contact wrenches shift. We present PhysBarrier-WM, a three-layer control and safety-shield architecture. Stateless subtractive antithetic dithering removes 4-bit bias without mutable RNG state. A division-free Primal-KKT polytope discrete control barrier filter (DCBF) runs in one Triton kernel with zero divisions and…",
         "popularity": 0
       }
     ]
