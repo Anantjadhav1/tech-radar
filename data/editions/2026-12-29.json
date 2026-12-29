@@ -10,7 +10,7 @@
       "date": "2026-12-28T17:00:54+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 504,
+      "popularity": 620,
       "section": "security",
       "importance": 8,
       "relevance": 8,
@@ -50,7 +50,7 @@
           "date": "2026-12-28T17:00:54+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 504
+          "popularity": 620
         }
       ]
     },
@@ -380,7 +380,7 @@
       "date": "2026-12-28T00:00:00+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 88,
+      "popularity": 95,
       "section": "ai",
       "importance": 5,
       "relevance": 7,
@@ -424,7 +424,7 @@
           "date": "2026-12-28T00:00:00+00:00",
           "date_kind": "listed",
           "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
-          "popularity": 88
+          "popularity": 95
         }
       ]
     },
@@ -436,7 +436,7 @@
       "date": "2026-12-28T00:00:00+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 15,
+      "popularity": 17,
       "section": "ai",
       "importance": 5,
       "relevance": 7,
@@ -479,7 +479,7 @@
           "date": "2026-12-28T00:00:00+00:00",
           "date_kind": "listed",
           "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
-          "popularity": 15
+          "popularity": 17
         }
       ]
     },
@@ -491,7 +491,7 @@
       "date": "2026-12-28T20:36:07+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 1436,
+      "popularity": 1865,
       "section": "ai",
       "importance": 6,
       "relevance": 5,
@@ -531,7 +531,7 @@
           "date": "2026-12-28T20:36:07+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 1436
+          "popularity": 1865
         }
       ]
     }
@@ -610,7 +610,7 @@
         "date": "2026-12-28T16:47:41+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 287,
+        "popularity": 314,
         "section": "ai",
         "importance": 6,
         "relevance": 5,
@@ -650,7 +650,7 @@
             "date": "2026-12-28T16:47:41+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 287
+            "popularity": 314
           }
         ]
       },
@@ -662,7 +662,7 @@
         "date": "2026-12-28T19:51:59+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 397,
+        "popularity": 748,
         "section": "ai",
         "importance": 5,
         "relevance": 6,
@@ -702,7 +702,7 @@
             "date": "2026-12-28T19:51:59+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 397
+            "popularity": 748
           }
         ]
       },
@@ -822,7 +822,7 @@
         "date": "2026-12-28T16:52:49+00:00",
         "date_kind": "listed",
         "support": "single",
-        "popularity": 727,
+        "popularity": 902,
         "section": "developer",
         "importance": 4,
         "relevance": 7,
@@ -864,7 +864,7 @@
             "date": "2026-12-28T16:52:49+00:00",
             "date_kind": "listed",
             "summary": "",
-            "popularity": 727
+            "popularity": 902
           }
         ]
       }
@@ -1042,6 +1042,69 @@
     ],
     "business": [
       {
+        "id": "b320d6fc24c8",
+        "first_seen": "2026-12-28T12:32:54.876925+00:00",
+        "headline": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+        "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+        "date": "2026-12-28T09:13:59+00:00",
+        "date_kind": "published",
+        "support": "multiple",
+        "popularity": 0,
+        "section": "business",
+        "importance": 6,
+        "relevance": 6,
+        "score": 6.5,
+        "explanation": {
+          "headline": "RBI revokes 8 NBFC licences due to rising digital lending fraud",
+          "what_happened": "The Reserve Bank of India cancelled the licences of eight non-banking financial companies due to rule violations and fraud. Finance Minister Nirmala Sitharaman stated that complaints against digital lending apps rose sharply during the fiscal year. The government and other groups are also working to block illegal loan apps.",
+          "why_it_matters": "This action aims to protect borrowers from exploitation and illegal practices by unregulated digital lenders.",
+          "how_it_works": "",
+          "real_use": "Unauthorised loan apps and fraudulent digital lenders operate through online platforms in India.",
+          "industry_impact": "Financial regulators are taking strict actions against companies that violate lending guidelines and use outsourced entities for fraud.",
+          "for_you": "",
+          "organisation": "RBI",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "NBFC",
+              "meaning": "A non-banking financial company provides banking services without holding a bank licence."
+            },
+            {
+              "term": "Mule account",
+              "meaning": "A bank account used to transfer and launder illegally acquired money."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+            "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+            "date": "2026-12-28T09:13:59+00:00",
+            "date_kind": "published",
+            "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints…",
+            "popularity": 0
+          },
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Govt blocks 674 fraud digital lending apps",
+            "url": "https://yourstory.com/2026/12/govt-blocks-674-fraud-digital-lending-apps",
+            "date": "2026-12-29T07:12:34+00:00",
+            "date_kind": "published",
+            "summary": "Loan apps offered on the Google Play Store are required to be included in the RBI's list of digital lending applications.",
+            "popularity": 0
+          }
+        ]
+      },
+      {
         "id": "c5533bdcebe6",
         "first_seen": "2026-12-28T12:32:54.876925+00:00",
         "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
@@ -1141,58 +1204,6 @@
             "date": "2026-12-28T12:05:12+00:00",
             "date_kind": "published",
             "summary": "India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to…",
-            "popularity": 0
-          }
-        ]
-      },
-      {
-        "id": "fab8d720cd3b",
-        "first_seen": "2026-12-28T12:32:54.876925+00:00",
-        "headline": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
-        "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
-        "date": "2026-12-28T04:45:17+00:00",
-        "date_kind": "published",
-        "support": "single",
-        "popularity": 0,
-        "section": "business",
-        "importance": 5,
-        "relevance": 8,
-        "score": 6.2,
-        "explanation": {
-          "headline": "Amazon, Google and Infosys lead H-1B visa approvals in FY26",
-          "what_happened": "Amazon, Google, and Infosys secured the most H-1B visa approvals in fiscal year 2026. A report by the National Foundation for American Policy showed that Amazon received 6,035 approvals while denial rates for new applications rose to 3.4%.",
-          "why_it_matters": "Visa approval numbers show which technology companies secure the most foreign workers despite changing US immigration policies and new fees.",
-          "how_it_works": "An H-1B visa is a document that allows American employers to hire foreign workers for specialised jobs. United States Citizenship and Immigration Services reviews petitions submitted by employers and records approvals when decisions are made.",
-          "real_use": "Technology companies use H-1B visas to hire foreign workers for software engineering, scientific research, and other advanced roles.",
-          "industry_impact": "Changes in visa approval numbers and new government fees affect international recruitment strategies for major technology firms and smaller businesses alike.",
-          "for_you": "As an engineering student tracking job markets, you can monitor how changing US visa rules and company hiring volumes might impact international career opportunities.",
-          "organisation": "NFAP",
-          "event_date": "",
-          "terms": [
-            {
-              "term": "H-1B visa",
-              "meaning": "A document that allows American employers to hire foreign workers for specialised jobs requiring advanced expertise."
-            },
-            {
-              "term": "USCIS",
-              "meaning": "United States Citizenship and Immigration services, the government agency that handles immigration petitions and records approvals."
-            }
-          ],
-          "resources": []
-        },
-        "basis": "article",
-        "checked_by": "gemini-3.6-flash",
-        "corrections": 0,
-        "articles": [
-          {
-            "source_id": "yourstory",
-            "source_name": "YourStory",
-            "trust": "media",
-            "title": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
-            "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
-            "date": "2026-12-28T04:45:17+00:00",
-            "date_kind": "published",
-            "summary": "Amazon secured 6,035 H-1B visa approvals in FY26, up from 4,644 in FY-25, while Google ranked second with 2,204, more than double its previous year's total of 1,050, according to a NFAP report.",
             "popularity": 0
           }
         ]

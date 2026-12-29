@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-29T04:59:22.194538+00:00",
+  "finished": "2026-12-29T14:00:25.118205+00:00",
   "window_hours": 24,
-  "recent_articles": 120,
-  "new_stories": 16,
+  "recent_articles": 135,
+  "new_stories": 56,
   "projects": {
     "ok": true,
     "error": "",
@@ -95,7 +95,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 1
+      "recent": 0
     },
     {
       "id": "techcrunch",
@@ -111,7 +111,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 8
+      "recent": 9
     },
     {
       "id": "ars-technica",
@@ -143,7 +143,7 @@
       "ok": true,
       "error": "",
       "found": 15,
-      "recent": 8
+      "recent": 10
     },
     {
       "id": "inc42",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 12
+      "recent": 11
     },
     {
       "id": "entrackr",
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 48,
-      "recent": 30
+      "found": 54,
+      "recent": 26
     },
     {
       "id": "hf-papers",
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 26
+      "recent": 44
     }
   ]
 }
