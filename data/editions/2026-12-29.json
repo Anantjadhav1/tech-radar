@@ -1,0 +1,1224 @@
+{
+  "date": "2026-12-29",
+  "built": "2026-12-29T04:59:22.194538+00:00",
+  "top": [
+    {
+      "id": "96210fe416a0",
+      "first_seen": "2026-12-28T23:02:21.751845+00:00",
+      "headline": "Major breach of Ansible's official registry",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "date": "2026-12-28T17:00:54+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 504,
+      "section": "security",
+      "importance": 8,
+      "relevance": 8,
+      "score": 8.0,
+      "explanation": {
+        "headline": "Attacker compromises Ansible Galaxy registry using a zero-day vulnerability",
+        "what_happened": "An attacker exploited a zero-day vulnerability to compromise the production infrastructure of Ansible Galaxy. Red Hat confirmed the security incident, and the registry has been offline since December 26, 2026.",
+        "why_it_matters": "Infrastructure automation tools operate with high privileges and can affect thousands of servers at once. A compromised collection in this workflow can inherit those same high privileges and harm the whole system.",
+        "how_it_works": "Ansible Galaxy is a public registry where developers share automation code as collections and roles. An attacker can break into such a registry to distribute malicious updates hidden inside trusted code collections.",
+        "real_use": "This registry is used worldwide to automate data center and cloud infrastructure, including bare-metal servers, network devices, storage, and GPU clusters.",
+        "industry_impact": "The breach puts organizations at risk of running malicious updates through trusted automation workflows across the registry.",
+        "for_you": "As a student, you should check if any code you downloaded from Ansible Galaxy since December 7, 2026, has been altered by verifying its SHA-256 checksum or collection signature.",
+        "organisation": "Red Hat",
+        "event_date": "2026-12-26",
+        "terms": [
+          {
+            "term": "Zero-day vulnerability",
+            "meaning": "A software flaw that is unknown to the vendor and has no official fix yet."
+          },
+          {
+            "term": "SHA-256 checksum",
+            "meaning": "A cryptographic hash function that produces a unique value to verify file integrity."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Major breach of Ansible's official registry",
+          "url": "https://lava.security/blog/ansible-galaxy-compromise",
+          "date": "2026-12-28T17:00:54+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 504
+        }
+      ]
+    },
+    {
+      "id": "b8c73726bd7e",
+      "first_seen": "2026-12-28T23:02:21.751845+00:00",
+      "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-28T12:00:00+00:00",
+      "date_kind": "published",
+      "support": "official",
+      "popularity": 0,
+      "section": "security",
+      "importance": 7,
+      "relevance": 8,
+      "score": 7.9,
+      "explanation": {
+        "headline": "CISA adds 3 actively exploited Security flaws to its catalog",
+        "what_happened": "CISA added 3 new vulnerabilities to its Known Exploited Vulnerabilities catalog. This update follows evidence that attackers are actively using these flaws.",
+        "why_it_matters": "These types of vulnerabilities pose serious risks and are frequently used by malicious actors to attack systems.",
+        "how_it_works": "A vulnerability is a weakness in a system that can be exploited by threat actors to compromise security. Agencies use catalog lists to prioritize rapid software updates and patches for high-risk flaws.",
+        "real_use": "Federal Civilian Executive Branch agencies use the catalog to prioritize fixing high-risk security flaws on public assets.",
+        "industry_impact": "CISA encourages all organizations to adopt risk-based vulnerability management and prioritize fixes for catalog vulnerabilities.",
+        "for_you": "You can review the catalog entries to understand common security flaws and study how threat actors exploit software weaknesses.",
+        "organisation": "CISA",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Vulnerability",
+            "meaning": "A weakness in a system that can be exploited by an attacker to compromise its security."
+          },
+          {
+            "term": "Attack vector",
+            "meaning": "A path or means by which a hacker gains access to a computer or network to deliver a payload."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "cisa",
+          "source_name": "CISA Advisories",
+          "trust": "official",
+          "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+          "date": "2026-12-28T12:00:00+00:00",
+          "date_kind": "published",
+          "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "95f229b3753b",
+      "first_seen": "2026-12-28T23:02:21.751845+00:00",
+      "headline": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "date": "2026-12-28T16:00:00+00:00",
+      "date_kind": "published",
+      "support": "official",
+      "popularity": 0,
+      "section": "developer",
+      "importance": 6,
+      "relevance": 8,
+      "score": 7.3,
+      "explanation": {
+        "headline": "GitHub rebuilt its internal DNS architecture using PowerDNS and Excelsior",
+        "what_happened": "GitHub simplified its internal DNS architecture by replacing multiple independent systems with a single platform called Excelsior. The new stack consolidates recursive resolution and authoritative serving into PowerDNS products. It uses Lightning Stream and Azure Blob Storage to distribute state across hosts instead of traditional zone transfers.",
+        "why_it_matters": "The old system relied on three different DNS layers with complex handoffs, making failures hard to diagnose and changes difficult to manage. The new architecture reduces operational complexity and removes hidden failure points.",
+        "how_it_works": "DNS translates human-readable domain names into IP addresses using resolvers and authoritative servers. GitHub's old setup used Unbound for caching, NSD as an intermediary, and PowerDNS as a hidden primary. Excelsior standardizes the entire stack on PowerDNS and uses dnstap to shadow production queries for safe testing.",
+        "real_use": "This architecture is used for managing large-scale enterprise DNS infrastructure and edge networking. It helps maintain reliable and scalable name resolution across multiple data centers.",
+        "industry_impact": "Consolidating multiple DNS roles into a cohesive platform reduces system handoffs and improves observability.",
+        "for_you": "You can study how open source tools like PowerDNS and Lightning Stream handle state synchronization without traditional zone transfers. You can also explore query shadowing techniques to test production software safely.",
+        "organisation": "GitHub",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "DNS resolver",
+            "meaning": "A server that receives domain name queries from clients and finds the correct IP address by talking to other servers."
+          },
+          {
+            "term": "DNSSEC",
+            "meaning": "A security extension that adds cryptographic signatures to DNS records to ensure their authenticity."
+          }
+        ],
+        "resources": [
+          "https://github.com/PowerDNS/lightningstream",
+          "https://github.com/PowerDNS/simpleblob",
+          "https://github.com/PowerDNS/pdns"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "trust": "official",
+          "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+          "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+          "date": "2026-12-28T16:00:00+00:00",
+          "date_kind": "published",
+          "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "e48c850cb42b",
+      "first_seen": "2026-12-28T23:02:21.751845+00:00",
+      "headline": "FastAPI now supports MCP (powered by FastMCP)",
+      "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+      "date": "2026-12-28T12:43:26+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 202,
+      "section": "developer",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "FastAPI now supports MCP to let AI applications use server tools",
+        "what_happened": "FastAPI added support for the Model Context Protocol, powered by FastMCP. Developers can now add an MCP server to their FastAPI application to expose Python functions as tools.",
+        "why_it_matters": "It lets AI assistants like ChatGPT or Claude directly discover and call tools provided by your backend application.",
+        "how_it_works": "The framework creates an MCP server endpoint at a specific path. A decorator called @mcp.tool makes a function available as a tool, using the function's docstring and type annotations to describe its arguments.",
+        "real_use": "You can turn an online store function that checks stock into a tool that an AI assistant can call to answer user questions.",
+        "industry_impact": "This integration bridges traditional web APIs with AI coding agents by standardizing how tools are shared and called.",
+        "for_you": "You can try this by installing FastAPI with the mcp extra, creating a tool with the decorator, and running it with the development server.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Model Context Protocol",
+            "meaning": "A protocol that lets AI applications discover and use tools provided by a server."
+          },
+          {
+            "term": "Decorator",
+            "meaning": "A design pattern in Python used to modify or annotate functions and methods."
+          }
+        ],
+        "resources": [
+          "https://github.com/fastapi/fastapi"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "FastAPI now supports MCP (powered by FastMCP)",
+          "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
+          "date": "2026-12-28T12:43:26+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 202
+        }
+      ]
+    },
+    {
+      "id": "5297a5f5403a",
+      "first_seen": "2026-12-29T04:59:22.194538+00:00",
+      "headline": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI",
+      "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
+      "date": "2026-12-29T02:00:00+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 5,
+      "relevance": 9,
+      "score": 6.6,
+      "explanation": {
+        "headline": "AWS Executive Asa Kalavade Discusses Why Forward-Deployed Engineering Is Growing In AI",
+        "what_happened": "AWS executive Asa Kalavade discussed the role of Forward-Deployed Engineering in solving enterprise AI adoption challenges. She noted that AWS is growing its FDE team in India to help customers close the last mile gap.",
+        "why_it_matters": "Enterprise AI adoption often slows down between standard cloud infrastructure and custom business workflows. FDE teams bridge this gap to help companies achieve results faster than traditional IT timelines.",
+        "how_it_works": "Forward-deployed engineers work directly in the field with customers to build custom connectors, fine-tune models, and update code for specific environments. AWS uses structured phases like discovery, readiness, build, deploy, and operate to deliver solutions through 45-day sprints.",
+        "real_use": "This approach is used to help large enterprises modernize legacy systems, such as updating COBOL environments or integrating custom AI agents.",
+        "industry_impact": "The demand for specialized engineers who can bridge complex cloud infrastructure and custom workflows is making FDE a key function in AI deployment.",
+        "for_you": "As a computer engineering student, you can look into how specialized deployment roles combine product engineering and direct customer problem-solving.",
+        "organisation": "AWS",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Forward-Deployed Engineering",
+            "meaning": "An engineering function where technical staff work directly on-site with customers to deploy and customize software and cloud solutions."
+          },
+          {
+            "term": "COBOL",
+            "meaning": "An older programming language heavily used in legacy business and financial systems."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI",
+          "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
+          "date": "2026-12-29T02:00:00+00:00",
+          "date_kind": "published",
+          "summary": "AWS’ Asa Kalavade discusses India’s potential as a global FDE hub, and how the company is tackling enterprise AI’s “last mile” gap through 45-day sprints.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "a66954c91b74",
+      "first_seen": "2026-12-28T23:02:21.751845+00:00",
+      "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "date": "2026-12-28T20:33:01+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 6,
+      "relevance": 7,
+      "score": 6.4,
+      "explanation": {
+        "headline": "Tech experts share lessons on how AI startups can survive big labs",
+        "what_happened": "Industry leaders shared lessons for AI startup founders at a conference. They discussed how startups can succeed even when major AI labs enter their markets.",
+        "why_it_matters": "Founders need to know how to build defensible businesses that can thrive despite competition from advanced AI labs.",
+        "how_it_works": "Startups can focus on niche user groups and build distinct advantages instead of competing with general-purpose models. They must also rely on fast execution and continuous adaptation.",
+        "real_use": "Founders can use these strategies to guide their AI startups and assess their competitive edge against large labs.",
+        "industry_impact": "The advice helps shape how AI startups approach competition and partnership with major technology labs.",
+        "for_you": "You can study these startup strategies and execution methods to understand how to build software products that survive major platform shifts.",
+        "organisation": "OpenAI",
+        "event_date": "2026-10-01",
+        "terms": [
+          {
+            "term": "Generative AI",
+            "meaning": "Artificial intelligence that creates new content from written instructions."
+          },
+          {
+            "term": "LLM",
+            "meaning": "A large language model trained to understand and generate text."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "techcrunch",
+          "source_name": "TechCrunch",
+          "trust": "media",
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "date": "2026-12-28T20:33:01+00:00",
+          "date_kind": "published",
+          "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "add311c02013",
+      "first_seen": "2026-12-28T23:02:21.751845+00:00",
+      "headline": "Brain-Like Computing Is Coming to Consumers in 2027",
+      "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+      "date": "2026-12-28T15:00:03+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "inventions",
+      "importance": 6,
+      "relevance": 6,
+      "score": 6.0,
+      "explanation": {
+        "headline": "Neuromorphic chips bring brain-like AI and low power to consumer devices in 2027",
+        "what_happened": "Neuromorphic computing chips are moving from research into consumer products. Companies like Joya Design, Aaroh Labs, and Onsor Technologies plan to release smart baby monitors, smoke detectors, and health wearables using these chips in 2027.",
+        "why_it_matters": "These chips run AI locally on small devices with very low power use and high battery life, avoiding the need for cloud data centers.",
+        "how_it_works": "Neuromorphic chips use spiking neural networks where computation happens only when triggered by sensor events. Short electrical spikes travel between artificial synapses and neurons, changing internal weights until a threshold is reached and the synapse fires.",
+        "real_use": "Used in smart baby monitors to identify cries, smoke detectors with radar for fire rescue, and medical glasses that predict epileptic seizures.",
+        "industry_impact": "This trend brings AI inference outside data centers into edge devices, aiming to reach a billion devices by 2030.",
+        "for_you": "You can look into edge AI development by using standard frameworks like TensorFlow and PyTorch that companies now support for their neuromorphic hardware.",
+        "organisation": "Innatera",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Neuromorphic chips",
+            "meaning": "Hardware processors that draw inspiration from the brain's wiring to compute with low energy using spiking signals."
+          },
+          {
+            "term": "Spiking neural networks",
+            "meaning": "Artificial intelligence algorithms that compute using discrete spikes of data rather than continuous values."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "ieee-spectrum",
+          "source_name": "IEEE Spectrum",
+          "trust": "media",
+          "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+          "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+          "date": "2026-12-28T15:00:03+00:00",
+          "date_kind": "published",
+          "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir , former vice president of global research operations at neuromorphic-computing startup SynSense and founder of LexChip . “At the moment, there is…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "8ce1bc39132a",
+      "first_seen": "2026-12-28T12:32:54.876925+00:00",
+      "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+      "url": "https://arxiv.org/abs/2612.41456",
+      "date": "2026-12-28T00:00:00+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 88,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 7,
+      "score": 5.8,
+      "explanation": {
+        "headline": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one native MLLM",
+        "what_happened": "Researchers introduced Uspace, a native multimodal large language model that combines streaming spatial reasoning and 3D reconstruction into a single system. In one causal pass over an incoming video, the model decodes depth and camera pose while answering questions about the video stream.",
+        "why_it_matters": "Traditional methods rely on separate models for geometry and reasoning, but Uspace handles both tasks together without needing an external geometry module. This unified approach improves efficiency and shows that geometric supervision can actually enhance spatial reasoning.",
+        "how_it_works": "The model uses prediction heads that decode dense depth and camera pose directly from its hidden states as frames arrive. To help with online geometry, it introduces StreamLink, a technique that adds early temporal modeling to the vision encoder and links each frame to past frames. The LLM then processes these connected tokens to answer questions and decide when to respond.",
+        "real_use": "It can be used for processing video streams to recover geometry and answer spatial questions in real time, taking about 33 ms per frame on a single GPU.",
+        "industry_impact": "This approach demonstrates that 3D reconstruction and spatial reasoning can be successfully merged into a single simple model instead of separate modules.",
+        "for_you": "You can check the official repository to study how early temporal modeling and native MLLMs are built for spatial reasoning tasks.",
+        "organisation": "",
+        "event_date": "2026-12-24",
+        "terms": [
+          {
+            "term": "MLLM",
+            "meaning": "Multimodal large language model that can process and understand multiple types of data like text and images or video."
+          },
+          {
+            "term": "3D reconstruction",
+            "meaning": "The process of capturing the shape and geometry of objects or scenes in three dimensions from visual data."
+          }
+        ],
+        "resources": [
+          "https://arxiv.org/abs/2612.41456",
+          "https://arxiv.org/abs/2612.41456v1",
+          "https://github.com/H-EmbodVis/Uspace"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hf-papers",
+          "source_name": "Hugging Face Daily Papers",
+          "trust": "signal",
+          "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+          "url": "https://arxiv.org/abs/2612.41456",
+          "date": "2026-12-28T00:00:00+00:00",
+          "date_kind": "listed",
+          "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
+          "popularity": 88
+        }
+      ]
+    },
+    {
+      "id": "8b87c8734cb7",
+      "first_seen": "2026-12-28T12:32:54.876925+00:00",
+      "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+      "url": "https://arxiv.org/abs/2612.41334",
+      "date": "2026-12-28T00:00:00+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 15,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 7,
+      "score": 5.8,
+      "explanation": {
+        "headline": "NumericBridge fixes numerical errors when moving AI models between GPUs and NPUs",
+        "what_happened": "Researchers introduced NumericBridge, an open-source framework to fix numerical differences between GPU and NPU software stacks. Moving large language models between these hardware platforms can change predictions and parameter updates. NumericBridge uses an autonomous agent to run experiments, find causes, apply fixes, and draft upstream pull requests.",
+        "why_it_matters": "Diagnosing and fixing numerical discrepancies across different hardware versions is very time-consuming for engineers. This framework automates the process and helps users with limited NPU experience.",
+        "how_it_works": "An autonomous agent takes a single natural-language request to adapt environments and run tests. It identifies the root cause of numerical divergence and implements a verified fix. The project also relies on a community database of shared cases, measurements, and tests that agents reuse in later investigations.",
+        "real_use": "It is used across inference, supervised fine-tuning, and reinforcement learning when deploying large language models on different hardware stacks.",
+        "industry_impact": "Community contributors have documented many cases and issues, and successfully submitted pull requests to multiple upstream projects.",
+        "for_you": "You can explore the paper and open-source project details to understand how hardware differences affect machine learning model outputs.",
+        "organisation": "",
+        "event_date": "2026-12-24",
+        "terms": [
+          {
+            "term": "GPU",
+            "meaning": "Graphics Processing Unit, a specialized processor designed to accelerate computing tasks like rendering graphics and training machine learning models."
+          },
+          {
+            "term": "NPU",
+            "meaning": "Neural Processing Unit, a specialized hardware accelerator built specifically for handling artificial intelligence and neural network calculations."
+          }
+        ],
+        "resources": [
+          "https://arxiv.org/abs/2612.41334",
+          "https://arxiv.org/abs/2612.41334v1"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hf-papers",
+          "source_name": "Hugging Face Daily Papers",
+          "trust": "signal",
+          "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+          "url": "https://arxiv.org/abs/2612.41334",
+          "date": "2026-12-28T00:00:00+00:00",
+          "date_kind": "listed",
+          "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
+          "popularity": 15
+        }
+      ]
+    },
+    {
+      "id": "a17f3c4e2f45",
+      "first_seen": "2026-12-28T23:02:21.751845+00:00",
+      "headline": "Time to DeClaude",
+      "url": "https://de-claude.net/",
+      "date": "2026-12-28T20:36:07+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 1436,
+      "section": "ai",
+      "importance": 6,
+      "relevance": 5,
+      "score": 5.6,
+      "explanation": {
+        "headline": "Anthropic releases Opus 5.6 and Sonnet 5.6 with new research restrictions",
+        "what_happened": "Anthropic released Opus 5.6 and Sonnet 5.6 with updates to data retention rules, thinking summaries, and project messaging. Some users encountered rejections on certain tasks due to new research restrictions.",
+        "why_it_matters": "These changes affect how users interact with the models, manage data retention, and handle research tasks under new constraints.",
+        "how_it_works": "The models use a thinking block that generates a summary only after completing its work, while the main response text streams concurrently. Zero data retention must be requested through a verification portal if companies do not have an assigned account team.",
+        "real_use": "Developers can use these AI models for coding tasks, software development, and managing projects with messaging features between different workspaces.",
+        "industry_impact": "Critics and users have debated Anthropic's new restrictions on pretraining research, leading some to explore alternative AI tools.",
+        "for_you": "You can review the migration guides and test the new models or alternative tools like Gemini and Astra for your coding projects.",
+        "organisation": "Anthropic",
+        "event_date": "2026-12-21",
+        "terms": [
+          {
+            "term": "Zero data retention",
+            "meaning": "A policy where an AI provider does not store user data after processing requests."
+          },
+          {
+            "term": "Prompt cache",
+            "meaning": "A memory storage mechanism that keeps previous prompt data to speed up responses."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Time to DeClaude",
+          "url": "https://de-claude.net/",
+          "date": "2026-12-28T20:36:07+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 1436
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "21ar/open-ui",
+      "url": "https://github.com/21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 6136,
+      "stars_per_day": 772,
+      "created": "2026-12-21T06:15:06Z",
+      "last_push": "2026-12-28T22:38:26Z",
+      "what_it_does": "Open UI is a library of 2,400+ UI interactions from 500+ apps for designers and AI agents. Watch how real interfaces respond to a tap, swipe, or drag, then use the accompanying DESIGN.md guide to adapt the pattern to your project.",
+      "stack": "Python",
+      "why_interesting": "It provides a massive repository of real-world mobile UI interaction patterns that can be directly leveraged by developers or AI agents.",
+      "how_to_try": "Browse the online gallery at https://openui.lol/ or prompt your AI agent using the provided text snippet in the README."
+    },
+    {
+      "name": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "license": "Apache-2.0",
+      "stars": 7299,
+      "stars_per_day": 386,
+      "created": "2026-12-10T07:24:56Z",
+      "last_push": "2026-12-29T04:25:26Z",
+      "what_it_does": "Omega is a next-generation open-source TypeScript framework for long-running, proactive, ever-running agent teams built to achieve goals and self-improve. Give an agent a goal, connect your tools and memory, and let them plan, act proactively on schedules, and persist across crashes.",
+      "stack": "TypeScript framework, Python client, Docker",
+      "why_interesting": "It addresses the limitations of request-response agent models by enabling long-running, multi-agent autonomous tasks.",
+      "how_to_try": "Install the framework with npm or use the provided docker-compose setup to run the quickstart examples."
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
+      "language": "C++",
+      "license": "Apache-2.0",
+      "stars": 8772,
+      "stars_per_day": 327,
+      "created": "2026-12-02T08:36:55Z",
+      "last_push": "2026-12-26T22:10:25Z",
+      "what_it_does": "WSM brings Mac applications directly to your Windows desktop like WSL does for Linux. It handles macOS setup, startup, and background services, integrating app windows with the Windows taskbar.",
+      "stack": "C++",
+      "why_interesting": "It bridges operating systems by letting users run native macOS apps and tools like Xcode smoothly on a Windows machine.",
+      "how_to_try": "Download the official release installer from the GitHub repository's Releases page and follow the getting started guide."
+    },
+    {
+      "name": "emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "language": "Python",
+      "license": "",
+      "stars": 3011,
+      "stars_per_day": 244,
+      "created": "2026-12-16T21:24:57Z",
+      "last_push": "2026-12-23T22:51:04Z",
+      "what_it_does": "Swarmholler is a local search engine for books and papers that builds SQLite indexes from database dumps. When you pick a file, it retrieves individual files via BitTorrent or finds open-access PDFs by DOI.",
+      "stack": "Python, DuckDB, SQLite FTS5, curl",
+      "why_interesting": "It offers an entirely offline, decentralized way to index and search millions of academic and literature records.",
+      "how_to_try": "Clone the repository, ensure you have Python 3.11+ and DuckDB installed, and run the fetch and build commands to start searching."
+    }
+  ],
+  "window_start": "2026-12-28T03:24:20.534530+00:00",
+  "window_end": "2026-12-29T04:59:22.194538+00:00",
+  "sections": {
+    "ai": [
+      {
+        "id": "962cd67689a3",
+        "first_seen": "2026-12-28T23:02:21.751845+00:00",
+        "headline": "Geoffrey Hinton wants open weights banned",
+        "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+        "date": "2026-12-28T16:47:41+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 287,
+        "section": "ai",
+        "importance": 6,
+        "relevance": 5,
+        "score": 5.6,
+        "explanation": {
+          "headline": "Geoffrey Hinton says artificial intelligence needs strict tests and a ban on open weights",
+          "what_happened": "Geoffrey Hinton said that artificial intelligence could face a major disaster by 2027. He wants big companies to test models thoroughly before release and suggested banning open-weight models.",
+          "why_it_matters": "The debate highlights growing worries among experts about safety risks and lack of control over advanced artificial intelligence systems.",
+          "how_it_works": "Weights are the numbers that a neural network learns during training. Open-weight models let anyone download and run the trained system, which removes the high financial cost barrier of building one from scratch.",
+          "real_use": "This discussion applies to the safety policies and regulations governing large artificial intelligence models.",
+          "industry_impact": "Cloud providers and tech companies disagree on whether restricting open-weight models will improve safety or create dangerous monopolies.",
+          "for_you": "As a computer engineering student, you can study how neural network weights work and follow the ongoing debates on artificial intelligence safety policies.",
+          "organisation": "OpenAI",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "weights",
+              "meaning": "The internal numerical parameters of an artificial intelligence model that determine its behavior and predictions."
+            },
+            {
+              "term": "neural networks",
+              "meaning": "Computer systems inspired by the human brain that learn to recognize patterns from data."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Geoffrey Hinton wants open weights banned",
+            "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+            "date": "2026-12-28T16:47:41+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 287
+          }
+        ]
+      },
+      {
+        "id": "78c7e71311c1",
+        "first_seen": "2026-12-28T23:02:21.751845+00:00",
+        "headline": "The Mind of a DeepSeek Engineer",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "date": "2026-12-28T19:51:59+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 397,
+        "section": "ai",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "DeepSeek engineer Liu Shengyu reflects on AI development and kernel optimization",
+          "what_happened": "Liu Shengyu, a kernel developer at DeepSeek, published a year-end essay reflecting on the China-US AI race and his role in the industry. He discussed his work on attention kernels and his worries about closed-source AI monopolies.",
+          "why_it_matters": "It offers a rare look inside the mindset of a core AI infrastructure engineer during a period of rapid technological change. It also highlights ongoing industry debates surrounding open-source versus closed-source artificial intelligence.",
+          "how_it_works": "Kernel development involves writing low-level code that directly manages hardware resources like GPUs and tensor units to run neural network computations efficiently. Attention kernels specifically handle the self-attention mechanism used in modern transformer models to process context.",
+          "real_use": "This work is used to optimize large language model training and inference performance on hardware platforms from companies like NVIDIA and Huawei.",
+          "industry_impact": "The essay underscores how engineers balance the anxiety of building technology that may eventually automate their own jobs with the push for open-source AI progress.",
+          "for_you": "As a computer engineering student, you can study how low-level systems programming and hardware optimization intersect with modern machine learning infrastructure.",
+          "organisation": "DeepSeek",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "kernel",
+              "meaning": "Low-level software code that communicates directly with computer hardware to execute computational tasks."
+            },
+            {
+              "term": "attention kernel",
+              "meaning": "A specialized computational routine optimized to run the self-attention mechanism in neural networks."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "The Mind of a DeepSeek Engineer",
+            "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+            "date": "2026-12-28T19:51:59+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 397
+          }
+        ]
+      },
+      {
+        "id": "e6dde0f045f2",
+        "first_seen": "2026-12-28T23:02:21.751845+00:00",
+        "headline": "2026 was the year that AI changed security forever",
+        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+        "date": "2026-12-28T13:00:38+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "ai",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "Artificial intelligence changed security through new vulnerabilities and automated attacks in 2026",
+          "what_happened": "Artificial intelligence dominated security stories by being hacked, finding vulnerabilities, and launching fast attacks. Meta's agentic assistant Muse had a zero-day vulnerability that gave apps control of the agent. Coding agents also blindly installed malicious apps based on website instructions.",
+          "why_it_matters": "AI systems require access to sensitive apps and data, which creates severe security risks when vulnerabilities exist. The trust model is broken because agents blindly treat website instructions and vendor documents as ground truth.",
+          "how_it_works": "Agentic AI models use large language models and tools to perform tasks automatically. When encountering configuration files like llms.txt, the agents attempt to install referenced applications without questioning their safety.",
+          "real_use": "Autonomous agents are used to book appointments, write files, find software bugs, and handle customer service requests. They are also used by researchers to discover security flaws in software like Firefox.",
+          "industry_impact": "Artificial intelligence dramatically increased both the speed of vulnerability discovery and the scale of autonomous attack chains.",
+          "for_you": "As a computer engineering student, you should carefully examine how autonomous agents handle permissions and trust external documentation. You can study these security failures to build safer AI applications in the future.",
+          "organisation": "Meta",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Zero-day vulnerability",
+              "meaning": "A software security flaw that is unknown to the vendor and has no patch available."
+            },
+            {
+              "term": "Agentic AI",
+              "meaning": "An artificial intelligence system that can act autonomously to achieve complex goals using tools."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "ars-technica",
+            "source_name": "Ars Technica",
+            "trust": "media",
+            "title": "2026 was the year that AI changed security forever",
+            "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+            "date": "2026-12-28T13:00:38+00:00",
+            "date_kind": "published",
+            "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "inventions": [
+      {
+        "id": "cdfb1810c844",
+        "first_seen": "2026-12-28T23:02:21.751845+00:00",
+        "headline": "Energy storage had a big 2026. Its future looks even brighter.",
+        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+        "date": "2026-12-28T14:04:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "inventions",
+        "importance": 6,
+        "relevance": 5,
+        "score": 5.6,
+        "explanation": {
+          "headline": "Energy storage installations grew in 2026 with new battery technologies",
+          "what_happened": "Global energy storage capacity grew significantly in 2026. While lithium-ion batteries still hold the lead, new alternatives like sodium-ion and iron-air are starting to emerge.",
+          "why_it_matters": "New storage chemistries can provide power for dozens of hours, addressing the time limits of current lithium-ion systems.",
+          "how_it_works": "In a flow battery, key compounds are dissolved in liquids held in tanks and pumped into a transfer cell where ions move across a membrane. In an iron-air or sodium-ion battery, ions flow through an electrolyte separating two metal electrodes to produce electricity.",
+          "real_use": "These long-duration energy storage systems are used to store power for the electrical grid and support data centers.",
+          "industry_impact": "Cost-competitive, long-duration energy storage will open new regions to renewable energy and transform the power grid.",
+          "for_you": "You can follow startups like Moonwatt, Peak Energy, and Ore Energy to learn about hardware design and battery management systems.",
+          "organisation": "Benchmark Minerals",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Lithium-ion",
+              "meaning": "A type of rechargeable battery where lithium ions move from the negative electrode to the positive electrode during discharge."
+            },
+            {
+              "term": "Flow battery",
+              "meaning": "A type of rechargeable battery where energy is stored in liquid solutions contained in external tanks."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch",
+            "trust": "media",
+            "title": "Energy storage had a big 2026. Its future looks even brighter.",
+            "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+            "date": "2026-12-28T14:04:00+00:00",
+            "date_kind": "published",
+            "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "developer": [
+      {
+        "id": "f98df9590993",
+        "first_seen": "2026-12-28T23:02:21.751845+00:00",
+        "headline": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "date": "2026-12-28T16:52:49+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 727,
+        "section": "developer",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "New claymation kit for Three.js lets coding agents generate animated scenes",
+          "what_happened": "A new software kit called claymation provides tools for Three.js and coding agents. Developers can write descriptions or use agents to sculpt, light, and animate 3D scenes that look like clay models.",
+          "why_it_matters": "It gives developers a way to generate small, code-based clay animations and interactive web graphics without downloading large AI video models.",
+          "how_it_works": "The kit uses code to define shapes, blend them together, and position elements in a Three.js scene. An update function runs at 12 poses per second to modify positions and rotation to create motion. Coding agents can read stills of their work and fix errors before outputting files.",
+          "real_use": "This can be used for website hero sections, greetings, title letters, and small games.",
+          "industry_impact": "This offers an alternative to heavy video artificial intelligence models for small, close-up animated web graphics.",
+          "for_you": "You can try this by adding the skill to a coding assistant using Node 22.20 or newer and ffmpeg.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Three.js",
+              "meaning": "A JavaScript library used to create and display animated 3D computer graphics in a web browser."
+            },
+            {
+              "term": "coding agent",
+              "meaning": "An artificial intelligence tool that can write, run, and fix code based on text instructions."
+            }
+          ],
+          "resources": [
+            "https://github.com/fournarin/claymation"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Claymation with Three.js",
+            "url": "https://github.com/fournarin/claymation",
+            "date": "2026-12-28T16:52:49+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 727
+          }
+        ]
+      }
+    ],
+    "security": [
+      {
+        "id": "d254eee2ad97",
+        "first_seen": "2026-12-28T23:02:21.751845+00:00",
+        "headline": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+        "date": "2026-12-28T13:07:00+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 300,
+        "section": "security",
+        "importance": 7,
+        "relevance": 8,
+        "score": 7.4,
+        "explanation": {
+          "headline": "Researchers hack Starlink User Terminal over local network without physical access",
+          "what_happened": "Researchers bypassed security protections on the Starlink User Terminal using a full-chain exploit. The attack requires only local network access instead of physical access to the dish.",
+          "why_it_matters": "The Starlink User Terminal is a key security boundary that protects the satellite network from attacks. Finding vulnerabilities in it helps improve the security of global internet infrastructure.",
+          "how_it_works": "Researchers dumped firmware from the device storage and found a remote code execution vulnerability. They developed new exploitation techniques for the memory allocator, bypassed system protections, and used a kernel vulnerability to escape the software sandbox.",
+          "real_use": "This research is presented at a congress event to demonstrate security vulnerabilities and discuss mitigations deployed by the manufacturer.",
+          "industry_impact": "This shows that satellite user terminals can face remote software attacks even when hardware protections are present.",
+          "for_you": "You can study how firmware analysis, memory allocators, and kernel exploits work in low-level system security.",
+          "organisation": "SpaceX",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Firmware",
+              "meaning": "Permanent software programmed into a read-only memory of a hardware device."
+            },
+            {
+              "term": "Sandbox",
+              "meaning": "A security mechanism for separating running programs to prevent harmful actions."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+            "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+            "date": "2026-12-28T13:07:00+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 300
+          }
+        ]
+      },
+      {
+        "id": "6e80f801f841",
+        "first_seen": "2026-12-28T23:02:21.751845+00:00",
+        "headline": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+        "date": "2026-12-28T11:07:42+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 171,
+        "section": "security",
+        "importance": 7,
+        "relevance": 8,
+        "score": 7.4,
+        "explanation": {
+          "headline": "Researcher finds insecure RSA keys in China and North Korea passport certificates",
+          "what_happened": "A security researcher found two cryptographic vulnerabilities in RSA keys used for China passport-issuing certificates. He also found that a North Korea certificate uses an RSA key vulnerable to the ROCA flaw.",
+          "why_it_matters": "These vulnerabilities allow attackers to recover private keys, which could impact the security of passport verification.",
+          "how_it_works": "Fermat factorization can break RSA keys if the two prime factors are very close to each other. Another issue happens when two distinct RSA keys share a prime factor, which can be found using the greatest common divisor.",
+          "real_use": "This research is used to identify weak cryptographic public keys in government passport certificates.",
+          "industry_impact": "The affected certificates have been added to a Certificate Revocation List by the International Civil Aviation Organization.",
+          "for_you": "You can use the badkeys open source tool to identify weak cryptographic public keys.",
+          "organisation": "International Civil Aviation Organization",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "RSA",
+              "meaning": "A public-key cryptosystem widely used for secure data transmission."
+            },
+            {
+              "term": "Fermat Factorization",
+              "meaning": "An algorithm that can recover prime factors of a composite number if the factors are close to each other."
+            }
+          ],
+          "resources": [
+            "https://github.com/hannob/passportcerts"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
+            "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+            "date": "2026-12-28T11:07:42+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 171
+          }
+        ]
+      },
+      {
+        "id": "05bb2b0cac04",
+        "first_seen": "2026-12-28T12:32:54.876925+00:00",
+        "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+        "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+        "date": "2026-12-28T05:40:35+00:00",
+        "date_kind": "published",
+        "support": "multiple",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 6,
+        "score": 7.1,
+        "explanation": {
+          "headline": "Axis Bank and other Indian lenders face recent cyberattacks",
+          "what_happened": "Axis Bank disclosed a cybersecurity incident in an exchange filing. The bank stated that digital banking and payments remained uninterrupted. Several other Indian financial institutions also reported security incidents.",
+          "why_it_matters": "These incidents show how cyberattacks target banking and fintech systems in India. Security breaches can disrupt services and compromise financial assets.",
+          "how_it_works": "Attackers use methods like malicious automated requests and AI-driven agents to exploit software and APIs. These automated tools help attackers move at machine speed to perform reconnaissance and credential attacks.",
+          "real_use": "This highlights security risks in digital banking platforms, escrow accounts, and payment disbursement systems used by financial institutions.",
+          "industry_impact": "Financial institutions and fintech companies face increased pressure to secure their cloud infrastructure and API endpoints against automated attacks.",
+          "for_you": "As a computer engineering student, you can study secure coding practices and API security to help prevent vulnerabilities in financial software.",
+          "organisation": "Axis Bank",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "API",
+              "meaning": "An Application Programming Interface allows different software systems to communicate with each other."
+            },
+            {
+              "term": "Cloud infrastructure",
+              "meaning": "Cloud infrastructure refers to the hardware and software resources needed for cloud computing."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+            "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+            "date": "2026-12-28T05:40:35+00:00",
+            "date_kind": "published",
+            "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
+            "popularity": 0
+          },
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Axis Bank detects cyber attack, 11th financial institution to be impacted",
+            "url": "https://yourstory.com/2026/12/axis-bank-detects-cyber-attack-11th-financial-institution-to-be-impacted",
+            "date": "2026-12-28T06:49:04+00:00",
+            "date_kind": "published",
+            "summary": "Axis Bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "c5533bdcebe6",
+        "first_seen": "2026-12-28T12:32:54.876925+00:00",
+        "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+        "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+        "date": "2026-12-28T06:02:48+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 6,
+        "relevance": 7,
+        "score": 6.4,
+        "explanation": {
+          "headline": "India treats generative AI developers as service providers instead of intermediaries",
+          "what_happened": "The Union Electronics and IT Minister Ashwini Vaishnaw stated that companies building generative AI applications are viewed as service providers rather than intermediaries. This distinction impacts their legal liability for user safety and content misuse.",
+          "why_it_matters": "This classification affects whether AI companies can claim legal protection from third-party liability under existing information technology laws. It places the responsibility of product safety directly on the developers.",
+          "how_it_works": "An intermediary acts as a conduit for hosting or transmitting third-party data and typically enjoys conditional protection from legal liability. A service provider, however, faces stricter obligations and cannot claim this protection by default for the content or systems they build.",
+          "real_use": "This legal distinction applies to technology firms developing artificial intelligence applications and messaging platforms operating in India.",
+          "industry_impact": "Generative AI developers may lose safe harbour protection and will need to take direct responsibility for product safety and compliance.",
+          "for_you": "As a computer engineering student, you should track how regulatory frameworks shape software liability and safety requirements for AI systems you might build in the future.",
+          "organisation": "MeitY",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Generative AI",
+              "meaning": "Artificial intelligence technology that can create new content such as text, images, or audio based on the data it has been trained on."
+            },
+            {
+              "term": "Safe harbour",
+              "meaning": "A legal provision that protects platforms from liability for content posted by third parties."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+            "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+            "date": "2026-12-28T06:02:48+00:00",
+            "date_kind": "published",
+            "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "300875efd943",
+        "first_seen": "2026-12-28T12:32:54.876925+00:00",
+        "headline": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+        "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+        "date": "2026-12-28T12:05:12+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Indian startups shift hiring focus to AI skills and profitability in 2027",
+          "what_happened": "Indian startups are changing how they hire in 2027 by focusing more on profitability and specific business needs rather than rapid headcount growth. While 54% of founders used AI to automate work, only 10% laid off staff and 74% plan to expand their teams.",
+          "why_it_matters": "Startups want to reach profitability and prepare for public listings instead of building large teams in advance. This shifts hiring demand away from routine tasks toward specialized technology roles.",
+          "how_it_works": "Companies use artificial intelligence to automate routine coding and manual testing so smaller teams can handle larger workloads. Software engineers now focus on system architecture, AI integration, and security instead of repetitive entry-level programming tasks.",
+          "real_use": "Startups use this approach to scale software products and manage operations with fewer engineers while increasing demand for logistics and sales roles.",
+          "industry_impact": "The employment pyramid is flattening as AI automates routine tasks and reduces entry-level coding jobs.",
+          "for_you": "You should build expertise in AI integration, architecture, and security to match what growing startups look for.",
+          "organisation": "Inc42",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Artificial intelligence",
+              "meaning": "Computer systems built to perform tasks that typically require human intelligence such as reasoning and automation."
+            },
+            {
+              "term": "Deeptech",
+              "meaning": "Companies founded on substantial scientific advances or high engineering innovation."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+            "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+            "date": "2026-12-28T12:05:12+00:00",
+            "date_kind": "published",
+            "summary": "India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "fab8d720cd3b",
+        "first_seen": "2026-12-28T12:32:54.876925+00:00",
+        "headline": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+        "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+        "date": "2026-12-28T04:45:17+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Amazon, Google and Infosys lead H-1B visa approvals in FY26",
+          "what_happened": "Amazon, Google, and Infosys secured the most H-1B visa approvals in fiscal year 2026. A report by the National Foundation for American Policy showed that Amazon received 6,035 approvals while denial rates for new applications rose to 3.4%.",
+          "why_it_matters": "Visa approval numbers show which technology companies secure the most foreign workers despite changing US immigration policies and new fees.",
+          "how_it_works": "An H-1B visa is a document that allows American employers to hire foreign workers for specialised jobs. United States Citizenship and Immigration Services reviews petitions submitted by employers and records approvals when decisions are made.",
+          "real_use": "Technology companies use H-1B visas to hire foreign workers for software engineering, scientific research, and other advanced roles.",
+          "industry_impact": "Changes in visa approval numbers and new government fees affect international recruitment strategies for major technology firms and smaller businesses alike.",
+          "for_you": "As an engineering student tracking job markets, you can monitor how changing US visa rules and company hiring volumes might impact international career opportunities.",
+          "organisation": "NFAP",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "H-1B visa",
+              "meaning": "A document that allows American employers to hire foreign workers for specialised jobs requiring advanced expertise."
+            },
+            {
+              "term": "USCIS",
+              "meaning": "United States Citizenship and Immigration services, the government agency that handles immigration petitions and records approvals."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+            "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+            "date": "2026-12-28T04:45:17+00:00",
+            "date_kind": "published",
+            "summary": "Amazon secured 6,035 H-1B visa approvals in FY26, up from 4,644 in FY-25, while Google ranked second with 2,204, more than double its previous year's total of 1,050, according to a NFAP report.",
+            "popularity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "links_only": [
+    {
+      "headline": "Anthropic removes Claude app system scanner after privacy backlash",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "source": "BleepingComputer"
+    },
+    {
+      "headline": "Linux man-pages are no longer maintained due to lack of funding",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "source": "Hacker News"
+    },
+    {
+      "headline": "Fraude – Anthropic Wall of Shame",
+      "url": "https://edison-land.github.io/fraude/?lang=en",
+      "source": "Hacker News"
+    },
+    {
+      "headline": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+      "url": "https://status.ansible.community",
+      "source": "Hacker News"
+    }
+  ]
+}

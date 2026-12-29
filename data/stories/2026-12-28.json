@@ -412,7 +412,7 @@
     "date": "2026-12-28T10:49:57+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 445,
+    "popularity": 460,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -431,7 +431,7 @@
         "date": "2026-12-28T10:49:57+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 445
+        "popularity": 460
       }
     ]
   },
@@ -1536,7 +1536,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 16,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1579,7 +1579,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
-        "popularity": 15
+        "popularity": 16
       }
     ]
   },
@@ -1715,7 +1715,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1734,7 +1734,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -1746,7 +1746,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1789,7 +1789,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with…",
-        "popularity": 11
+        "popularity": 14
       }
     ]
   },
@@ -1801,7 +1801,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1820,7 +1820,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -1832,7 +1832,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 14,
+    "popularity": 15,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1875,7 +1875,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
-        "popularity": 14
+        "popularity": 15
       }
     ]
   },
@@ -1887,7 +1887,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1906,7 +1906,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two…",
-        "popularity": 6
+        "popularity": 8
       }
     ]
   },
@@ -2011,7 +2011,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 84,
+    "popularity": 88,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2055,7 +2055,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
-        "popularity": 84
+        "popularity": 88
       }
     ]
   },
@@ -2067,7 +2067,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 52,
+    "popularity": 55,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2086,7 +2086,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces…",
-        "popularity": 52
+        "popularity": 55
       }
     ]
   },

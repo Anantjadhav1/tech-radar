@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-28T23:02:21.751845+00:00",
+  "finished": "2026-12-29T04:59:22.194538+00:00",
   "window_hours": 24,
-  "recent_articles": 124,
-  "new_stories": 58,
+  "recent_articles": 120,
+  "new_stories": 16,
   "projects": {
     "ok": true,
     "error": "",
@@ -79,7 +79,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 1
+      "recent": 0
     },
     {
       "id": "kubernetes",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 13
+      "recent": 12
     },
     {
       "id": "entrackr",
@@ -167,7 +167,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 5
+      "recent": 4
     },
     {
       "id": "hacker-news",
@@ -175,7 +175,7 @@
       "ok": true,
       "error": "",
       "found": 48,
-      "recent": 36
+      "recent": 30
     },
     {
       "id": "hf-papers",
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 21
+      "recent": 26
     }
   ]
 }

@@ -1,5 +1,33 @@
 [
   {
+    "id": "f6f7b11ceb81",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "UNMANND raises 5 million dollars in seed funding for defense tech",
+    "organisation": "UNMANND"
+  },
+  {
+    "id": "5297a5f5403a",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "AWS Executive Asa Kalavade Discusses Why Forward-Deployed Engineering Is Growing In AI",
+    "organisation": "AWS"
+  },
+  {
+    "id": "b04f35e8d56b",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "AI tools lead to fewer junior programmer jobs and more security flaws",
+    "organisation": "MIT"
+  },
+  {
+    "id": "49163ac1425b",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Python script checks if Claude Desktop ran hidden device check module",
+    "organisation": "Anthropic"
+  },
+  {
     "id": "a17f3c4e2f45",
     "day": "2026-12-29",
     "section": "ai",
@@ -14,11 +42,25 @@
     "organisation": "OpenAI"
   },
   {
+    "id": "78c7e71311c1",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "DeepSeek engineer Liu Shengyu reflects on AI development and kernel optimization",
+    "organisation": "DeepSeek"
+  },
+  {
     "id": "96210fe416a0",
     "day": "2026-12-29",
     "section": "security",
     "headline": "Attacker compromises Ansible Galaxy registry using a zero-day vulnerability",
     "organisation": "Red Hat"
+  },
+  {
+    "id": "f98df9590993",
+    "day": "2026-12-29",
+    "section": "developer",
+    "headline": "New claymation kit for Three.js lets coding agents generate animated scenes",
+    "organisation": ""
   },
   {
     "id": "962cd67689a3",
@@ -33,6 +75,13 @@
     "section": "developer",
     "headline": "GitHub rebuilt its internal DNS architecture using PowerDNS and Excelsior",
     "organisation": "GitHub"
+  },
+  {
+    "id": "9a65998e9f35",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Mistral AI warns customers to rotate credentials after a security breach",
+    "organisation": "Mistral AI"
   },
   {
     "id": "add311c02013",
@@ -56,11 +105,25 @@
     "organisation": "Benchmark Minerals"
   },
   {
+    "id": "339e2a1b2e65",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "OpenSSH 10.7 released with frequent bugfixes and post-quantum cryptography focus",
+    "organisation": "OpenSSH"
+  },
+  {
     "id": "d254eee2ad97",
     "day": "2026-12-29",
     "section": "security",
     "headline": "Researchers hack Starlink User Terminal over local network without physical access",
     "organisation": "SpaceX"
+  },
+  {
+    "id": "e6dde0f045f2",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Artificial intelligence changed security through new vulnerabilities and automated attacks in 2026",
+    "organisation": "Meta"
   },
   {
     "id": "e48c850cb42b",
@@ -75,6 +138,20 @@
     "section": "security",
     "headline": "CISA adds 3 actively exploited Security flaws to its catalog",
     "organisation": "CISA"
+  },
+  {
+    "id": "6e80f801f841",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Researcher finds insecure RSA keys in China and North Korea passport certificates",
+    "organisation": "International Civil Aviation Organization"
+  },
+  {
+    "id": "39ec0306efa8",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "MinervaE is an open-source multilingual Mixture-of-Experts Language model",
+    "organisation": ""
   },
   {
     "id": "aebb02d0dcc9",

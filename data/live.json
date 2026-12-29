@@ -1,5 +1,295 @@
 [
   {
+    "id": "5297a5f5403a",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI",
+    "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
+    "date": "2026-12-29T02:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 9,
+    "score": 6.6,
+    "explanation": {
+      "headline": "AWS Executive Asa Kalavade Discusses Why Forward-Deployed Engineering Is Growing In AI",
+      "what_happened": "AWS executive Asa Kalavade discussed the role of Forward-Deployed Engineering in solving enterprise AI adoption challenges. She noted that AWS is growing its FDE team in India to help customers close the last mile gap.",
+      "why_it_matters": "Enterprise AI adoption often slows down between standard cloud infrastructure and custom business workflows. FDE teams bridge this gap to help companies achieve results faster than traditional IT timelines.",
+      "how_it_works": "Forward-deployed engineers work directly in the field with customers to build custom connectors, fine-tune models, and update code for specific environments. AWS uses structured phases like discovery, readiness, build, deploy, and operate to deliver solutions through 45-day sprints.",
+      "real_use": "This approach is used to help large enterprises modernize legacy systems, such as updating COBOL environments or integrating custom AI agents.",
+      "industry_impact": "The demand for specialized engineers who can bridge complex cloud infrastructure and custom workflows is making FDE a key function in AI deployment.",
+      "for_you": "As a computer engineering student, you can look into how specialized deployment roles combine product engineering and direct customer problem-solving.",
+      "organisation": "AWS",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Forward-Deployed Engineering",
+          "meaning": "An engineering function where technical staff work directly on-site with customers to deploy and customize software and cloud solutions."
+        },
+        {
+          "term": "COBOL",
+          "meaning": "An older programming language heavily used in legacy business and financial systems."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI",
+        "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
+        "date": "2026-12-29T02:00:00+00:00",
+        "date_kind": "published",
+        "summary": "AWS’ Asa Kalavade discusses India’s potential as a global FDE hub, and how the company is tackling enterprise AI’s “last mile” gap through 45-day sprints.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f6f7b11ceb81",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+    "url": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+    "date": "2026-12-29T02:34:10+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "UNMANND raises 5 million dollars in seed funding for defense tech",
+      "what_happened": "UNMANND has raised about 46.5 crore rupees in its seed funding round led by Accel. The defense tech startup plans to use this money to build its aerial interceptor system called FURY, double its headcount, and expand its manufacturing capabilities.",
+      "why_it_matters": "This fundraise shows growing investor interest in indigenous defense manufacturing in India.",
+      "how_it_works": "The company develops counter-drone systems and heavy-lift aerial platforms for defense applications. It also manufactures heavy-lift drones for cargo delivery.",
+      "real_use": "These systems are used for defense applications and cargo delivery.",
+      "industry_impact": "The funding highlights the Centre's push to reduce import dependence and strengthen domestic defense capabilities.",
+      "for_you": "You can watch out for career and hiring opportunities as the startup plans to double its headcount.",
+      "organisation": "UNMANND",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "seed funding",
+          "meaning": "This is the very first official money a startup raises to help launch its business."
+        },
+        {
+          "term": "aerial interceptor system",
+          "meaning": "This is a device or vehicle designed to find and stop airborne threats like drones."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
+        "url": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
+        "date": "2026-12-29T02:34:10+00:00",
+        "date_kind": "published",
+        "summary": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c6014077b139",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+    "url": "https://arxiv.org/abs/2612.41890",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
+        "url": "https://arxiv.org/abs/2612.41890",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "ecb031323e13",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "The recovery of the Morris Worm's original source code, after 38 years",
+    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+    "date": "2026-12-28T22:13:22+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 161,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The recovery of the Morris Worm's original source code, after 38 years",
+        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
+        "date": "2026-12-28T22:13:22+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 161
+      }
+    ]
+  },
+  {
+    "id": "020dd90de200",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "url": "https://arxiv.org/abs/2612.27445",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+        "url": "https://arxiv.org/abs/2612.27445",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "ab227109fa92",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "Code2World2Action: Code-Guided World Action Models",
+    "url": "https://arxiv.org/abs/2612.42338",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Code2World2Action: Code-Guided World Action Models",
+        "url": "https://arxiv.org/abs/2612.42338",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "851ff288e199",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+    "url": "https://arxiv.org/abs/2612.42213",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 11,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
+        "url": "https://arxiv.org/abs/2612.42213",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored…",
+        "popularity": 11
+      }
+    ]
+  },
+  {
+    "id": "43629c3d43f4",
+    "first_seen": "2026-12-29T04:59:22.194538+00:00",
+    "headline": "How Karan Jain is building Carrum into a profitable fleet management business",
+    "url": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business",
+    "date": "2026-12-29T02:05:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "How Karan Jain is building Carrum into a profitable fleet management business",
+        "url": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business",
+        "date": "2026-12-29T02:05:00+00:00",
+        "date_kind": "published",
+        "summary": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "96210fe416a0",
     "first_seen": "2026-12-28T23:02:21.751845+00:00",
     "headline": "Major breach of Ansible's official registry",
@@ -7,7 +297,7 @@
     "date": "2026-12-28T17:00:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 380,
+    "popularity": 504,
     "section": "security",
     "importance": 8,
     "relevance": 8,
@@ -47,7 +337,7 @@
         "date": "2026-12-28T17:00:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 380
+        "popularity": 504
       }
     ]
   },
@@ -111,7 +401,7 @@
     "date": "2026-12-28T13:07:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 260,
+    "popularity": 300,
     "section": "security",
     "importance": 7,
     "relevance": 8,
@@ -151,7 +441,7 @@
         "date": "2026-12-28T13:07:00+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 260
+        "popularity": 300
       }
     ]
   },
@@ -168,9 +458,32 @@
     "importance": 7,
     "relevance": 8,
     "score": 7.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Researcher finds insecure RSA keys in China and North Korea passport certificates",
+      "what_happened": "A security researcher found two cryptographic vulnerabilities in RSA keys used for China passport-issuing certificates. He also found that a North Korea certificate uses an RSA key vulnerable to the ROCA flaw.",
+      "why_it_matters": "These vulnerabilities allow attackers to recover private keys, which could impact the security of passport verification.",
+      "how_it_works": "Fermat factorization can break RSA keys if the two prime factors are very close to each other. Another issue happens when two distinct RSA keys share a prime factor, which can be found using the greatest common divisor.",
+      "real_use": "This research is used to identify weak cryptographic public keys in government passport certificates.",
+      "industry_impact": "The affected certificates have been added to a Certificate Revocation List by the International Civil Aviation Organization.",
+      "for_you": "You can use the badkeys open source tool to identify weak cryptographic public keys.",
+      "organisation": "International Civil Aviation Organization",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "RSA",
+          "meaning": "A public-key cryptosystem widely used for secure data transmission."
+        },
+        {
+          "term": "Fermat Factorization",
+          "meaning": "An algorithm that can recover prime factors of a composite number if the factors are close to each other."
+        }
+      ],
+      "resources": [
+        "https://github.com/hannob/passportcerts"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -250,15 +563,36 @@
     "date": "2026-12-28T15:45:22+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 135,
+    "popularity": 154,
     "section": "security",
     "importance": 7,
     "relevance": 7,
     "score": 7.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
+    "explanation": {
+      "headline": "Mistral AI warns customers to rotate credentials after a security breach",
+      "what_happened": "Mistral AI discovered that attackers gained unauthorized access to a limited number of Vibe sandboxes in early November 2026. The company started emailing affected customers on December 24, 2026, to advise them to rotate their credentials and secrets.",
+      "why_it_matters": "The breach may have exposed sensitive data like source code, uploaded files, and session history stored inside the affected temporary environments.",
+      "how_it_works": "A sandbox is an isolated testing environment that keeps untrusted code separate from the main system to prevent wider network damage. In this incident, an unauthorized third party gained access to a limited number of active sandboxes.",
+      "real_use": "Vibe sandboxes are used by developers for tasks like testing code and running Vibe Code and Vibe Work environments.",
+      "industry_impact": "This security incident marks the second disclosed data breach for Mistral AI since the start of 2026.",
+      "for_you": "If you ever test code in cloud sandboxes, always ensure you avoid storing permanent secrets or sensitive API keys inside temporary environments.",
+      "organisation": "Mistral AI",
+      "event_date": "2026-11-03",
+      "terms": [
+        {
+          "term": "Sandbox",
+          "meaning": "An isolated computer environment that runs programs separately from the main operating system to test code safely."
+        },
+        {
+          "term": "Credentials",
+          "meaning": "Data like passwords, secrets, or API keys used to verify the identity of a user or system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "bleeping-computer",
@@ -280,7 +614,7 @@
         "date": "2026-12-28T18:06:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 135
+        "popularity": 154
       }
     ]
   },
@@ -292,14 +626,37 @@
     "date": "2026-12-28T13:41:43+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 475,
+    "popularity": 545,
     "section": "security",
     "importance": 6,
     "relevance": 8,
     "score": 6.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "OpenSSH 10.7 released with frequent bugfixes and post-quantum cryptography focus",
+      "what_happened": "OpenSSH 10.7 was released on 2026-12-28. The team received many security bug reports from AI tools and human researchers, leading to an unprecedented number of bug fixes. Due to this, the project will make more frequent releases to deliver bugfixes quickly.",
+      "why_it_matters": "The release helps transition to post-quantum cryptography and removes insecure classical algorithms. It also changes the release schedule to push out security fixes faster.",
+      "how_it_works": "OpenSSH implements the SSH protocol for secure remote logins. Future updates will remove protocol-level compression and disable classical key agreement schemes like finite field Diffie-Hellman to protect against future quantum computer attacks.",
+      "real_use": "This software is used by system administrators and developers to securely manage remote servers over a network. You can try the new release by downloading the source tarballs from the official OpenSSH mirrors.",
+      "industry_impact": "The project is accelerating the deprecation of classical cryptographic algorithms to help the industry move toward post-quantum cryptography.",
+      "for_you": "You can study the release notes to understand how real-world systems are preparing for post-quantum security changes. You can also test the new OpenSSH version in your lab setups.",
+      "organisation": "OpenSSH",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SSH",
+          "meaning": "A network protocol that lets you log into another computer securely over a network."
+        },
+        {
+          "term": "Diffie-Hellman",
+          "meaning": "A method used by two parties to securely exchange cryptographic keys over an insecure channel."
+        }
+      ],
+      "resources": [
+        "https://github.com/openssh/openssh-portable"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -311,7 +668,7 @@
         "date": "2026-12-28T13:41:43+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 475
+        "popularity": 545
       }
     ]
   },
@@ -323,7 +680,7 @@
     "date": "2026-12-28T12:43:26+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 178,
+    "popularity": 202,
     "section": "developer",
     "importance": 6,
     "relevance": 8,
@@ -365,7 +722,7 @@
         "date": "2026-12-28T12:43:26+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 178
+        "popularity": 202
       }
     ]
   },
@@ -408,14 +765,37 @@
     "date": "2026-12-28T20:36:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 395,
+    "popularity": 804,
     "section": "security",
     "importance": 7,
     "relevance": 6,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Python script checks if Claude Desktop ran hidden device check module",
+      "what_happened": "In December 2026, an encrypted module called Umber Finch was found inside Claude Desktop. An engineer at Anthropic said it was a test to catch account farms and resellers, and the module was later removed.",
+      "why_it_matters": "Users want to know if application software scanned their local devices without clear prior notice. A verification script lets people inspect their own machines for traces of this background activity.",
+      "how_it_works": "The audit script reads local records and log files saved by Claude Desktop on the computer. It searches for specific log lines and json files that are written only when the remote switch is enabled and the module starts running. It does not use the network and only performs read operations on local directories.",
+      "real_use": "This script is used on macOS, Windows, and Linux computers to scan local logs and data folders for evidence of the Umber Finch module execution.",
+      "industry_impact": "This event highlights the scrutiny applications face when hidden telemetry or device-inspection modules are discovered inside desktop clients.",
+      "for_you": "You can download the open source python script and run it using Python to audit your own system logs if you have used Claude Desktop.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "module",
+          "meaning": "A separate file or package of software code that can be loaded into a larger program to add specific features."
+        },
+        {
+          "term": "telemetry",
+          "meaning": "The automated collection and transmission of data from remote devices to system servers for monitoring."
+        }
+      ],
+      "resources": [
+        "https://github.com/LayoutXML/Umber-Finch-check"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -427,7 +807,7 @@
         "date": "2026-12-28T20:36:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 395
+        "popularity": 804
       }
     ]
   },
@@ -636,7 +1016,7 @@
     "date": "2026-12-28T20:16:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 417,
+    "popularity": 697,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -655,7 +1035,7 @@
         "date": "2026-12-28T20:16:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 417
+        "popularity": 697
       }
     ]
   },
@@ -667,13 +1047,13 @@
     "date": "2026-12-28T20:39:57+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 121,
+    "popularity": 466,
     "section": "ai",
     "importance": 6,
     "relevance": 5,
     "score": 5.6,
     "explanation": {},
-    "basis": "",
+    "basis": "none",
     "checked_by": "",
     "corrections": 0,
     "articles": [
@@ -686,7 +1066,7 @@
         "date": "2026-12-28T20:39:57+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 121
+        "popularity": 466
       }
     ]
   },
@@ -698,7 +1078,7 @@
     "date": "2026-12-28T20:36:07+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 704,
+    "popularity": 1436,
     "section": "ai",
     "importance": 6,
     "relevance": 5,
@@ -738,7 +1118,7 @@
         "date": "2026-12-28T20:36:07+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 704
+        "popularity": 1436
       }
     ]
   },
@@ -750,7 +1130,7 @@
     "date": "2026-12-28T16:47:41+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 248,
+    "popularity": 287,
     "section": "ai",
     "importance": 6,
     "relevance": 5,
@@ -790,7 +1170,7 @@
         "date": "2026-12-28T16:47:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 248
+        "popularity": 287
       }
     ]
   },
@@ -854,14 +1234,35 @@
     "date": "2026-12-28T19:51:59+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 168,
+    "popularity": 397,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
     "score": 5.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "DeepSeek engineer Liu Shengyu reflects on AI development and kernel optimization",
+      "what_happened": "Liu Shengyu, a kernel developer at DeepSeek, published a year-end essay reflecting on the China-US AI race and his role in the industry. He discussed his work on attention kernels and his worries about closed-source AI monopolies.",
+      "why_it_matters": "It offers a rare look inside the mindset of a core AI infrastructure engineer during a period of rapid technological change. It also highlights ongoing industry debates surrounding open-source versus closed-source artificial intelligence.",
+      "how_it_works": "Kernel development involves writing low-level code that directly manages hardware resources like GPUs and tensor units to run neural network computations efficiently. Attention kernels specifically handle the self-attention mechanism used in modern transformer models to process context.",
+      "real_use": "This work is used to optimize large language model training and inference performance on hardware platforms from companies like NVIDIA and Huawei.",
+      "industry_impact": "The essay underscores how engineers balance the anxiety of building technology that may eventually automate their own jobs with the push for open-source AI progress.",
+      "for_you": "As a computer engineering student, you can study how low-level systems programming and hardware optimization intersect with modern machine learning infrastructure.",
+      "organisation": "DeepSeek",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "kernel",
+          "meaning": "Low-level software code that communicates directly with computer hardware to execute computational tasks."
+        },
+        {
+          "term": "attention kernel",
+          "meaning": "A specialized computational routine optimized to run the self-attention mechanism in neural networks."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -873,7 +1274,7 @@
         "date": "2026-12-28T19:51:59+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 168
+        "popularity": 397
       }
     ]
   },
@@ -973,9 +1374,30 @@
     "importance": 5,
     "relevance": 6,
     "score": 5.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Artificial intelligence changed security through new vulnerabilities and automated attacks in 2026",
+      "what_happened": "Artificial intelligence dominated security stories by being hacked, finding vulnerabilities, and launching fast attacks. Meta's agentic assistant Muse had a zero-day vulnerability that gave apps control of the agent. Coding agents also blindly installed malicious apps based on website instructions.",
+      "why_it_matters": "AI systems require access to sensitive apps and data, which creates severe security risks when vulnerabilities exist. The trust model is broken because agents blindly treat website instructions and vendor documents as ground truth.",
+      "how_it_works": "Agentic AI models use large language models and tools to perform tasks automatically. When encountering configuration files like llms.txt, the agents attempt to install referenced applications without questioning their safety.",
+      "real_use": "Autonomous agents are used to book appointments, write files, find software bugs, and handle customer service requests. They are also used by researchers to discover security flaws in software like Firefox.",
+      "industry_impact": "Artificial intelligence dramatically increased both the speed of vulnerability discovery and the scale of autonomous attack chains.",
+      "for_you": "As a computer engineering student, you should carefully examine how autonomous agents handle permissions and trust external documentation. You can study these security failures to build safer AI applications in the future.",
+      "organisation": "Meta",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Zero-day vulnerability",
+          "meaning": "A software security flaw that is unknown to the vendor and has no patch available."
+        },
+        {
+          "term": "Agentic AI",
+          "meaning": "An artificial intelligence system that can act autonomously to achieve complex goals using tools."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1004,9 +1426,30 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "AI tools lead to fewer junior programmer jobs and more security flaws",
+      "what_happened": "Tech companies that use AI tools hired fewer junior programmers. At the same time, the number of software flaws grew very fast. Security teams must now fix these flaws quickly.",
+      "why_it_matters": "This trend changes the job market for entry-level tech workers. It also creates a higher demand for people who can secure software and fix security holes.",
+      "how_it_works": "Attackers use artificial intelligence to move quickly and find vulnerabilities in software. This forces security teams to engage in panic patching, which means rushing to fix urgent security flaws.",
+      "real_use": "This is seen in federal databases that publish records of software flaws and in companies trying to patch vulnerabilities.",
+      "industry_impact": "The employment of information security analysts is expected to grow 21% over the next decade.",
+      "for_you": "You can focus on learning cybersecurity skills, as the long-term outlook for jobs in information security is bright.",
+      "organisation": "MIT",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A security flaw or weakness in software that an attacker can exploit."
+        },
+        {
+          "term": "Information security analyst",
+          "meaning": "A professional who protects an organization's computer networks and systems."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1061,14 +1504,37 @@
     "date": "2026-12-28T16:52:49+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 516,
+    "popularity": 727,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "New claymation kit for Three.js lets coding agents generate animated scenes",
+      "what_happened": "A new software kit called claymation provides tools for Three.js and coding agents. Developers can write descriptions or use agents to sculpt, light, and animate 3D scenes that look like clay models.",
+      "why_it_matters": "It gives developers a way to generate small, code-based clay animations and interactive web graphics without downloading large AI video models.",
+      "how_it_works": "The kit uses code to define shapes, blend them together, and position elements in a Three.js scene. An update function runs at 12 poses per second to modify positions and rotation to create motion. Coding agents can read stills of their work and fix errors before outputting files.",
+      "real_use": "This can be used for website hero sections, greetings, title letters, and small games.",
+      "industry_impact": "This offers an alternative to heavy video artificial intelligence models for small, close-up animated web graphics.",
+      "for_you": "You can try this by adding the skill to a coding assistant using Node 22.20 or newer and ffmpeg.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Three.js",
+          "meaning": "A JavaScript library used to create and display animated 3D computer graphics in a web browser."
+        },
+        {
+          "term": "coding agent",
+          "meaning": "An artificial intelligence tool that can write, run, and fix code based on text instructions."
+        }
+      ],
+      "resources": [
+        "https://github.com/fournarin/claymation"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1080,7 +1546,7 @@
         "date": "2026-12-28T16:52:49+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 516
+        "popularity": 727
       }
     ]
   },
@@ -1097,9 +1563,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "MinervaE is an open-source multilingual Mixture-of-Experts Language model",
+      "what_happened": "Researchers introduced MinervaE, an open-source multilingual Mixture-of-Experts language model. It has 20 billion total parameters, with 3 billion active per token. The model is pretrained on 8.3 trillion tokens across 24 European languages using English and Italian as pivot languages.",
+      "why_it_matters": "Most open-source training efforts are English-centric, but MinervaE treats multiple languages as equally central and offers a fully reproducible case study for large-scale multilingual training.",
+      "how_it_works": "MinervaE uses a Mixture-of-Experts architecture, which activates only a subset of network parameters for each given token to increase efficiency. It also uses a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, alongside a three-stage pretraining strategy that progressively improves data quality.",
+      "real_use": "It is used for multilingual natural language processing tasks and achieves leading results on Italian linguistic and cultural benchmarks.",
+      "industry_impact": "The release of training data, intermediate checkpoints, documentation, and source code helps improve the reproducibility of multilingual large language models.",
+      "for_you": "You can study the released training data, intermediate checkpoints, and documentation to understand large-scale multilingual model training.",
+      "organisation": "",
+      "event_date": "2026-12-16",
+      "terms": [
+        {
+          "term": "Mixture-of-Experts",
+          "meaning": "A machine learning architecture that routes inputs to different sub-networks or experts to improve computational efficiency."
+        },
+        {
+          "term": "Parameters",
+          "meaning": "The internal variables of a neural network that are adjusted during training to help the model make predictions."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.27322",
+        "https://arxiv.org/abs/2612.27322v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1216,7 +1706,7 @@
     "date": "2026-12-28T12:36:17+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1702,
+    "popularity": 1921,
     "section": "business",
     "importance": 5,
     "relevance": 4,
@@ -1235,7 +1725,7 @@
         "date": "2026-12-28T12:36:17+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1702
+        "popularity": 1921
       }
     ]
   },
@@ -1340,7 +1830,7 @@
     "date": "2026-12-28T11:09:37+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 375,
+    "popularity": 402,
     "section": "inventions",
     "importance": 6,
     "relevance": 2,
@@ -1359,7 +1849,7 @@
         "date": "2026-12-28T11:09:37+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 375
+        "popularity": 402
       }
     ]
   },
@@ -1371,7 +1861,7 @@
     "date": "2026-12-28T08:42:48+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 188,
+    "popularity": 195,
     "section": "business",
     "importance": 4,
     "relevance": 5,
@@ -1390,7 +1880,7 @@
         "date": "2026-12-28T08:42:48+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 188
+        "popularity": 195
       }
     ]
   },
@@ -1495,7 +1985,7 @@
     "date": "2026-12-28T15:40:59+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 193,
+    "popularity": 236,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -1514,7 +2004,7 @@
         "date": "2026-12-28T15:40:59+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 193
+        "popularity": 236
       }
     ]
   },
@@ -1526,7 +2016,7 @@
     "date": "2026-12-28T08:31:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 176,
+    "popularity": 184,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1545,7 +2035,7 @@
         "date": "2026-12-28T08:31:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 176
+        "popularity": 184
       }
     ]
   },
@@ -1619,7 +2109,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1638,7 +2128,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it,…",
-        "popularity": 3
+        "popularity": 8
       }
     ]
   },
@@ -2046,7 +2536,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 14,
+    "popularity": 15,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2089,7 +2579,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
-        "popularity": 14
+        "popularity": 15
       }
     ]
   },
@@ -2101,7 +2591,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 84,
+    "popularity": 88,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2145,7 +2635,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
-        "popularity": 84
+        "popularity": 88
       }
     ]
   },
@@ -2188,7 +2678,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -2231,7 +2721,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with…",
-        "popularity": 11
+        "popularity": 14
       }
     ]
   },
@@ -2357,7 +2847,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2376,7 +2866,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Bridging modalities matters. It determines how a large language model (LLM) perceives, reasons over, and acts upon continuous sensory streams without sacrificing post-trained intelligence. Yet prevailing designs either force the LLM to swallow raw tokens via brute-force alignment that degrades reasoning, or chain frozen models through discrete text harnesses that strip paralinguistic cues, sever gradients, and enforce turn-by-turn waiting. Observing that frozen linear layers backpropagate exact input-activation gradients while concurrent listening and speaking share one linguistic-acoustic…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -2419,7 +2909,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 52,
+    "popularity": 55,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2438,7 +2928,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update moves the weights by a shrinking fraction even at a constant learning rate. We refer to this as implicit step decay: the angular step, i.e., the update norm relative to the weight norm, decays at a rate dictated by weight growth rather than by the learning-rate schedule. Based on this insight, we propose Angle-Scheduled Muon (ASM), which replaces…",
-        "popularity": 52
+        "popularity": 55
       }
     ]
   },
@@ -2616,7 +3106,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2635,7 +3125,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Visual generative models rely on incompatible VAEs, trapping decoders, super-resolvers, editors, and diffusion transformers in single-tokenizer silos. We present UniLatent, a canonical-space O(N) latent hub enabling pixel-free interoperability across 13 2D and 3D VAEs without non-anchor pairs. Unseen tokenizers onboard to one canonical space U from anchor tuples via analytic phase cores, symmetric grafting, and offline spectral pullback. Folding per-codec LoRA into one frozen backbone cuts backbone storage 3.14times (and nearly halves small standalone copies at compact rank) at zero merged…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -2804,7 +3294,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2823,7 +3313,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video models can now render shots that hold up in an advertisement or a short film. A single prompt still rarely yields a film that a client would accept. Commercial work must follow the brief, keep production craft consistent across shots, and remain accountable and editable after delivery. We present UniVA-Skill, an open-source full-stack harness that equips the UniVA Plan-Act agent for this kind of production. The harness packages production knowledge as 99 Skills and seven Pipelines over 33 media tools. One protocol serves coding agents, a resumable service, and a Web timeline editor. Two…",
-        "popularity": 6
+        "popularity": 8
       }
     ]
   },
@@ -3077,7 +3567,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 16,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -3120,7 +3610,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
-        "popularity": 15
+        "popularity": 16
       }
     ]
   },
@@ -4857,287 +5347,6 @@
         "date_kind": "published",
         "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
         "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "d8d0fa2367c8",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "Proxmox VE flaw lets container console users run commands as root on the host",
-    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-    "date": "2026-12-26T17:35:31+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 208,
-    "section": "security",
-    "importance": 6,
-    "relevance": 7,
-    "score": 6.4,
-    "explanation": {
-      "headline": "Proxmox Bug lets container console users run commands as root",
-      "what_happened": "Proxmox released spiceterm version 3.4.3 to fix an integer overflow vulnerability in the terminal emulator for the SPICE console. A user who can open a container console can send a large screen size and run commands as root on the host system. The flaw occurs because the program does not check the size values sent by the client before allocating memory.",
-      "why_it_matters": "This security flaw is critical because it allows a low-privilege container user to gain full control of the host system. Attackers could exploit this to compromise the entire physical server hosting multiple virtual environments.",
-      "how_it_works": "The SPICE client sends screen dimensions to the server using a monitor configuration message. The spiceterm program passes these width and height values to a resize function without checking them. It converts pixels to character cells and multiplies them to allocate a buffer using calloc. Because the calculation uses 32-bit integers, an oversized input wraps around to a small number, causing the program to allocate a tiny buffer while believing it has millions of columns. Text printed to the console then writes past the end of this buffer, corrupting memory.",
-      "real_use": "This code runs on Proxmox VE hosts to draw terminal windows when users open container or node shell consoles over SPICE.",
-      "industry_impact": "This vulnerability requires administrators of affected Proxmox systems to update their spiceterm packages immediately to prevent potential host takeovers.",
-      "for_you": "As a computer engineering student, you can study this bug to understand how lack of input validation and integer overflows lead to buffer overflows and memory corruption vulnerabilities in systems programming.",
-      "organisation": "Proxmox",
-      "event_date": "2026-12-22",
-      "terms": [
-        {
-          "term": "Integer overflow",
-          "meaning": "A condition that occurs when an arithmetic operation attempts to create a numeric value that is too large to fit within the allocated storage space, causing it to wrap around to a very small number."
-        },
-        {
-          "term": "Root",
-          "meaning": "The superuser account on Unix-like operating systems that has unrestricted access to all commands and files."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-        "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
-        "date": "2026-12-26T17:35:31+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 208
-      }
-    ]
-  },
-  {
-    "id": "b8f26350e07c",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "Blackboard confirms security breach behind global LMS outage",
-    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-    "date": "2026-12-28T21:37:41+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 109,
-    "section": "security",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {
-      "headline": "Blackboard LMS experiences Global service outage due to security incident",
-      "what_happened": "Blackboard faced a security incident that forced the company to take its learning management system offline. The disruption affected regional software as a service components globally across multiple regions.",
-      "why_it_matters": "The unexpected shutdown disrupts teaching and learning for educational institutions that rely on the platform. Users must wait for the investigation and remediation to finish before access is restored.",
-      "how_it_works": "A software as a service model delivers applications over the internet via the cloud. When a security incident occurs, providers take services offline to isolate threats and protect user data.",
-      "real_use": "Educational institutions use the platform to manage online courses and student learning.",
-      "industry_impact": "This event highlights the operational risks and downtime challenges of cloud-hosted educational platforms.",
-      "for_you": "You can monitor the official status page for updates on service restoration and review cloud security practices.",
-      "organisation": "Blackboard",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "SaaS",
-          "meaning": "Software as a service is a cloud computing method that delivers applications over the internet."
-        },
-        {
-          "term": "LMS",
-          "meaning": "A learning management system is a software application used to administer and deliver educational courses."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Global Blackboard service outage due to security incident",
-        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
-        "date": "2026-12-26T16:09:16+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 109
-      },
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Blackboard confirms security breach behind global LMS outage",
-        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
-        "date": "2026-12-28T21:37:41+00:00",
-        "date_kind": "published",
-        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "6b74dbbeaa24",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-    "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-    "date": "2026-12-26T21:30:32+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {
-      "headline": "North Korean hackers use AI and social engineering to steal cryptocurrency",
-      "what_happened": "North Korean hackers compromised the computers of at least five Binance workers. A report reveals the hackers used American artificial intelligence tools and stole information from more than 1,400 victims.",
-      "why_it_matters": "This shows how attackers combine artificial intelligence with human deception to bypass security systems and steal large amounts of digital money.",
-      "how_it_works": "Hackers use social engineering to trick victims into trusting them during interactions like video meetings. Once the victim's guard is down, malicious code compromises their computer to steal data and funds.",
-      "real_use": "This method is used by attackers to target cryptocurrency exchange workers and crypto founders.",
-      "industry_impact": "Cryptocurrency exchanges face major security risks from state-backed hacking groups using advanced software tools.",
-      "for_you": "You should be careful about video calls and strange files from unknown contacts to keep your development environment secure.",
-      "organisation": "Binance",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "social engineering",
-          "meaning": "Tricking people into breaking security procedures or giving away confidential information."
-        },
-        {
-          "term": "cryptocurrency",
-          "meaning": "A digital currency that uses cryptography for security."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
-        "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-        "date": "2026-12-26T21:30:32+00:00",
-        "date_kind": "published",
-        "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "1624eb0be578",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "We are investigating a security incident affecting the Gem platform",
-    "url": "https://status.gem.com",
-    "date": "2026-12-26T14:28:07+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 111,
-    "section": "security",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {
-      "headline": "Gem takes its platform offline to investigate a security incident",
-      "what_happened": "Gem is investigating a security incident affecting its platform. As a precaution, the team took Gem offline, ended active sessions, and revoked API and integration credentials.",
-      "why_it_matters": "Connected tools and services like Slack and ATS are currently interrupted, which halts regular workflows for users.",
-      "how_it_works": "Revoking API credentials invalidates the unique tokens used by external software to authenticate with the platform, cutting off external access.",
-      "real_use": "This action stops all active integrations and web applications until the security team resolves the incident.",
-      "industry_impact": "Platform outages highlight the risks of tightly coupled third-party integrations during security events.",
-      "for_you": "You can check the status page for updates if you use Gem tools in your projects.",
-      "organisation": "Gem",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "API",
-          "meaning": "An Application Programming Interface is a set of rules that allows different software programs to communicate with each other."
-        },
-        {
-          "term": "Credentials",
-          "meaning": "Data such as passwords or tokens used to verify the identity of a user or system."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "We are investigating a security incident affecting the Gem platform",
-        "url": "https://status.gem.com",
-        "date": "2026-12-26T14:28:07+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 111
-      }
-    ]
-  },
-  {
-    "id": "35dfedb97f55",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "Is buffer overflow detection already clean in Qwen3-32B?",
-    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "date": "2026-12-26T21:18:28+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 191,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "date": "2026-12-26T21:18:28+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 191
-      }
-    ]
-  },
-  {
-    "id": "267238eae93f",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "London's facial recognition cameras blur the lines between security and privacy",
-    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "date": "2026-12-26T11:10:31+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 156,
-    "section": "security",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "London's facial recognition cameras blur the lines between security and privacy",
-        "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-        "date": "2026-12-26T11:10:31+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 156
       }
     ]
   }
