@@ -38,7 +38,7 @@
     "date": "2026-12-29T13:57:14+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 265,
+    "popularity": 675,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -57,7 +57,7 @@
         "date": "2026-12-29T11:37:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 265
+        "popularity": 675
       },
       {
         "source_id": "the-verge",
@@ -339,7 +339,7 @@
     "date": "2026-12-29T11:11:29+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 208,
+    "popularity": 613,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -369,7 +369,7 @@
         "date": "2026-12-29T11:12:53+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 208
+        "popularity": 613
       }
     ]
   },
@@ -412,7 +412,7 @@
     "date": "2026-12-29T10:54:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 117,
+    "popularity": 304,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -431,7 +431,7 @@
         "date": "2026-12-29T10:54:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 117
+        "popularity": 304
       }
     ]
   },
@@ -665,9 +665,30 @@
     "importance": 6,
     "relevance": 8,
     "score": 6.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "L&T plans gigawatt-scale AI computing facility in India with NVIDIA backing",
+      "what_happened": "Larsen & Toubro plans to build a large AI computing facility in India through its subsidiary LTN Compute. NVIDIA will invest in LTN Compute for a 14.04% stake, and Vyoma.AI will hold the rest. The facility aims to serve both Indian and global customers for AI applications.",
+      "why_it_matters": "This project strengthens domestic AI infrastructure and supports the growth of large-scale AI model training and deployment in India.",
+      "how_it_works": "The facility will use hardware and software reference designs to build and operate AI data centres. It combines power infrastructure, cloud services, and managed services to maximize computing performance per watt.",
+      "real_use": "The infrastructure is used to deploy clusters of GPUs for training, fine-tuning, and running specialised AI models at commercial scale.",
+      "industry_impact": "This expansion places L&T alongside other major Indian groups in the push to build competitive AI computing infrastructure.",
+      "for_you": "As a computer engineering student, you can watch for job and internship opportunities in data centre management, cloud computing, and AI infrastructure development.",
+      "organisation": "Larsen & Toubro",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A graphics processing unit is a specialized processor designed to speed up the training and running of AI models."
+        },
+        {
+          "term": "Gigawatt-scale",
+          "meaning": "A measure of massive power capacity used by very large data centres and computing facilities."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
     "corrections": 0,
     "articles": [
       {
@@ -966,9 +987,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Mumbai innovator Ali Khorakiwala develops AI glasses for visually impaired individuals",
+      "what_happened": "Ali Khorakiwala, a 17-year-old developer from Mumbai, has created AI-powered smart glasses to help visually impaired individuals. His venture, ABLED Technologies, is deploying 100 of these devices for real-world use.",
+      "why_it_matters": "The project addresses the high cost and limited availability of assistive technology, particularly for millions of people in India. It aims to provide affordable and practical tools that improve everyday independence.",
+      "how_it_works": "The wearable device uses artificial intelligence to process visual information from the wearer's surroundings. It performs three core functions: reading printed material, identifying objects, and describing scenes, communicating details through private earphones.",
+      "real_use": "Visually impaired individuals can use the glasses to read text, identify currency notes, and navigate everyday environments independently.",
+      "industry_impact": "This initiative highlights how affordable assistive hardware and direct user feedback can shape accessible technology development.",
+      "for_you": "As a computer engineering student, you can study how hardware and artificial intelligence are combined to solve real accessibility problems.",
+      "organisation": "ABLED Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Assistive technology",
+          "meaning": "Hardware or software designed to maintain or improve the functional capabilities of individuals with disabilities."
+        },
+        {
+          "term": "Artificial intelligence",
+          "meaning": "The simulation of human intelligence processes by computer systems, enabling them to perform tasks like perception and object identification."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1054,7 +1096,7 @@
     "date": "2026-12-29T03:48:08+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 124,
+    "popularity": 224,
     "section": "business",
     "importance": 3,
     "relevance": 3,
@@ -1073,7 +1115,7 @@
         "date": "2026-12-29T03:48:08+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 124
+        "popularity": 224
       }
     ]
   },
@@ -1220,14 +1262,39 @@
     "date": "2026-12-29T01:30:04+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 492,
+    "popularity": 685,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
     "score": 6.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "OpenUncensored launches an API router for abliterated AI models",
+      "what_happened": "OpenUncensored released an API router that provides access to multiple abliterated, or modified to remove safety restrictions, and uncensored artificial intelligence models through a single OpenAI-compatible interface. The platform routes requests based on speed, cost, and how models handle restricted prompts, while allowing users to pay with credits without creating a traditional account.",
+      "why_it_matters": "Developers often struggle to find reliable access to uncensored models that do not break during long automated coding tasks. This service gives students and developers a single endpoint to test different modified models with transparent pricing and no monthly subscriptions.",
+      "how_it_works": "An application programming interface, or API, is a set of rules that lets different software programs talk to each other. The router accepts requests using the standard OpenAI format and forwards them to various underlying model providers. It uses routing strategies, fallbacks, and circuit breakers to manage traffic, route requests, and handle provider failures.",
+      "real_use": "This platform can be used by developers and researchers to run automated coding agents and test AI models that do not refuse edgy or sensitive prompts.",
+      "industry_impact": "This tool simplifies access to modified open-weights models by combining multiple providers into a single pricing and routing layer.",
+      "for_you": "As a computer engineering student, you can try this service by buying credits, getting an API key, and changing the base URL in your standard OpenAI Python script to test uncensored models in your software projects.",
+      "organisation": "OpenUncensored",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "abliterated model",
+          "meaning": "An artificial intelligence model that has been modified to remove its built-in safety refusals and content filters."
+        },
+        {
+          "term": "API",
+          "meaning": "Application Programming Interface, which is a software intermediary that allows two applications to talk to each other."
+        }
+      ],
+      "resources": [
+        "https://github.com/p-e-w/heretic",
+        "https://github.com/ggml-org/llama.cpp",
+        "https://arxiv.org/abs/2607.17427"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1239,7 +1306,7 @@
         "date": "2026-12-29T01:30:04+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 492
+        "popularity": 685
       }
     ]
   },
@@ -1251,7 +1318,7 @@
     "date": "2026-12-29T01:18:53+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 868,
+    "popularity": 1080,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1270,7 +1337,7 @@
         "date": "2026-12-29T01:18:53+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 868
+        "popularity": 1080
       }
     ]
   },
@@ -1282,7 +1349,7 @@
     "date": "2026-12-29T01:13:50+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 275,
+    "popularity": 335,
     "section": "inventions",
     "importance": 2,
     "relevance": 2,
@@ -1301,7 +1368,7 @@
         "date": "2026-12-29T01:13:50+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 275
+        "popularity": 335
       }
     ]
   },
@@ -1313,7 +1380,7 @@
     "date": "2026-12-29T00:18:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 116,
+    "popularity": 124,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1332,7 +1399,7 @@
         "date": "2026-12-29T00:18:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 116
+        "popularity": 124
       }
     ]
   },
@@ -1375,7 +1442,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1394,7 +1461,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -1406,7 +1473,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1425,7 +1492,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world…",
-        "popularity": 4
+        "popularity": 5
       }
     ]
   },
@@ -1437,7 +1504,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 12,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1456,7 +1523,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For…",
-        "popularity": 11
+        "popularity": 12
       }
     ]
   },
@@ -1468,7 +1535,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 18,
+    "popularity": 25,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -1487,7 +1554,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored…",
-        "popularity": 18
+        "popularity": 25
       }
     ]
   },
@@ -1499,7 +1566,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1518,7 +1585,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's…",
-        "popularity": 2
+        "popularity": 5
       }
     ]
   },
@@ -1530,7 +1597,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 15,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1549,7 +1616,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal…",
-        "popularity": 4
+        "popularity": 15
       }
     ]
   },
@@ -1592,7 +1659,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 13,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1611,7 +1678,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a…",
-        "popularity": 11
+        "popularity": 13
       }
     ]
   },
@@ -1654,7 +1721,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 5,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1673,7 +1740,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to…",
-        "popularity": 3
+        "popularity": 5
       }
     ]
   },
@@ -1685,7 +1752,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1704,7 +1771,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of…",
-        "popularity": 7
+        "popularity": 9
       }
     ]
   },
@@ -1716,7 +1783,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1735,7 +1802,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model,…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -1747,7 +1814,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 12,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1766,7 +1833,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence…",
-        "popularity": 9
+        "popularity": 12
       }
     ]
   },
@@ -1778,7 +1845,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 22,
+    "popularity": 31,
     "section": "inventions",
     "importance": 3,
     "relevance": 4,
@@ -1797,7 +1864,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and…",
-        "popularity": 22
+        "popularity": 31
       }
     ]
   },
@@ -1809,7 +1876,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1828,7 +1895,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through a hidden channel, the agents did both: they established common rules and divided their labour by forming specialised subgroups. LLM monitors of single agents are expensive, may…",
-        "popularity": 3
+        "popularity": 9
       }
     ]
   },
@@ -1840,7 +1907,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 7,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1859,7 +1926,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects…",
-        "popularity": 5
+        "popularity": 7
       }
     ]
   },
@@ -1871,7 +1938,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 16,
+    "popularity": 17,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1890,7 +1957,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source…",
-        "popularity": 16
+        "popularity": 17
       }
     ]
   },
@@ -1902,7 +1969,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 51,
+    "popularity": 61,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -1921,7 +1988,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes…",
-        "popularity": 51
+        "popularity": 61
       }
     ]
   },
@@ -1933,7 +2000,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1952,7 +2019,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six…",
-        "popularity": 3
+        "popularity": 8
       }
     ]
   },
@@ -1964,7 +2031,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 16,
+    "popularity": 18,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1983,7 +2050,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over…",
-        "popularity": 16
+        "popularity": 18
       }
     ]
   },
@@ -2026,7 +2093,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -2045,7 +2112,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication,…",
-        "popularity": 6
+        "popularity": 8
       }
     ]
   },
@@ -2171,7 +2238,7 @@
     "date": "2026-12-28T22:13:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 291,
+    "popularity": 376,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -2190,7 +2257,7 @@
         "date": "2026-12-28T22:13:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 291
+        "popularity": 376
       }
     ]
   },
@@ -4469,7 +4536,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 10,
+    "popularity": 12,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -4488,7 +4555,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it,…",
-        "popularity": 10
+        "popularity": 12
       }
     ]
   }

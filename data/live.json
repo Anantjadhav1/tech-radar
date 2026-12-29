@@ -1,5 +1,1565 @@
 [
   {
+    "id": "012fdef86b5d",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "date": "2026-12-29T20:01:30+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 221,
+    "section": "security",
+    "importance": 8,
+    "relevance": 9,
+    "score": 8.4,
+    "explanation": {
+      "headline": "A 26-year-old glibc bug lets users get root access without a password",
+      "what_happened": "Researchers found a security vulnerability in glibc that has existed for 26 years. By setting specific environment variables and running a program with invalid arguments, an attacker could trigger an out-of-bounds read and format string vulnerability to gain root access on major Linux distributions.",
+      "why_it_matters": "This bug affects many standard Linux distributions and allows local users to bypass authentication completely. Most systems remained vulnerable until a patch was released.",
+      "how_it_works": "The glibc library handles translations and character encodings using environment variables like OUTPUT_CHARSET. A missing check allowed user-controlled input to pass into fprintf as a format string. Because the character converter did not properly handle null bytes, it resulted in an out-of-bounds read that let attackers control memory and run arbitrary code.",
+      "real_use": "This flaw affects standard Linux system utilities such as su that use glibc for localized error messages.",
+      "industry_impact": "This discovery highlights how critical vulnerabilities can remain hidden in core system libraries for decades.",
+      "for_you": "As a computer engineering student, you can study the official patch repository to understand secure coding practices and how environment variables should be sanitized in setuid programs.",
+      "organisation": "Wakefield",
+      "event_date": "2026-12-08",
+      "terms": [
+        {
+          "term": "glibc",
+          "meaning": "The GNU C Library, which is the core library used by Linux systems to provide system calls and basic functions."
+        },
+        {
+          "term": "format string vulnerability",
+          "meaning": "A software flaw that happens when untrusted user input is passed directly as a format argument to functions like printf or fprintf."
+        }
+      ],
+      "resources": [
+        "https://github.com/bminor/glibc"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "date": "2026-12-29T20:01:30+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 221
+      }
+    ]
+  },
+  {
+    "id": "8a09e8507d39",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "date": "2026-12-29T20:36:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "PaperCut patches seven security flaws used in attacks",
+      "what_happened": "PaperCut released emergency updates for its NG and MF software. The updates fix seven security flaws that attackers used in attacks on internet-exposed servers. Some flaws were used in zero-day, artificial intelligence-assisted attacks.",
+      "why_it_matters": "Attackers chained up to four flaws together to run unauthorized code on target systems. Prompt patching prevents servers from being compromised.",
+      "how_it_works": "Attackers chain multiple vulnerabilities together in steps to bypass security defenses. One critical flaw involves Java deserialization, where untrusted data is processed and executed by the system. Another flaw allows privilege escalation through improper Unicode handling.",
+      "real_use": "This software is used for print management on Windows, Linux, and macOS servers. The patches are applied to secure these enterprise printing systems.",
+      "industry_impact": "The company had to release urgent upgrades despite the holiday timing because attackers were actively exploiting the flaws.",
+      "for_you": "As a computer engineering student, you should review how input validation and safe data deserialization prevent remote code execution vulnerabilities. You can also read the vulnerability bulletins to understand how attackers chain multiple software bugs together.",
+      "organisation": "PaperCut",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Zero-day",
+          "meaning": "A vulnerability that is exploited by attackers before the software vendor knows about it or has released a fix."
+        },
+        {
+          "term": "Remote code execution",
+          "meaning": "An attack that lets a malicious actor run commands or code on a target computer over a network."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "date": "2026-12-29T20:36:45+00:00",
+        "date_kind": "published",
+        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "75d8494a1be5",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "date": "2026-12-29T19:17:32+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Hackers exploit critical command execution flaw in ByteDance AI agent",
+      "what_happened": "Hackers are exploiting a critical security flaw in UI-TARS, which is an open-source artificial intelligence agent project by ByteDance. The vulnerability lets attackers run commands without authentication.",
+      "why_it_matters": "The bug allows unauthorized people to read and write files or run shell commands with the privileges of the user running the server.",
+      "how_it_works": "The MCP servers inadvertently listen on all network interfaces when launched in HTTP mode instead of binding only to localhost. Because the servers lack authentication, anyone who reaches them can execute commands.",
+      "real_use": "This software is used to autonomously operate computers through graphical user interfaces.",
+      "industry_impact": "Threat intelligence platform VulnCheck added the vulnerability to its Known Exploited Vulnerabilities catalog after detecting exploitation attempts.",
+      "for_you": "You can switch the affected MCP servers to stdio mode, remove them, or isolate them to stay safe.",
+      "organisation": "ByteDance",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "RCE",
+          "meaning": "Remote code execution is a security flaw that lets an attacker run commands on a target machine over a network."
+        },
+        {
+          "term": "Authentication",
+          "meaning": "Authentication is the process of verifying the identity of a user or system before granting access."
+        }
+      ],
+      "resources": [
+        "https://github.com/bytedance/UI-TARS-desktop"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "date": "2026-12-29T19:17:32+00:00",
+        "date_kind": "published",
+        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "87e5c0a51234",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "date": "2026-12-29T15:00:16+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Google confirms hackers stole code for Gemini 4 AI models",
+      "what_happened": "Hackers breached a cloud testing environment at Google and stole code from two artificial intelligence models. The cyberattack happened on December 24 and 25 using an employee credential.",
+      "why_it_matters": "This incident shows that major technology companies face serious risks of intellectual property theft targeting their core artificial intelligence assets.",
+      "how_it_works": "A threat actor exploits a security flaw in user login details to enter an isolated cloud testing network. Once inside, the attacker copies source files related to specific software builds without altering the original systems.",
+      "real_use": "This code theft relates to publicly available artificial intelligence models named Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "industry_impact": "The breach highlights a growing trend of cyberattacks aiming to steal or replicate artificial intelligence models across the technology sector.",
+      "for_you": "You can read security frameworks like Google's Secure AI Framework to understand how companies protect their systems.",
+      "organisation": "Google",
+      "event_date": "2026-12-25",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "Computer systems designed to perform tasks that typically require human intelligence."
+        },
+        {
+          "term": "vulnerability",
+          "meaning": "A security flaw in a system that an attacker can exploit to gain unauthorized access."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "date": "2026-12-29T15:00:16+00:00",
+        "date_kind": "published",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1130658d9f10",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "TSMC is looking to raise prices by 5% to 10% next year",
+    "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+    "date": "2026-12-29T16:49:53+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 112,
+    "section": "business",
+    "importance": 8,
+    "relevance": 6,
+    "score": 7.2,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "TSMC is looking to raise prices by 5% to 10% next year",
+        "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+        "date": "2026-12-29T16:49:53+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 112
+      }
+    ]
+  },
+  {
+    "id": "2bb2f96b54a2",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "date": "2026-12-29T15:45:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 372,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 9,
+    "score": 7.2,
+    "explanation": {
+      "headline": "Marlin-4B model released as a 2.6 GB open-weight library",
+      "what_happened": "Simeron Technologies released Marlin, which is an open-weight model family and PyTorch library. The Marlin-4B model has a 2.6 GB size and achieves high performance on multiple benchmarks.",
+      "why_it_matters": "It gives high benchmark performance and fast decode speeds while using less memory than larger language models. This allows developers to run capable models locally on smaller hardware.",
+      "how_it_works": "The library uses recurrent KV memory for looped language models to process text efficiently. It projects intermediate loop states onto the input embedding table and injects virtual prefix memory slots.",
+      "real_use": "You can use Marlin models locally on your device via Ollama, llama.cpp, LM Studio, or PocketPal AI. They can also be tested online through Google Colab and Hugging Face.",
+      "industry_impact": "Small-scale open-weight models compete with larger systems while requiring fewer hardware resources.",
+      "for_you": "You can clone the GitHub repository, install the library using pip, and run unit tests or local CLI commands to experiment with the model.",
+      "organisation": "Simeron Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "PyTorch",
+          "meaning": "PyTorch is an open-source machine learning library used for deep learning applications."
+        },
+        {
+          "term": "Open-weight model",
+          "meaning": "An open-weight model provides the internal parameter weights publicly so anyone can download and run it."
+        }
+      ],
+      "resources": [
+        "https://github.com/simeronAI/marlin"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "date": "2026-12-29T15:45:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 372
+      }
+    ]
+  },
+  {
+    "id": "6cf5f7d9cc8e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
+    "url": "https://yourstory.com/2026/12/rigettis-quantum-computing-platform-goes-live-atc-dacs-bengaluru-facility",
+    "date": "2026-12-29T16:19:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "Rigetti installs a 108-qubit quantum computer at C-DAC in Bengaluru",
+      "what_happened": "Rigetti Computing installed a 108-qubit quantum computer at the C-DAC facility in Bengaluru. This system is based on the Cepheus-class architecture and is the largest operational quantum computer in India so far. Rigetti completed customer acceptance of this system as part of its deployment milestones.",
+      "why_it_matters": "This installation helps India build domestic capabilities in advanced computing under the National Quantum Mission. It also validates Rigetti's ability to deliver large-scale quantum systems to world-leading research institutions outside its own facilities.",
+      "how_it_works": "The system uses superconducting qubits, which are quantum bits that act as the basic units of quantum information. These qubits rely on superconducting materials to achieve fast gate speeds of 50-70 nanoseconds. A quantum logic gate applies operations to these qubits to change their quantum state.",
+      "real_use": "Governments and national laboratories use quantum computing for advanced simulations, optimisation, cryptography, and materials research. Rigetti also offers access to its systems over the cloud to help enterprises and researchers conduct research and development.",
+      "industry_impact": "National laboratories and governments globally are adopting quantum computing to build infrastructure and train researchers for future application development.",
+      "for_you": "As a computer engineering student, you can study quantum mechanics and algorithms to prepare for emerging research roles in national quantum programs and industry.",
+      "organisation": "Rigetti Computing",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Qubit",
+          "meaning": "A qubit is the basic unit of quantum information that can exist in multiple states at the same time."
+        },
+        {
+          "term": "Quantum logic gate",
+          "meaning": "A quantum logic gate is a basic operation applied to one or more qubits to change their quantum state."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
+        "url": "https://yourstory.com/2026/12/rigettis-quantum-computing-platform-goes-live-atc-dacs-bengaluru-facility",
+        "date": "2026-12-29T16:19:48+00:00",
+        "date_kind": "published",
+        "summary": "The 108-qubit Cepheus-class system is at the Centre for Development of Advanced Computing (C-DAC) facility in Bengaluru.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "072b77cfc329",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "date": "2026-12-29T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.7,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "github-blog",
+        "source_name": "GitHub Blog",
+        "trust": "official",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "date": "2026-12-29T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "475de555e0a2",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Wyoming declares state of emergency after flood of cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "date": "2026-12-29T16:32:43+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "date": "2026-12-29T16:32:43+00:00",
+        "date_kind": "published",
+        "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a9f69b5916bc",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Small, quirky, needy: building language models from scratch [video]",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "date": "2026-12-29T16:30:26+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 198,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 9,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Small, quirky, needy: building language models from scratch [video]",
+        "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+        "date": "2026-12-29T16:30:26+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 198
+      }
+    ]
+  },
+  {
+    "id": "47e98f413af6",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+    "url": "https://github.com/kpdyer/dualcoll",
+    "date": "2026-12-29T17:38:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+        "url": "https://github.com/kpdyer/dualcoll",
+        "date": "2026-12-29T17:38:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
+      }
+    ]
+  },
+  {
+    "id": "f5e9e9b24d14",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "date": "2026-12-29T16:05:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "date": "2026-12-29T16:05:00+00:00",
+        "date_kind": "published",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7a234d8e4e84",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "date": "2026-12-29T15:45:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "date": "2026-12-29T15:45:00+00:00",
+        "date_kind": "published",
+        "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5db427aa138",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Be careful, you cannot trust vibe coded projects even if they are open source",
+    "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+    "date": "2026-12-29T15:20:13+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 233,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Open source vibe coded projects created by non programmers are unsafe to trust",
+      "what_happened": "People who cannot program are generating many new software projects using AI tools. These projects are often published as open source on GitHub.",
+      "why_it_matters": "AI tools can make serious mistakes and even create malicious code. Assuming open source software is safe because many people review it is a big mistake.",
+      "how_it_works": "AI systems generate source code based on user prompts without understanding the underlying logic. Since the creators cannot program, they cannot inspect or verify if the output code contains security flaws or malicious intent.",
+      "real_use": "This code appears in online tools, scripts, and GUI applications hosted on GitHub.",
+      "industry_impact": "The rise of code generated by non programmers introduces severe security risks into the software ecosystem.",
+      "for_you": "As a computer engineering student, you should carefully read and review any open source code before running or using it.",
+      "organisation": "GitHub",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Open Source",
+          "meaning": "Software whose source code is made freely available for anyone to inspect, modify, and distribute."
+        },
+        {
+          "term": "GUI",
+          "meaning": "A graphical user interface that allows users to interact with electronic devices through graphical icons."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+        "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+        "date": "2026-12-29T15:20:13+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 233
+      }
+    ]
+  },
+  {
+    "id": "07c27c2fe577",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "date": "2026-12-29T14:34:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 201,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "date": "2026-12-29T14:34:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 201
+      }
+    ]
+  },
+  {
+    "id": "ac766e18d21e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
+    "url": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296",
+    "date": "2026-12-29T14:27:01+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.9,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
+        "url": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296",
+        "date": "2026-12-29T14:27:01+00:00",
+        "date_kind": "published",
+        "summary": "Edtech unicorn PhysicsWallah (PW) has approved the acquisition of up to 65.85% stake in SmartSchool Education Limited in six tranches, according to a regulatory filing. The company's board approved the deal on December 1, 2026. In the first tranche, PhysicsWallah will acquire up to 25.85% stake in SmartSchool for up to Rs 43.72 crore. The company plans to complete this acquisition within three months of signing the deal documents. PhysicsWallah will acquire the remaining 40% stake in five annual tranches between FY28 and FY32. The valuation for these tranches will be based on an agreed…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
+        "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/",
+        "date": "2026-12-29T14:48:35+00:00",
+        "date_kind": "published",
+        "summary": "On an acquisition spree, edtech major PhysicsWallah’s (PW) board has now approved the acquisition of up to 65.85% stake in…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
+        "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
+        "date": "2026-12-29T17:13:31+00:00",
+        "date_kind": "published",
+        "summary": "The acquisition of SmartSchool gives PhysicsWallah a strong foothold in the K-12 school education segment.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "51175a13a40a",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The great de-skilling of tech workers",
+    "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+    "date": "2026-12-29T18:35:58+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 138,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "AI agent coding causes de-skilling of tech workers",
+      "what_happened": "In 2026, the tech industry saw the rise of ubiquitous AI agent coding. Tools like Claude Code and Codex let programmers build applications using simple prompts without understanding the underlying code components.",
+      "why_it_matters": "This trend causes tech workers to lose their foundational programming skills. Software quality drops as more broken and bug-ridden digital services are shipped.",
+      "how_it_works": "An AI agent is an artificial intelligence program that can perceive its environment and take autonomous actions to complete tasks. These coding agents take user prompts and generate complete software programs by predicting text based on trained datasets.",
+      "real_use": "This technology is used to rapidly build games, SaaS services, desktop apps, and programming languages through prompt-based generation.",
+      "industry_impact": "The industry faces a drying junior talent pipeline, rising security incidents, and worsening software outages.",
+      "for_you": "As a student, you should practice writing code by hand and building projects from scratch to maintain your technical understanding and skills.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "An artificial intelligence system that can perform tasks and write code automatically based on human prompts."
+        },
+        {
+          "term": "De-skilling",
+          "meaning": "The loss of practical skills and deep technical knowledge due to over-reliance on automated tools."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The great de-skilling of tech workers",
+        "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+        "date": "2026-12-29T18:35:58+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 138
+      }
+    ]
+  },
+  {
+    "id": "5617119f7abf",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+    "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
+    "date": "2026-12-29T16:26:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+        "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
+        "date": "2026-12-29T16:26:05+00:00",
+        "date_kind": "published",
+        "summary": "Media publication The Indian Express (Digital) has been hit by a cybersecurity incident. The media portal has informed its subscribers…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f7dce330e94e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "date": "2026-12-29T20:15:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "date": "2026-12-29T20:15:00+00:00",
+        "date_kind": "published",
+        "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a8adb9e17689",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Why nuclear startups are supersizing their small modular reactors",
+    "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+    "date": "2026-12-29T16:17:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Why nuclear startups are supersizing their small modular reactors",
+        "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+        "date": "2026-12-29T16:17:00+00:00",
+        "date_kind": "published",
+        "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fbf283cd9706",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Hidden Claude Code data collector used on less than 10% of users",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "date": "2026-12-29T14:43:10+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Hidden Claude Code data collector used on less than 10% of users",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "date": "2026-12-29T14:43:10+00:00",
+        "date_kind": "published",
+        "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e598f3769907",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-29T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 5.3,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "cisa",
+        "source_name": "CISA Advisories",
+        "trust": "official",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "date": "2026-12-29T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3052b8aaf55f",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.9,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "google-ai",
+        "source_name": "Google AI Blog",
+        "trust": "official",
+        "title": "60 of our biggest announcements in 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+        "date": "2026-12-29T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6f487f3c94e0",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.9,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "google-ai",
+        "source_name": "Google AI Blog",
+        "trust": "official",
+        "title": "The latest AI news we announced in December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "date": "2026-12-29T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "65493f3ff0f1",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+    "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+    "date": "2026-12-29T18:14:49+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+        "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+        "date": "2026-12-29T18:14:49+00:00",
+        "date_kind": "published",
+        "summary": "For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement. As sustainability disclosures,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3b45f3b98fad",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+    "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+    "date": "2026-12-29T16:14:43+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+        "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+        "date": "2026-12-29T16:14:43+00:00",
+        "date_kind": "published",
+        "summary": "Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major Allianz, has received approval from…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2f926110a725",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "url": "https://arxiv.org/abs/2612.45073",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+        "url": "https://arxiv.org/abs/2612.45073",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fa3a95af7ad0",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+    "url": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+    "date": "2026-12-29T16:20:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+        "url": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+        "date": "2026-12-29T16:20:05+00:00",
+        "date_kind": "published",
+        "summary": "The Central Bureau of Investigation (CBI) has filed two chargesheets against 23 people, including alleged masterminds Ajay Bhardwaj and Vivek…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6cec00b950db",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "date": "2026-12-29T15:18:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 168,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "date": "2026-12-29T15:18:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 168
+      }
+    ]
+  },
+  {
+    "id": "93e052fd8704",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "date": "2026-12-29T14:16:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1330,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "date": "2026-12-29T14:16:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 1330
+      }
+    ]
+  },
+  {
+    "id": "70a26241f700",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+    "url": "https://arxiv.org/abs/2612.44265",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 7,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+        "url": "https://arxiv.org/abs/2612.44265",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to…",
+        "popularity": 7
+      }
+    ]
+  },
+  {
+    "id": "159b14a96418",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Blackboard confirms security breach behind global LMS outage",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "date": "2026-12-28T21:37:41+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "date": "2026-12-28T21:37:41+00:00",
+        "date_kind": "published",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5240ee96797",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-29T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-29T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e38b87ac7b0e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-29T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "df56e85a347b",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+    "url": "https://arxiv.org/abs/2612.44518",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+        "url": "https://arxiv.org/abs/2612.44518",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "8d46eeec1962",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
+    "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
+    "date": "2026-12-29T14:24:27+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
+        "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
+        "date": "2026-12-29T14:24:27+00:00",
+        "date_kind": "published",
+        "summary": "Maharashtra government has given bike taxi aggregators Ola, Uber and Rapido until January 31, 2027, to obtain the necessary licences…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "74bc4aef4cc3",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+    "url": "https://arxiv.org/abs/2612.21216",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+        "url": "https://arxiv.org/abs/2612.21216",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "8bcece75581e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+    "url": "https://arxiv.org/abs/2612.42892",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+        "url": "https://arxiv.org/abs/2612.42892",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "dee9187acc60",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+    "url": "https://arxiv.org/abs/2612.42984",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+        "url": "https://arxiv.org/abs/2612.42984",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition:…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "35085799c554",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Contextual Person Search with Extended Identity",
+    "url": "https://arxiv.org/abs/2612.44197",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Contextual Person Search with Extended Identity",
+        "url": "https://arxiv.org/abs/2612.44197",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8b76006e811d",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+    "url": "https://arxiv.org/abs/2612.41896",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+        "url": "https://arxiv.org/abs/2612.41896",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer's MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "bf6a5ef61a76",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+    "url": "https://arxiv.org/abs/2612.31986",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 12,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+        "url": "https://arxiv.org/abs/2612.31986",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline…",
+        "popularity": 12
+      }
+    ]
+  },
+  {
+    "id": "470253be250c",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "date": "2026-12-29T16:56:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 433,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
+        "date": "2026-12-29T16:56:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 433
+      }
+    ]
+  },
+  {
+    "id": "c7c9c3c98e66",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Who Gets the Moon’s Radio Spectrum?",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "date": "2026-12-29T15:00:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "Who Gets the Moon’s Radio Spectrum?",
+        "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+        "date": "2026-12-29T15:00:03+00:00",
+        "date_kind": "published",
+        "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "aaf4616a10f2",
     "first_seen": "2026-12-29T14:00:25.118205+00:00",
     "headline": "CISA confirms SonicWall auth bypass now exploited in attacks",
@@ -43,9 +1603,30 @@
     "importance": 6,
     "relevance": 8,
     "score": 6.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "L&T plans gigawatt-scale AI computing facility in India with NVIDIA backing",
+      "what_happened": "Larsen & Toubro plans to build a large AI computing facility in India through its subsidiary LTN Compute. NVIDIA will invest in LTN Compute for a 14.04% stake, and Vyoma.AI will hold the rest. The facility aims to serve both Indian and global customers for AI applications.",
+      "why_it_matters": "This project strengthens domestic AI infrastructure and supports the growth of large-scale AI model training and deployment in India.",
+      "how_it_works": "The facility will use hardware and software reference designs to build and operate AI data centres. It combines power infrastructure, cloud services, and managed services to maximize computing performance per watt.",
+      "real_use": "The infrastructure is used to deploy clusters of GPUs for training, fine-tuning, and running specialised AI models at commercial scale.",
+      "industry_impact": "This expansion places L&T alongside other major Indian groups in the push to build competitive AI computing infrastructure.",
+      "for_you": "As a computer engineering student, you can watch for job and internship opportunities in data centre management, cloud computing, and AI infrastructure development.",
+      "organisation": "Larsen & Toubro",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A graphics processing unit is a specialized processor designed to speed up the training and running of AI models."
+        },
+        {
+          "term": "Gigawatt-scale",
+          "meaning": "A measure of massive power capacity used by very large data centres and computing facilities."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
     "corrections": 0,
     "articles": [
       {
@@ -69,14 +1650,39 @@
     "date": "2026-12-29T01:30:04+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 492,
+    "popularity": 685,
     "section": "ai",
     "importance": 6,
     "relevance": 8,
     "score": 6.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "OpenUncensored launches an API router for abliterated AI models",
+      "what_happened": "OpenUncensored released an API router that provides access to multiple abliterated, or modified to remove safety restrictions, and uncensored artificial intelligence models through a single OpenAI-compatible interface. The platform routes requests based on speed, cost, and how models handle restricted prompts, while allowing users to pay with credits without creating a traditional account.",
+      "why_it_matters": "Developers often struggle to find reliable access to uncensored models that do not break during long automated coding tasks. This service gives students and developers a single endpoint to test different modified models with transparent pricing and no monthly subscriptions.",
+      "how_it_works": "An application programming interface, or API, is a set of rules that lets different software programs talk to each other. The router accepts requests using the standard OpenAI format and forwards them to various underlying model providers. It uses routing strategies, fallbacks, and circuit breakers to manage traffic, route requests, and handle provider failures.",
+      "real_use": "This platform can be used by developers and researchers to run automated coding agents and test AI models that do not refuse edgy or sensitive prompts.",
+      "industry_impact": "This tool simplifies access to modified open-weights models by combining multiple providers into a single pricing and routing layer.",
+      "for_you": "As a computer engineering student, you can try this service by buying credits, getting an API key, and changing the base URL in your standard OpenAI Python script to test uncensored models in your software projects.",
+      "organisation": "OpenUncensored",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "abliterated model",
+          "meaning": "An artificial intelligence model that has been modified to remove its built-in safety refusals and content filters."
+        },
+        {
+          "term": "API",
+          "meaning": "Application Programming Interface, which is a software intermediary that allows two applications to talk to each other."
+        }
+      ],
+      "resources": [
+        "https://github.com/p-e-w/heretic",
+        "https://github.com/ggml-org/llama.cpp",
+        "https://arxiv.org/abs/2607.17427"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
     "corrections": 0,
     "articles": [
       {
@@ -88,7 +1694,7 @@
         "date": "2026-12-29T01:30:04+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 492
+        "popularity": 685
       }
     ]
   },
@@ -184,7 +1790,7 @@
     "date": "2026-12-29T11:11:29+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 208,
+    "popularity": 613,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -214,7 +1820,7 @@
         "date": "2026-12-29T11:12:53+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 208
+        "popularity": 613
       }
     ]
   },
@@ -355,9 +1961,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Mumbai innovator Ali Khorakiwala develops AI glasses for visually impaired individuals",
+      "what_happened": "Ali Khorakiwala, a 17-year-old developer from Mumbai, has created AI-powered smart glasses to help visually impaired individuals. His venture, ABLED Technologies, is deploying 100 of these devices for real-world use.",
+      "why_it_matters": "The project addresses the high cost and limited availability of assistive technology, particularly for millions of people in India. It aims to provide affordable and practical tools that improve everyday independence.",
+      "how_it_works": "The wearable device uses artificial intelligence to process visual information from the wearer's surroundings. It performs three core functions: reading printed material, identifying objects, and describing scenes, communicating details through private earphones.",
+      "real_use": "Visually impaired individuals can use the glasses to read text, identify currency notes, and navigate everyday environments independently.",
+      "industry_impact": "This initiative highlights how affordable assistive hardware and direct user feedback can shape accessible technology development.",
+      "for_you": "As a computer engineering student, you can study how hardware and artificial intelligence are combined to solve real accessibility problems.",
+      "organisation": "ABLED Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Assistive technology",
+          "meaning": "Hardware or software designed to maintain or improve the functional capabilities of individuals with disabilities."
+        },
+        {
+          "term": "Artificial intelligence",
+          "meaning": "The simulation of human intelligence processes by computer systems, enabling them to perform tasks like perception and object identification."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
     "corrections": 0,
     "articles": [
       {
@@ -381,7 +2008,7 @@
     "date": "2026-12-29T00:18:46+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 116,
+    "popularity": 124,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -400,7 +2027,7 @@
         "date": "2026-12-29T00:18:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 116
+        "popularity": 124
       }
     ]
   },
@@ -567,7 +2194,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 51,
+    "popularity": 61,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -586,7 +2213,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes…",
-        "popularity": 51
+        "popularity": 61
       }
     ]
   },
@@ -733,7 +2360,7 @@
     "date": "2026-12-29T13:57:14+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 265,
+    "popularity": 675,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -752,7 +2379,7 @@
         "date": "2026-12-29T11:37:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 265
+        "popularity": 675
       },
       {
         "source_id": "the-verge",
@@ -837,7 +2464,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -856,7 +2483,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's…",
-        "popularity": 2
+        "popularity": 5
       }
     ]
   },
@@ -868,7 +2495,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 15,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -887,7 +2514,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal…",
-        "popularity": 4
+        "popularity": 15
       }
     ]
   },
@@ -992,7 +2619,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1011,7 +2638,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of…",
-        "popularity": 7
+        "popularity": 9
       }
     ]
   },
@@ -1023,7 +2650,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 16,
+    "popularity": 18,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1042,7 +2669,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over…",
-        "popularity": 16
+        "popularity": 18
       }
     ]
   },
@@ -1116,7 +2743,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 13,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1135,7 +2762,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a…",
-        "popularity": 11
+        "popularity": 13
       }
     ]
   },
@@ -1147,7 +2774,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 5,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1166,7 +2793,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to…",
-        "popularity": 3
+        "popularity": 5
       }
     ]
   },
@@ -1178,7 +2805,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 16,
+    "popularity": 17,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1197,7 +2824,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source…",
-        "popularity": 16
+        "popularity": 17
       }
     ]
   },
@@ -1209,7 +2836,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1228,7 +2855,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six…",
-        "popularity": 3
+        "popularity": 8
       }
     ]
   },
@@ -1344,7 +2971,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 12,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1363,7 +2990,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For…",
-        "popularity": 11
+        "popularity": 12
       }
     ]
   },
@@ -1375,7 +3002,7 @@
     "date": "2026-12-28T22:13:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 291,
+    "popularity": 376,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -1394,7 +3021,7 @@
         "date": "2026-12-28T22:13:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 291
+        "popularity": 376
       }
     ]
   },
@@ -1437,7 +3064,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1456,7 +3083,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world…",
-        "popularity": 4
+        "popularity": 5
       }
     ]
   },
@@ -1468,7 +3095,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 18,
+    "popularity": 25,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -1487,7 +3114,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored…",
-        "popularity": 18
+        "popularity": 25
       }
     ]
   },
@@ -3353,7 +4980,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 10,
+    "popularity": 12,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3372,7 +4999,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it,…",
-        "popularity": 10
+        "popularity": 12
       }
     ]
   },
@@ -3791,7 +5418,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 17,
+    "popularity": 18,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -3834,7 +5461,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
-        "popularity": 17
+        "popularity": 18
       }
     ]
   },
@@ -3846,7 +5473,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 95,
+    "popularity": 96,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -3890,7 +5517,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
-        "popularity": 95
+        "popularity": 96
       }
     ]
   },
@@ -3933,7 +5560,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 17,
+    "popularity": 18,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -3976,7 +5603,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with…",
-        "popularity": 17
+        "popularity": 18
       }
     ]
   },
@@ -4133,7 +5760,7 @@
     "date": "2026-12-28T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 31,
+    "popularity": 33,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -4152,7 +5779,7 @@
         "date": "2026-12-28T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and…",
-        "popularity": 31
+        "popularity": 33
       }
     ]
   },
@@ -5219,566 +6846,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 387
-      }
-    ]
-  },
-  {
-    "id": "cf4cc7519daf",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Dedicated cryptanalysis safeguards for Gemini",
-    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-    "date": "2026-12-27T14:50:31+00:00",
-    "date_kind": "published",
-    "support": "official",
-    "popularity": 178,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 7,
-    "score": 6.9,
-    "explanation": {
-      "headline": "Google DeepMind updates Gemini safety policy to block cryptography attacks",
-      "what_happened": "Google DeepMind updated its Generative AI Prohibited Use Policy. The update explicitly bans using Gemini models to break widely used cryptography. New safeguards are rolling out on models named Carbon and Neon to prevent this misuse.",
-      "why_it_matters": "AI progress accelerates cryptanalysis risks, which could threaten internet security. These new safeguards help prevent AI models from weakening widely used security systems.",
-      "how_it_works": "Cryptanalysis involves studying attacks to break cryptographic schemes and find weaknesses in secure systems. The new safeguards filter model inputs and outputs to block requests that aim to reduce cryptographic security or hardness assumptions.",
-      "real_use": "Defenders and cybersecurity workers can still use Gemini to port code to post-quantum cryptography and secure software. Academic researchers can also continue using the model for textbook study and mathematical proofs.",
-      "industry_impact": "AI labs are pledging efforts to support the transition to post-quantum encryption and prevent cyber risks.",
-      "for_you": "You can still use Gemini for learning and educational study of cryptography and for writing secure code. You can also use it to help move software to post-quantum encryption standards.",
-      "organisation": "Google DeepMind",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Cryptanalysis",
-          "meaning": "The field of studying attacks to breach cryptographic security systems."
-        },
-        {
-          "term": "Post-quantum encryption",
-          "meaning": "Encryption methods designed to remain secure against attacks by quantum computers."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "deepmind",
-        "source_name": "Google DeepMind",
-        "trust": "official",
-        "title": "Dedicated cryptanalysis safeguards for Gemini",
-        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-        "date": "2026-12-27T14:50:31+00:00",
-        "date_kind": "published",
-        "summary": "",
-        "popularity": 0
-      },
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
-        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-        "date": "2026-12-27T15:01:07+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 178
-      }
-    ]
-  },
-  {
-    "id": "2f7de326bbe3",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-    "date": "2026-12-27T04:36:46+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 110,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 8,
-    "score": 6.8,
-    "explanation": {
-      "headline": "WorldFlow model generates text-to-video using representation space",
-      "what_happened": "WorldFlow is a new text-to-video generation approach that separates world-state modeling from visual rendering. It uses a text-conditioned flow model to generate latent world states in native V-JEPA space, and a second-stage flow model to render these states into videos in VAE space.",
-      "why_it_matters": "This method retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized separately.",
-      "how_it_works": "WorldFlow uses a two-stage process where the first stage generates latent world states in V-JEPA space, and the second stage renders them into videos using VAE space. The model conducts Riemannian flow matching on the native representation manifold with v-prediction to handle high-dimensional video representations without extra compression.",
-      "real_use": "It can be used for text-to-video generation and can also render well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose.",
-      "industry_impact": "This demonstrates the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
-      "for_you": "You can view the paper to understand how Riemannian flow matching and representation-space video generation are implemented.",
-      "organisation": "",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "V-JEPA",
-          "meaning": "A vision foundation model space that encodes scene semantics and dynamics as spatiotemporal world states."
-        },
-        {
-          "term": "VAE",
-          "meaning": "A variational autoencoder space used here to render fine visual details and reconstruct videos."
-        }
-      ],
-      "resources": [
-        "https://arxiv.org/abs/2612.35523",
-        "https://github.com/KlingAIResearch/WorldFlow"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
-        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
-        "date": "2026-12-27T04:36:46+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 110
-      }
-    ]
-  },
-  {
-    "id": "531ed9bdd420",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "date": "2026-12-27T13:29:24+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 413,
-    "section": "inventions",
-    "importance": 7,
-    "relevance": 6,
-    "score": 6.6,
-    "explanation": {
-      "headline": "Nvidia AI chips now use up to 9 percent of global EUV capacity",
-      "what_happened": "Nvidia's AI chips used an estimated 6 to 9 percent of the world's EUV capacity. This is an increase from 1 percent in 2023. The data comes from an analysis by Epoch that tracks wafer exposures for logic dies and high-bandwidth memory.",
-      "why_it_matters": "This shows how heavily the production of AI hardware relies on advanced semiconductor manufacturing capacity. It highlights the growing demand for extreme ultraviolet lithography resources.",
-      "how_it_works": "EUV lithography uses extreme ultraviolet light to print tiny circuit patterns onto silicon wafers. Manufacturers pass wafers through EUV scanners to build logic dies and high-bandwidth memory chips. The total capacity depends on the number of active scanners and their hourly throughput.",
-      "real_use": "This method is used to manufacture advanced processors and memory chips for artificial intelligence data centers.",
-      "industry_impact": "The increasing share of EUV capacity used by a single company demonstrates the immense manufacturing scale required for modern AI infrastructure.",
-      "for_you": "As a computer engineering student, you can study these manufacturing metrics to understand semiconductor supply chains and hardware scaling limits.",
-      "organisation": "Nvidia",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "EUV lithography",
-          "meaning": "A manufacturing technology that uses extreme ultraviolet light to print microscopic circuit patterns onto silicon wafers."
-        },
-        {
-          "term": "High-bandwidth memory",
-          "meaning": "A fast computer memory technology that stacks memory chips vertically to connect closely with processors."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "date": "2026-12-27T13:29:24+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 413
-      }
-    ]
-  },
-  {
-    "id": "9218a0cbdca7",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Vodafone data breach exposes banking details of some UK customers",
-    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-    "date": "2026-12-27T16:40:59+00:00",
-    "date_kind": "published",
-    "support": "multiple",
-    "popularity": 0,
-    "section": "security",
-    "importance": 6,
-    "relevance": 6,
-    "score": 6.5,
-    "explanation": {
-      "headline": "Vodafone data breach exposes banking and personal details of some UK customers",
-      "what_happened": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers. An unauthorised third party gained access to company systems on December 22, 2026, and exposed details like email addresses, bank account numbers, and partial payment cards.",
-      "why_it_matters": "Personal and financial information leaks can lead to fraud or identity theft for the affected people.",
-      "how_it_works": "",
-      "real_use": "Vodafone directed impacted customers to its fraud prevention guidance to help protect them.",
-      "industry_impact": "",
-      "for_you": "",
-      "organisation": "Vodafone",
-      "event_date": "2026-12-22",
-      "terms": [
-        {
-          "term": "Data breach",
-          "meaning": "An incident where security is defeated and sensitive or confidential data is copied, transmitted, viewed, stolen, or used by an unauthorised person."
-        },
-        {
-          "term": "Sort code",
-          "meaning": "A code used by banks to route money transfers between accounts in the United Kingdom."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Vodafone data breach exposes banking details of some UK customers",
-        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-        "date": "2026-12-27T16:40:59+00:00",
-        "date_kind": "published",
-        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
-        "popularity": 0
-      },
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-        "date": "2026-12-27T17:18:49+00:00",
-        "date_kind": "published",
-        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "fbbe85d7c869",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
-    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-    "date": "2026-12-27T04:46:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 143,
-    "section": "inventions",
-    "importance": 6,
-    "relevance": 7,
-    "score": 6.4,
-    "explanation": {
-      "headline": "Intel introduces the GPU D270 accelerator designed for evolving AI models",
-      "what_happened": "Intel announced the upcoming Intel GPU D270, an accelerator built on the Xe3P architecture for AI inference. The GPU features up to 480GB of LPDDR5X memory and a 350-watt power envelope to support emerging generative and agentic AI models. Intel also demonstrated its software readiness by running various new AI models on the D270 using open-source frameworks.",
-      "why_it_matters": "New AI models require hardware that balances high memory capacity, computational performance, and energy efficiency. The D270 provides an open software foundation that helps developers deploy these complex models efficiently.",
-      "how_it_works": "AI inference involves running a trained neural network to make predictions or generate content based on new input data. The Intel GPU D270 uses low-precision AI compute and an inference-focused architecture to process these workloads. It integrates with serving frameworks like vLLM and SGLang to manage memory and maximize token generation speed.",
-      "real_use": "The D270 is designed for data center infrastructure to run large language models and concurrent inference workloads.",
-      "industry_impact": "This release highlights the growing importance of adaptable software stacks alongside hardware acceleration for handling diverse AI architectures.",
-      "for_you": "You can explore the open-source serving frameworks mentioned, such as vLLM and SGLang, on GitHub to understand how modern hardware serves large language models.",
-      "organisation": "Intel",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "AI inference",
-          "meaning": "The process of running a trained artificial intelligence model to make predictions or generate outputs from new data."
-        },
-        {
-          "term": "PCIe form factor",
-          "meaning": "A standard physical design and connection interface that allows hardware components to plug into a computer motherboard."
-        }
-      ],
-      "resources": [
-        "https://github.com/vllm-project/vllm",
-        "https://github.com/sgl-project/sglang"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
-        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-        "date": "2026-12-27T04:46:00+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 143
-      }
-    ]
-  },
-  {
-    "id": "6bdc0f5d522e",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
-    "url": "http://chunkofcoal.com/posts/gpu-json/",
-    "date": "2026-12-27T16:51:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 599,
-    "section": "developer",
-    "importance": 5,
-    "relevance": 8,
-    "score": 6.2,
-    "explanation": {
-      "headline": "JSON huang algorithm parses JSON on GPUs using parallel primitives",
-      "what_happened": "An engineer has introduced an algorithm called JSON Huang to parse JSON data entirely on graphics processing units. The method uses parallel primitives like maps, monoids, and prefix scans to turn a byte sequence into a structured token tape.",
-      "why_it_matters": "Parsing JSON is typically done sequentially on a central processing unit, making it a bottleneck when handling large datasets. Shifting this task to a graphics processing unit can achieve much higher computational throughput.",
-      "how_it_works": "The algorithm breaks the parsing problem into six steps, starting by identifying whether a byte falls within a string and computing nesting depths. It uses the SIMT model where thousands of threads execute the same shader code concurrently on different data chunks. Operations are generalised using monoids and parallel prefix scans to run efficiently across these threads.",
-      "real_use": "This approach is useful for high-performance data processing pipelines that need to ingest and parse large volumes of JSON quickly.",
-      "industry_impact": "This technique demonstrates how traditionally sequential parsing tasks can be adapted for highly parallel hardware architectures.",
-      "for_you": "You can explore the pleasant Rust library mentioned in the article to learn how to apply Rust iterator ergonomics to GPU programming.",
-      "organisation": "",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "GPU",
-          "meaning": "A specialized electronic circuit originally designed for computer graphics that can achieve enormous computational throughput on parallel problems."
-        },
-        {
-          "term": "Monoid",
-          "meaning": "An algebraic structure consisting of a set with an associative binary operation and an identity element."
-        }
-      ],
-      "resources": [
-        "https://github.com/friendlymatthew/pleasant"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "date": "2026-12-27T16:51:00+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 599
-      }
-    ]
-  },
-  {
-    "id": "e22d0918b56f",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Model_Citizens: 40th Chaos Communication Congress",
-    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-    "date": "2026-12-27T15:05:27+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 280,
-    "section": "security",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "Chaos Communication Congress publishes information for the 40th event",
-      "what_happened": "The 40th Chaos Communication Congress shared its info pages as the main source for details about the event. Attendees can find announcements, schedules, and digital maps on the platform.",
-      "why_it_matters": "It helps participants navigate the venue, join community events, and connect with organising teams.",
-      "how_it_works": "The platform aggregates event schedules and provides a digital venue map called c3nav. It also supports communication tools like DECT phones and SIP clients.",
-      "real_use": "Participants use the platform to check stage schedules, find community gatherings, and register as volunteers.",
-      "industry_impact": "",
-      "for_you": "You can check the schedule, watch past talks in the media archive, or sign up as a volunteer.",
-      "organisation": "Chaos Communication Congress",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "DECT",
-          "meaning": "Digital Enhanced Cordless Telecommunications is a standard used for creating wireless telephone systems."
-        },
-        {
-          "term": "SIP",
-          "meaning": "Session Initiation Protocol is a signalling protocol used for starting and managing communication sessions like voice calls over the internet."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Model_Citizens: 40th Chaos Communication Congress",
-        "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
-        "date": "2026-12-27T15:05:27+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 280
-      }
-    ]
-  },
-  {
-    "id": "7fb222cd12fe",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Rogers warns of data breach impacting internet and TV customers",
-    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-    "date": "2026-12-27T15:37:46+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {
-      "headline": "Rogers warns customers of a data breach affecting internet and TV services",
-      "what_happened": "Rogers Communications reported a data breach after attackers accessed an internal system. The company discovered the incident on December 20. The exposed data includes customer names, addresses, phone numbers, email addresses, and account numbers.",
-      "why_it_matters": "Customer personal details were exposed to unauthorized parties, raising risks of targeted scams. However, financial data, passwords, and dates of birth were not compromised.",
-      "how_it_works": "Attackers gained unauthorized access to an internal support platform used by employees for residential and business customers. The company responded by securing the affected platform and starting an investigation.",
-      "real_use": "The compromised system is used by employees to support internet and television customers in Ontario, New Brunswick, and Newfoundland.",
-      "industry_impact": "Telecommunications providers face ongoing security risks regarding internal employee support systems containing customer records.",
-      "for_you": "You can protect your own accounts by using strong, unique passwords and staying alert for phishing attempts.",
-      "organisation": "Rogers Communications",
-      "event_date": "2026-12-20",
-      "terms": [
-        {
-          "term": "Data breach",
-          "meaning": "An security incident where unauthorized parties gain access to sensitive or confidential information."
-        },
-        {
-          "term": "Phishing",
-          "meaning": "A fraudulent attempt to trick individuals into revealing sensitive information by impersonating a trusted entity."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Rogers warns of data breach impacting internet and TV customers",
-        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-        "date": "2026-12-27T15:37:46+00:00",
-        "date_kind": "published",
-        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "8582cdedbebb",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Asia-Pacific ends 2026 on high cyber alert",
-    "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-    "date": "2026-12-27T17:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "Asia-Pacific ends 2026 on high cyber alert",
-        "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-        "date": "2026-12-27T17:00:00+00:00",
-        "date_kind": "published",
-        "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "fd16249d8def",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Modernising speed.python.org",
-    "url": "https://blog.python.org/2026/12/spe-refresh/",
-    "date": "2026-12-27T00:00:00+00:00",
-    "date_kind": "published",
-    "support": "official",
-    "popularity": 0,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 5,
-    "score": 4.3,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "python",
-        "source_name": "Python Insider",
-        "trust": "official",
-        "title": "Modernising speed.python.org",
-        "url": "https://blog.python.org/2026/12/spe-refresh/",
-        "date": "2026-12-27T00:00:00+00:00",
-        "date_kind": "published",
-        "summary": "What happened to the benchmark results on the Python Speed Center homepage?",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "5eb2bbfeb09a",
-    "first_seen": "2026-12-27T19:12:31.987023+00:00",
-    "headline": "Indian Startup IPO Tracker 2026",
-    "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-    "date": "2026-12-27T15:41:54+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 6,
-    "score": 4.2,
-    "explanation": {
-      "headline": "Indian tech startups continue to File for public market listings",
-      "what_happened": "Indian tech startups listed on the bourses and raised money from public markets. Several other companies filed their draft papers with SEBI to prepare for their public offerings.",
-      "why_it_matters": "Public market listings provide liquidity to early investors and allow companies to raise capital for growth. Investors now focus more on profits and sustainable growth rather than just hype.",
-      "how_it_works": "A company files a draft red herring prospectus to share its financial details with regulators and the public. After approval, the company issues shares to the public to raise funds.",
-      "real_use": "This process is used by private startups to transition into publicly traded companies on the stock market.",
-      "industry_impact": "Public markets are rewarding tech companies that prioritize predictable cash flows and operational discipline.",
-      "for_you": "As a computer engineering student, you can study how companies scale their operations and manage finances as they prepare to go public.",
-      "organisation": "SEBI",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "DRHP",
-          "meaning": "A draft red herring prospectus is a preliminary registration document filed by a company before its public offering."
-        },
-        {
-          "term": "OFS",
-          "meaning": "An offer for sale allows existing shareholders to sell their shares to the public during an initial public offering."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Indian Startup IPO Tracker 2026",
-        "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
-        "date": "2026-12-27T15:41:54+00:00",
-        "date_kind": "published",
-        "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
-        "popularity": 0
       }
     ]
   }

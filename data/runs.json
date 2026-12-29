@@ -1,5 +1,23 @@
 [
   {
+    "started": "2026-12-29T21:37:15.664902+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 59,
+    "ranked": 59,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 2,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 16,
+      "gemini-3.8-flash": 1
+    },
+    "seconds": 381,
+    "ok": true
+  },
+  {
     "started": "2026-12-29T14:00:25.118205+00:00",
     "problems": [
       "explaining CISA confirms SonicWall auth bypass now exploited in attacks: gemini-3.5-flash-lite: busy (503)"

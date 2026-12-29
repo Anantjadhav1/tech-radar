@@ -1,5 +1,75 @@
 [
   {
+    "id": "8a09e8507d39",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "PaperCut patches seven security flaws used in attacks",
+    "organisation": "PaperCut"
+  },
+  {
+    "id": "012fdef86b5d",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "A 26-year-old glibc bug lets users get root access without a password",
+    "organisation": "Wakefield"
+  },
+  {
+    "id": "75d8494a1be5",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Hackers exploit critical command execution flaw in ByteDance AI agent",
+    "organisation": "ByteDance"
+  },
+  {
+    "id": "51175a13a40a",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "AI agent coding causes de-skilling of tech workers",
+    "organisation": ""
+  },
+  {
+    "id": "6cf5f7d9cc8e",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "Rigetti installs a 108-qubit quantum computer at C-DAC in Bengaluru",
+    "organisation": "Rigetti Computing"
+  },
+  {
+    "id": "2bb2f96b54a2",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Marlin-4B model released as a 2.6 GB open-weight library",
+    "organisation": "Simeron Technologies"
+  },
+  {
+    "id": "c5db427aa138",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Open source vibe coded projects created by non programmers are unsafe to trust",
+    "organisation": "GitHub"
+  },
+  {
+    "id": "87e5c0a51234",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Google confirms hackers stole code for Gemini 4 AI models",
+    "organisation": "Google"
+  },
+  {
+    "id": "8f6ee753db40",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "L&T plans gigawatt-scale AI computing facility in India with NVIDIA backing",
+    "organisation": "Larsen & Toubro"
+  },
+  {
+    "id": "165051c6eddf",
+    "day": "2026-12-29",
+    "section": "inventions",
+    "headline": "Mumbai innovator Ali Khorakiwala develops AI glasses for visually impaired individuals",
+    "organisation": "ABLED Technologies"
+  },
+  {
     "id": "f6f7b11ceb81",
     "day": "2026-12-29",
     "section": "business",
@@ -12,6 +82,13 @@
     "section": "business",
     "headline": "AWS Executive Asa Kalavade Discusses Why Forward-Deployed Engineering Is Growing In AI",
     "organisation": "AWS"
+  },
+  {
+    "id": "c0f3229f639a",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "OpenUncensored launches an API router for abliterated AI models",
+    "organisation": "OpenUncensored"
   },
   {
     "id": "b04f35e8d56b",

@@ -1,0 +1,2027 @@
+[
+  {
+    "id": "1b6ec10df093",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Politics overrules personal experience: partisanship and antidepressants",
+    "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+    "date": "2026-12-29T20:41:40+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Politics overrules personal experience: partisanship and antidepressants",
+        "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+        "date": "2026-12-29T20:41:40+00:00",
+        "date_kind": "published",
+        "summary": "Reading people info on RFK Jr.'s statements makes an existing polarization worse.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8a09e8507d39",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "PaperCut patches seven flaws exploited in zero-day attacks",
+    "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+    "date": "2026-12-29T20:36:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "PaperCut patches seven security flaws used in attacks",
+      "what_happened": "PaperCut released emergency updates for its NG and MF software. The updates fix seven security flaws that attackers used in attacks on internet-exposed servers. Some flaws were used in zero-day, artificial intelligence-assisted attacks.",
+      "why_it_matters": "Attackers chained up to four flaws together to run unauthorized code on target systems. Prompt patching prevents servers from being compromised.",
+      "how_it_works": "Attackers chain multiple vulnerabilities together in steps to bypass security defenses. One critical flaw involves Java deserialization, where untrusted data is processed and executed by the system. Another flaw allows privilege escalation through improper Unicode handling.",
+      "real_use": "This software is used for print management on Windows, Linux, and macOS servers. The patches are applied to secure these enterprise printing systems.",
+      "industry_impact": "The company had to release urgent upgrades despite the holiday timing because attackers were actively exploiting the flaws.",
+      "for_you": "As a computer engineering student, you should review how input validation and safe data deserialization prevent remote code execution vulnerabilities. You can also read the vulnerability bulletins to understand how attackers chain multiple software bugs together.",
+      "organisation": "PaperCut",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Zero-day",
+          "meaning": "A vulnerability that is exploited by attackers before the software vendor knows about it or has released a fix."
+        },
+        {
+          "term": "Remote code execution",
+          "meaning": "An attack that lets a malicious actor run commands or code on a target computer over a network."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "date": "2026-12-29T20:36:45+00:00",
+        "date_kind": "published",
+        "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f7dce330e94e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+    "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+    "date": "2026-12-29T20:15:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "date": "2026-12-29T20:15:00+00:00",
+        "date_kind": "published",
+        "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "012fdef86b5d",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "A 26-year-old glibc bug that gives you root without a password",
+    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "date": "2026-12-29T20:01:30+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 221,
+    "section": "security",
+    "importance": 8,
+    "relevance": 9,
+    "score": 8.4,
+    "explanation": {
+      "headline": "A 26-year-old glibc bug lets users get root access without a password",
+      "what_happened": "Researchers found a security vulnerability in glibc that has existed for 26 years. By setting specific environment variables and running a program with invalid arguments, an attacker could trigger an out-of-bounds read and format string vulnerability to gain root access on major Linux distributions.",
+      "why_it_matters": "This bug affects many standard Linux distributions and allows local users to bypass authentication completely. Most systems remained vulnerable until a patch was released.",
+      "how_it_works": "The glibc library handles translations and character encodings using environment variables like OUTPUT_CHARSET. A missing check allowed user-controlled input to pass into fprintf as a format string. Because the character converter did not properly handle null bytes, it resulted in an out-of-bounds read that let attackers control memory and run arbitrary code.",
+      "real_use": "This flaw affects standard Linux system utilities such as su that use glibc for localized error messages.",
+      "industry_impact": "This discovery highlights how critical vulnerabilities can remain hidden in core system libraries for decades.",
+      "for_you": "As a computer engineering student, you can study the official patch repository to understand secure coding practices and how environment variables should be sanitized in setuid programs.",
+      "organisation": "Wakefield",
+      "event_date": "2026-12-08",
+      "terms": [
+        {
+          "term": "glibc",
+          "meaning": "The GNU C Library, which is the core library used by Linux systems to provide system calls and basic functions."
+        },
+        {
+          "term": "format string vulnerability",
+          "meaning": "A software flaw that happens when untrusted user input is passed directly as a format argument to functions like printf or fprintf."
+        }
+      ],
+      "resources": [
+        "https://github.com/bminor/glibc"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "date": "2026-12-29T20:01:30+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 221
+      }
+    ]
+  },
+  {
+    "id": "3efabfa67510",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+    "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+    "date": "2026-12-29T19:44:30+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+        "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+        "date": "2026-12-29T19:44:30+00:00",
+        "date_kind": "published",
+        "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal flu vaccine.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "75d8494a1be5",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+    "date": "2026-12-29T19:17:32+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Hackers exploit critical command execution flaw in ByteDance AI agent",
+      "what_happened": "Hackers are exploiting a critical security flaw in UI-TARS, which is an open-source artificial intelligence agent project by ByteDance. The vulnerability lets attackers run commands without authentication.",
+      "why_it_matters": "The bug allows unauthorized people to read and write files or run shell commands with the privileges of the user running the server.",
+      "how_it_works": "The MCP servers inadvertently listen on all network interfaces when launched in HTTP mode instead of binding only to localhost. Because the servers lack authentication, anyone who reaches them can execute commands.",
+      "real_use": "This software is used to autonomously operate computers through graphical user interfaces.",
+      "industry_impact": "Threat intelligence platform VulnCheck added the vulnerability to its Known Exploited Vulnerabilities catalog after detecting exploitation attempts.",
+      "for_you": "You can switch the affected MCP servers to stdio mode, remove them, or isolate them to stay safe.",
+      "organisation": "ByteDance",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "RCE",
+          "meaning": "Remote code execution is a security flaw that lets an attacker run commands on a target machine over a network."
+        },
+        {
+          "term": "Authentication",
+          "meaning": "Authentication is the process of verifying the identity of a user or system before granting access."
+        }
+      ],
+      "resources": [
+        "https://github.com/bytedance/UI-TARS-desktop"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+        "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+        "date": "2026-12-29T19:17:32+00:00",
+        "date_kind": "published",
+        "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "51175a13a40a",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The great de-skilling of tech workers",
+    "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+    "date": "2026-12-29T18:35:58+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 138,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "AI agent coding causes de-skilling of tech workers",
+      "what_happened": "In 2026, the tech industry saw the rise of ubiquitous AI agent coding. Tools like Claude Code and Codex let programmers build applications using simple prompts without understanding the underlying code components.",
+      "why_it_matters": "This trend causes tech workers to lose their foundational programming skills. Software quality drops as more broken and bug-ridden digital services are shipped.",
+      "how_it_works": "An AI agent is an artificial intelligence program that can perceive its environment and take autonomous actions to complete tasks. These coding agents take user prompts and generate complete software programs by predicting text based on trained datasets.",
+      "real_use": "This technology is used to rapidly build games, SaaS services, desktop apps, and programming languages through prompt-based generation.",
+      "industry_impact": "The industry faces a drying junior talent pipeline, rising security incidents, and worsening software outages.",
+      "for_you": "As a student, you should practice writing code by hand and building projects from scratch to maintain your technical understanding and skills.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AI agent",
+          "meaning": "An artificial intelligence system that can perform tasks and write code automatically based on human prompts."
+        },
+        {
+          "term": "De-skilling",
+          "meaning": "The loss of practical skills and deep technical knowledge due to over-reliance on automated tools."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The great de-skilling of tech workers",
+        "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+        "date": "2026-12-29T18:35:58+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 138
+      }
+    ]
+  },
+  {
+    "id": "12feaaf69328",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Why Anthropic is a bad company",
+    "url": "https://osano.ai/words/anthropic-is-evil",
+    "date": "2026-12-29T18:35:08+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 476,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Why Anthropic is a bad company",
+        "url": "https://osano.ai/words/anthropic-is-evil",
+        "date": "2026-12-29T18:35:08+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 476
+      }
+    ]
+  },
+  {
+    "id": "65493f3ff0f1",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+    "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+    "date": "2026-12-29T18:14:49+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "How Newtral Is Using AI To End Manufacturers’ Compliance Woes",
+        "url": "https://inc42.com/startups/how-newtral-is-using-ai-to-end-manufacturers-compliance-woes/",
+        "date": "2026-12-29T18:14:49+00:00",
+        "date_kind": "published",
+        "summary": "For manufacturers and exporters, compliance is rapidly evolving from a corporate governance priority to a business-critical requirement. As sustainability disclosures,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3b3bf7671a0d",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+    "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+    "date": "2026-12-29T18:10:01+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+        "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+        "date": "2026-12-29T18:10:01+00:00",
+        "date_kind": "published",
+        "summary": "Five out of six times, the egg (including the yolk) was still intact after impact.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "47e98f413af6",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+    "url": "https://github.com/kpdyer/dualcoll",
+    "date": "2026-12-29T17:38:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The First Collisions for MD5 + SHA-1 and MD5 + SHA-0",
+        "url": "https://github.com/kpdyer/dualcoll",
+        "date": "2026-12-29T17:38:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
+      }
+    ]
+  },
+  {
+    "id": "470253be250c",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Europe's Electricity, Live",
+    "url": "https://380kv.eu/",
+    "date": "2026-12-29T16:56:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 433,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
+        "date": "2026-12-29T16:56:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 433
+      }
+    ]
+  },
+  {
+    "id": "1130658d9f10",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "TSMC is looking to raise prices by 5% to 10% next year",
+    "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+    "date": "2026-12-29T16:49:53+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 112,
+    "section": "business",
+    "importance": 8,
+    "relevance": 6,
+    "score": 7.2,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "TSMC is looking to raise prices by 5% to 10% next year",
+        "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+        "date": "2026-12-29T16:49:53+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 112
+      }
+    ]
+  },
+  {
+    "id": "475de555e0a2",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Wyoming declares state of emergency after flood of cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+    "date": "2026-12-29T16:32:43+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Wyoming declares state of emergency after flood of cyberattacks",
+        "url": "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
+        "date": "2026-12-29T16:32:43+00:00",
+        "date_kind": "published",
+        "summary": "The State of Wyoming declared a state of emergency on Monday following multiple cyberattacks, the most recent of which affected government systems this month. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a9f69b5916bc",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Small, quirky, needy: building language models from scratch [video]",
+    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+    "date": "2026-12-29T16:30:26+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 198,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 9,
+    "score": 6.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Small, quirky, needy: building language models from scratch [video]",
+        "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+        "date": "2026-12-29T16:30:26+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 198
+      }
+    ]
+  },
+  {
+    "id": "3e718b313631",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+    "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+    "date": "2026-12-29T16:30:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+        "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+        "date": "2026-12-29T16:30:00+00:00",
+        "date_kind": "published",
+        "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10 […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5617119f7abf",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+    "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
+    "date": "2026-12-29T16:26:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Data Breach At Indian Express Exposes Email IDs & Phone Numbers",
+        "url": "https://inc42.com/buzz/data-breach-at-indian-express-exposes-email-ids-phone-numbers/",
+        "date": "2026-12-29T16:26:05+00:00",
+        "date_kind": "published",
+        "summary": "Media publication The Indian Express (Digital) has been hit by a cybersecurity incident. The media portal has informed its subscribers…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fa3a95af7ad0",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+    "url": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+    "date": "2026-12-29T16:20:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "GainBitcoin Scam: CBI Files Two Chargesheets Against 23 Accused",
+        "url": "https://inc42.com/buzz/gainbitcoin-scam-cbi-files-two-chargesheets-against-23-accused/",
+        "date": "2026-12-29T16:20:05+00:00",
+        "date_kind": "published",
+        "summary": "The Central Bureau of Investigation (CBI) has filed two chargesheets against 23 people, including alleged masterminds Ajay Bhardwaj and Vivek…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6cf5f7d9cc8e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
+    "url": "https://yourstory.com/2026/12/rigettis-quantum-computing-platform-goes-live-atc-dacs-bengaluru-facility",
+    "date": "2026-12-29T16:19:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "Rigetti installs a 108-qubit quantum computer at C-DAC in Bengaluru",
+      "what_happened": "Rigetti Computing installed a 108-qubit quantum computer at the C-DAC facility in Bengaluru. This system is based on the Cepheus-class architecture and is the largest operational quantum computer in India so far. Rigetti completed customer acceptance of this system as part of its deployment milestones.",
+      "why_it_matters": "This installation helps India build domestic capabilities in advanced computing under the National Quantum Mission. It also validates Rigetti's ability to deliver large-scale quantum systems to world-leading research institutions outside its own facilities.",
+      "how_it_works": "The system uses superconducting qubits, which are quantum bits that act as the basic units of quantum information. These qubits rely on superconducting materials to achieve fast gate speeds of 50-70 nanoseconds. A quantum logic gate applies operations to these qubits to change their quantum state.",
+      "real_use": "Governments and national laboratories use quantum computing for advanced simulations, optimisation, cryptography, and materials research. Rigetti also offers access to its systems over the cloud to help enterprises and researchers conduct research and development.",
+      "industry_impact": "National laboratories and governments globally are adopting quantum computing to build infrastructure and train researchers for future application development.",
+      "for_you": "As a computer engineering student, you can study quantum mechanics and algorithms to prepare for emerging research roles in national quantum programs and industry.",
+      "organisation": "Rigetti Computing",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Qubit",
+          "meaning": "A qubit is the basic unit of quantum information that can exist in multiple states at the same time."
+        },
+        {
+          "term": "Quantum logic gate",
+          "meaning": "A quantum logic gate is a basic operation applied to one or more qubits to change their quantum state."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
+        "url": "https://yourstory.com/2026/12/rigettis-quantum-computing-platform-goes-live-atc-dacs-bengaluru-facility",
+        "date": "2026-12-29T16:19:48+00:00",
+        "date_kind": "published",
+        "summary": "The 108-qubit Cepheus-class system is at the Centre for Development of Advanced Computing (C-DAC) facility in Bengaluru.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a8adb9e17689",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Why nuclear startups are supersizing their small modular reactors",
+    "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+    "date": "2026-12-29T16:17:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Why nuclear startups are supersizing their small modular reactors",
+        "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+        "date": "2026-12-29T16:17:00+00:00",
+        "date_kind": "published",
+        "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3b45f3b98fad",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+    "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+    "date": "2026-12-29T16:14:43+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Jio Allianz Gets IRDAI Nod To Enter India’s General Insurance Market",
+        "url": "https://inc42.com/buzz/jio-allianz-gets-irdai-nod-to-enter-indias-general-insurance-market/",
+        "date": "2026-12-29T16:14:43+00:00",
+        "date_kind": "published",
+        "summary": "Jio Allianz, a joint venture (JV) between Jio Financial Services (JFS) and German insurance major Allianz, has received approval from…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f5e9e9b24d14",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+    "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+    "date": "2026-12-29T16:05:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "date": "2026-12-29T16:05:00+00:00",
+        "date_kind": "published",
+        "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "739567cac5a2",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+    "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+    "date": "2026-12-29T16:04:50+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Wooting’s 100HE is its next full-size keyboard, coming in 2027",
+        "url": "https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard",
+        "date": "2026-12-29T16:04:50+00:00",
+        "date_kind": "published",
+        "summary": "Wooting is returning to full-size keyboards with the 100HE, the successor to the Wooting Two HE it launched nearly six years ago. The 100HE is slated to launch in Q3 2027, but Wooting hasn't announced how much it will cost yet. Its teaser video includes a glimpse at the design, which looks like a light […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "072b77cfc329",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+    "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+    "date": "2026-12-29T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.7,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "github-blog",
+        "source_name": "GitHub Blog",
+        "trust": "official",
+        "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+        "date": "2026-12-29T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5240ee96797",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-29T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-29T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "993739f23897",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Telangana Extends EV Road Tax Exemption By A Year",
+    "url": "https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/",
+    "date": "2026-12-29T15:45:18+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Telangana Extends EV Road Tax Exemption By A Year",
+        "url": "https://inc42.com/buzz/telangana-extends-ev-road-tax-exemption-by-a-year/",
+        "date": "2026-12-29T15:45:18+00:00",
+        "date_kind": "published",
+        "summary": "To spur the adoption of electric vehicles (EVs) in the state, the Telangana government has extended its full waiver on…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2bb2f96b54a2",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "url": "https://github.com/simeronAI/marlin",
+    "date": "2026-12-29T15:45:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 372,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 9,
+    "score": 7.2,
+    "explanation": {
+      "headline": "Marlin-4B model released as a 2.6 GB open-weight library",
+      "what_happened": "Simeron Technologies released Marlin, which is an open-weight model family and PyTorch library. The Marlin-4B model has a 2.6 GB size and achieves high performance on multiple benchmarks.",
+      "why_it_matters": "It gives high benchmark performance and fast decode speeds while using less memory than larger language models. This allows developers to run capable models locally on smaller hardware.",
+      "how_it_works": "The library uses recurrent KV memory for looped language models to process text efficiently. It projects intermediate loop states onto the input embedding table and injects virtual prefix memory slots.",
+      "real_use": "You can use Marlin models locally on your device via Ollama, llama.cpp, LM Studio, or PocketPal AI. They can also be tested online through Google Colab and Hugging Face.",
+      "industry_impact": "Small-scale open-weight models compete with larger systems while requiring fewer hardware resources.",
+      "for_you": "You can clone the GitHub repository, install the library using pip, and run unit tests or local CLI commands to experiment with the model.",
+      "organisation": "Simeron Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "PyTorch",
+          "meaning": "PyTorch is an open-source machine learning library used for deep learning applications."
+        },
+        {
+          "term": "Open-weight model",
+          "meaning": "An open-weight model provides the internal parameter weights publicly so anyone can download and run it."
+        }
+      ],
+      "resources": [
+        "https://github.com/simeronAI/marlin"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
+        "date": "2026-12-29T15:45:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 372
+      }
+    ]
+  },
+  {
+    "id": "7a234d8e4e84",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+    "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+    "date": "2026-12-29T15:45:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "date": "2026-12-29T15:45:00+00:00",
+        "date_kind": "published",
+        "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5db427aa138",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Be careful, you cannot trust vibe coded projects even if they are open source",
+    "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+    "date": "2026-12-29T15:20:13+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 233,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Open source vibe coded projects created by non programmers are unsafe to trust",
+      "what_happened": "People who cannot program are generating many new software projects using AI tools. These projects are often published as open source on GitHub.",
+      "why_it_matters": "AI tools can make serious mistakes and even create malicious code. Assuming open source software is safe because many people review it is a big mistake.",
+      "how_it_works": "AI systems generate source code based on user prompts without understanding the underlying logic. Since the creators cannot program, they cannot inspect or verify if the output code contains security flaws or malicious intent.",
+      "real_use": "This code appears in online tools, scripts, and GUI applications hosted on GitHub.",
+      "industry_impact": "The rise of code generated by non programmers introduces severe security risks into the software ecosystem.",
+      "for_you": "As a computer engineering student, you should carefully read and review any open source code before running or using it.",
+      "organisation": "GitHub",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Open Source",
+          "meaning": "Software whose source code is made freely available for anyone to inspect, modify, and distribute."
+        },
+        {
+          "term": "GUI",
+          "meaning": "A graphical user interface that allows users to interact with electronic devices through graphical icons."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+        "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+        "date": "2026-12-29T15:20:13+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 233
+      }
+    ]
+  },
+  {
+    "id": "6cec00b950db",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+    "date": "2026-12-29T15:18:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 168,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
+        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening/",
+        "date": "2026-12-29T15:18:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 168
+      }
+    ]
+  },
+  {
+    "id": "87e5c0a51234",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+    "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+    "date": "2026-12-29T15:00:16+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Google confirms hackers stole code for Gemini 4 AI models",
+      "what_happened": "Hackers breached a cloud testing environment at Google and stole code from two artificial intelligence models. The cyberattack happened on December 24 and 25 using an employee credential.",
+      "why_it_matters": "This incident shows that major technology companies face serious risks of intellectual property theft targeting their core artificial intelligence assets.",
+      "how_it_works": "A threat actor exploits a security flaw in user login details to enter an isolated cloud testing network. Once inside, the attacker copies source files related to specific software builds without altering the original systems.",
+      "real_use": "This code theft relates to publicly available artificial intelligence models named Gemini 4 Hydrogen and Gemini 4 Carbon.",
+      "industry_impact": "The breach highlights a growing trend of cyberattacks aiming to steal or replicate artificial intelligence models across the technology sector.",
+      "for_you": "You can read security frameworks like Google's Secure AI Framework to understand how companies protect their systems.",
+      "organisation": "Google",
+      "event_date": "2026-12-25",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "Computer systems designed to perform tasks that typically require human intelligence."
+        },
+        {
+          "term": "vulnerability",
+          "meaning": "A security flaw in a system that an attacker can exploit to gain unauthorized access."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "date": "2026-12-29T15:00:16+00:00",
+        "date_kind": "published",
+        "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c7c9c3c98e66",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Who Gets the Moon’s Radio Spectrum?",
+    "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+    "date": "2026-12-29T15:00:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "Who Gets the Moon’s Radio Spectrum?",
+        "url": "https://spectrum.ieee.org/moon-radio-spectrum",
+        "date": "2026-12-29T15:00:03+00:00",
+        "date_kind": "published",
+        "summary": "In October and November of 2027, representatives from an expected 160 or so countries will meet in Shanghai to parcel out radio frequencies for different applications— on Earth , and now on the moon, too. They’ll gather at the International Telecommunication Union ’s World Radiocommunication Conference 2027 (WRC-27), the latest in a line of radio gatherings tracing back more than a century. These meetings have historically organized global radio rules, including the SOS distress call (1906) and protected bands for radio astronomy (1959, 1963, and 1971). The coming conference is expected to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3052b8aaf55f",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.9,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "google-ai",
+        "source_name": "Google AI Blog",
+        "trust": "official",
+        "title": "60 of our biggest announcements in 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+        "date": "2026-12-29T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Large cream 2026 over a dark grid of animated 3D colored blocks displaying Google product, hardware, and AI launch visuals",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6f487f3c94e0",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.9,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "google-ai",
+        "source_name": "Google AI Blog",
+        "trust": "official",
+        "title": "The latest AI news we announced in December 2026",
+        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+        "date": "2026-12-29T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e38b87ac7b0e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+    "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+    "date": "2026-12-29T15:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
+        "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
+        "date": "2026-12-29T15:00:00+00:00",
+        "date_kind": "published",
+        "summary": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fbf283cd9706",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Hidden Claude Code data collector used on less than 10% of users",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+    "date": "2026-12-29T14:43:10+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Hidden Claude Code data collector used on less than 10% of users",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
+        "date": "2026-12-29T14:43:10+00:00",
+        "date_kind": "published",
+        "summary": "Anthropic confirmed that it removed the device-fingerprinting mechanism in Claude Desktop and is deleting all data collected during the test. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "07c27c2fe577",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+    "url": "https://kantiai.com/",
+    "date": "2026-12-29T14:34:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 201,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "date": "2026-12-29T14:34:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 201
+      }
+    ]
+  },
+  {
+    "id": "c3f7408ec05d",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "1700 rave tapes uploaded to the Internet Archive",
+    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+    "date": "2026-12-29T14:34:50+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 223,
+    "section": "other",
+    "importance": 1,
+    "relevance": 2,
+    "score": 1.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "1700 rave tapes uploaded to the Internet Archive",
+        "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
+        "date": "2026-12-29T14:34:50+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 223
+      }
+    ]
+  },
+  {
+    "id": "ac766e18d21e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
+    "url": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296",
+    "date": "2026-12-29T14:27:01+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.9,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "PhysicsWallah to acquire 65.85% stake in SmartSchool Education",
+        "url": "https://entrackr.com/news/physicswallah-to-acquire-6585-stake-in-smartschool-education-12961296",
+        "date": "2026-12-29T14:27:01+00:00",
+        "date_kind": "published",
+        "summary": "Edtech unicorn PhysicsWallah (PW) has approved the acquisition of up to 65.85% stake in SmartSchool Education Limited in six tranches, according to a regulatory filing. The company's board approved the deal on December 1, 2026. In the first tranche, PhysicsWallah will acquire up to 25.85% stake in SmartSchool for up to Rs 43.72 crore. The company plans to complete this acquisition within three months of signing the deal documents. PhysicsWallah will acquire the remaining 40% stake in five annual tranches between FY28 and FY32. The valuation for these tranches will be based on an agreed…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "PhysicsWallah To Acquire Majority Stake In SmartSchool",
+        "url": "https://inc42.com/buzz/physicswallah-to-acquire-majority-stake-in-smartschool/",
+        "date": "2026-12-29T14:48:35+00:00",
+        "date_kind": "published",
+        "summary": "On an acquisition spree, edtech major PhysicsWallah’s (PW) board has now approved the acquisition of up to 65.85% stake in…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "PhysicsWallah to acquire digital learning platform SmartSchool",
+        "url": "https://yourstory.com/2026/12/physicswallah-to-acquire-digital-learning-platform-smartschool",
+        "date": "2026-12-29T17:13:31+00:00",
+        "date_kind": "published",
+        "summary": "The acquisition of SmartSchool gives PhysicsWallah a strong foothold in the K-12 school education segment.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "547a57a16cd3",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "I'm starting to feel like I need a lawyer present when talking to Claude",
+    "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+    "date": "2026-12-29T14:26:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 846,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "I'm starting to feel like I need a lawyer present when talking to Claude",
+        "url": "https://twitter.com/dennisivy11/status/2137618379943084101",
+        "date": "2026-12-29T14:26:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 846
+      }
+    ]
+  },
+  {
+    "id": "8d46eeec1962",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
+    "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
+    "date": "2026-12-29T14:24:27+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Maharashtra Government Gives Uber, Rapido Until January 31 To Secure Bike Taxi Permits",
+        "url": "https://inc42.com/buzz/maharashtra-government-gives-uber-rapido-until-january-31-to-secure-bike-taxi-permits/",
+        "date": "2026-12-29T14:24:27+00:00",
+        "date_kind": "published",
+        "summary": "Maharashtra government has given bike taxi aggregators Ola, Uber and Rapido until January 31, 2027, to obtain the necessary licences…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "93e052fd8704",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Unauthorized exfiltration from a testing environment",
+    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+    "date": "2026-12-29T14:16:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1330,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "date": "2026-12-29T14:16:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 1330
+      }
+    ]
+  },
+  {
+    "id": "7b975c84ff28",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "The Aeon Pro is an elite controller for the gamer who has everything else",
+    "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+    "date": "2026-12-29T14:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
+        "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
+        "date": "2026-12-29T14:00:00+00:00",
+        "date_kind": "published",
+        "summary": "SteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. The controller nails the fundamentals, though, especially for a company that hasn't released one in some time. The buttons, joysticks, and triggers are excellent, and there […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "162a521954c4",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr",
+    "url": "https://inc42.com/buzz/fareye-swings-to-the-black-in-q1-fy27-reports-profit-of-%e2%82%b92-8-cr/",
+    "date": "2026-12-29T13:22:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 2,
+    "relevance": 4,
+    "score": 2.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "FarEye Swings To The Black In Q1 FY27, Reports Profit Of ₹2.8 Cr",
+        "url": "https://inc42.com/buzz/fareye-swings-to-the-black-in-q1-fy27-reports-profit-of-%e2%82%b92-8-cr/",
+        "date": "2026-12-29T13:22:59+00:00",
+        "date_kind": "published",
+        "summary": "IPO-bound logistics company FarEye reported a consolidated net profit of ₹2.8 Cr in June 2026 quarter (Q1 FY27) against a…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e598f3769907",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-29T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 5.3,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "cisa",
+        "source_name": "CISA Advisories",
+        "trust": "official",
+        "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+        "date": "2026-12-29T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "04dbd2cd6032",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+    "url": "https://github.com/constantterm/gln",
+    "date": "2026-12-29T11:58:22+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 255,
+    "section": "other",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+        "url": "https://github.com/constantterm/gln",
+        "date": "2026-12-29T11:58:22+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 255
+      }
+    ]
+  },
+  {
+    "id": "fb33ed0ed830",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Anthropic has lost the plot",
+    "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+    "date": "2026-12-29T10:49:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 177,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic has lost the plot",
+        "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+        "date": "2026-12-29T10:49:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 177
+      }
+    ]
+  },
+  {
+    "id": "2f926110a725",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+    "url": "https://arxiv.org/abs/2612.45073",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
+        "url": "https://arxiv.org/abs/2612.45073",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "74bc4aef4cc3",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+    "url": "https://arxiv.org/abs/2612.21216",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+        "url": "https://arxiv.org/abs/2612.21216",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "b65c24586abf",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Social Robots and Loneliness: A Meta-Analysis",
+    "url": "https://arxiv.org/abs/2612.31372",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Social Robots and Loneliness: A Meta-Analysis",
+        "url": "https://arxiv.org/abs/2612.31372",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustained interaction, and how it shapes people's responses to robots. Controlled trials showed that participants interacting with social robots experienced lower loneliness than those in comparison conditions, although the magnitude of this effect varied considerably and the certainty of evidence was low. Across repeated…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "8bcece75581e",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+    "url": "https://arxiv.org/abs/2612.42892",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "HOIDirector: Unified Co-Generation of Motion and Videos for Hand-Object Interaction",
+        "url": "https://arxiv.org/abs/2612.42892",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Video diffusion models synthesize complex and visually-compelling dynamical scenes, but extending their capabilities beyond pixels requires generating explicit motion that faithfully matches the video. Such co-generation could power animation engines and provide structured demonstrations for embodied AI. In particular, generation of dexterous manipulations could resolve the data scarcity problem in Human-Object Interaction (HOI), yet the alignment between generated actions and their visual appearance remains challenging. To this end, we introduce HOIDirector, a framework that learns a joint…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "dee9187acc60",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+    "url": "https://arxiv.org/abs/2612.42984",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "LiveOPD: Advantage Freshness Governs Stability in Asynchronous On-Policy Distillation",
+        "url": "https://arxiv.org/abs/2612.42984",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition:…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "09296aea5ef2",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+    "url": "https://arxiv.org/abs/2612.37636",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Trust, but Countersign: Building the Laboratory Around Pathology Agents",
+        "url": "https://arxiv.org/abs/2612.37636",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment,…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "35085799c554",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Contextual Person Search with Extended Identity",
+    "url": "https://arxiv.org/abs/2612.44197",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Contextual Person Search with Extended Identity",
+        "url": "https://arxiv.org/abs/2612.44197",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Person search localizes and identifies a query person in uncropped frames. Most methods represent the identity of a person by one pooled feature of its detection box, although evidence of identity also lies in the context around the box and in the detail within it. Built on a DINOv3 backbone with low-rank adaptation, GLCNet+ uses this context and detail to extend the identity embedding of each person; we call the result its extended identity. Group context, redesigned as a test-time set kernel without learnable parameters, tells look-alikes apart by their companions. Multi-part matching, a…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8b76006e811d",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+    "url": "https://arxiv.org/abs/2612.41896",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Position Without Positional Embeddings: A Directional Mechanism in NoPE Transformers",
+        "url": "https://arxiv.org/abs/2612.41896",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer's MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "df56e85a347b",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+    "url": "https://arxiv.org/abs/2612.44518",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+        "url": "https://arxiv.org/abs/2612.44518",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "70a26241f700",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+    "url": "https://arxiv.org/abs/2612.44265",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 7,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Gamma-Zero (γ_0): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+        "url": "https://arxiv.org/abs/2612.44265",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to…",
+        "popularity": 7
+      }
+    ]
+  },
+  {
+    "id": "bf6a5ef61a76",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+    "url": "https://arxiv.org/abs/2612.31986",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 12,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Learning Transferable Interaction Capabilities in Omni-modal LLMs",
+        "url": "https://arxiv.org/abs/2612.31986",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline…",
+        "popularity": 12
+      }
+    ]
+  },
+  {
+    "id": "159b14a96418",
+    "first_seen": "2026-12-29T21:37:15.664902+00:00",
+    "headline": "Blackboard confirms security breach behind global LMS outage",
+    "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+    "date": "2026-12-28T21:37:41+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Blackboard confirms security breach behind global LMS outage",
+        "url": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+        "date": "2026-12-28T21:37:41+00:00",
+        "date_kind": "published",
+        "summary": "Blackboard has confirmed that it took its Learning Management System (LMS) service offline after a security breach that impacted some customer environments. [...]",
+        "popularity": 0
+      }
+    ]
+  }
+]

@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-29T14:00:25.118205+00:00",
+  "finished": "2026-12-29T21:37:15.664902+00:00",
   "window_hours": 24,
-  "recent_articles": 135,
-  "new_stories": 56,
+  "recent_articles": 148,
+  "new_stories": 59,
   "projects": {
     "ok": true,
     "error": "",
@@ -23,7 +23,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 1
+      "recent": 2
     },
     {
       "id": "deepmind",
@@ -95,7 +95,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "techcrunch",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 9
+      "recent": 8
     },
     {
       "id": "the-verge",
@@ -119,7 +119,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 7
+      "recent": 4
     },
     {
       "id": "mit-tech-review",
@@ -143,7 +143,7 @@
       "ok": true,
       "error": "",
       "found": 15,
-      "recent": 10
+      "recent": 11
     },
     {
       "id": "inc42",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 10
+      "recent": 17
     },
     {
       "id": "yourstory",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 11
+      "recent": 12
     },
     {
       "id": "entrackr",
@@ -167,15 +167,15 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 4
+      "recent": 5
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 54,
-      "recent": 26
+      "found": 44,
+      "recent": 25
     },
     {
       "id": "hf-papers",
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 44
+      "recent": 50
     }
   ]
 }
