@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-29T21:37:15.664902+00:00",
+  "finished": "2026-12-30T02:17:27.815582+00:00",
   "window_hours": 24,
-  "recent_articles": 148,
-  "new_stories": 59,
+  "recent_articles": 135,
+  "new_stories": 17,
   "projects": {
     "ok": true,
     "error": "",
@@ -87,7 +87,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "cisa",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 8
+      "recent": 9
     },
     {
       "id": "the-verge",
@@ -111,7 +111,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 9
+      "recent": 10
     },
     {
       "id": "ars-technica",
@@ -135,7 +135,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 1
+      "recent": 2
     },
     {
       "id": "bleeping-computer",
@@ -143,7 +143,7 @@
       "ok": true,
       "error": "",
       "found": 15,
-      "recent": 11
+      "recent": 9
     },
     {
       "id": "inc42",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 12
+      "recent": 10
     },
     {
       "id": "entrackr",
@@ -174,8 +174,8 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 44,
-      "recent": 25
+      "found": 37,
+      "recent": 27
     },
     {
       "id": "hf-papers",
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 50
+      "recent": 35
     }
   ]
 }

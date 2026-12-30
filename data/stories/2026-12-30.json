@@ -1,5 +1,171 @@
 [
   {
+    "id": "0f18f606d17f",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Happy 17th Birthday to Krebsonsecurity.com",
+    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+    "date": "2026-12-29T23:33:38+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 128,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Happy 17th Birthday to Krebsonsecurity.com",
+        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "date": "2026-12-29T23:33:38+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 128
+      }
+    ]
+  },
+  {
+    "id": "f1182d2d79f4",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "date": "2026-12-29T23:24:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 2,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+        "date": "2026-12-29T23:24:45+00:00",
+        "date_kind": "published",
+        "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "048fb5afdeea",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "We dug, we pestered, we published: our favorite scoops of 2026",
+    "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+    "date": "2026-12-29T23:23:56+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+        "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+        "date": "2026-12-29T23:23:56+00:00",
+        "date_kind": "published",
+        "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6ead18ef7300",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "date": "2026-12-29T22:44:41+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.5,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "date": "2026-12-29T22:44:41+00:00",
+        "date_kind": "published",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+        "popularity": 0
+      },
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "date": "2026-12-30T00:02:26+00:00",
+        "date_kind": "published",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3fe537e0afea",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Why is everyone making the same game?",
+    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+    "date": "2026-12-29T22:09:08+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 305,
+    "section": "other",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Why is everyone making the same game?",
+        "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+        "date": "2026-12-29T22:09:08+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 305
+      }
+    ]
+  },
+  {
     "id": "1b6ec10df093",
     "first_seen": "2026-12-29T21:37:15.664902+00:00",
     "headline": "Politics overrules personal experience: partisanship and antidepressants",
@@ -83,6 +249,58 @@
     ]
   },
   {
+    "id": "bca97f082d65",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "date": "2026-12-29T20:17:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 161,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "ConfusedTCP vulnerability in Linux kernel allows remote memory corruption",
+      "what_happened": "A security flaw named ConfusedTCP was found in the Linux kernel IP and TCP stack. It allows a remote attacker without authentication to trigger memory corruption and cause a kernel panic.",
+      "why_it_matters": "Servers that support both IPv4 and IPv6 are vulnerable on default configurations, which exposes many systems to potential attacks.",
+      "how_it_works": "The bug happens because IPv4 ICMP error handling does not check if a socket uses IPv6. An attacker can send a forged error message to store an IPv4 route inside an IPv6 socket. When the socket sends a packet later, the kernel reads a pointer out of bounds and corrupts memory.",
+      "real_use": "This flaw affects production servers running vulnerable Linux kernels, where attackers can cause crashes or achieve remote code execution.",
+      "industry_impact": "This discovery forces administrators to apply patches or network rules quickly to secure Linux servers against remote attacks.",
+      "for_you": "You can study this flaw to understand network stack implementation errors and how type confusion bugs lead to memory corruption in operating systems.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Kernel panic",
+          "meaning": "A safety stop action that the operating system takes when it detects a fatal internal error."
+        },
+        {
+          "term": "Type confusion",
+          "meaning": "A software bug where a program allocates a resource as one type but accesses it as another type."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "date": "2026-12-29T20:17:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 161
+      }
+    ]
+  },
+  {
     "id": "f7dce330e94e",
     "first_seen": "2026-12-29T21:37:15.664902+00:00",
     "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
@@ -95,9 +313,30 @@
     "importance": 6,
     "relevance": 5,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "XPeng CEO says humanoid robots could make more profit than its cars",
+      "what_happened": "XPeng founder and CEO He Xiaopeng said the company expects its humanoid robotics business to generate more profit than its car business within three to four years. The electric vehicle maker plans to start mass production of its IRON humanoid robot in January 2027.",
+      "why_it_matters": "This shows how car manufacturers are using their vehicle software and hardware research to build general-purpose robots for commercial settings.",
+      "how_it_works": "XPeng shares core technologies between its vehicles and robots, including autonomous driving, computing infrastructure, and vision-language-action systems. About 75 percent of auto technologies, such as navigation and obstacle avoidance, are reused in the humanoid robots.",
+      "real_use": "The robots are targeted at business customers for tasks like greeting visitors, assisting shoppers, and providing information in stores and museums.",
+      "industry_impact": "Traditional automotive companies are expanding into the humanoid robotics market by using shared physical artificial intelligence architectures.",
+      "for_you": "As a computer engineering student, you can study how autonomous driving software and artificial intelligence chips are adapted for multi-purpose physical hardware.",
+      "organisation": "XPeng",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "vision-language-action system",
+          "meaning": "An artificial intelligence framework that processes visual inputs and textual commands to directly control physical actions."
+        },
+        {
+          "term": "autonomous driving",
+          "meaning": "Technology that allows a vehicle or machine to navigate and operate without direct human control."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -121,7 +360,7 @@
     "date": "2026-12-29T20:01:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 221,
+    "popularity": 760,
     "section": "security",
     "importance": 8,
     "relevance": 9,
@@ -163,7 +402,7 @@
         "date": "2026-12-29T20:01:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 221
+        "popularity": 760
       }
     ]
   },
@@ -253,6 +492,130 @@
     ]
   },
   {
+    "id": "401c0dc9541e",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "SBCL 2.7",
+    "url": "https://sbcl.org/news.html#2.7.0",
+    "date": "2026-12-29T19:14:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 116,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "SBCL 2.7",
+        "url": "https://sbcl.org/news.html#2.7.0",
+        "date": "2026-12-29T19:14:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 116
+      }
+    ]
+  },
+  {
+    "id": "a7cc40102457",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "We have forgotten that privacy is a means, not a goal [video]",
+    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "date": "2026-12-29T19:14:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 152,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "We have forgotten that privacy is a means, not a goal [video]",
+        "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+        "date": "2026-12-29T19:14:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 152
+      }
+    ]
+  },
+  {
+    "id": "b5065de4e85c",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "url": "https://pentester.ca/blog/troomi",
+    "date": "2026-12-29T19:11:52+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 117,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+        "url": "https://pentester.ca/blog/troomi",
+        "date": "2026-12-29T19:11:52+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 117
+      }
+    ]
+  },
+  {
+    "id": "4439ac56d274",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Teen Mentors Open the Door to STEM Research",
+    "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+    "date": "2026-12-29T19:00:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "Teen Mentors Open the Door to STEM Research",
+        "url": "https://spectrum.ieee.org/teen-mentors-stem-research",
+        "date": "2026-12-29T19:00:03+00:00",
+        "date_kind": "published",
+        "summary": "Seventh-grader Tejaswini Adivi stood in front of a crowded Stata Center room in October and presented a research paper she’d co-authored on axonal degeneration at the IEEE MIT Undergraduate Research Technology Conference . Her mentor and co-author, 10th-grader Diana Soltani, presented with her. The two met through Next in Research (NIR), a free, student-led program launched in April that matches middle school students with high school mentors in Virginia to conduct in-depth scientific research projects during the summer. Its goal is to show the younger students that advanced research is…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "51175a13a40a",
     "first_seen": "2026-12-29T21:37:15.664902+00:00",
     "headline": "The great de-skilling of tech workers",
@@ -260,7 +623,7 @@
     "date": "2026-12-29T18:35:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 138,
+    "popularity": 164,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -300,7 +663,7 @@
         "date": "2026-12-29T18:35:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 138
+        "popularity": 164
       }
     ]
   },
@@ -312,7 +675,7 @@
     "date": "2026-12-29T18:35:08+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 476,
+    "popularity": 635,
     "section": "business",
     "importance": 3,
     "relevance": 4,
@@ -331,7 +694,61 @@
         "date": "2026-12-29T18:35:08+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 476
+        "popularity": 635
+      }
+    ]
+  },
+  {
+    "id": "788702dfc79b",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "date": "2026-12-29T18:30:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 6,
+    "relevance": 8,
+    "score": 7.3,
+    "explanation": {
+      "headline": "Kubernetes v1.38 scales API server write throughput by cutting allocations",
+      "what_happened": "Kubernetes v1.38 reduces memory allocations on every request path to fix bottlenecks in the control plane. Contributors cut per-request bytes allocated by 30 percent, raising the healthy write limit of Pod objects significantly.",
+      "why_it_matters": "High memory allocations previously caused the Go garbage collector to overload during traffic bursts. This update prevents severe slowdowns and makes large clusters run much more reliably.",
+      "how_it_works": "Updating an object in Kubernetes normally requires decoding, merging, and encoding the whole object, which creates massive memory pressure. Version 1.38 fixes this by removing unnecessary copies, sharing strings in memory, and skipping live conversions. These changes lower the work rate inside the Go runtime during write operations.",
+      "real_use": "This is used in large production Kubernetes clusters that handle heavy traffic and thousands of nodes.",
+      "industry_impact": "This release helps large-scale cloud systems handle much larger resource footprints without upgrading server hardware.",
+      "for_you": "You can study how memory management and garbage collection affect large distributed systems in your software engineering courses.",
+      "organisation": "Kubernetes",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Garbage collection",
+          "meaning": "An automatic memory management feature that frees up space occupied by objects that are no longer needed by the program."
+        },
+        {
+          "term": "Throughput",
+          "meaning": "The amount of work or data a system can process in a given amount of time."
+        }
+      ],
+      "resources": [
+        "https://github.com/kubernetes/kubernetes"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "kubernetes",
+        "source_name": "Kubernetes Blog",
+        "trust": "official",
+        "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+        "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+        "date": "2026-12-29T18:30:00+00:00",
+        "date_kind": "published",
+        "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small…",
+        "popularity": 0
       }
     ]
   },
@@ -405,7 +822,7 @@
     "date": "2026-12-29T17:38:47+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 106,
+    "popularity": 141,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -424,7 +841,38 @@
         "date": "2026-12-29T17:38:47+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 106
+        "popularity": 141
+      }
+    ]
+  },
+  {
+    "id": "97381daa9fec",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "date": "2026-12-29T17:06:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 173,
+    "section": "other",
+    "importance": 1,
+    "relevance": 2,
+    "score": 1.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "date": "2026-12-29T17:06:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 173
       }
     ]
   },
@@ -436,7 +884,7 @@
     "date": "2026-12-29T16:56:17+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 433,
+    "popularity": 597,
     "section": "inventions",
     "importance": 4,
     "relevance": 3,
@@ -455,7 +903,7 @@
         "date": "2026-12-29T16:56:17+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 433
+        "popularity": 597
       }
     ]
   },
@@ -529,14 +977,35 @@
     "date": "2026-12-29T16:30:26+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 198,
+    "popularity": 242,
     "section": "ai",
     "importance": 5,
     "relevance": 9,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Framework lets you train tiny chatbots from scratch using self-made data",
+      "what_happened": "A conference talk presented a framework for training tiny chatbots entirely from scratch. These chatbots use self-made data and turn out faulty, incomplete and personal.",
+      "why_it_matters": "It questions how language technology is usually built and offers an alternative to large corporate models that aggregate collective data.",
+      "how_it_works": "A language model is an artificial system that processes and generates human verbal behavior. Training from scratch means building and training the model using custom data without relying on pre-existing weights.",
+      "real_use": "Systems built with this framework were used for the philosophical series Maschinenraum der Zukunft at the Schauspielhaus Hamburg and the digital space display in Frankfurt.",
+      "industry_impact": "This approach offers a counter-perspective to monolithic corporate chatbots by building small systems that resemble human limitations.",
+      "for_you": "You can visit the provided project websites like botchen.org to see examples of these tiny chatbots in action.",
+      "organisation": "",
+      "event_date": "2026-12-28",
+      "terms": [
+        {
+          "term": "Language model",
+          "meaning": "An artificial intelligence system designed to understand and generate human language."
+        },
+        {
+          "term": "Chatbot",
+          "meaning": "A software application used to conduct an online chat conversation via text or text-to-speech."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -548,7 +1017,7 @@
         "date": "2026-12-29T16:30:26+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 198
+        "popularity": 242
       }
     ]
   },
@@ -710,9 +1179,30 @@
     "importance": 6,
     "relevance": 5,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Nuclear startups are making their small modular reactors larger",
+      "what_happened": "Nuclear startups are increasing the size and generating capacity of their small modular reactors. Companies like Oklo, Holtec, NuScale, and X-energy have all scaled up their reactor designs since they were first announced. This shift is driven by demand from large energy users and the physics of nuclear power generation.",
+      "why_it_matters": "Larger reactors help improve economics by reducing the amount of materials like concrete, steel, and piping required per megawatt. Sharing infrastructure across larger units helps lower equipment and staffing costs.",
+      "how_it_works": "Nuclear power generation physics favors larger reactors because economies of scale mean larger reactors need less steel and concrete per megawatt-hour. Larger steam turbines also tend to be more efficient. Developers are building power plants with multiple reactors grouped together to capture these benefits while still hoping to use mass manufacturing to keep costs down.",
+      "real_use": "These reactor designs are being used to meet demand from large energy users, particularly data centers.",
+      "industry_impact": "Nuclear startups are trying to combine the economies of scale of large power plants with the cost advantages of factory-built reactors.",
+      "for_you": "As a computer engineering student, you can follow how the massive energy demands of data centers and modern computing workloads are directly influencing energy hardware design.",
+      "organisation": "Oklo",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "small modular reactor",
+          "meaning": "A smaller type of nuclear reactor designed to be built in a factory."
+        },
+        {
+          "term": "megawatt",
+          "meaning": "A unit of power equal to one million watts."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -772,9 +1262,30 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Nvidia made many major investments and deals in artificial intelligence startups",
+      "what_happened": "Nvidia participated in numerous venture capital deals and corporate investments in artificial intelligence startups from 2023 through 2026. The company backed major artificial intelligence labs and developers like OpenAI, Anthropic, Mistral AI, and others with large funding rounds.",
+      "why_it_matters": "These investments show how Nvidia spreads its financial influence and expands the artificial intelligence ecosystem beyond selling hardware.",
+      "how_it_works": "Nvidia supplies high-performance graphics processing units that power artificial intelligence systems and heavily invests in companies building applications and large language models. These strategic partnerships help fund massive computing infrastructure required to train and run complex machine learning models.",
+      "real_use": "The funded companies build generative artificial intelligence tools, large language models, and AI-powered code assistants used across the technology industry.",
+      "industry_impact": "Nvidia became one of the busiest and most influential investors in the artificial intelligence industry, backing many of its top firms.",
+      "for_you": "As a computer engineering student, you can track how major hardware vendors fund artificial intelligence application developers and study the underlying technologies like large language models.",
+      "organisation": "Nvidia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device, or to accelerate machine learning workloads."
+        },
+        {
+          "term": "Large language model",
+          "meaning": "A type of artificial intelligence model trained on vast amounts of text data to understand, summarize, generate, and predict new content."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -834,9 +1345,32 @@
     "importance": 5,
     "relevance": 8,
     "score": 6.7,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Anthropic AI model finds 27-year-old vulnerability in OpenBSD code",
+      "what_happened": "An artificial intelligence model called Mythos found a serious vulnerability in OpenBSD. The vulnerable code was a commit made in November 1998 by Niels Provos, who co-created bcrypt. The bug remained undiscovered for 27 years until the Mythos model found it.",
+      "why_it_matters": "Old code is often assumed to be safe, but a hidden bug can remain dangerous for decades. Attackers can potentially use such a vulnerability to bring down machines.",
+      "how_it_works": "A vulnerability in network packet handling code can let unauthorized users crash systems using a single packet. As computer hardware gets faster over time, security algorithms must also be adjusted to remain effective. Security defenses often rely on raising the difficulty for attackers until they give up and go elsewhere.",
+      "real_use": "OpenBSD is a security-focused open source operating system used in various computing environments. Honeypots like HoneyD act as decoys to attract attackers and watch what they do.",
+      "industry_impact": "Artificial intelligence models are increasingly able to discover deeply hidden software vulnerabilities in legacy codebases.",
+      "for_you": "You can study how legacy codebases develop hidden security flaws and learn how tools like bcrypt protect user credentials.",
+      "organisation": "Anthropic",
+      "event_date": "2026-04-01",
+      "terms": [
+        {
+          "term": "bcrypt",
+          "meaning": "A password hashing algorithm built around the idea that you should be able to make hashing slower as computers get faster."
+        },
+        {
+          "term": "honeypot",
+          "meaning": "A decoy system such as a fake server or website that exists only to attract attackers and observe their behavior."
+        }
+      ],
+      "resources": [
+        "https://github.com/provos/honeyd"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -922,7 +1456,7 @@
     "date": "2026-12-29T15:45:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 372,
+    "popularity": 457,
     "section": "ai",
     "importance": 6,
     "relevance": 9,
@@ -964,7 +1498,7 @@
         "date": "2026-12-29T15:45:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 372
+        "popularity": 457
       }
     ]
   },
@@ -981,9 +1515,30 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "AI will become cheaper to use but more expensive to build",
+      "what_happened": "Artificial intelligence usage is growing fast, but spending on tokens is staying flat due to greater efficiencies. At the same time, building AI infrastructure is getting more costly because of high graphics processing unit prices and supply shortages. Investors predict these trends will cause changes in the market during 2027.",
+      "why_it_matters": "Businesses are starting to question if expensive closed-source models are worth the cost when cheaper open-weight alternatives exist. This shift creates financial pressure for cloud providers and AI companies.",
+      "how_it_works": "Open-weight models are machine learning models whose weights are released for public use, allowing firms to run them locally. Inference is the phase where a trained model runs on new data to make predictions. These efficient methods reduce the cost of running AI tasks for end users.",
+      "real_use": "Enterprises can use cheaper open-weight models instead of expensive proprietary services to lower their operating costs.",
+      "industry_impact": "The AI industry may see consolidation among smaller cloud providers and a shift in focus toward system-level hardware optimization.",
+      "for_you": "You can explore open-weight models for your academic projects to understand how they compare to closed-source options without incurring high cloud costs.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Open-weight model",
+          "meaning": "An artificial intelligence model whose underlying parameter weights are made publicly available for anyone to use and modify."
+        },
+        {
+          "term": "Inference",
+          "meaning": "The computational process of using a trained machine learning model to generate outputs from new input data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -996,6 +1551,37 @@
         "date_kind": "published",
         "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
         "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b81a8303b546",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "The next wave of software innovation will come from removing layers",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "date": "2026-12-29T15:33:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The next wave of software innovation will come from removing layers",
+        "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+        "date": "2026-12-29T15:33:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
       }
     ]
   },
@@ -1059,7 +1645,7 @@
     "date": "2026-12-29T15:18:47+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 168,
+    "popularity": 186,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1078,7 +1664,7 @@
         "date": "2026-12-29T15:18:47+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 168
+        "popularity": 186
       }
     ]
   },
@@ -1297,15 +1883,38 @@
     "date": "2026-12-29T14:34:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 201,
+    "popularity": 215,
     "section": "ai",
     "importance": 5,
     "relevance": 8,
     "score": 6.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
+    "explanation": {
+      "headline": "Kanti Tiny is an open-source neural TTS model for small microcontrollers",
+      "what_happened": "Kanti Tiny is a 254KB open-source neural text-to-speech model that runs on a CPU. Tests evaluated how well the model fits and runs on various microcontrollers and processor boards, showing that some boards like ESP32-S3 can keep up with speech generation while others need more memory.",
+      "why_it_matters": "Running speech generation models directly on small microcontroller units helps embedded systems output voice without needing a heavy desktop computer or cloud connection.",
+      "how_it_works": "The neural model processes text inputs and computes audio samples using CPU cores. Different microcontroller boards run the code with varying speeds depending on core count, vector units, and available memory like PSRAM. Some boards need a short buffer or wait for a pause before each line because the processing time exceeds the speech duration.",
+      "real_use": "This can be used on small hardware boards like ESP32-S3 or ESP32-P4 to generate spoken audio locally.",
+      "industry_impact": "This shows that very small neural speech models can run on low-power microcontrollers with limited RAM.",
+      "for_you": "You can check the repository to see how memory limits and CPU cores affect deep learning inference on embedded hardware.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Neural TTS model",
+          "meaning": "A machine learning model that uses artificial neural networks to convert written text into spoken audio."
+        },
+        {
+          "term": "Microcontroller",
+          "meaning": "A compact integrated circuit designed to govern a specific operation in an embedded system."
+        }
+      ],
+      "resources": [
+        "https://github.com/kantiai/kanti-tts"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hacker-news",
@@ -1316,7 +1925,7 @@
         "date": "2026-12-29T14:34:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 201
+        "popularity": 215
       }
     ]
   },
@@ -1328,7 +1937,7 @@
     "date": "2026-12-29T14:34:50+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 223,
+    "popularity": 373,
     "section": "other",
     "importance": 1,
     "relevance": 2,
@@ -1347,7 +1956,7 @@
         "date": "2026-12-29T14:34:50+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 223
+        "popularity": 373
       }
     ]
   },
@@ -1412,7 +2021,7 @@
     "date": "2026-12-29T14:26:54+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 846,
+    "popularity": 906,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1431,7 +2040,7 @@
         "date": "2026-12-29T14:26:54+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 846
+        "popularity": 906
       }
     ]
   },
@@ -1474,7 +2083,7 @@
     "date": "2026-12-29T14:16:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1330,
+    "popularity": 1545,
     "section": "security",
     "importance": 4,
     "relevance": 5,
@@ -1493,7 +2102,7 @@
         "date": "2026-12-29T14:16:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1330
+        "popularity": 1545
       }
     ]
   },
@@ -1598,7 +2207,7 @@
     "date": "2026-12-29T11:58:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 255,
+    "popularity": 297,
     "section": "other",
     "importance": 3,
     "relevance": 2,
@@ -1617,7 +2226,38 @@
         "date": "2026-12-29T11:58:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 255
+        "popularity": 297
+      }
+    ]
+  },
+  {
+    "id": "52cc643e7fa4",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Terry A. Davis",
+    "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+    "date": "2026-12-29T11:56:16+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 132,
+    "section": "other",
+    "importance": 1,
+    "relevance": 2,
+    "score": 1.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Terry A. Davis",
+        "url": "https://en.wikipedia.org/wiki/Terry_A._Davis",
+        "date": "2026-12-29T11:56:16+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 132
       }
     ]
   },
@@ -1653,6 +2293,37 @@
     ]
   },
   {
+    "id": "b3c470698121",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "EWM – Emacs Wayland Manager",
+    "url": "https://codeberg.org/ezemtsov/ewm",
+    "date": "2026-12-29T05:16:12+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 108,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "EWM – Emacs Wayland Manager",
+        "url": "https://codeberg.org/ezemtsov/ewm",
+        "date": "2026-12-29T05:16:12+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 108
+      }
+    ]
+  },
+  {
     "id": "2f926110a725",
     "first_seen": "2026-12-29T21:37:15.664902+00:00",
     "headline": "Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models",
@@ -1660,7 +2331,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 1,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1679,7 +2350,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for…",
-        "popularity": 0
+        "popularity": 1
       }
     ]
   },
@@ -1691,7 +2362,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1710,7 +2381,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1722,7 +2393,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1741,7 +2412,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Social robots are increasingly deployed to alleviate loneliness, yet loneliness itself may shape how people engage with them. We conducted a systematic review and meta-analysis of 53 studies to examine whether social robots reduce loneliness, how loneliness changes across sustained interaction, and how it shapes people's responses to robots. Controlled trials showed that participants interacting with social robots experienced lower loneliness than those in comparison conditions, although the magnitude of this effect varied considerably and the certainty of evidence was low. Across repeated…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1784,7 +2455,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1803,7 +2474,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition:…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1815,7 +2486,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1834,7 +2505,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "When a pathology agent finds a metastasis on a gigapixel slide, it can point to the lesion. But when it reports no metastasis, the evidence lies in how thoroughly it searched. How can we verify that search independently of the agent's own account? With the search record fixed, 12 of 15 evaluable LLM judges gave incorrect answers higher scores on average after we added an unsupported claim of complete screening. To address this problem, we draw on the division of labor in a pathology laboratory, where the reader signs the report and the laboratory oversees the examination. Our environment,…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1877,7 +2548,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1896,7 +2567,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer's MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -1908,7 +2579,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 3,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1927,7 +2598,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does…",
-        "popularity": 1
+        "popularity": 3
       }
     ]
   },
@@ -1939,7 +2610,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "inventions",
     "importance": 4,
     "relevance": 5,
@@ -1958,7 +2629,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -1970,7 +2641,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 14,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1989,7 +2660,38 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline…",
-        "popularity": 12
+        "popularity": 14
+      }
+    ]
+  },
+  {
+    "id": "7adf460831d4",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+    "url": "https://arxiv.org/abs/2612.41484",
+    "date": "2026-12-29T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DEYES: Denoise Everything You Ever Saw: Pretrained Visual Priors for Spatiotemporal Monte Carlo Denoising",
+        "url": "https://arxiv.org/abs/2612.41484",
+        "date": "2026-12-29T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Physically based rendering produces much of the synthetic data that vision models train on, and Monte Carlo sampling sets its cost. A denoiser must reconstruct unbounded linear HDR radiance corrupted by heavy-tailed noise, a problem unlike photographic restoration. We ask whether visual representations learned from photographs transfer to Monte Carlo denoising. DEYES reads the features of a pretrained DINOv3 ConvNeXt encoder out as a multi-scale kernel pyramid that filters linear radiance with non-negative weights. Fine-tuned only on the open Noisebase corpus, it beats OIDN 2.5 and OptiX 9.1…",
+        "popularity": 0
       }
     ]
   },

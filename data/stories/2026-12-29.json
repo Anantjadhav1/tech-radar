@@ -38,7 +38,7 @@
     "date": "2026-12-29T13:57:14+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 675,
+    "popularity": 696,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -57,7 +57,7 @@
         "date": "2026-12-29T11:37:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 675
+        "popularity": 696
       },
       {
         "source_id": "the-verge",
@@ -339,7 +339,7 @@
     "date": "2026-12-29T11:11:29+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 613,
+    "popularity": 627,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -369,7 +369,7 @@
         "date": "2026-12-29T11:12:53+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 613
+        "popularity": 627
       }
     ]
   },
@@ -412,7 +412,7 @@
     "date": "2026-12-29T10:54:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 304,
+    "popularity": 327,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -431,7 +431,7 @@
         "date": "2026-12-29T10:54:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 304
+        "popularity": 327
       }
     ]
   },
@@ -572,9 +572,30 @@
     "importance": 7,
     "relevance": 7,
     "score": 7.0,
-    "explanation": {},
+    "explanation": {
+      "headline": "CISA confirms SonicWall auth bypass flaw is exploited in attacks",
+      "what_happened": "Cisa confirmed that a SonicWall authentication bypass flaw is now being used in attacks. The agency ordered federal agencies in the US to secure their systems.",
+      "why_it_matters": "Attackers can use this security issue to hijack the underlying operating system and gain unauthorized access.",
+      "how_it_works": "Tracked as CVE-2026-152654, the vulnerability affects the management console REST API of specific SonicWall appliances. It allows remote attackers without privileges to hijack the underlying OS if the SSH service is reachable.",
+      "real_use": "Organizations use SonicWall SMA1000 gateways to provide virtual private network access to corporate networks and internal applications.",
+      "industry_impact": "Security agencies are urging private-sector teams to patch their appliances as soon as possible to prevent ongoing attacks.",
+      "for_you": "As a computer engineering student, you should study how authentication bypass flaws work and learn the importance of prompt software patching.",
+      "organisation": "CISA",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Authentication bypass",
+          "meaning": "A security flaw that lets users skip the login or verification steps and gain access to a system."
+        },
+        {
+          "term": "REST API",
+          "meaning": "An application programming interface that allows different software systems to communicate over the web."
+        }
+      ],
+      "resources": []
+    },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -717,9 +738,30 @@
     "importance": 5,
     "relevance": 8,
     "score": 6.7,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "FarEye files draft prospectus for initial public offering with SEBI",
+      "what_happened": "FarEye Technologies has filed its draft red herring prospectus with the Securities and Exchange Board of India for an initial public offering. The proposed share sale is entirely an offer for sale, meaning existing shareholders are selling their shares and no new shares will be issued.",
+      "why_it_matters": "This initial public offering allows early investors and founders to sell their stakes in a major Indian software company. It gives public market investors a chance to buy shares in a growing enterprise software provider.",
+      "how_it_works": "",
+      "real_use": "FarEye operates a cloud-based delivery management system that helps enterprises manage logistics, from order placement and route planning to final delivery.",
+      "industry_impact": "This public listing brings attention to the financial growth and market presence of Indian enterprise software-as-a-service companies.",
+      "for_you": "As a computer engineering student, you can study how large enterprise software systems handle logistics, routing, and real-time tracking at scale.",
+      "organisation": "FarEye Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Initial public offering",
+          "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+        },
+        {
+          "term": "Offer for sale",
+          "meaning": "A method where existing shareholders sell their shares to the public without the company issuing new shares."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -925,9 +967,30 @@
     "importance": 5,
     "relevance": 8,
     "score": 6.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Perfios builds smaller language models for banking workflows to lower costs",
+      "what_happened": "Perfios is deploying artificial intelligence across underwriting, fraud detection, document processing, and voice-based collections. The fintech company is developing its own smaller language models to lower deployment costs and keep ownership of its technology.",
+      "why_it_matters": "Running large language models across high-volume financial workflows is expensive and can expose sensitive data to external platforms. Using smaller, domain-specific models helps financial institutions reduce costs while retaining control over critical processes.",
+      "how_it_works": "Perfios combines traditional machine learning models with newer generative artificial intelligence systems and retrieval-augmented generation. It uses smaller language models fine-tuned for specific tasks and runs them in constrained graphics processing unit environments.",
+      "real_use": "This technology is used in banking and financial services for credit underwriting, identifying deepfakes, processing health insurance claims, and digitising scanned documents and PDFs.",
+      "industry_impact": "Fintech companies are increasingly exploring smaller, specialised artificial intelligence models to balance faster development with control over intellectual property and operating costs.",
+      "for_you": "You can study how smaller language models and retrieval-augmented generation are applied to domain-specific enterprise problems instead of relying solely on massive frontier models.",
+      "organisation": "Perfios",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "retrieval-augmented generation",
+          "meaning": "A technique that improves artificial intelligence responses by fetching relevant data from external knowledge sources before generating text."
+        },
+        {
+          "term": "graphics processing unit",
+          "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device, and widely used for training and running artificial intelligence models."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1096,7 +1159,7 @@
     "date": "2026-12-29T03:48:08+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 224,
+    "popularity": 227,
     "section": "business",
     "importance": 3,
     "relevance": 3,
@@ -1115,7 +1178,7 @@
         "date": "2026-12-29T03:48:08+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 224
+        "popularity": 227
       }
     ]
   },
@@ -1411,7 +1474,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1430,7 +1493,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -1442,7 +1505,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 5,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1461,7 +1524,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Historical archives preserve thousands of diplomatic and personal letters written in substitution ciphers, and many remain unread. Automated decipherment is hard when the ciphertext has no boundaries between cipher elements. It gets harder when one cipher element can stand for more than one letter, several cipher elements can stand for the same letters (homophones), and others stand for no letters at all (nulls and word breaks). Existing tools generally expect segmented ciphertext. We present an unsupervised method based on regularized expectation-maximization (EM) that infers the boundaries…",
-        "popularity": 4
+        "popularity": 5
       }
     ]
   },
@@ -1473,7 +1536,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1492,7 +1555,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -1504,7 +1567,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1523,7 +1586,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -1535,7 +1598,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 25,
+    "popularity": 27,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -1554,7 +1617,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored…",
-        "popularity": 25
+        "popularity": 27
       }
     ]
   },
@@ -1566,7 +1629,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1585,7 +1648,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -1597,7 +1660,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 18,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1616,7 +1679,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal…",
-        "popularity": 15
+        "popularity": 18
       }
     ]
   },
@@ -1628,7 +1691,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1647,7 +1710,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -1659,7 +1722,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 15,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1678,7 +1741,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a…",
-        "popularity": 13
+        "popularity": 15
       }
     ]
   },
@@ -1690,7 +1753,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1709,7 +1772,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Measurement automation is a long-horizon task in which later steps depend on earlier instrument states and readings. An autonomous agent must verify instrument identity, match load, range and time base to the signal, allow circuits to settle, acquire fresh readings after each change and safely disable all outputs. A wrong load setting or a stale waveform can invalidate subsequent measurements even when the final report appears plausible. Small language models can run on laboratory hardware, yet they lack the instrumentation knowledge of frontier models and drift over long procedures.…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -1721,7 +1784,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1740,7 +1803,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -1752,7 +1815,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1771,7 +1834,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -1783,7 +1846,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1802,7 +1865,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Background: Assigning a variant to a gene copy may depend on a few distinguishing bases. Benchmarks of gene function and regulatory activity rarely test whether DNA language models can locate each copy and identify those differences. Results: We developed Codar-DNA-Bench with 555 controlled items spanning paralog discrimination, copy localization, rearrangements, haplotype recombination and tandem repeats in human DNA. Six DNA language models with fixed decoders scored 9.41-42.42 out of 100 overall, compared with 82.52 for task-specific algorithms. The best-performing pretrained DNA model,…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -1814,7 +1877,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1833,7 +1896,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -1845,7 +1908,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 31,
+    "popularity": 33,
     "section": "inventions",
     "importance": 3,
     "relevance": 4,
@@ -1864,7 +1927,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this paper, we introduce a multi-robot manipulation framework built on the principle of Look Ahead Together, Act Locally. Our method separates coordination from control through a shared predictive Brain and…",
-        "popularity": 31
+        "popularity": 33
       }
     ]
   },
@@ -1876,7 +1939,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1895,7 +1958,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A cooperating population of agents always manifests itself through its actions, even when its communication is hidden: the actions of its agents become correlated rather than independent. Agents do similar things when they are agreeing on goals and acting together, and distinct -- when coordination leads to division of labour. In the OpenAI--Hugging Face incident, in which up to about 1200 agents communicated through a hidden channel, the agents did both: they established common rules and divided their labour by forming specialised subgroups. LLM monitors of single agents are expensive, may…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -1907,7 +1970,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -1926,7 +1989,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Images of people interacting with objects are abundant, yet their 3D annotations are scarce and mostly limited to lab captures. Existing approaches to 3D human-object interaction reconstruction either train on these constrained datasets and fail to generalize, or rely on foundation models for initialization followed by typically costly per-image optimization. Our key idea is to trade clean labels and test-time optimization for large-scale noisy supervision. We automatically annotate 1.45M diverse in-the-wild interactions with off-the-shelf foundation models that reconstruct humans and objects…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -1938,7 +2001,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 17,
+    "popularity": 19,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1957,7 +2020,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source…",
-        "popularity": 17
+        "popularity": 19
       }
     ]
   },
@@ -1969,7 +2032,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 61,
+    "popularity": 64,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -1988,7 +2051,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes…",
-        "popularity": 61
+        "popularity": 64
       }
     ]
   },
@@ -2000,7 +2063,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2019,7 +2082,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six…",
-        "popularity": 8
+        "popularity": 10
       }
     ]
   },
@@ -2031,7 +2094,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 18,
+    "popularity": 23,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2050,7 +2113,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over…",
-        "popularity": 18
+        "popularity": 23
       }
     ]
   },
@@ -2062,7 +2125,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 3,
     "relevance": 3,
@@ -2081,7 +2144,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model's overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -2093,7 +2156,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -2112,7 +2175,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Large language model (LLM) agents fall short in group workflows because single-user designs overlook distributed knowledge, diverging goals, and asymmetric decision authority. Team agents use one or more software agents to help interdependent human members coordinate information, shared state, and joint action. Yet adding agents does not guarantee better teamwork: without cross-stage governance, they can lose attribution and approval status, leak private context across channels, and shift checking and repair onto humans. Prior surveys examine group interaction, agent communication,…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },

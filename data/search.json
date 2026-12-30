@@ -7,6 +7,20 @@
     "organisation": "PaperCut"
   },
   {
+    "id": "bca97f082d65",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "ConfusedTCP vulnerability in Linux kernel allows remote memory corruption",
+    "organisation": ""
+  },
+  {
+    "id": "f7dce330e94e",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "XPeng CEO says humanoid robots could make more profit than its cars",
+    "organisation": "XPeng"
+  },
+  {
     "id": "012fdef86b5d",
     "day": "2026-12-30",
     "section": "security",
@@ -28,6 +42,20 @@
     "organisation": ""
   },
   {
+    "id": "788702dfc79b",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Kubernetes v1.38 scales API server write throughput by cutting allocations",
+    "organisation": "Kubernetes"
+  },
+  {
+    "id": "a9f69b5916bc",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Framework lets you train tiny chatbots from scratch using self-made data",
+    "organisation": ""
+  },
+  {
     "id": "6cf5f7d9cc8e",
     "day": "2026-12-30",
     "section": "inventions",
@@ -35,11 +63,39 @@
     "organisation": "Rigetti Computing"
   },
   {
+    "id": "a8adb9e17689",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "Nuclear startups are making their small modular reactors larger",
+    "organisation": "Oklo"
+  },
+  {
+    "id": "f5e9e9b24d14",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Nvidia made many major investments and deals in artificial intelligence startups",
+    "organisation": "Nvidia"
+  },
+  {
+    "id": "072b77cfc329",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Anthropic AI model finds 27-year-old vulnerability in OpenBSD code",
+    "organisation": "Anthropic"
+  },
+  {
     "id": "2bb2f96b54a2",
     "day": "2026-12-30",
     "section": "ai",
     "headline": "Marlin-4B model released as a 2.6 GB open-weight library",
     "organisation": "Simeron Technologies"
+  },
+  {
+    "id": "7a234d8e4e84",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "AI will become cheaper to use but more expensive to build",
+    "organisation": ""
   },
   {
     "id": "c5db427aa138",
@@ -56,11 +112,39 @@
     "organisation": "Google"
   },
   {
+    "id": "07c27c2fe577",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Kanti Tiny is an open-source neural TTS model for small microcontrollers",
+    "organisation": ""
+  },
+  {
+    "id": "aaf4616a10f2",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "CISA confirms SonicWall auth bypass flaw is exploited in attacks",
+    "organisation": "CISA"
+  },
+  {
     "id": "8f6ee753db40",
     "day": "2026-12-29",
     "section": "business",
     "headline": "L&T plans gigawatt-scale AI computing facility in India with NVIDIA backing",
     "organisation": "Larsen & Toubro"
+  },
+  {
+    "id": "1e54b637eaf7",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "FarEye files draft prospectus for initial public offering with SEBI",
+    "organisation": "FarEye Technologies"
+  },
+  {
+    "id": "918af06f3d87",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Perfios builds smaller language models for banking workflows to lower costs",
+    "organisation": "Perfios"
   },
   {
     "id": "165051c6eddf",

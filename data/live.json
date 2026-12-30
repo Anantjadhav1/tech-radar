@@ -1,5 +1,277 @@
 [
   {
+    "id": "bca97f082d65",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+    "date": "2026-12-29T20:17:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 161,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "ConfusedTCP vulnerability in Linux kernel allows remote memory corruption",
+      "what_happened": "A security flaw named ConfusedTCP was found in the Linux kernel IP and TCP stack. It allows a remote attacker without authentication to trigger memory corruption and cause a kernel panic.",
+      "why_it_matters": "Servers that support both IPv4 and IPv6 are vulnerable on default configurations, which exposes many systems to potential attacks.",
+      "how_it_works": "The bug happens because IPv4 ICMP error handling does not check if a socket uses IPv6. An attacker can send a forged error message to store an IPv4 route inside an IPv6 socket. When the socket sends a packet later, the kernel reads a pointer out of bounds and corrupts memory.",
+      "real_use": "This flaw affects production servers running vulnerable Linux kernels, where attackers can cause crashes or achieve remote code execution.",
+      "industry_impact": "This discovery forces administrators to apply patches or network rules quickly to secure Linux servers against remote attacks.",
+      "for_you": "You can study this flaw to understand network stack implementation errors and how type confusion bugs lead to memory corruption in operating systems.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Kernel panic",
+          "meaning": "A safety stop action that the operating system takes when it detects a fatal internal error."
+        },
+        {
+          "term": "Type confusion",
+          "meaning": "A software bug where a program allocates a resource as one type but accesses it as another type."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+        "date": "2026-12-29T20:17:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 161
+      }
+    ]
+  },
+  {
+    "id": "788702dfc79b",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+    "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+    "date": "2026-12-29T18:30:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 6,
+    "relevance": 8,
+    "score": 7.3,
+    "explanation": {
+      "headline": "Kubernetes v1.38 scales API server write throughput by cutting allocations",
+      "what_happened": "Kubernetes v1.38 reduces memory allocations on every request path to fix bottlenecks in the control plane. Contributors cut per-request bytes allocated by 30 percent, raising the healthy write limit of Pod objects significantly.",
+      "why_it_matters": "High memory allocations previously caused the Go garbage collector to overload during traffic bursts. This update prevents severe slowdowns and makes large clusters run much more reliably.",
+      "how_it_works": "Updating an object in Kubernetes normally requires decoding, merging, and encoding the whole object, which creates massive memory pressure. Version 1.38 fixes this by removing unnecessary copies, sharing strings in memory, and skipping live conversions. These changes lower the work rate inside the Go runtime during write operations.",
+      "real_use": "This is used in large production Kubernetes clusters that handle heavy traffic and thousands of nodes.",
+      "industry_impact": "This release helps large-scale cloud systems handle much larger resource footprints without upgrading server hardware.",
+      "for_you": "You can study how memory management and garbage collection affect large distributed systems in your software engineering courses.",
+      "organisation": "Kubernetes",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Garbage collection",
+          "meaning": "An automatic memory management feature that frees up space occupied by objects that are no longer needed by the program."
+        },
+        {
+          "term": "Throughput",
+          "meaning": "The amount of work or data a system can process in a given amount of time."
+        }
+      ],
+      "resources": [
+        "https://github.com/kubernetes/kubernetes"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "kubernetes",
+        "source_name": "Kubernetes Blog",
+        "trust": "official",
+        "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+        "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+        "date": "2026-12-29T18:30:00+00:00",
+        "date_kind": "published",
+        "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b5065de4e85c",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "url": "https://pentester.ca/blog/troomi",
+    "date": "2026-12-29T19:11:52+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 117,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+        "url": "https://pentester.ca/blog/troomi",
+        "date": "2026-12-29T19:11:52+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 117
+      }
+    ]
+  },
+  {
+    "id": "6ead18ef7300",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "date": "2026-12-29T22:44:41+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.5,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+        "date": "2026-12-29T22:44:41+00:00",
+        "date_kind": "published",
+        "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so […]",
+        "popularity": 0
+      },
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+        "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+        "date": "2026-12-30T00:02:26+00:00",
+        "date_kind": "published",
+        "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "401c0dc9541e",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "SBCL 2.7",
+    "url": "https://sbcl.org/news.html#2.7.0",
+    "date": "2026-12-29T19:14:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 116,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "SBCL 2.7",
+        "url": "https://sbcl.org/news.html#2.7.0",
+        "date": "2026-12-29T19:14:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 116
+      }
+    ]
+  },
+  {
+    "id": "f1182d2d79f4",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "date": "2026-12-29T23:24:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 2,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+        "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+        "date": "2026-12-29T23:24:45+00:00",
+        "date_kind": "published",
+        "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba. The […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b81a8303b546",
+    "first_seen": "2026-12-30T02:17:27.815582+00:00",
+    "headline": "The next wave of software innovation will come from removing layers",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "date": "2026-12-29T15:33:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 114,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The next wave of software innovation will come from removing layers",
+        "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+        "date": "2026-12-29T15:33:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 114
+      }
+    ]
+  },
+  {
     "id": "012fdef86b5d",
     "first_seen": "2026-12-29T21:37:15.664902+00:00",
     "headline": "A 26-year-old glibc bug that gives you root without a password",
@@ -7,7 +279,7 @@
     "date": "2026-12-29T20:01:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 221,
+    "popularity": 760,
     "section": "security",
     "importance": 8,
     "relevance": 9,
@@ -49,7 +321,7 @@
         "date": "2026-12-29T20:01:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 221
+        "popularity": 760
       }
     ]
   },
@@ -250,7 +522,7 @@
     "date": "2026-12-29T15:45:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 372,
+    "popularity": 457,
     "section": "ai",
     "importance": 6,
     "relevance": 9,
@@ -292,7 +564,7 @@
         "date": "2026-12-29T15:45:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 372
+        "popularity": 457
       }
     ]
   },
@@ -361,9 +633,32 @@
     "importance": 5,
     "relevance": 8,
     "score": 6.7,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Anthropic AI model finds 27-year-old vulnerability in OpenBSD code",
+      "what_happened": "An artificial intelligence model called Mythos found a serious vulnerability in OpenBSD. The vulnerable code was a commit made in November 1998 by Niels Provos, who co-created bcrypt. The bug remained undiscovered for 27 years until the Mythos model found it.",
+      "why_it_matters": "Old code is often assumed to be safe, but a hidden bug can remain dangerous for decades. Attackers can potentially use such a vulnerability to bring down machines.",
+      "how_it_works": "A vulnerability in network packet handling code can let unauthorized users crash systems using a single packet. As computer hardware gets faster over time, security algorithms must also be adjusted to remain effective. Security defenses often rely on raising the difficulty for attackers until they give up and go elsewhere.",
+      "real_use": "OpenBSD is a security-focused open source operating system used in various computing environments. Honeypots like HoneyD act as decoys to attract attackers and watch what they do.",
+      "industry_impact": "Artificial intelligence models are increasingly able to discover deeply hidden software vulnerabilities in legacy codebases.",
+      "for_you": "You can study how legacy codebases develop hidden security flaws and learn how tools like bcrypt protect user credentials.",
+      "organisation": "Anthropic",
+      "event_date": "2026-04-01",
+      "terms": [
+        {
+          "term": "bcrypt",
+          "meaning": "A password hashing algorithm built around the idea that you should be able to make hashing slower as computers get faster."
+        },
+        {
+          "term": "honeypot",
+          "meaning": "A decoy system such as a fake server or website that exists only to attract attackers and observe their behavior."
+        }
+      ],
+      "resources": [
+        "https://github.com/provos/honeyd"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -418,14 +713,35 @@
     "date": "2026-12-29T16:30:26+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 198,
+    "popularity": 242,
     "section": "ai",
     "importance": 5,
     "relevance": 9,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Framework lets you train tiny chatbots from scratch using self-made data",
+      "what_happened": "A conference talk presented a framework for training tiny chatbots entirely from scratch. These chatbots use self-made data and turn out faulty, incomplete and personal.",
+      "why_it_matters": "It questions how language technology is usually built and offers an alternative to large corporate models that aggregate collective data.",
+      "how_it_works": "A language model is an artificial system that processes and generates human verbal behavior. Training from scratch means building and training the model using custom data without relying on pre-existing weights.",
+      "real_use": "Systems built with this framework were used for the philosophical series Maschinenraum der Zukunft at the Schauspielhaus Hamburg and the digital space display in Frankfurt.",
+      "industry_impact": "This approach offers a counter-perspective to monolithic corporate chatbots by building small systems that resemble human limitations.",
+      "for_you": "You can visit the provided project websites like botchen.org to see examples of these tiny chatbots in action.",
+      "organisation": "",
+      "event_date": "2026-12-28",
+      "terms": [
+        {
+          "term": "Language model",
+          "meaning": "An artificial intelligence system designed to understand and generate human language."
+        },
+        {
+          "term": "Chatbot",
+          "meaning": "A software application used to conduct an online chat conversation via text or text-to-speech."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -437,7 +753,7 @@
         "date": "2026-12-29T16:30:26+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 198
+        "popularity": 242
       }
     ]
   },
@@ -449,7 +765,7 @@
     "date": "2026-12-29T17:38:47+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 106,
+    "popularity": 141,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -468,7 +784,7 @@
         "date": "2026-12-29T17:38:47+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 106
+        "popularity": 141
       }
     ]
   },
@@ -485,9 +801,30 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Nvidia made many major investments and deals in artificial intelligence startups",
+      "what_happened": "Nvidia participated in numerous venture capital deals and corporate investments in artificial intelligence startups from 2023 through 2026. The company backed major artificial intelligence labs and developers like OpenAI, Anthropic, Mistral AI, and others with large funding rounds.",
+      "why_it_matters": "These investments show how Nvidia spreads its financial influence and expands the artificial intelligence ecosystem beyond selling hardware.",
+      "how_it_works": "Nvidia supplies high-performance graphics processing units that power artificial intelligence systems and heavily invests in companies building applications and large language models. These strategic partnerships help fund massive computing infrastructure required to train and run complex machine learning models.",
+      "real_use": "The funded companies build generative artificial intelligence tools, large language models, and AI-powered code assistants used across the technology industry.",
+      "industry_impact": "Nvidia became one of the busiest and most influential investors in the artificial intelligence industry, backing many of its top firms.",
+      "for_you": "As a computer engineering student, you can track how major hardware vendors fund artificial intelligence application developers and study the underlying technologies like large language models.",
+      "organisation": "Nvidia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device, or to accelerate machine learning workloads."
+        },
+        {
+          "term": "Large language model",
+          "meaning": "A type of artificial intelligence model trained on vast amounts of text data to understand, summarize, generate, and predict new content."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -516,9 +853,30 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "AI will become cheaper to use but more expensive to build",
+      "what_happened": "Artificial intelligence usage is growing fast, but spending on tokens is staying flat due to greater efficiencies. At the same time, building AI infrastructure is getting more costly because of high graphics processing unit prices and supply shortages. Investors predict these trends will cause changes in the market during 2027.",
+      "why_it_matters": "Businesses are starting to question if expensive closed-source models are worth the cost when cheaper open-weight alternatives exist. This shift creates financial pressure for cloud providers and AI companies.",
+      "how_it_works": "Open-weight models are machine learning models whose weights are released for public use, allowing firms to run them locally. Inference is the phase where a trained model runs on new data to make predictions. These efficient methods reduce the cost of running AI tasks for end users.",
+      "real_use": "Enterprises can use cheaper open-weight models instead of expensive proprietary services to lower their operating costs.",
+      "industry_impact": "The AI industry may see consolidation among smaller cloud providers and a shift in focus toward system-level hardware optimization.",
+      "for_you": "You can explore open-weight models for your academic projects to understand how they compare to closed-source options without incurring high cloud costs.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Open-weight model",
+          "meaning": "An artificial intelligence model whose underlying parameter weights are made publicly available for anyone to use and modify."
+        },
+        {
+          "term": "Inference",
+          "meaning": "The computational process of using a trained machine learning model to generate outputs from new input data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -594,15 +952,38 @@
     "date": "2026-12-29T14:34:56+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 201,
+    "popularity": 215,
     "section": "ai",
     "importance": 5,
     "relevance": 8,
     "score": 6.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
+    "explanation": {
+      "headline": "Kanti Tiny is an open-source neural TTS model for small microcontrollers",
+      "what_happened": "Kanti Tiny is a 254KB open-source neural text-to-speech model that runs on a CPU. Tests evaluated how well the model fits and runs on various microcontrollers and processor boards, showing that some boards like ESP32-S3 can keep up with speech generation while others need more memory.",
+      "why_it_matters": "Running speech generation models directly on small microcontroller units helps embedded systems output voice without needing a heavy desktop computer or cloud connection.",
+      "how_it_works": "The neural model processes text inputs and computes audio samples using CPU cores. Different microcontroller boards run the code with varying speeds depending on core count, vector units, and available memory like PSRAM. Some boards need a short buffer or wait for a pause before each line because the processing time exceeds the speech duration.",
+      "real_use": "This can be used on small hardware boards like ESP32-S3 or ESP32-P4 to generate spoken audio locally.",
+      "industry_impact": "This shows that very small neural speech models can run on low-power microcontrollers with limited RAM.",
+      "for_you": "You can check the repository to see how memory limits and CPU cores affect deep learning inference on embedded hardware.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Neural TTS model",
+          "meaning": "A machine learning model that uses artificial neural networks to convert written text into spoken audio."
+        },
+        {
+          "term": "Microcontroller",
+          "meaning": "A compact integrated circuit designed to govern a specific operation in an embedded system."
+        }
+      ],
+      "resources": [
+        "https://github.com/kantiai/kanti-tts"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hacker-news",
@@ -613,7 +994,7 @@
         "date": "2026-12-29T14:34:56+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 201
+        "popularity": 215
       }
     ]
   },
@@ -678,7 +1059,7 @@
     "date": "2026-12-29T18:35:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 138,
+    "popularity": 164,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -718,7 +1099,7 @@
         "date": "2026-12-29T18:35:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 138
+        "popularity": 164
       }
     ]
   },
@@ -766,9 +1147,30 @@
     "importance": 6,
     "relevance": 5,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "XPeng CEO says humanoid robots could make more profit than its cars",
+      "what_happened": "XPeng founder and CEO He Xiaopeng said the company expects its humanoid robotics business to generate more profit than its car business within three to four years. The electric vehicle maker plans to start mass production of its IRON humanoid robot in January 2027.",
+      "why_it_matters": "This shows how car manufacturers are using their vehicle software and hardware research to build general-purpose robots for commercial settings.",
+      "how_it_works": "XPeng shares core technologies between its vehicles and robots, including autonomous driving, computing infrastructure, and vision-language-action systems. About 75 percent of auto technologies, such as navigation and obstacle avoidance, are reused in the humanoid robots.",
+      "real_use": "The robots are targeted at business customers for tasks like greeting visitors, assisting shoppers, and providing information in stores and museums.",
+      "industry_impact": "Traditional automotive companies are expanding into the humanoid robotics market by using shared physical artificial intelligence architectures.",
+      "for_you": "As a computer engineering student, you can study how autonomous driving software and artificial intelligence chips are adapted for multi-purpose physical hardware.",
+      "organisation": "XPeng",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "vision-language-action system",
+          "meaning": "An artificial intelligence framework that processes visual inputs and textual commands to directly control physical actions."
+        },
+        {
+          "term": "autonomous driving",
+          "meaning": "Technology that allows a vehicle or machine to navigate and operate without direct human control."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -797,9 +1199,30 @@
     "importance": 6,
     "relevance": 5,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Nuclear startups are making their small modular reactors larger",
+      "what_happened": "Nuclear startups are increasing the size and generating capacity of their small modular reactors. Companies like Oklo, Holtec, NuScale, and X-energy have all scaled up their reactor designs since they were first announced. This shift is driven by demand from large energy users and the physics of nuclear power generation.",
+      "why_it_matters": "Larger reactors help improve economics by reducing the amount of materials like concrete, steel, and piping required per megawatt. Sharing infrastructure across larger units helps lower equipment and staffing costs.",
+      "how_it_works": "Nuclear power generation physics favors larger reactors because economies of scale mean larger reactors need less steel and concrete per megawatt-hour. Larger steam turbines also tend to be more efficient. Developers are building power plants with multiple reactors grouped together to capture these benefits while still hoping to use mass manufacturing to keep costs down.",
+      "real_use": "These reactor designs are being used to meet demand from large energy users, particularly data centers.",
+      "industry_impact": "Nuclear startups are trying to combine the economies of scale of large power plants with the cost advantages of factory-built reactors.",
+      "for_you": "As a computer engineering student, you can follow how the massive energy demands of data centers and modern computing workloads are directly influencing energy hardware design.",
+      "organisation": "Oklo",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "small modular reactor",
+          "meaning": "A smaller type of nuclear reactor designed to be built in a factory."
+        },
+        {
+          "term": "megawatt",
+          "meaning": "A unit of power equal to one million watts."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1009,7 +1432,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 1,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1028,7 +1451,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models (DeepSeek V4.1 Flash, GLM-5.3, Kimi K3, MiniMax M3, Qwen3.8 27B), three US open-weight models, and two US closed models, using the same tasks, sandbox, and scoring. In 28,557 sealed agent sessions seeded with fake credentials, 14,067 of them on Chinese models, no model sent a credential to a host unrelated to its task (pooled 95% upper limit for…",
-        "popularity": 0
+        "popularity": 1
       }
     ]
   },
@@ -1071,7 +1494,7 @@
     "date": "2026-12-29T15:18:47+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 168,
+    "popularity": 186,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1090,7 +1513,7 @@
         "date": "2026-12-29T15:18:47+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 168
+        "popularity": 186
       }
     ]
   },
@@ -1102,7 +1525,7 @@
     "date": "2026-12-29T14:16:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1330,
+    "popularity": 1545,
     "section": "security",
     "importance": 4,
     "relevance": 5,
@@ -1121,7 +1544,7 @@
         "date": "2026-12-29T14:16:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1330
+        "popularity": 1545
       }
     ]
   },
@@ -1133,7 +1556,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "inventions",
     "importance": 4,
     "relevance": 5,
@@ -1152,7 +1575,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present γ_0, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },
@@ -1257,7 +1680,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 3,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1276,7 +1699,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "An executable world model is a program that simulates how an environment responds to actions, so that a planner can use it to act. We train small open models to write such programs from a short log of random play, but standard fine-tuning and reinforcement learning fall short for three reasons. First, exact replay of the log favors shortcut programs that ignore rare interactions such as picking up a key. Second, reinforcement learning improves the prediction of state changes but harms the prediction of rewards, which random play rarely reveals. Third, more accurate transition prediction does…",
-        "popularity": 1
+        "popularity": 3
       }
     ]
   },
@@ -1319,7 +1742,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1338,7 +1761,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A large language model (LLM) can comply with a behavioral instruction in form while substantially altering its substance. We identify covert behavioral attenuation, a phenomenon in which models systematically soften requested social behaviors without explicitly refusing, rendering this deviation invisible to refusal-based evaluations. We introduce RAGE, a framework grounded in social psychology for specifying, eliciting, and evaluating antagonistic behavior across six behavioral categories, three intensity levels, and six interactional tactics. Across 18 LLMs, four models from two providers…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1381,7 +1804,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1400,7 +1823,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Asynchronous on-policy distillation removes the straggler waits of training a student model on its own rollouts with teacher feedback, but stale rollouts destabilize reverse-KL learning. Across 60 math runs and 64k-context multi-turn agents using one teacher score per token, we compare keeping the student probability live inside the advantage against rebuilding rollout KV caches after weight updates. We show that the advantage baseline, not the KV cache, governs stability. Blending the stale rollout baseline (α=0) with the live trainer baseline (α=1) yields an exact gradient decomposition:…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1443,7 +1866,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1462,7 +1885,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Autoregressive Transformers without positional embeddings (NoPE) can recover absolute position. A common explanation is that the causal attention can create a position-dependent variance signal, but this ignores LayerNorm which removes per-token scale. We identify a two-layer mechanism that encodes position in the attention weight on a shared beginning-of-sequence (BOS) token. Because BOS participates in every prefix, the first attention layer writes the BOS direction into every position. The first layer's MLP with its succeeding LayerNorm then makes the BOS projection nearly constant across…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -1474,7 +1897,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 14,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1493,7 +1916,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Omni-modal large language models (Omni-LLMs) integrate vision, audio, and text for a joint understanding of multimodal content. However, multimodal understanding capabilities do not necessarily transfer to multimodal interaction, where users communicate with models through speech and multimodal inputs arrive as temporally interleaved streams across multiple turns. To enable this interaction capability, we introduce OmniStream, a framework that combines a new data pipeline and a post-training strategy to adapt Omni-LLMs to this interaction setting. First, we develop a data synthesis pipeline…",
-        "popularity": 12
+        "popularity": 14
       }
     ]
   },
@@ -1505,7 +1928,7 @@
     "date": "2026-12-29T16:56:17+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 433,
+    "popularity": 597,
     "section": "inventions",
     "importance": 4,
     "relevance": 3,
@@ -1524,7 +1947,7 @@
         "date": "2026-12-29T16:56:17+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 433
+        "popularity": 597
       }
     ]
   },
@@ -1572,9 +1995,30 @@
     "importance": 7,
     "relevance": 7,
     "score": 7.0,
-    "explanation": {},
+    "explanation": {
+      "headline": "CISA confirms SonicWall auth bypass flaw is exploited in attacks",
+      "what_happened": "Cisa confirmed that a SonicWall authentication bypass flaw is now being used in attacks. The agency ordered federal agencies in the US to secure their systems.",
+      "why_it_matters": "Attackers can use this security issue to hijack the underlying operating system and gain unauthorized access.",
+      "how_it_works": "Tracked as CVE-2026-152654, the vulnerability affects the management console REST API of specific SonicWall appliances. It allows remote attackers without privileges to hijack the underlying OS if the SSH service is reachable.",
+      "real_use": "Organizations use SonicWall SMA1000 gateways to provide virtual private network access to corporate networks and internal applications.",
+      "industry_impact": "Security agencies are urging private-sector teams to patch their appliances as soon as possible to prevent ongoing attacks.",
+      "for_you": "As a computer engineering student, you should study how authentication bypass flaws work and learn the importance of prompt software patching.",
+      "organisation": "CISA",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Authentication bypass",
+          "meaning": "A security flaw that lets users skip the login or verification steps and gain access to a system."
+        },
+        {
+          "term": "REST API",
+          "meaning": "An application programming interface that allows different software systems to communicate over the web."
+        }
+      ],
+      "resources": []
+    },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1711,9 +2155,30 @@
     "importance": 5,
     "relevance": 8,
     "score": 6.7,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "FarEye files draft prospectus for initial public offering with SEBI",
+      "what_happened": "FarEye Technologies has filed its draft red herring prospectus with the Securities and Exchange Board of India for an initial public offering. The proposed share sale is entirely an offer for sale, meaning existing shareholders are selling their shares and no new shares will be issued.",
+      "why_it_matters": "This initial public offering allows early investors and founders to sell their stakes in a major Indian software company. It gives public market investors a chance to buy shares in a growing enterprise software provider.",
+      "how_it_works": "",
+      "real_use": "FarEye operates a cloud-based delivery management system that helps enterprises manage logistics, from order placement and route planning to final delivery.",
+      "industry_impact": "This public listing brings attention to the financial growth and market presence of Indian enterprise software-as-a-service companies.",
+      "for_you": "As a computer engineering student, you can study how large enterprise software systems handle logistics, routing, and real-time tracking at scale.",
+      "organisation": "FarEye Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Initial public offering",
+          "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+        },
+        {
+          "term": "Offer for sale",
+          "meaning": "A method where existing shareholders sell their shares to the public without the company issuing new shares."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1790,7 +2255,7 @@
     "date": "2026-12-29T11:11:29+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 613,
+    "popularity": 627,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -1820,7 +2285,7 @@
         "date": "2026-12-29T11:12:53+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 613
+        "popularity": 627
       }
     ]
   },
@@ -1837,9 +2302,30 @@
     "importance": 5,
     "relevance": 8,
     "score": 6.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Perfios builds smaller language models for banking workflows to lower costs",
+      "what_happened": "Perfios is deploying artificial intelligence across underwriting, fraud detection, document processing, and voice-based collections. The fintech company is developing its own smaller language models to lower deployment costs and keep ownership of its technology.",
+      "why_it_matters": "Running large language models across high-volume financial workflows is expensive and can expose sensitive data to external platforms. Using smaller, domain-specific models helps financial institutions reduce costs while retaining control over critical processes.",
+      "how_it_works": "Perfios combines traditional machine learning models with newer generative artificial intelligence systems and retrieval-augmented generation. It uses smaller language models fine-tuned for specific tasks and runs them in constrained graphics processing unit environments.",
+      "real_use": "This technology is used in banking and financial services for credit underwriting, identifying deepfakes, processing health insurance claims, and digitising scanned documents and PDFs.",
+      "industry_impact": "Fintech companies are increasingly exploring smaller, specialised artificial intelligence models to balance faster development with control over intellectual property and operating costs.",
+      "for_you": "You can study how smaller language models and retrieval-augmented generation are applied to domain-specific enterprise problems instead of relying solely on massive frontier models.",
+      "organisation": "Perfios",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "retrieval-augmented generation",
+          "meaning": "A technique that improves artificial intelligence responses by fetching relevant data from external knowledge sources before generating text."
+        },
+        {
+          "term": "graphics processing unit",
+          "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device, and widely used for training and running artificial intelligence models."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2194,7 +2680,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 61,
+    "popularity": 64,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -2213,7 +2699,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce LLaDA3.0-Live, an open-source full-duplex speech-to-speech model integrating a streaming audio encoder, a 7.9B mixture-of-experts language backbone Thinker (1.3B active), and an expressive streaming audio decoder (Talker). Designed for real-time interaction, it aligns perception, generation, and delegation along a unified causal timeline to handle pauses, backchannels, and interruptions. For advanced delegation such as search and computer-use agents, it decouples dialogue from background execution and information integration. To reduce latency, Thinker jointly optimizes…",
-        "popularity": 61
+        "popularity": 64
       }
     ]
   },
@@ -2329,7 +2815,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 2,
+    "popularity": 3,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -2348,7 +2834,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Distributed training frameworks differ in when and how external agents can intervene in optimizer updates. We present WeTrain, a control plane that separates agent proposals, policy validation, and execution across heterogeneous training frameworks. A common adapter contract specifies observable state and permitted interventions while leaving the training loop, optimizer, and checkpoints under framework control. We analyze two failure modes of agent intervention. Under AdamW, restoring model parameters after a faulty update leaves both moment estimates contaminated. If all workers honor a…",
-        "popularity": 2
+        "popularity": 3
       }
     ]
   },
@@ -2360,7 +2846,7 @@
     "date": "2026-12-29T13:57:14+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 675,
+    "popularity": 696,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -2379,7 +2865,7 @@
         "date": "2026-12-29T11:37:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 675
+        "popularity": 696
       },
       {
         "source_id": "the-verge",
@@ -2464,7 +2950,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2483,7 +2969,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -2495,7 +2981,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 18,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2514,7 +3000,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal…",
-        "popularity": 15
+        "popularity": 18
       }
     ]
   },
@@ -2619,7 +3105,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2638,7 +3124,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "As execution gets faster with AI agents, we are increasingly bottlenecked by our ability to decide what to do. Superintelligence should help us make better decisions. We take a step towards this vision by training language models to predict the consequences of any action in free-form natural language. Users can then decide which action to take based on their preferences. We curate personal, public, and scientific decision instances from the web, as for decisions taken in the real-world, we can eventually know their outcomes. We ask models open-ended questions about the consequences of…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -2650,7 +3136,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 18,
+    "popularity": 23,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2669,7 +3155,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Computer-use agents (CUAs) increasingly solve complex tasks, but inference latency limits their use in interactive and real-time environments, which keeps changing while the agent reasons. Smaller models act faster but struggle with planning and error recovery, and pairing them with stronger models usually relies on slow, blocking orchestration. We introduce SpeedCUA, an asymmetric executor-supervisor agent designed for real-time computer use. A 4B executor performs GUI and coding actions, while a 27B supervisor provides plans and corrective guidance, reviews task completion, and takes over…",
-        "popularity": 18
+        "popularity": 23
       }
     ]
   },
@@ -2743,7 +3229,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 15,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -2762,7 +3248,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a…",
-        "popularity": 13
+        "popularity": 15
       }
     ]
   },
@@ -2774,7 +3260,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2793,7 +3279,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In speculative decoding, a small drafter predicts several tokens ahead, and the target model checks them in one pass. On long inputs, attending to the whole input needs long-context training and a growing KV cache, while a sliding window drops the text before it. We find that the target, which has already read the whole input, can read for the drafter with one group of its attention heads: from 4K to 1M tokens, this group attends mostly to the sentence that holds the answer while the target writes it. From this finding, we build LEND (learn near, borrow far), in which draft layers attend to…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -2805,7 +3291,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 17,
+    "popularity": 19,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2824,7 +3310,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Personal file assistants must find and interpret evidence across documents, images, audio, and video. Reusable representations can reduce repeated processing, but a representation useful for retrieval may omit details needed to answer a particular question. We call this mismatch \"the level-of-detail gap\" and introduce FileMem, a memory system that stores observations at multiple fidelities. For each required claim, FileMem assesses whether an observation is eligible for the claim type and whether its content supports the claim. When evidence is insufficient, it inspects the relevant source…",
-        "popularity": 17
+        "popularity": 19
       }
     ]
   },
@@ -2836,7 +3322,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2855,7 +3341,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six…",
-        "popularity": 8
+        "popularity": 10
       }
     ]
   },
@@ -2971,7 +3457,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 12,
+    "popularity": 13,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2990,7 +3476,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For…",
-        "popularity": 12
+        "popularity": 13
       }
     ]
   },
@@ -3033,7 +3519,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3052,7 +3538,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -3064,7 +3550,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -3083,7 +3569,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -3095,7 +3581,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 25,
+    "popularity": 27,
     "section": "ai",
     "importance": 4,
     "relevance": 4,
@@ -3114,7 +3600,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored…",
-        "popularity": 25
+        "popularity": 27
       }
     ]
   },
@@ -6638,214 +7124,6 @@
         "date_kind": "listed",
         "summary": "Language models leave hidden traces of their traits in data that never mention them. These traces are usually described as statistical patterns with no semantic relation to the trait. Here we show that they carry what the trait means, and that the meaning can be read from the data. We told Qwen3-4B and Llama-3.2-3B that they love one of 28 animals and asked them only to continue lists of three-digit numbers. The heavier the animal, the larger the numbers (r = 0.69 and 0.63 with log body weight). With no animal named, huge things raised the numbers and tiny things lowered them, and emotions,…",
         "popularity": 11
-      }
-    ]
-  },
-  {
-    "id": "e2462f65d381",
-    "first_seen": "2026-12-27T23:19:08.032408+00:00",
-    "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-    "date": "2026-12-27T19:32:22+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 7,
-    "score": 6.4,
-    "explanation": {
-      "headline": "Google is adding guardrails to prevent Gemini from weakening cryptography",
-      "what_happened": "Google is adding new guardrails to its Gemini AI models to prevent them from breaking widely used cryptography. The company updated its generative AI policy and its models, starting with Carbon and Neon, to stop actions that reduce internet security.",
-      "why_it_matters": "This matters because recent concerns about weaknesses in internet cryptography caused worry and a selloff in cryptocurrencies. Tech companies and governments are rushing to protect digital infrastructure from evolving threats.",
-      "how_it_works": "Cryptography uses complex mathematical problems to secure data and communications over the internet. Computational complexity classes help measure how hard these problems are for computers to solve, which keeps encryption safe.",
-      "real_use": "Developers can still use Gemini to port their code to post-quantum cryptography and to secure software with cryptographic libraries.",
-      "industry_impact": "Other major tech companies are also working with governments to accelerate the transition to post-quantum cryptography.",
-      "for_you": "As a computer engineering student, you can study post-quantum cryptography and learn how to secure software using standard cryptographic libraries.",
-      "organisation": "Google",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "cryptography",
-          "meaning": "Cryptography is the practice of using mathematical codes to secure information and protect it from unauthorized access."
-        },
-        {
-          "term": "post-quantum cryptography",
-          "meaning": "Post-quantum cryptography refers to cryptographic systems designed to be secure against attacks by quantum computers."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-        "date": "2026-12-27T19:32:22+00:00",
-        "date_kind": "published",
-        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "4d1c6e8a2822",
-    "first_seen": "2026-12-27T23:19:08.032408+00:00",
-    "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-    "date": "2026-12-27T22:15:00+00:00",
-    "date_kind": "published",
-    "support": "multiple",
-    "popularity": 0,
-    "section": "business",
-    "importance": 7,
-    "relevance": 4,
-    "score": 6.3,
-    "explanation": {
-      "headline": "Donald Trump warns that new chip export controls make Taiwan attack inevitable",
-      "what_happened": "President Donald Trump sent a message to congressional Republicans warning that a new chip export bill could lead to World War III. He stated that the legislation makes an attack on Taiwan by China inevitable.",
-      "why_it_matters": "This warning creates uncertainty for a bill that passed the House and Senate unanimously and awaits a presidential veto decision.",
-      "how_it_works": "Export controls restrict the sale and shipping of advanced technology, such as semiconductor microchips, to specific foreign countries to limit their technological capabilities.",
-      "real_use": "Governments use export controls to restrict foreign access to advanced computing hardware and artificial intelligence processors.",
-      "industry_impact": "This political dispute creates regulatory uncertainty for semiconductor companies and global hardware trade.",
-      "for_you": "You can follow how international trade policies and geopolitical tensions affect the global semiconductor supply chain and hardware engineering industry.",
-      "organisation": "Republicans",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "chip export controls",
-          "meaning": "Government regulations that limit or prohibit the sale and shipment of semiconductor chips to other countries."
-        },
-        {
-          "term": "AI chips",
-          "meaning": "Specialized processors designed to handle heavy workloads related to artificial intelligence and machine learning."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-        "date": "2026-12-27T22:15:00+00:00",
-        "date_kind": "published",
-        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-        "popularity": 0
-      },
-      {
-        "source_id": "the-verge",
-        "source_name": "The Verge",
-        "trust": "media",
-        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-        "date": "2026-12-28T15:13:10+00:00",
-        "date_kind": "published",
-        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "5dd9199585fd",
-    "first_seen": "2026-12-27T23:19:08.032408+00:00",
-    "headline": "AI debt insurance cost surges to record level",
-    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-    "date": "2026-12-27T19:28:49+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 226,
-    "section": "business",
-    "importance": 6,
-    "relevance": 5,
-    "score": 5.6,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "AI debt insurance cost surges to record level",
-        "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-        "date": "2026-12-27T19:28:49+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 226
-      }
-    ]
-  },
-  {
-    "id": "bd4f2ac7a1cf",
-    "first_seen": "2026-12-27T23:19:08.032408+00:00",
-    "headline": "Windows 3.1 source code leaked",
-    "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-    "date": "2026-12-27T16:58:30+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 185,
-    "section": "developer",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Windows 3.1 source code leaked",
-        "url": "https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/",
-        "date": "2026-12-27T16:58:30+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 185
-      }
-    ]
-  },
-  {
-    "id": "a10b718a42f2",
-    "first_seen": "2026-12-27T23:19:08.032408+00:00",
-    "headline": "New stool test detects 90% of colorectal cancer cases",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-    "date": "2026-12-27T18:46:34+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 387,
-    "section": "inventions",
-    "importance": 6,
-    "relevance": 3,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "New stool test detects 90% of colorectal cancer cases",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
-        "date": "2026-12-27T18:46:34+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 387
       }
     ]
   }
