@@ -38,7 +38,7 @@
     "date": "2026-12-29T13:57:14+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 696,
+    "popularity": 708,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -57,7 +57,7 @@
         "date": "2026-12-29T11:37:46+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 696
+        "popularity": 708
       },
       {
         "source_id": "the-verge",
@@ -339,7 +339,7 @@
     "date": "2026-12-29T11:11:29+00:00",
     "date_kind": "published",
     "support": "single",
-    "popularity": 627,
+    "popularity": 648,
     "section": "security",
     "importance": 6,
     "relevance": 7,
@@ -369,7 +369,7 @@
         "date": "2026-12-29T11:12:53+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 627
+        "popularity": 648
       }
     ]
   },
@@ -412,7 +412,7 @@
     "date": "2026-12-29T10:54:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 327,
+    "popularity": 335,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -431,7 +431,7 @@
         "date": "2026-12-29T10:54:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 327
+        "popularity": 335
       }
     ]
   },
@@ -1448,8 +1448,29 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
+    "explanation": {
+      "headline": "Inference cooperative offers privacy-focused AI services through pooled purchasing",
+      "what_happened": "Inference Cooperative launched a cooperative model that pools member purchasing power to support AI services. Members pay dues on a sliding scale starting at 5 dollars a month and receive a 15 dollar monthly credit.",
+      "why_it_matters": "It allows users to access artificial intelligence services while choosing models based on values like privacy and renewable energy instead of relying on a single provider.",
+      "how_it_works": "Models run in encrypted enclaves to protect user data from being read by the service providers. Members also use a standard developer API with a sliding scale pricing structure.",
+      "real_use": "Users can access chat interfaces with web search and file upload capabilities or use developer application programming interfaces.",
+      "industry_impact": "This model introduces a cooperative ownership structure to artificial intelligence service delivery.",
+      "for_you": "You can join the cooperative to access chat tools and application programming interfaces while participating in governance decisions.",
+      "organisation": "Inference Cooperative",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "encrypted enclave",
+          "meaning": "A secure, isolated hardware-protected area in memory that keeps data safe from unauthorized access."
+        },
+        {
+          "term": "open-weights models",
+          "meaning": "Artificial intelligence models where the learned parameters are publicly available for use and study."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
     "checked_by": "",
     "corrections": 0,
     "articles": [
@@ -1629,7 +1650,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 7,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1648,7 +1669,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's…",
-        "popularity": 6
+        "popularity": 7
       }
     ]
   },
@@ -1660,7 +1681,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 18,
+    "popularity": 20,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1679,7 +1700,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reward models are essential for evaluating and aligning visual generative models, and their reliability is largely determined by the preference data used to train them. Human preference datasets are costly to collect and typically rely on post-hoc comparisons of sampled images, which provide limited supervision on specific failure modes. Meanwhile, recent methods that extract rubrics or synthesize negatives through natural language offer no direct check in the visual space. To address these limitations, we introduce Code2Pref, which uses visual code as an interface for constructing multimodal…",
-        "popularity": 18
+        "popularity": 20
       }
     ]
   },
@@ -1722,7 +1743,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 16,
     "section": "ai",
     "importance": 3,
     "relevance": 6,
@@ -1741,7 +1762,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Cross-architecture kernel migration requires both functional correctness and high performance. Adapting to architectural differences often involves repeated profiling, optimization, and validation on target hardware, a feedback-driven process we call Continuous Kernel Evolution. Autonomous coding agents offer a promising path to automating it. Continually refining optimization strategies from hardware feedback under time constraints is a hallmark of intelligence in coding agents, and with objectively measurable migration time, correctness, and speed, continuous kernel evolution provides a…",
-        "popularity": 15
+        "popularity": 16
       }
     ]
   },
@@ -1877,7 +1898,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1896,7 +1917,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Image models can now animate: they draw the frames of a motion on one sprite sheet, which is cut into frames and played as a GIF. Existing benchmarks, however, score single images, a few key states of a process, or continuous video, not whether such frames form the requested animation. We introduce GIFGen-Bench, to our knowledge the first benchmark built specifically for GIF generation with image models. Its 205 cases start from a text prompt, a still image, or an existing GIF, and its 19 dimensions cover motion control and temporal quality, storyboard and frame structure, reference adherence…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -2192,8 +2213,29 @@
     "importance": 7,
     "relevance": 6,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
+    "explanation": {
+      "headline": "Japan suspends online services after My Number Portal data breach",
+      "what_happened": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal. The incident potentially exposed personal information of about 300,000 people. Officials discovered the breach on December 19 after system errors led to an investigation and service suspension.",
+      "why_it_matters": "A major government portal leaked sensitive national ID numbers and personal data, forcing multiple critical public services offline.",
+      "how_it_works": "Unauthorized external access compromised the electronic application system and company establishment services. This allowed outside entities to read data from application forms submitted to local government and corporate services.",
+      "real_use": "Government agencies use this portal to process online passport applications, tax procedures, driver's license services, and corporate registrations.",
+      "industry_impact": "The massive data leak caused the government to take multiple public administrative services offline and warned citizens of phishing risks.",
+      "for_you": "You can study how security breaches happen in large public sector architectures and learn the importance of securing entry points in web applications.",
+      "organisation": "Digital Agency",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "phishing",
+          "meaning": "An attack where hackers send fraudulent messages to trick people into revealing sensitive information."
+        },
+        {
+          "term": "unauthorized access",
+          "meaning": "When a person or system gains entry to a computer network or database without permission."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
     "checked_by": "",
     "corrections": 0,
     "articles": [
@@ -2712,8 +2754,29 @@
     "importance": 7,
     "relevance": 6,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
+    "explanation": {
+      "headline": "HaloPSA tells self-hosted users to go offline due to zero-day attacks",
+      "what_happened": "Hackers are exploiting a critical security flaw in self-hosted HaloPSA platforms. The vendor is urging users to take their servers offline and apply the fix immediately.",
+      "why_it_matters": "An attacker can gain full control of the server without needing a password. This can expose sensitive customer data and allow hackers to attack downstream clients.",
+      "how_it_works": "The vulnerability allows attackers to bypass authentication on the server API. They can then execute remote code with high-level system privileges and create administrator keys.",
+      "real_use": "This platform is used by IT service providers for ticketing, billing, and managing client communications.",
+      "industry_impact": "Managed service providers face a high risk of downstream client compromises due to this flaw.",
+      "for_you": "As a computer engineering student, you should study how proper input validation and authentication checks prevent remote code execution flaws in web APIs.",
+      "organisation": "Halo",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Zero-day",
+          "meaning": "A software vulnerability that is exploited by attackers before the vendor knows about it or has a fix for it."
+        },
+        {
+          "term": "Remote code execution",
+          "meaning": "An attack that lets a hacker run malicious commands on a target computer over a network."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
     "checked_by": "",
     "corrections": 0,
     "articles": [
@@ -3381,8 +3444,29 @@
     "importance": 7,
     "relevance": 6,
     "score": 6.6,
-    "explanation": {},
-    "basis": "",
+    "explanation": {
+      "headline": "Springer Nature websites go offline for days following a cyberattack",
+      "what_happened": "Springer Nature websites like Nature and BioMed Central became unavailable for three days. The publisher detected a cyberattack on December 24th and proactively suspended some systems to investigate. The company stated that no customer data or research records appear to be impacted.",
+      "why_it_matters": "The outage blocks researchers from accessing thousands of widely cited peer-reviewed articles. It shows how cyberattacks can disrupt major academic publishing platforms.",
+      "how_it_works": "Publishers take systems offline during a cybersecurity incident to contain threats and secure their infrastructure. They then restore access gradually in phases after investigating the breach.",
+      "real_use": "This happens when digital publishing platforms face unauthorized access or security threats.",
+      "industry_impact": "Academic publishers face serious operational disruptions when cyberattacks force them to suspend online systems.",
+      "for_you": "As a computer engineering student, you can study how network security incidents are handled and why proactive system suspension is used during attacks.",
+      "organisation": "Springer Nature",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "cyberattack",
+          "meaning": "An unauthorized attempt to access, disrupt, or damage computer systems and networks."
+        },
+        {
+          "term": "peer-reviewed",
+          "meaning": "A process where academic research papers are checked by other experts in the same field before publication."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
     "checked_by": "",
     "corrections": 0,
     "articles": [

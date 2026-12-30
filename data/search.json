@@ -1,5 +1,33 @@
 [
   {
+    "id": "e5d2a404bcd1",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Cyberattacks on Indian banks and NBFCs surged 112% in 2026",
+    "organisation": "Ministry of Finance"
+  },
+  {
+    "id": "17406a87e524",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Indian startup funding remained flat at $12.9 billion in 2026 as AI overtook fintech",
+    "organisation": ""
+  },
+  {
+    "id": "77e69f6f349d",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "HyperCLOVA X OMNI multimodal model acts as an agent on real-world services",
+    "organisation": "NAVER"
+  },
+  {
+    "id": "810beeb1df49",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "SWE-Xplorer uses Iterative tree search to scale coding agents",
+    "organisation": ""
+  },
+  {
     "id": "8a09e8507d39",
     "day": "2026-12-30",
     "section": "security",
@@ -47,6 +75,13 @@
     "section": "developer",
     "headline": "Kubernetes v1.38 scales API server write throughput by cutting allocations",
     "organisation": "Kubernetes"
+  },
+  {
+    "id": "475de555e0a2",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Wyoming declares state of emergency after multiple cyberattacks affect government systems",
+    "organisation": "Wyoming"
   },
   {
     "id": "a9f69b5916bc",
@@ -105,6 +140,13 @@
     "organisation": "GitHub"
   },
   {
+    "id": "2b9c6320743e",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Windows 3.1 ported to WebAssembly without using an emulator or virtual machine",
+    "organisation": ""
+  },
+  {
     "id": "87e5c0a51234",
     "day": "2026-12-30",
     "section": "security",
@@ -117,6 +159,13 @@
     "section": "ai",
     "headline": "Kanti Tiny is an open-source neural TTS model for small microcontrollers",
     "organisation": ""
+  },
+  {
+    "id": "ac766e18d21e",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "PhysicsWallah buys major stake in SmartSchool Education",
+    "organisation": "PhysicsWallah"
   },
   {
     "id": "aaf4616a10f2",
@@ -175,6 +224,20 @@
     "organisation": "OpenUncensored"
   },
   {
+    "id": "5ed8a9479dcd",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Inference cooperative offers privacy-focused AI services through pooled purchasing",
+    "organisation": "Inference Cooperative"
+  },
+  {
+    "id": "fb7fee19c132",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Japan suspends online services after My Number Portal data breach",
+    "organisation": "Digital Agency"
+  },
+  {
     "id": "b04f35e8d56b",
     "day": "2026-12-29",
     "section": "business",
@@ -201,6 +264,13 @@
     "section": "business",
     "headline": "Tech experts share lessons on how AI startups can survive big labs",
     "organisation": "OpenAI"
+  },
+  {
+    "id": "e7917c8d8b0e",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "HaloPSA tells self-hosted users to go offline due to zero-day attacks",
+    "organisation": "Halo"
   },
   {
     "id": "78c7e71311c1",
@@ -236,6 +306,13 @@
     "section": "developer",
     "headline": "GitHub rebuilt its internal DNS architecture using PowerDNS and Excelsior",
     "organisation": "GitHub"
+  },
+  {
+    "id": "2b67eb4e3fcd",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Springer Nature websites go offline for days following a cyberattack",
+    "organisation": "Springer Nature"
   },
   {
     "id": "9a65998e9f35",
