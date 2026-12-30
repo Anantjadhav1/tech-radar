@@ -5,12 +5,12 @@
     {
       "id": "012fdef86b5d",
       "first_seen": "2026-12-29T21:37:15.664902+00:00",
-      "headline": "A 26-year-old glibc bug that gives you root without a password",
-      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
-      "date": "2026-12-29T20:01:30+00:00",
-      "date_kind": "listed",
+      "headline": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "date": "2026-12-30T12:51:52+00:00",
+      "date_kind": "published",
       "support": "single",
-      "popularity": 1126,
+      "popularity": 1348,
       "section": "security",
       "importance": 8,
       "relevance": 9,
@@ -52,7 +52,18 @@
           "date": "2026-12-29T20:01:30+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 1126
+          "popularity": 1348
+        },
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+          "date": "2026-12-30T12:51:52+00:00",
+          "date_kind": "published",
+          "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+          "popularity": 0
         }
       ]
     },
@@ -64,7 +75,7 @@
       "date": "2026-12-29T20:17:47+00:00",
       "date_kind": "listed",
       "support": "single",
-      "popularity": 246,
+      "popularity": 276,
       "section": "security",
       "importance": 7,
       "relevance": 8,
@@ -104,7 +115,7 @@
           "date": "2026-12-29T20:17:47+00:00",
           "date_kind": "listed",
           "summary": "",
-          "popularity": 246
+          "popularity": 276
         }
       ]
     },
@@ -765,7 +776,7 @@
           "resources": []
         },
         "basis": "article",
-        "checked_by": "",
+        "checked_by": "gemini-3.5-flash",
         "corrections": 0,
         "articles": [
           {
@@ -1100,6 +1111,69 @@
     ],
     "security": [
       {
+        "id": "87e5c0a51234",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "date": "2026-12-29T15:00:16+00:00",
+        "date_kind": "published",
+        "support": "multiple",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 8,
+        "score": 7.9,
+        "explanation": {
+          "headline": "Google confirms hackers stole code for Gemini 4 AI models",
+          "what_happened": "Hackers breached a cloud testing environment at Google and stole code from two artificial intelligence models. The cyberattack happened on December 24 and 25 using an employee credential.",
+          "why_it_matters": "This incident shows that major technology companies face serious risks of intellectual property theft targeting their core artificial intelligence assets.",
+          "how_it_works": "A threat actor exploits a security flaw in user login details to enter an isolated cloud testing network. Once inside, the attacker copies source files related to specific software builds without altering the original systems.",
+          "real_use": "This code theft relates to publicly available artificial intelligence models named Gemini 4 Hydrogen and Gemini 4 Carbon.",
+          "industry_impact": "The breach highlights a growing trend of cyberattacks aiming to steal or replicate artificial intelligence models across the technology sector.",
+          "for_you": "You can read security frameworks like Google's Secure AI Framework to understand how companies protect their systems.",
+          "organisation": "Google",
+          "event_date": "2026-12-25",
+          "terms": [
+            {
+              "term": "artificial intelligence",
+              "meaning": "Computer systems designed to perform tasks that typically require human intelligence."
+            },
+            {
+              "term": "vulnerability",
+              "meaning": "A security flaw in a system that an attacker can exploit to gain unauthorized access."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+            "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+            "date": "2026-12-29T15:00:16+00:00",
+            "date_kind": "published",
+            "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+            "popularity": 0
+          },
+          {
+            "source_id": "the-verge",
+            "source_name": "The Verge",
+            "trust": "media",
+            "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+            "date": "2026-12-30T14:28:47+00:00",
+            "date_kind": "published",
+            "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+            "popularity": 0
+          }
+        ]
+      },
+      {
         "id": "8a09e8507d39",
         "first_seen": "2026-12-29T21:37:15.664902+00:00",
         "headline": "PaperCut patches seven flaws exploited in zero-day attacks",
@@ -1147,58 +1221,6 @@
             "date": "2026-12-29T20:36:45+00:00",
             "date_kind": "published",
             "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
-            "popularity": 0
-          }
-        ]
-      },
-      {
-        "id": "87e5c0a51234",
-        "first_seen": "2026-12-29T21:37:15.664902+00:00",
-        "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
-        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-        "date": "2026-12-29T15:00:16+00:00",
-        "date_kind": "published",
-        "support": "single",
-        "popularity": 0,
-        "section": "security",
-        "importance": 7,
-        "relevance": 8,
-        "score": 7.4,
-        "explanation": {
-          "headline": "Google confirms hackers stole code for Gemini 4 AI models",
-          "what_happened": "Hackers breached a cloud testing environment at Google and stole code from two artificial intelligence models. The cyberattack happened on December 24 and 25 using an employee credential.",
-          "why_it_matters": "This incident shows that major technology companies face serious risks of intellectual property theft targeting their core artificial intelligence assets.",
-          "how_it_works": "A threat actor exploits a security flaw in user login details to enter an isolated cloud testing network. Once inside, the attacker copies source files related to specific software builds without altering the original systems.",
-          "real_use": "This code theft relates to publicly available artificial intelligence models named Gemini 4 Hydrogen and Gemini 4 Carbon.",
-          "industry_impact": "The breach highlights a growing trend of cyberattacks aiming to steal or replicate artificial intelligence models across the technology sector.",
-          "for_you": "You can read security frameworks like Google's Secure AI Framework to understand how companies protect their systems.",
-          "organisation": "Google",
-          "event_date": "2026-12-25",
-          "terms": [
-            {
-              "term": "artificial intelligence",
-              "meaning": "Computer systems designed to perform tasks that typically require human intelligence."
-            },
-            {
-              "term": "vulnerability",
-              "meaning": "A security flaw in a system that an attacker can exploit to gain unauthorized access."
-            }
-          ],
-          "resources": []
-        },
-        "basis": "article",
-        "checked_by": "gemini-3.8-flash",
-        "corrections": 0,
-        "articles": [
-          {
-            "source_id": "bleeping-computer",
-            "source_name": "BleepingComputer",
-            "trust": "media",
-            "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
-            "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
-            "date": "2026-12-29T15:00:16+00:00",
-            "date_kind": "published",
-            "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
             "popularity": 0
           }
         ]

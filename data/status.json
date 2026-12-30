@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-30T09:56:07.468753+00:00",
+  "finished": "2026-12-30T18:07:55.510288+00:00",
   "window_hours": 24,
-  "recent_articles": 155,
-  "new_stories": 52,
+  "recent_articles": 141,
+  "new_stories": 49,
   "projects": {
     "ok": true,
     "error": "",
@@ -23,7 +23,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 2
+      "recent": 0
     },
     {
       "id": "deepmind",
@@ -95,7 +95,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 1
+      "recent": 0
     },
     {
       "id": "techcrunch",
@@ -111,7 +111,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 10
+      "recent": 8
     },
     {
       "id": "ars-technica",
@@ -127,7 +127,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 2
+      "recent": 3
     },
     {
       "id": "ieee-spectrum",
@@ -135,7 +135,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 2
+      "recent": 3
     },
     {
       "id": "bleeping-computer",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 16
+      "recent": 14
     },
     {
       "id": "yourstory",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 6
+      "recent": 11
     },
     {
       "id": "entrackr",
@@ -167,15 +167,15 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 9
+      "recent": 8
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 51,
-      "recent": 33
+      "found": 54,
+      "recent": 20
     },
     {
       "id": "hf-papers",

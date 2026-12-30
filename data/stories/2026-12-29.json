@@ -297,6 +297,17 @@
         "date_kind": "published",
         "summary": "The Bengaluru-based startup, which raised $3 million and counted Ashok Leyland among its partners, struggled to commercialise its autonomous driving technology.",
         "popularity": 0
+      },
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Self-driving tech startup Minus Zero to shut down after five years",
+        "url": "https://entrackr.com/snippets/self-driving-tech-startup-minus-zero-to-shut-down-after-five-years-12964292",
+        "date": "2026-12-30T10:25:13+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru-based autonomous driving startup Minus Zero is shutting down its operations after five years. Co-founder and CEO Gagandeep Reehal announced the decision in a blog post on Tuesday, citing challenges in building a commercially viable business around the company's technology. “Demonstrating the technology was not the same as building a sustainable business around it,” Reehal wrote. Founded by Reehal and Gursimran Kalra, Minus Zero raised around $3 million in funding and built a team of 20 people. It raised $1.7 million in a seed round led by Chiratae Ventures in 2022. The startup…",
+        "popularity": 0
       }
     ]
   },
@@ -344,9 +355,26 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Anthropic removes hidden device scanner from Claude Desktop app",
+      "what_happened": "Anthropic removed a module named Umber Finch from the Claude Desktop app. The module ran native system queries and gathered data about user devices without clear notice. Anthropic stated that the module was part of a fraud prevention test.",
+      "why_it_matters": "The feature caused backlash because it silently collected hardware and user activity details from users' computers. Users and developers criticized the undisclosed inspection as invasive.",
+      "how_it_works": "The module executed native system queries to inspect hardware specifications and security software on the host machine. It compiled this collected data into a large report containing multiple data fields.",
+      "real_use": "This code was used as a fraud prevention test to detect fake accounts and account abuse on the desktop platform.",
+      "industry_impact": "This event highlights the risks and user backlash companies face when deploying hidden diagnostic tools without clear notice.",
+      "for_you": "You can update to the latest version of the Claude Desktop app to remove the inactive code from your system.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Native system queries",
+          "meaning": "Commands sent directly to the operating system to retrieve hardware and software information."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1471,7 +1499,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1650,7 +1678,7 @@
     "date": "2026-12-29T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 8,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1669,7 +1697,7 @@
         "date": "2026-12-29T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present OMNIVIA, the first open-source Russian omni-modal system for real-time full-duplex dialogue. The system is built on a tandem architecture combining an external language model, Thinker, with a 3B-parameter full-duplex speech model, Talker. While Thinker prepares a response, analyzes a video stream, or invokes external tools, Talker continues interacting with the user. Talker can simultaneously listen and speak, sustain the conversation with short backchannels, and react to interruptions with an 80 ms control step. This tandem architecture makes it possible to expand the assistant's…",
-        "popularity": 7
+        "popularity": 8
       }
     ]
   },

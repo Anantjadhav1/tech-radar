@@ -1,10 +1,73 @@
 [
   {
+    "id": "43b9adbb118a",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "GitHub Blog reviews top AI coding agents and Git stories",
+    "organisation": "GitHub"
+  },
+  {
+    "id": "2e63cefffa7f",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Leaders from Hexalog and Xane AI discuss guardrails for agentic AI",
+    "organisation": "Hexalog"
+  },
+  {
+    "id": "e0005e6fa1ea",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Nvidia shifts from backing neoclouds to renting compute directly to customers",
+    "organisation": "Nvidia"
+  },
+  {
+    "id": "012fdef86b5d",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "A 26-year-old glibc bug lets users get root access without a password",
+    "organisation": "Wakefield"
+  },
+  {
+    "id": "d4fb97fe2fe2",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Sumitomo Mitsui Banking Corporation to buy 62 percent stake in YES Bank for 7.5 billion dollars",
+    "organisation": "Sumitomo Mitsui Banking Corporation"
+  },
+  {
+    "id": "7607bfc0854f",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Indian startup funding reached $11.1 billion in 2026, driven by artificial intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "9b2beba68ea0",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "Neural implant trainer Nicholas Card teaches algorithms to translate brain signals into speech",
+    "organisation": "University of California, Davis"
+  },
+  {
+    "id": "9cf0886d4810",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "MIT Technology Review announces 10 breakthrough technologies for 2027",
+    "organisation": "MIT Technology Review"
+  },
+  {
     "id": "e5d2a404bcd1",
     "day": "2026-12-30",
     "section": "business",
     "headline": "Cyberattacks on Indian banks and NBFCs surged 112% in 2026",
     "organisation": "Ministry of Finance"
+  },
+  {
+    "id": "c0fcd7263519",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Researchers built Unute, a fast and formally verified Wasm compiler",
+    "organisation": ""
   },
   {
     "id": "17406a87e524",
@@ -47,13 +110,6 @@
     "section": "inventions",
     "headline": "XPeng CEO says humanoid robots could make more profit than its cars",
     "organisation": "XPeng"
-  },
-  {
-    "id": "012fdef86b5d",
-    "day": "2026-12-30",
-    "section": "security",
-    "headline": "A 26-year-old glibc bug lets users get root access without a password",
-    "organisation": "Wakefield"
   },
   {
     "id": "75d8494a1be5",
@@ -166,6 +222,13 @@
     "section": "business",
     "headline": "PhysicsWallah buys major stake in SmartSchool Education",
     "organisation": "PhysicsWallah"
+  },
+  {
+    "id": "b7b0080ce1f3",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Anthropic removes hidden device scanner from Claude Desktop app",
+    "organisation": "Anthropic"
   },
   {
     "id": "aaf4616a10f2",
