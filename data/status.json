@@ -1,8 +1,8 @@
 {
-  "finished": "2026-12-30T18:07:55.510288+00:00",
+  "finished": "2026-12-31T00:08:31.953556+00:00",
   "window_hours": 24,
-  "recent_articles": 141,
-  "new_stories": 49,
+  "recent_articles": 123,
+  "new_stories": 21,
   "projects": {
     "ok": true,
     "error": "",
@@ -87,7 +87,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 1
+      "recent": 0
     },
     {
       "id": "cisa",
@@ -95,7 +95,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 0
+      "recent": 1
     },
     {
       "id": "techcrunch",
@@ -103,7 +103,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 9
+      "recent": 6
     },
     {
       "id": "the-verge",
@@ -135,7 +135,7 @@
       "ok": true,
       "error": "",
       "found": 30,
-      "recent": 3
+      "recent": 2
     },
     {
       "id": "bleeping-computer",
@@ -143,7 +143,7 @@
       "ok": true,
       "error": "",
       "found": 15,
-      "recent": 9
+      "recent": 8
     },
     {
       "id": "inc42",
@@ -174,7 +174,7 @@
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 54,
+      "found": 44,
       "recent": 20
     },
     {
@@ -183,7 +183,7 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 50
+      "recent": 37
     }
   ]
 }

@@ -1,5 +1,26 @@
 [
   {
+    "id": "e28f322b229d",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "NSA confirms that AI discoveries put cryptographic algorithms at risk",
+    "organisation": "NSA"
+  },
+  {
+    "id": "5e0fe9018121",
+    "day": "2026-12-31",
+    "section": "inventions",
+    "headline": "Engineering Milestones planned for 2027 include fusion reactors and chip manufacturing",
+    "organisation": "IEEE Spectrum"
+  },
+  {
+    "id": "4ab23487c2ed",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "CISA adds 8 new Security flaws to its active exploitation list",
+    "organisation": "CISA"
+  },
+  {
     "id": "43b9adbb118a",
     "day": "2026-12-30",
     "section": "developer",
@@ -40,6 +61,13 @@
     "section": "business",
     "headline": "Indian startup funding reached $11.1 billion in 2026, driven by artificial intelligence",
     "organisation": ""
+  },
+  {
+    "id": "243f2c702254",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Dixon Technologies ends joint venture with HKC Overseas to manufacture independently",
+    "organisation": "Dixon Technologies"
   },
   {
     "id": "9b2beba68ea0",
@@ -119,6 +147,13 @@
     "organisation": "ByteDance"
   },
   {
+    "id": "b5065de4e85c",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Troomi parent portal flaws let anyone view and control children devices",
+    "organisation": "Troomi Wireless"
+  },
+  {
     "id": "51175a13a40a",
     "day": "2026-12-30",
     "section": "developer",
@@ -131,6 +166,13 @@
     "section": "developer",
     "headline": "Kubernetes v1.38 scales API server write throughput by cutting allocations",
     "organisation": "Kubernetes"
+  },
+  {
+    "id": "47e98f413af6",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Researchers create first simultaneous file collisions for MD5 and SHA-1",
+    "organisation": ""
   },
   {
     "id": "475de555e0a2",

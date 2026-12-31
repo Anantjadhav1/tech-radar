@@ -1,5 +1,24 @@
 [
   {
+    "started": "2026-12-31T00:08:31.953556+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 21,
+    "ranked": 21,
+    "explained": 6,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 36,
+      "gemini-3.5-flash": 1,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 84,
+    "ok": true
+  },
+  {
     "started": "2026-12-30T18:07:55.510288+00:00",
     "problems": [],
     "sources_ok": 22,

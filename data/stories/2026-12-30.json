@@ -100,7 +100,7 @@
     "date": "2026-12-30T16:50:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 311,
+    "popularity": 850,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -119,7 +119,7 @@
         "date": "2026-12-30T16:50:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 311
+        "popularity": 850
       }
     ]
   },
@@ -162,7 +162,7 @@
     "date": "2026-12-30T16:38:29+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 157,
+    "popularity": 659,
     "section": "ai",
     "importance": 4,
     "relevance": 8,
@@ -181,7 +181,7 @@
         "date": "2026-12-30T16:38:29+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 157
+        "popularity": 659
       }
     ]
   },
@@ -493,7 +493,7 @@
     "date": "2026-12-30T14:15:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 261,
+    "popularity": 515,
     "section": "business",
     "importance": 5,
     "relevance": 4,
@@ -512,7 +512,7 @@
         "date": "2026-12-30T14:15:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 261
+        "popularity": 515
       }
     ]
   },
@@ -617,7 +617,7 @@
     "date": "2026-12-30T13:37:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 121,
+    "popularity": 170,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -636,7 +636,7 @@
         "date": "2026-12-30T13:37:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 121
+        "popularity": 170
       }
     ]
   },
@@ -909,12 +909,12 @@
     "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
     "date": "2026-12-30T12:00:04+00:00",
     "date_kind": "published",
-    "support": "single",
+    "support": "multiple",
     "popularity": 0,
     "section": "business",
     "importance": 4,
     "relevance": 3,
-    "score": 3.6,
+    "score": 4.1,
     "explanation": {},
     "basis": "",
     "checked_by": "",
@@ -929,6 +929,17 @@
         "date": "2026-12-30T12:00:04+00:00",
         "date_kind": "published",
         "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+        "popularity": 0
+      },
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Trump signs ban on prediction market gambling involving war and death",
+        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+        "date": "2026-12-30T18:25:25+00:00",
+        "date_kind": "published",
+        "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
         "popularity": 0
       }
     ]
@@ -1185,9 +1196,30 @@
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Dixon Technologies ends joint venture with HKC Overseas to manufacture independently",
+      "what_happened": "Dixon Technologies called off its proposed joint venture with China's HKC Overseas. The company will now pursue its display module manufacturing business independently through its subsidiary, Dixon Display Technologies Private Limited. The two firms terminated their agreement because outstanding conditions were unlikely to be met by the December 31, 2026 deadline.",
+      "why_it_matters": "Dixon will now bear the entire capital expenditure for the business on its own. However, the revised ownership structure gives the company greater flexibility to work with global brands.",
+      "how_it_works": "Display module manufacturing involves producing components like liquid crystal modules and thin-film transistor liquid crystal display modules for electronic devices. Backward integration allows a manufacturing company to expand its operations into producing its own components rather than relying solely on assembly.",
+      "real_use": "This manufacturing setup is used to assemble end products such as smartphones, televisions, monitors, and automotive displays.",
+      "industry_impact": "The termination marks a shift in how Dixon expands beyond electronics assembly into component manufacturing.",
+      "for_you": "As a computer engineering student, you can watch how Indian electronics manufacturing firms build local component supply chains and handle regulatory approvals.",
+      "organisation": "Dixon Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Joint venture",
+          "meaning": "A business arrangement where two or more parties agree to pool their resources for the purpose of accomplishing a specific task."
+        },
+        {
+          "term": "Backward integration",
+          "meaning": "A business strategy where a company expands its role to fulfill tasks previously completed by businesses up the supply chain."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1242,7 +1274,7 @@
     "date": "2026-12-30T10:37:45+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 292,
+    "popularity": 365,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -1261,7 +1293,7 @@
         "date": "2026-12-30T10:37:45+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 292
+        "popularity": 365
       }
     ]
   },
@@ -1436,7 +1468,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1553,7 +1585,7 @@
     "date": "2026-12-30T07:55:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 173,
+    "popularity": 197,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -1596,7 +1628,7 @@
         "date": "2026-12-30T07:55:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 173
+        "popularity": 197
       }
     ]
   },
@@ -1650,7 +1682,7 @@
     "date": "2026-12-30T06:35:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 261,
+    "popularity": 313,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -1669,7 +1701,7 @@
         "date": "2026-12-30T06:35:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 261
+        "popularity": 313
       }
     ]
   },
@@ -1826,7 +1858,7 @@
     "date": "2026-12-30T05:06:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 115,
     "section": "other",
     "importance": 3,
     "relevance": 4,
@@ -1845,7 +1877,7 @@
         "date": "2026-12-30T05:06:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 110
+        "popularity": 115
       }
     ]
   },
@@ -1972,7 +2004,7 @@
     "date": "2026-12-30T04:39:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1194,
+    "popularity": 1356,
     "section": "ai",
     "importance": 6,
     "relevance": 6,
@@ -1991,7 +2023,7 @@
         "date": "2026-12-30T04:39:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1194
+        "popularity": 1356
       }
     ]
   },
@@ -2158,7 +2190,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2177,7 +2209,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to…",
-        "popularity": 7
+        "popularity": 9
       }
     ]
   },
@@ -2189,7 +2221,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2208,7 +2240,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative background dilution from many ordinary distractors outweighing the worst rival; once a distractor leads,…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -2261,7 +2293,7 @@
       "what_happened": "Researchers presented HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It accepts text, images, video, and audio inputs and replies with text and tool calls.",
       "why_it_matters": "It achieves high performance on tasks while keeping the cost low at 0.46 US cents per task. It also improves policy adherence by building control into the running system.",
       "how_it_works": "The model uses an efficient mixture-of-experts architecture, which routes tasks to subsets of neural network parameters instead of activating the entire network. A vision-based mode allows it to process interface inputs directly. A compact edge version handles spatial and embodied perception on smaller devices.",
-      "real_use": "It is used in NAVER services and across businesses of NAVER CLOUD for tasks like long-video summarization and multi-drone search.",
+      "real_use": "It can be applied to tasks like long-video summarization and multi-drone search, and will be available in NAVER services and across businesses of NAVER CLOUD.",
       "industry_impact": "It demonstrates how multimodal models can operate cost-effectively as reliable agents on live websites and services.",
       "for_you": "You can read the research paper to understand its architecture and training optimizations.",
       "organisation": "NAVER",
@@ -2283,8 +2315,8 @@
       ]
     },
     "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hf-papers",
@@ -2431,7 +2463,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 19,
+    "popularity": 20,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2450,7 +2482,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes…",
-        "popularity": 19
+        "popularity": 20
       }
     ]
   },
@@ -2462,7 +2494,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2481,7 +2513,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -2493,7 +2525,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 5,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2512,7 +2544,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to…",
-        "popularity": 3
+        "popularity": 5
       }
     ]
   },
@@ -2524,7 +2556,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2555,7 +2587,7 @@
       ]
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2567,7 +2599,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -2579,7 +2611,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 83,
+    "popularity": 86,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2598,7 +2630,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated…",
-        "popularity": 83
+        "popularity": 86
       }
     ]
   },
@@ -2641,7 +2673,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 16,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2660,7 +2692,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV,…",
-        "popularity": 15
+        "popularity": 16
       }
     ]
   },
@@ -2672,7 +2704,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 12,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2691,7 +2723,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on…",
-        "popularity": 11
+        "popularity": 12
       }
     ]
   },
@@ -2765,7 +2797,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 33,
+    "popularity": 34,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2784,7 +2816,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the…",
-        "popularity": 33
+        "popularity": 34
       }
     ]
   },
@@ -2889,7 +2921,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 86,
+    "popularity": 88,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2908,7 +2940,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech…",
-        "popularity": 86
+        "popularity": 88
       }
     ]
   },
@@ -2920,7 +2952,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 23,
+    "popularity": 25,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2939,7 +2971,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video…",
-        "popularity": 23
+        "popularity": 25
       }
     ]
   },
@@ -2951,7 +2983,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 44,
+    "popularity": 45,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2970,7 +3002,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on…",
-        "popularity": 44
+        "popularity": 45
       }
     ]
   },
@@ -3137,7 +3169,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 10,
+    "popularity": 12,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -3156,7 +3188,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video character replacement swaps people in a source video for reference identities while preserving motion, lighting, bystanders, and lip sync. Existing methods typically operate on short clips of 5-10 s and struggle to scale due to costly bidirectional attention, scarce paired long-video training data, and exposure bias in autoregressive generation. To address these challenges, we present DaCapo, an end-to-end, mask-free, and pose-free framework built around sparse anchoring and streaming synthesis, achieving minute-scale replacement from short-clip training. Within a single DiT adapted by…",
-        "popularity": 10
+        "popularity": 12
       }
     ]
   },
@@ -3859,9 +3891,30 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Troomi parent portal flaws let anyone view and control children devices",
+      "what_happened": "A researcher found critical security bugs in the backend application programming interface of Troomi Wireless. The company sells phones for children using a custom operating system. Anyone could access personal data, view call logs, and change settings for any user without permission.",
+      "why_it_matters": "The platform claims to offer military-grade security to protect children and private data. Instead, weak checks allowed strangers to steal personal details, take over accounts, and push malware to all devices.",
+      "how_it_works": "The backend failed to check if the user making a request actually owned the requested resource or device. Attackers could guess sequential device identifiers and sequential user IDs to access private data across all accounts. Furthermore, update endpoints accepted arbitrary field changes without proper server-side validation, allowing low-level users to escalate privileges to admin.",
+      "real_use": "This backend architecture is used in parental control platforms and child-focused mobile device management systems. If security checks are missing, it puts private family data and children at serious risk.",
+      "industry_impact": "This event shows that companies marketing high security must implement rigorous access controls and proper API validation.",
+      "for_you": "As a computer engineering student, you can study this case to understand why server-side authorization checks are crucial for every endpoint. Always ensure your code verifies user ownership before returning sensitive data.",
+      "organisation": "Troomi Wireless",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "BOLA",
+          "meaning": "Broken Object Level Authorization occurs when an application fails to check if the logged-in user has permission to access a specific resource requested through an identifier."
+        },
+        {
+          "term": "API",
+          "meaning": "An application programming interface is a set of rules that allows different software programs to communicate with each other."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -4120,9 +4173,32 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Researchers create first simultaneous file collisions for MD5 and SHA-1",
+      "what_happened": "Researchers created message pairs that collide simultaneously under MD5 and SHA-1 or MD5 and SHA-0. They also produced the first demonstrated identical-suffix collisions for MD5.",
+      "why_it_matters": "Older security protocols combined multiple hash functions to stay safe if one function failed. This research shows that attackers can defeat such combinations.",
+      "how_it_works": "A hash function is an algorithm that turns data into a fixed-size string of numbers. A collision happens when two different inputs produce the same output hash. The researchers started with a known SHA-1 collision and used identical byte blocks to keep the SHA states equal. They then used a SAT solver, which is a tool that solves Boolean satisfiability problems, to cancel out the MD5 state differences step by step.",
+      "real_use": "This method can be used to generate valid colliding PDF documents from scratch or create multicollisions.",
+      "industry_impact": "It proves that combining vulnerable hash functions like MD5 and SHA-1 does not provide the expected security.",
+      "for_you": "You can examine the repository code to understand how cryptographic hash collisions and SAT solvers work in practice.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Hash function",
+          "meaning": "An algorithm that maps data of arbitrary size to a fixed-size bit string."
+        },
+        {
+          "term": "Collision",
+          "meaning": "An event where two different inputs produce the same hash output."
+        }
+      ],
+      "resources": [
+        "https://github.com/kpdyer/dualcoll"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -5049,7 +5125,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -5404,7 +5480,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {

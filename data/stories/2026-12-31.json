@@ -1,0 +1,716 @@
+[
+  {
+    "id": "70e73d061da6",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "The EPA won’t pull the plug on its online archive just yet",
+    "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+    "date": "2026-12-30T22:59:07+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "The EPA won’t pull the plug on its online archive just yet",
+        "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
+        "date": "2026-12-30T22:59:07+00:00",
+        "date_kind": "published",
+        "summary": "After initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says it's going to keep the repository of tens of thousands of historical records alive for now. Dozens of health and environmental groups opposed plans to retire the archive, which scientists and advocates rely on […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1c82633517ee",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "NIST – Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "date": "2026-12-30T22:47:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 159,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "date": "2026-12-30T22:47:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 159
+      }
+    ]
+  },
+  {
+    "id": "e28f322b229d",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "date": "2026-12-30T22:47:28+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "NSA confirms that AI discoveries put cryptographic algorithms at risk",
+      "what_happened": "Five US federal agencies issued a warning that mathematical discoveries by AI labs put some encryption algorithms at risk. They called for an accelerated transition to new cryptography standards.",
+      "why_it_matters": "The affected algorithms secure web traffic, software, and remote logins. If attackers exploit these weaknesses, they could decrypt private communications or forge digital signatures.",
+      "how_it_works": "Public-key cryptography uses mathematically related public and private keys that are hard to reverse without the private key. New mathematical findings make it easier to reverse this process and recover private keys.",
+      "real_use": "This technology is used to secure web traffic and remote logins.",
+      "industry_impact": "Organizations must move quickly to replace vulnerable encryption algorithms with post-quantum cryptography.",
+      "for_you": "As a computer engineering student, you should learn about post-quantum cryptography and how public-key algorithms work.",
+      "organisation": "NSA",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "public-key cryptography",
+          "meaning": "A cryptographic system that uses pairs of keys: public keys which may be widely distributed, and private keys which are kept secret."
+        },
+        {
+          "term": "post-quantum cryptography",
+          "meaning": "Cryptographic algorithms that are secure against attack by a quantum computer."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "date": "2026-12-30T22:47:28+00:00",
+        "date_kind": "published",
+        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0359b99218ff",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "date": "2026-12-30T22:10:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 116,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "date": "2026-12-30T22:10:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 116
+      }
+    ]
+  },
+  {
+    "id": "4b65a359c491",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+    "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+    "date": "2026-12-30T21:07:58+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+        "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+        "date": "2026-12-30T21:07:58+00:00",
+        "date_kind": "published",
+        "summary": "\"Dozens of people spontaneously combust each year; it's just not widely reported.\"",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2d50fc0100cd",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "The Trump Administration doesn't have a science policy; it has four",
+    "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+    "date": "2026-12-30T20:12:33+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "The Trump Administration doesn't have a science policy; it has four",
+        "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+        "date": "2026-12-30T20:12:33+00:00",
+        "date_kind": "published",
+        "summary": "The administration's approach to science is even more confused than it needs to be.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c7c75d0ad02d",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "date": "2026-12-30T20:12:23+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 275,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "RSS is the best social media network/platform/protocol, here's why",
+        "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+        "date": "2026-12-30T20:12:23+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 275
+      }
+    ]
+  },
+  {
+    "id": "e3fc67611c48",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+    "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+    "date": "2026-12-30T20:08:18+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+        "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+        "date": "2026-12-30T20:08:18+00:00",
+        "date_kind": "published",
+        "summary": "The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7bc3e085cea8",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Is Kalshi stacked against the little guy?",
+    "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+    "date": "2026-12-30T18:49:46+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Is Kalshi stacked against the little guy?",
+        "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+        "date": "2026-12-30T18:49:46+00:00",
+        "date_kind": "published",
+        "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4d1b133d2566",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Hollowing out the entirety of society and economy",
+    "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
+    "date": "2026-12-30T18:10:57+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 110,
+    "section": "other",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Hollowing out the entirety of society and economy",
+        "url": "https://hidde.blog/links/hollowing-out-the-entirety-of-society-and-economy/",
+        "date": "2026-12-30T18:10:57+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 110
+      }
+    ]
+  },
+  {
+    "id": "4ca3181cd777",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "date": "2026-12-30T18:09:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 416,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "SpaceX used Anthropic AI to train Grok",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "date": "2026-12-30T18:09:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 416
+      }
+    ]
+  },
+  {
+    "id": "81acb73efc3e",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "date": "2026-12-30T17:52:33+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 244,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+        "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+        "date": "2026-12-30T17:52:33+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 244
+      }
+    ]
+  },
+  {
+    "id": "f7935c6fd86d",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Withings' reverses banning GrapheneOS after pressure",
+    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "date": "2026-12-30T17:30:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 216,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Withings' reverses banning GrapheneOS after pressure",
+        "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+        "date": "2026-12-30T17:30:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 216
+      }
+    ]
+  },
+  {
+    "id": "4f8d70dc8e32",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c/",
+    "date": "2026-12-30T17:21:28+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 285,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Down the USB-C rabbit hole",
+        "url": "https://chuck.is/usb-c/",
+        "date": "2026-12-30T17:21:28+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 285
+      }
+    ]
+  },
+  {
+    "id": "38e2de48d213",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "date": "2026-12-30T16:34:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 359,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "date": "2026-12-30T16:34:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 359
+      }
+    ]
+  },
+  {
+    "id": "5e0fe9018121",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "11 Engineering Milestones to Expect in 2027",
+    "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "date": "2026-12-30T15:00:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 5,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Engineering Milestones planned for 2027 include fusion reactors and chip manufacturing",
+      "what_happened": "IEEE Spectrum published an outlook detailing 11 engineering milestones expected in 2027. These include new fusion reactors, spacecraft missions, and cooling technologies.",
+      "why_it_matters": "These upcoming engineering projects represent major advances in energy, computing, and space exploration that will shape global technology infrastructure.",
+      "how_it_works": "Tokamak reactors use powerful magnets to confine plasma in a doughnut shape to mimic solar nuclear fusion. Piezoelectric materials change shape when an electrical charge is applied, which allows solid-state chips to move air and cool electronic devices.",
+      "real_use": "These technologies will be applied in clean energy generation, electric vehicles, smartphone cooling, and space missions.",
+      "industry_impact": "Several new entities and startups are entering traditional heavy industries like semiconductor manufacturing and automotive production.",
+      "for_you": "You can follow these industry roadmaps to identify emerging skill demands in areas like fusion energy, robotics, and advanced semiconductor packaging.",
+      "organisation": "IEEE Spectrum",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Tokamak",
+          "meaning": "A doughnut-shaped reactor that uses powerful magnets to confine plasma for nuclear fusion."
+        },
+        {
+          "term": "Piezoelectric",
+          "meaning": "A material that changes shape when an electrical charge is applied to it."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "11 Engineering Milestones to Expect in 2027",
+        "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+        "date": "2026-12-30T15:00:03+00:00",
+        "date_kind": "published",
+        "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b9d25f6d022c",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Debunking the cats vs. snakes response time myth",
+    "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+    "date": "2026-12-30T14:28:52+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Debunking the cats vs. snakes response time myth",
+        "url": "https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/",
+        "date": "2026-12-30T14:28:52+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
+      }
+    ]
+  },
+  {
+    "id": "4ab23487c2ed",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-30T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.5,
+    "explanation": {
+      "headline": "CISA adds 8 new Security flaws to its active exploitation list",
+      "what_happened": "CISA has added 8 new security flaws to its Known Exploited Vulnerabilities Catalog. These flaws come from products like Trellix HX Console, PaperCut, and Broadcom VMware vCenter.",
+      "why_it_matters": "These flaws pose serious risks to federal systems because malicious actors actively use them for cyber attacks. Federal agencies must quickly fix these high-risk security issues.",
+      "how_it_works": "A vulnerability is a weakness in software that an attacker can exploit to bypass security controls or run unauthorized commands. Under Binding Operational Directive 26-04, agencies must prioritize fixing vulnerabilities that give attackers total control of publicly exposed assets.",
+      "real_use": "Organizations use this catalog to identify high-risk security flaws and prioritize their software patching schedules.",
+      "industry_impact": "The catalog guides organizations to adopt risk-based vulnerability management and focus on fixing actively exploited flaws first.",
+      "for_you": "You can study these specific CVE entries to learn how real-world software flaws like server-side request forgery and command injection occur and how to prevent them in your code.",
+      "organisation": "CISA",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A weakness in a computer system that allows an attacker to compromise security."
+        },
+        {
+          "term": "Exploitation",
+          "meaning": "The act of taking advantage of a software weakness to gain unauthorized access."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "cisa",
+        "source_name": "CISA Advisories",
+        "trust": "official",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "date": "2026-12-30T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c9cdcad53eca",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Surging electricity investment is transforming life in the global south",
+    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+    "date": "2026-12-30T07:44:12+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "business",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Surging electricity investment is transforming life in the global south",
+        "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+        "date": "2026-12-30T07:44:12+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
+      }
+    ]
+  },
+  {
+    "id": "b206f316ffe6",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+    "url": "https://arxiv.org/abs/2612.43775",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+        "url": "https://arxiv.org/abs/2612.43775",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "34b8487e8676",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+    "url": "https://arxiv.org/abs/2612.45362",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+        "url": "https://arxiv.org/abs/2612.45362",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band…",
+        "popularity": 4
+      }
+    ]
+  }
+]

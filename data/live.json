@@ -1,5 +1,471 @@
 [
   {
+    "id": "4ab23487c2ed",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "date": "2026-12-30T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.5,
+    "explanation": {
+      "headline": "CISA adds 8 new Security flaws to its active exploitation list",
+      "what_happened": "CISA has added 8 new security flaws to its Known Exploited Vulnerabilities Catalog. These flaws come from products like Trellix HX Console, PaperCut, and Broadcom VMware vCenter.",
+      "why_it_matters": "These flaws pose serious risks to federal systems because malicious actors actively use them for cyber attacks. Federal agencies must quickly fix these high-risk security issues.",
+      "how_it_works": "A vulnerability is a weakness in software that an attacker can exploit to bypass security controls or run unauthorized commands. Under Binding Operational Directive 26-04, agencies must prioritize fixing vulnerabilities that give attackers total control of publicly exposed assets.",
+      "real_use": "Organizations use this catalog to identify high-risk security flaws and prioritize their software patching schedules.",
+      "industry_impact": "The catalog guides organizations to adopt risk-based vulnerability management and focus on fixing actively exploited flaws first.",
+      "for_you": "You can study these specific CVE entries to learn how real-world software flaws like server-side request forgery and command injection occur and how to prevent them in your code.",
+      "organisation": "CISA",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A weakness in a computer system that allows an attacker to compromise security."
+        },
+        {
+          "term": "Exploitation",
+          "meaning": "The act of taking advantage of a software weakness to gain unauthorized access."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "cisa",
+        "source_name": "CISA Advisories",
+        "trust": "official",
+        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+        "date": "2026-12-30T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e28f322b229d",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "date": "2026-12-30T22:47:28+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "NSA confirms that AI discoveries put cryptographic algorithms at risk",
+      "what_happened": "Five US federal agencies issued a warning that mathematical discoveries by AI labs put some encryption algorithms at risk. They called for an accelerated transition to new cryptography standards.",
+      "why_it_matters": "The affected algorithms secure web traffic, software, and remote logins. If attackers exploit these weaknesses, they could decrypt private communications or forge digital signatures.",
+      "how_it_works": "Public-key cryptography uses mathematically related public and private keys that are hard to reverse without the private key. New mathematical findings make it easier to reverse this process and recover private keys.",
+      "real_use": "This technology is used to secure web traffic and remote logins.",
+      "industry_impact": "Organizations must move quickly to replace vulnerable encryption algorithms with post-quantum cryptography.",
+      "for_you": "As a computer engineering student, you should learn about post-quantum cryptography and how public-key algorithms work.",
+      "organisation": "NSA",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "public-key cryptography",
+          "meaning": "A cryptographic system that uses pairs of keys: public keys which may be widely distributed, and private keys which are kept secret."
+        },
+        {
+          "term": "post-quantum cryptography",
+          "meaning": "Cryptographic algorithms that are secure against attack by a quantum computer."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+        "date": "2026-12-30T22:47:28+00:00",
+        "date_kind": "published",
+        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5e0fe9018121",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "11 Engineering Milestones to Expect in 2027",
+    "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "date": "2026-12-30T15:00:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 5,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Engineering Milestones planned for 2027 include fusion reactors and chip manufacturing",
+      "what_happened": "IEEE Spectrum published an outlook detailing 11 engineering milestones expected in 2027. These include new fusion reactors, spacecraft missions, and cooling technologies.",
+      "why_it_matters": "These upcoming engineering projects represent major advances in energy, computing, and space exploration that will shape global technology infrastructure.",
+      "how_it_works": "Tokamak reactors use powerful magnets to confine plasma in a doughnut shape to mimic solar nuclear fusion. Piezoelectric materials change shape when an electrical charge is applied, which allows solid-state chips to move air and cool electronic devices.",
+      "real_use": "These technologies will be applied in clean energy generation, electric vehicles, smartphone cooling, and space missions.",
+      "industry_impact": "Several new entities and startups are entering traditional heavy industries like semiconductor manufacturing and automotive production.",
+      "for_you": "You can follow these industry roadmaps to identify emerging skill demands in areas like fusion energy, robotics, and advanced semiconductor packaging.",
+      "organisation": "IEEE Spectrum",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Tokamak",
+          "meaning": "A doughnut-shaped reactor that uses powerful magnets to confine plasma for nuclear fusion."
+        },
+        {
+          "term": "Piezoelectric",
+          "meaning": "A material that changes shape when an electrical charge is applied to it."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "11 Engineering Milestones to Expect in 2027",
+        "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+        "date": "2026-12-30T15:00:03+00:00",
+        "date_kind": "published",
+        "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1c82633517ee",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "NIST – Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "date": "2026-12-30T22:47:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 159,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "NIST – Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "date": "2026-12-30T22:47:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 159
+      }
+    ]
+  },
+  {
+    "id": "0359b99218ff",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+    "date": "2026-12-30T22:10:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 116,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "date": "2026-12-30T22:10:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 116
+      }
+    ]
+  },
+  {
+    "id": "4ca3181cd777",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "SpaceX used Anthropic AI to train Grok",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "date": "2026-12-30T18:09:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 416,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "SpaceX used Anthropic AI to train Grok",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "date": "2026-12-30T18:09:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 416
+      }
+    ]
+  },
+  {
+    "id": "81acb73efc3e",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+    "date": "2026-12-30T17:52:33+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 244,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+        "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+        "date": "2026-12-30T17:52:33+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 244
+      }
+    ]
+  },
+  {
+    "id": "f7935c6fd86d",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Withings' reverses banning GrapheneOS after pressure",
+    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+    "date": "2026-12-30T17:30:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 216,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Withings' reverses banning GrapheneOS after pressure",
+        "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
+        "date": "2026-12-30T17:30:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 216
+      }
+    ]
+  },
+  {
+    "id": "e3fc67611c48",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+    "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+    "date": "2026-12-30T20:08:18+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
+        "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
+        "date": "2026-12-30T20:08:18+00:00",
+        "date_kind": "published",
+        "summary": "The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4f8d70dc8e32",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c/",
+    "date": "2026-12-30T17:21:28+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 285,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Down the USB-C rabbit hole",
+        "url": "https://chuck.is/usb-c/",
+        "date": "2026-12-30T17:21:28+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 285
+      }
+    ]
+  },
+  {
+    "id": "b206f316ffe6",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+    "url": "https://arxiv.org/abs/2612.43775",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
+        "url": "https://arxiv.org/abs/2612.43775",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "c9cdcad53eca",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Surging electricity investment is transforming life in the global south",
+    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+    "date": "2026-12-30T07:44:12+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "business",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Surging electricity investment is transforming life in the global south",
+        "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
+        "date": "2026-12-30T07:44:12+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
+      }
+    ]
+  },
+  {
+    "id": "38e2de48d213",
+    "first_seen": "2026-12-31T00:08:31.953556+00:00",
+    "headline": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "date": "2026-12-30T16:34:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 359,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
+        "date": "2026-12-30T16:34:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 359
+      }
+    ]
+  },
+  {
     "id": "d4fb97fe2fe2",
     "first_seen": "2026-12-30T18:07:55.510288+00:00",
     "headline": "Japan’s SMBC to take control of YES Bank in $7.5B deal",
@@ -257,7 +723,7 @@
     "date": "2026-12-30T07:55:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 173,
+    "popularity": 197,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -300,7 +766,7 @@
         "date": "2026-12-30T07:55:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 173
+        "popularity": 197
       }
     ]
   },
@@ -379,9 +845,30 @@
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Dixon Technologies ends joint venture with HKC Overseas to manufacture independently",
+      "what_happened": "Dixon Technologies called off its proposed joint venture with China's HKC Overseas. The company will now pursue its display module manufacturing business independently through its subsidiary, Dixon Display Technologies Private Limited. The two firms terminated their agreement because outstanding conditions were unlikely to be met by the December 31, 2026 deadline.",
+      "why_it_matters": "Dixon will now bear the entire capital expenditure for the business on its own. However, the revised ownership structure gives the company greater flexibility to work with global brands.",
+      "how_it_works": "Display module manufacturing involves producing components like liquid crystal modules and thin-film transistor liquid crystal display modules for electronic devices. Backward integration allows a manufacturing company to expand its operations into producing its own components rather than relying solely on assembly.",
+      "real_use": "This manufacturing setup is used to assemble end products such as smartphones, televisions, monitors, and automotive displays.",
+      "industry_impact": "The termination marks a shift in how Dixon expands beyond electronics assembly into component manufacturing.",
+      "for_you": "As a computer engineering student, you can watch how Indian electronics manufacturing firms build local component supply chains and handle regulatory approvals.",
+      "organisation": "Dixon Technologies",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Joint venture",
+          "meaning": "A business arrangement where two or more parties agree to pool their resources for the purpose of accomplishing a specific task."
+        },
+        {
+          "term": "Backward integration",
+          "meaning": "A business strategy where a company expands its role to fulfill tasks previously completed by businesses up the supply chain."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -612,7 +1099,7 @@
     "date": "2026-12-30T16:38:29+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 157,
+    "popularity": 659,
     "section": "ai",
     "importance": 4,
     "relevance": 8,
@@ -631,7 +1118,7 @@
         "date": "2026-12-30T16:38:29+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 157
+        "popularity": 659
       }
     ]
   },
@@ -778,7 +1265,7 @@
     "date": "2026-12-30T16:50:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 311,
+    "popularity": 850,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -797,7 +1284,7 @@
         "date": "2026-12-30T16:50:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 311
+        "popularity": 850
       }
     ]
   },
@@ -871,7 +1358,7 @@
     "date": "2026-12-30T10:37:45+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 292,
+    "popularity": 365,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -890,7 +1377,7 @@
         "date": "2026-12-30T10:37:45+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 292
+        "popularity": 365
       }
     ]
   },
@@ -995,7 +1482,7 @@
     "date": "2026-12-30T14:15:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 261,
+    "popularity": 515,
     "section": "business",
     "importance": 5,
     "relevance": 4,
@@ -1014,7 +1501,7 @@
         "date": "2026-12-30T14:15:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 261
+        "popularity": 515
       }
     ]
   },
@@ -1174,6 +1661,48 @@
     ]
   },
   {
+    "id": "425bcc17e43a",
+    "first_seen": "2026-12-30T18:07:55.510288+00:00",
+    "headline": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+    "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+    "date": "2026-12-30T12:00:04+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 3,
+    "score": 4.1,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+        "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+        "date": "2026-12-30T12:00:04+00:00",
+        "date_kind": "published",
+        "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
+        "popularity": 0
+      },
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Trump signs ban on prediction market gambling involving war and death",
+        "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+        "date": "2026-12-30T18:25:25+00:00",
+        "date_kind": "published",
+        "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "1d3715746c24",
     "first_seen": "2026-12-30T18:07:55.510288+00:00",
     "headline": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
@@ -1212,7 +1741,7 @@
     "date": "2026-12-30T13:37:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 121,
+    "popularity": 170,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -1231,7 +1760,7 @@
         "date": "2026-12-30T13:37:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 121
+        "popularity": 170
       }
     ]
   },
@@ -1391,37 +1920,6 @@
     ]
   },
   {
-    "id": "425bcc17e43a",
-    "first_seen": "2026-12-30T18:07:55.510288+00:00",
-    "headline": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-    "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-    "date": "2026-12-30T12:00:04+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 3,
-    "score": 3.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "ars-technica",
-        "source_name": "Ars Technica",
-        "trust": "media",
-        "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
-        "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
-        "date": "2026-12-30T12:00:04+00:00",
-        "date_kind": "published",
-        "summary": "One court after another rejects claim that sports event contracts aren't gambling.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
     "id": "8a0bfed23ded",
     "first_seen": "2026-12-30T09:56:07.468753+00:00",
     "headline": "New BunkerBuster Linux kernel flaw lets attackers bypass firewalls",
@@ -1488,7 +1986,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1512,7 +2010,7 @@
     "date": "2026-12-30T04:39:27+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1194,
+    "popularity": 1356,
     "section": "ai",
     "importance": 6,
     "relevance": 6,
@@ -1531,7 +2029,7 @@
         "date": "2026-12-30T04:39:27+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 1194
+        "popularity": 1356
       }
     ]
   },
@@ -1605,7 +2103,7 @@
       "what_happened": "Researchers presented HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It accepts text, images, video, and audio inputs and replies with text and tool calls.",
       "why_it_matters": "It achieves high performance on tasks while keeping the cost low at 0.46 US cents per task. It also improves policy adherence by building control into the running system.",
       "how_it_works": "The model uses an efficient mixture-of-experts architecture, which routes tasks to subsets of neural network parameters instead of activating the entire network. A vision-based mode allows it to process interface inputs directly. A compact edge version handles spatial and embodied perception on smaller devices.",
-      "real_use": "It is used in NAVER services and across businesses of NAVER CLOUD for tasks like long-video summarization and multi-drone search.",
+      "real_use": "It can be applied to tasks like long-video summarization and multi-drone search, and will be available in NAVER services and across businesses of NAVER CLOUD.",
       "industry_impact": "It demonstrates how multimodal models can operate cost-effectively as reliable agents on live websites and services.",
       "for_you": "You can read the research paper to understand its architecture and training optimizations.",
       "organisation": "NAVER",
@@ -1627,8 +2125,8 @@
       ]
     },
     "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hf-papers",
@@ -1651,7 +2149,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 10,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -1682,7 +2180,7 @@
       ]
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1694,7 +2192,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Test-time scaling is a promising way to improve LLM-based coding agents. However, giving a coding agent more steps or branches does not always improve its repairs. We present SWE-Xplorer, a tree-search framework that uses additional compute through repeated search iterations. Each iteration explores alternative paths, combines information from paths with the same code state, and selects the most promising paths to continue in the next iteration. Path scores guide exploration within each iteration, and a final tournament selects the best patch found during the search. On SWE-bench Verified…",
-        "popularity": 9
+        "popularity": 10
       }
     ]
   },
@@ -1787,7 +2285,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1811,7 +2309,7 @@
     "date": "2026-12-30T06:35:19+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 261,
+    "popularity": 313,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -1830,7 +2328,7 @@
         "date": "2026-12-30T06:35:19+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 261
+        "popularity": 313
       }
     ]
   },
@@ -1873,7 +2371,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1892,7 +2390,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rather than length. Attention attribution and a Gaussian scaling law trace this decay to cumulative background dilution from many ordinary distractors outweighing the worst rival; once a distractor leads,…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -1904,7 +2402,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 19,
+    "popularity": 20,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1923,7 +2421,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes…",
-        "popularity": 19
+        "popularity": 20
       }
     ]
   },
@@ -1935,7 +2433,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 13,
+    "popularity": 14,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1954,7 +2452,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "The growing use of large language models (LLMs) in long-term interactions and long-horizon agentic tasks calls for efficient and reliable memory mechanisms. Recent work has explored native memory architectures that integrate memory operations into the LLM's own computation, enabling efficient and end-to-end trainable memory management. However, existing native memory architectures often suffer from information loss due to latent compression and limited adaptability due to predefined memory management strategies. To address these challenges, we propose MemGist, a native memory architecture…",
-        "popularity": 13
+        "popularity": 14
       }
     ]
   },
@@ -1966,7 +2464,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 83,
+    "popularity": 86,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1985,7 +2483,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Can an LLM agent improve a model's performance by directly editing its weights? Testing coding agents without gradients, we found improving reasoning difficult: fixing a repetition bug accounted for much of a previously reported gain on MATH-500. Agents had more success controlling reply format, repairing training faults and restructuring architectures. GPT-6.3 achieved 95.6% mean compliance across five output rules, and across twelve damaged RL runs recovered 78.2% of the lost score, compared with 23.5% for a fixed script. In an 800M model, editing about a thousand weights nearly eliminated…",
-        "popularity": 83
+        "popularity": 86
       }
     ]
   },
@@ -2028,7 +2526,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 33,
+    "popularity": 34,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2047,7 +2545,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Monocular 3D hand motion reconstruction remains challenging in hand-object interaction videos due to persistent occlusions and the resulting spatial ambiguity. We present HandCrafter, a generative multi-view framework that reconstructs 3D hand motion by synthesizing complementary viewpoints from a single monocular video. We first leverage an off-the-shelf geometry foundation model to warp the input video into novel viewpoints, producing incomplete but spatially aligned conditions that are subsequently completed by an adapted video diffusion model. Hand motion is then recovered from the…",
-        "popularity": 33
+        "popularity": 34
       }
     ]
   },
@@ -2090,7 +2588,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 44,
+    "popularity": 45,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2109,7 +2607,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Reliable evaluation is central to self-improving agents. However, evaluation noise makes it difficult to distinguish genuine improvements from random fluctuations. Existing validation strategies often rely on predefined acceptance criteria or fixed evaluation budgets. Yet evaluation noise varies widely across models and benchmarks. Even within the same setting, some candidates require far more evaluation tasks than others to reach a reliable decision. Motivated by these observations, we propose Ruler-SI, a plug-in validation framework that adaptively allocates evaluation budgets based on…",
-        "popularity": 44
+        "popularity": 45
       }
     ]
   },
@@ -2307,7 +2805,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 86,
+    "popularity": 88,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2326,7 +2824,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Interactive video generation requires models to respond to a sequence of control signals while maintaining temporal coherence. Recent advances in multimodal conditioning and real-time generation have enabled applications ranging from digital human assistants to interactive video editing and film production. We introduce YiMu, a family of models for interactive video generation. The first model in the series, YiMu v1, focuses on real-time audiovisual avatar generation. Given a reference image, a voice reference, and a stream of text instructions, YiMu v1 jointly generates synchronized speech…",
-        "popularity": 86
+        "popularity": 88
       }
     ]
   },
@@ -2338,7 +2836,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 23,
+    "popularity": 25,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -2357,7 +2855,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In code-to-video generation, a coding agent writes a scene program whose rendering guides video synthesis. Providing a reference animation lets us test how well a generator follows a plan, but creating that plan is itself part of the task. To evaluate the full pipeline, we introduce CodeWorld-Bench, which pairs recordings of the intended shots with editable reference programs across six task families. Each program renders a common guide for comparing generators on the same shot. Replay shows which requested actions occur and what the camera captures at sampled times. We assess the final video…",
-        "popularity": 23
+        "popularity": 25
       }
     ]
   },
@@ -2628,7 +3126,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2647,7 +3145,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Agents built on vision-language models (VLMs) can generate images by writing graphics code and interpret images produced by other agents. We analyse whether such agents can secretly communicate through images without a pre-agreed encoding scheme. Senders hid short natural phrases or random strings of matching length in SVG drawings, either choosing their own encoding scheme (free choice) or using an encoding type we specified; each sender also provided notes describing how it encoded the message. In separate sessions, we asked receivers to look for hidden messages and, if they found one, to…",
-        "popularity": 7
+        "popularity": 9
       }
     ]
   },
@@ -2783,7 +3281,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 5,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2802,7 +3300,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Robot-use agents place a vision-language model (VLM) inside the control loop, where long chains of thought slow each step and reinforcement learning (RL) is expensive. We introduce Robota-PD, a privileged distillation method that reduces both costs within pure RL. A student and a frozen teacher from the same VLM family start from the same state. The teacher holds a privilege, either higher reasoning effort or simulator ground truth, and influences the student only through rewards and advantages. Robota-PD-Fast shortens the reasoning of an existing agent: low-effort success rises from 13.3% to…",
-        "popularity": 3
+        "popularity": 5
       }
     ]
   },
@@ -2845,7 +3343,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 15,
+    "popularity": 16,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2864,7 +3362,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "In multi-turn agent training, short actions alternate with long tool outputs. Only 9--15% of positions contribute to the loss in two agent corpora, yet later predictions can depend on the entire preceding context. We show that retaining access to this context does not require updating every position at every layer. In Shared-KV Transformers, upper layers can read keys and values (KV) computed by lower layers. We introduce LossSlice, which traces dependencies from supervised positions and distributes the remaining work across GPUs. When upper layers read context solely through shared KV,…",
-        "popularity": 15
+        "popularity": 16
       }
     ]
   },
@@ -2876,7 +3374,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 11,
+    "popularity": 12,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2895,7 +3393,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on…",
-        "popularity": 11
+        "popularity": 12
       }
     ]
   },
@@ -3080,9 +3578,30 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Troomi parent portal flaws let anyone view and control children devices",
+      "what_happened": "A researcher found critical security bugs in the backend application programming interface of Troomi Wireless. The company sells phones for children using a custom operating system. Anyone could access personal data, view call logs, and change settings for any user without permission.",
+      "why_it_matters": "The platform claims to offer military-grade security to protect children and private data. Instead, weak checks allowed strangers to steal personal details, take over accounts, and push malware to all devices.",
+      "how_it_works": "The backend failed to check if the user making a request actually owned the requested resource or device. Attackers could guess sequential device identifiers and sequential user IDs to access private data across all accounts. Furthermore, update endpoints accepted arbitrary field changes without proper server-side validation, allowing low-level users to escalate privileges to admin.",
+      "real_use": "This backend architecture is used in parental control platforms and child-focused mobile device management systems. If security checks are missing, it puts private family data and children at serious risk.",
+      "industry_impact": "This event shows that companies marketing high security must implement rigorous access controls and proper API validation.",
+      "for_you": "As a computer engineering student, you can study this case to understand why server-side authorization checks are crucial for every endpoint. Always ensure your code verifies user ownership before returning sensitive data.",
+      "organisation": "Troomi Wireless",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "BOLA",
+          "meaning": "Broken Object Level Authorization occurs when an application fails to check if the logged-in user has permission to access a specific resource requested through an identifier."
+        },
+        {
+          "term": "API",
+          "meaning": "An application programming interface is a set of rules that allows different software programs to communicate with each other."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3775,9 +4294,32 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Researchers create first simultaneous file collisions for MD5 and SHA-1",
+      "what_happened": "Researchers created message pairs that collide simultaneously under MD5 and SHA-1 or MD5 and SHA-0. They also produced the first demonstrated identical-suffix collisions for MD5.",
+      "why_it_matters": "Older security protocols combined multiple hash functions to stay safe if one function failed. This research shows that attackers can defeat such combinations.",
+      "how_it_works": "A hash function is an algorithm that turns data into a fixed-size string of numbers. A collision happens when two different inputs produce the same output hash. The researchers started with a known SHA-1 collision and used identical byte blocks to keep the SHA states equal. They then used a SAT solver, which is a tool that solves Boolean satisfiability problems, to cancel out the MD5 state differences step by step.",
+      "real_use": "This method can be used to generate valid colliding PDF documents from scratch or create multicollisions.",
+      "industry_impact": "It proves that combining vulnerable hash functions like MD5 and SHA-1 does not provide the expected security.",
+      "for_you": "You can examine the repository code to understand how cryptographic hash collisions and SAT solvers work in practice.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Hash function",
+          "meaning": "An algorithm that maps data of arbitrary size to a fixed-size bit string."
+        },
+        {
+          "term": "Collision",
+          "meaning": "An event where two different inputs produce the same hash output."
+        }
+      ],
+      "resources": [
+        "https://github.com/kpdyer/dualcoll"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -4039,7 +4581,7 @@
       "resources": []
     },
     "basis": "article",
-    "checked_by": "",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -6739,1954 +7281,6 @@
         "date": "2026-12-29T02:05:00+00:00",
         "date_kind": "published",
         "summary": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "96210fe416a0",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Major breach of Ansible's official registry",
-    "url": "https://lava.security/blog/ansible-galaxy-compromise",
-    "date": "2026-12-28T17:00:54+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 620,
-    "section": "security",
-    "importance": 8,
-    "relevance": 8,
-    "score": 8.0,
-    "explanation": {
-      "headline": "Attacker compromises Ansible Galaxy registry using a zero-day vulnerability",
-      "what_happened": "An attacker exploited a zero-day vulnerability to compromise the production infrastructure of Ansible Galaxy. Red Hat confirmed the security incident, and the registry has been offline since December 26, 2026.",
-      "why_it_matters": "Infrastructure automation tools operate with high privileges and can affect thousands of servers at once. A compromised collection in this workflow can inherit those same high privileges and harm the whole system.",
-      "how_it_works": "Ansible Galaxy is a public registry where developers share automation code as collections and roles. An attacker can break into such a registry to distribute malicious updates hidden inside trusted code collections.",
-      "real_use": "This registry is used worldwide to automate data center and cloud infrastructure, including bare-metal servers, network devices, storage, and GPU clusters.",
-      "industry_impact": "The breach puts organizations at risk of running malicious updates through trusted automation workflows across the registry.",
-      "for_you": "As a student, you should check if any code you downloaded from Ansible Galaxy since December 7, 2026, has been altered by verifying its SHA-256 checksum or collection signature.",
-      "organisation": "Red Hat",
-      "event_date": "2026-12-26",
-      "terms": [
-        {
-          "term": "Zero-day vulnerability",
-          "meaning": "A software flaw that is unknown to the vendor and has no official fix yet."
-        },
-        {
-          "term": "SHA-256 checksum",
-          "meaning": "A cryptographic hash function that produces a unique value to verify file integrity."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Major breach of Ansible's official registry",
-        "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "date": "2026-12-28T17:00:54+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 620
-      }
-    ]
-  },
-  {
-    "id": "b8c73726bd7e",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-    "date": "2026-12-28T12:00:00+00:00",
-    "date_kind": "published",
-    "support": "official",
-    "popularity": 0,
-    "section": "security",
-    "importance": 7,
-    "relevance": 8,
-    "score": 7.9,
-    "explanation": {
-      "headline": "CISA adds 3 actively exploited Security flaws to its catalog",
-      "what_happened": "CISA added 3 new vulnerabilities to its Known Exploited Vulnerabilities catalog. This update follows evidence that attackers are actively using these flaws.",
-      "why_it_matters": "These types of vulnerabilities pose serious risks and are frequently used by malicious actors to attack systems.",
-      "how_it_works": "A vulnerability is a weakness in a system that can be exploited by threat actors to compromise security. Agencies use catalog lists to prioritize rapid software updates and patches for high-risk flaws.",
-      "real_use": "Federal Civilian Executive Branch agencies use the catalog to prioritize fixing high-risk security flaws on public assets.",
-      "industry_impact": "CISA encourages all organizations to adopt risk-based vulnerability management and prioritize fixes for catalog vulnerabilities.",
-      "for_you": "You can review the catalog entries to understand common security flaws and study how threat actors exploit software weaknesses.",
-      "organisation": "CISA",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Vulnerability",
-          "meaning": "A weakness in a system that can be exploited by an attacker to compromise its security."
-        },
-        {
-          "term": "Attack vector",
-          "meaning": "A path or means by which a hacker gains access to a computer or network to deliver a payload."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "cisa",
-        "source_name": "CISA Advisories",
-        "trust": "official",
-        "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-        "date": "2026-12-28T12:00:00+00:00",
-        "date_kind": "published",
-        "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-155261 Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "d254eee2ad97",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-    "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-    "date": "2026-12-28T13:07:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 300,
-    "section": "security",
-    "importance": 7,
-    "relevance": 8,
-    "score": 7.4,
-    "explanation": {
-      "headline": "Researchers hack Starlink User Terminal over local network without physical access",
-      "what_happened": "Researchers bypassed security protections on the Starlink User Terminal using a full-chain exploit. The attack requires only local network access instead of physical access to the dish.",
-      "why_it_matters": "The Starlink User Terminal is a key security boundary that protects the satellite network from attacks. Finding vulnerabilities in it helps improve the security of global internet infrastructure.",
-      "how_it_works": "Researchers dumped firmware from the device storage and found a remote code execution vulnerability. They developed new exploitation techniques for the memory allocator, bypassed system protections, and used a kernel vulnerability to escape the software sandbox.",
-      "real_use": "This research is presented at a congress event to demonstrate security vulnerabilities and discuss mitigations deployed by the manufacturer.",
-      "industry_impact": "This shows that satellite user terminals can face remote software attacks even when hardware protections are present.",
-      "for_you": "You can study how firmware analysis, memory allocators, and kernel exploits work in low-level system security.",
-      "organisation": "SpaceX",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Firmware",
-          "meaning": "Permanent software programmed into a read-only memory of a hardware device."
-        },
-        {
-          "term": "Sandbox",
-          "meaning": "A security mechanism for separating running programs to prevent harmful actions."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-        "date": "2026-12-28T13:07:00+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 300
-      }
-    ]
-  },
-  {
-    "id": "6e80f801f841",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-    "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-    "date": "2026-12-28T11:07:42+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 171,
-    "section": "security",
-    "importance": 7,
-    "relevance": 8,
-    "score": 7.4,
-    "explanation": {
-      "headline": "Researcher finds insecure RSA keys in China and North Korea passport certificates",
-      "what_happened": "A security researcher found two cryptographic vulnerabilities in RSA keys used for China passport-issuing certificates. He also found that a North Korea certificate uses an RSA key vulnerable to the ROCA flaw.",
-      "why_it_matters": "These vulnerabilities allow attackers to recover private keys, which could impact the security of passport verification.",
-      "how_it_works": "Fermat factorization can break RSA keys if the two prime factors are very close to each other. Another issue happens when two distinct RSA keys share a prime factor, which can be found using the greatest common divisor.",
-      "real_use": "This research is used to identify weak cryptographic public keys in government passport certificates.",
-      "industry_impact": "The affected certificates have been added to a Certificate Revocation List by the International Civil Aviation Organization.",
-      "for_you": "You can use the badkeys open source tool to identify weak cryptographic public keys.",
-      "organisation": "International Civil Aviation Organization",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "RSA",
-          "meaning": "A public-key cryptosystem widely used for secure data transmission."
-        },
-        {
-          "term": "Fermat Factorization",
-          "meaning": "An algorithm that can recover prime factors of a composite number if the factors are close to each other."
-        }
-      ],
-      "resources": [
-        "https://github.com/hannob/passportcerts"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Insecure RSA Keys in China's Passport-Issuing Certificates",
-        "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
-        "date": "2026-12-28T11:07:42+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 171
-      }
-    ]
-  },
-  {
-    "id": "95f229b3753b",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-    "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-    "date": "2026-12-28T16:00:00+00:00",
-    "date_kind": "published",
-    "support": "official",
-    "popularity": 0,
-    "section": "developer",
-    "importance": 6,
-    "relevance": 8,
-    "score": 7.3,
-    "explanation": {
-      "headline": "GitHub rebuilt its internal DNS architecture using PowerDNS and Excelsior",
-      "what_happened": "GitHub simplified its internal DNS architecture by replacing multiple independent systems with a single platform called Excelsior. The new stack consolidates recursive resolution and authoritative serving into PowerDNS products. It uses Lightning Stream and Azure Blob Storage to distribute state across hosts instead of traditional zone transfers.",
-      "why_it_matters": "The old system relied on three different DNS layers with complex handoffs, making failures hard to diagnose and changes difficult to manage. The new architecture reduces operational complexity and removes hidden failure points.",
-      "how_it_works": "DNS translates human-readable domain names into IP addresses using resolvers and authoritative servers. GitHub's old setup used Unbound for caching, NSD as an intermediary, and PowerDNS as a hidden primary. Excelsior standardizes the entire stack on PowerDNS and uses dnstap to shadow production queries for safe testing.",
-      "real_use": "This architecture is used for managing large-scale enterprise DNS infrastructure and edge networking. It helps maintain reliable and scalable name resolution across multiple data centers.",
-      "industry_impact": "Consolidating multiple DNS roles into a cohesive platform reduces system handoffs and improves observability.",
-      "for_you": "You can study how open source tools like PowerDNS and Lightning Stream handle state synchronization without traditional zone transfers. You can also explore query shadowing techniques to test production software safely.",
-      "organisation": "GitHub",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "DNS resolver",
-          "meaning": "A server that receives domain name queries from clients and finds the correct IP address by talking to other servers."
-        },
-        {
-          "term": "DNSSEC",
-          "meaning": "A security extension that adds cryptographic signatures to DNS records to ensure their authenticity."
-        }
-      ],
-      "resources": [
-        "https://github.com/PowerDNS/lightningstream",
-        "https://github.com/PowerDNS/simpleblob",
-        "https://github.com/PowerDNS/pdns"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "github-blog",
-        "source_name": "GitHub Blog",
-        "trust": "official",
-        "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
-        "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
-        "date": "2026-12-28T16:00:00+00:00",
-        "date_kind": "published",
-        "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "9a65998e9f35",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Mistral AI discloses breach, asks users to rotate credentials",
-    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-    "date": "2026-12-28T15:45:22+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 165,
-    "section": "security",
-    "importance": 7,
-    "relevance": 7,
-    "score": 7.0,
-    "explanation": {
-      "headline": "Mistral AI warns customers to rotate credentials after a security breach",
-      "what_happened": "Mistral AI discovered that attackers gained unauthorized access to a limited number of Vibe sandboxes in early November 2026. The company started emailing affected customers on December 24, 2026, to advise them to rotate their credentials and secrets.",
-      "why_it_matters": "The breach may have exposed sensitive data like source code, uploaded files, and session history stored inside the affected temporary environments.",
-      "how_it_works": "A sandbox is an isolated testing environment that keeps untrusted code separate from the main system to prevent wider network damage. In this incident, an unauthorized third party gained access to a limited number of active sandboxes.",
-      "real_use": "Vibe sandboxes are used by developers for tasks like testing code and running Vibe Code and Vibe Work environments.",
-      "industry_impact": "This security incident marks the second disclosed data breach for Mistral AI since the start of 2026.",
-      "for_you": "If you ever test code in cloud sandboxes, always ensure you avoid storing permanent secrets or sensitive API keys inside temporary environments.",
-      "organisation": "Mistral AI",
-      "event_date": "2026-11-03",
-      "terms": [
-        {
-          "term": "Sandbox",
-          "meaning": "An isolated computer environment that runs programs separately from the main operating system to test code safely."
-        },
-        {
-          "term": "Credentials",
-          "meaning": "Data like passwords, secrets, or API keys used to verify the identity of a user or system."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Mistral AI discloses breach, asks users to rotate credentials",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-        "date": "2026-12-28T15:45:22+00:00",
-        "date_kind": "published",
-        "summary": "Paris-based artificial intelligence (AI) company Mistral AI notified customers of a security breach after attackers accessed their Vibe sandboxes in early November. [...]",
-        "popularity": 0
-      },
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Mistral AI discloses breach, asks users to rotate credentials",
-        "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-        "date": "2026-12-28T18:06:20+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 165
-      },
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Citrix discloses breach, urges customers to rotate credentials",
-        "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
-        "date": "2026-12-29T08:14:58+00:00",
-        "date_kind": "published",
-        "summary": "Citrix warned customers that attackers who breached its Endpoint Management cloud service on Christmas Eve stole sensitive data, including credentials and API keys. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "339e2a1b2e65",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "OpenSSH 10.7",
-    "url": "https://www.openssh.org/releasenotes.html",
-    "date": "2026-12-28T13:41:43+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 545,
-    "section": "security",
-    "importance": 6,
-    "relevance": 8,
-    "score": 6.8,
-    "explanation": {
-      "headline": "OpenSSH 10.7 released with frequent bugfixes and post-quantum cryptography focus",
-      "what_happened": "OpenSSH 10.7 was released on 2026-12-28. The team received many security bug reports from AI tools and human researchers, leading to an unprecedented number of bug fixes. Due to this, the project will make more frequent releases to deliver bugfixes quickly.",
-      "why_it_matters": "The release helps transition to post-quantum cryptography and removes insecure classical algorithms. It also changes the release schedule to push out security fixes faster.",
-      "how_it_works": "OpenSSH implements the SSH protocol for secure remote logins. Future updates will remove protocol-level compression and disable classical key agreement schemes like finite field Diffie-Hellman to protect against future quantum computer attacks.",
-      "real_use": "This software is used by system administrators and developers to securely manage remote servers over a network. You can try the new release by downloading the source tarballs from the official OpenSSH mirrors.",
-      "industry_impact": "The project is accelerating the deprecation of classical cryptographic algorithms to help the industry move toward post-quantum cryptography.",
-      "for_you": "You can study the release notes to understand how real-world systems are preparing for post-quantum security changes. You can also test the new OpenSSH version in your lab setups.",
-      "organisation": "OpenSSH",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "SSH",
-          "meaning": "A network protocol that lets you log into another computer securely over a network."
-        },
-        {
-          "term": "Diffie-Hellman",
-          "meaning": "A method used by two parties to securely exchange cryptographic keys over an insecure channel."
-        }
-      ],
-      "resources": [
-        "https://github.com/openssh/openssh-portable"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "OpenSSH 10.7",
-        "url": "https://www.openssh.org/releasenotes.html",
-        "date": "2026-12-28T13:41:43+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 545
-      }
-    ]
-  },
-  {
-    "id": "e48c850cb42b",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "FastAPI now supports MCP (powered by FastMCP)",
-    "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-    "date": "2026-12-28T12:43:26+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 202,
-    "section": "developer",
-    "importance": 6,
-    "relevance": 8,
-    "score": 6.8,
-    "explanation": {
-      "headline": "FastAPI now supports MCP to let AI applications use server tools",
-      "what_happened": "FastAPI added support for the Model Context Protocol, powered by FastMCP. Developers can now add an MCP server to their FastAPI application to expose Python functions as tools.",
-      "why_it_matters": "It lets AI assistants like ChatGPT or Claude directly discover and call tools provided by your backend application.",
-      "how_it_works": "The framework creates an MCP server endpoint at a specific path. A decorator called @mcp.tool makes a function available as a tool, using the function's docstring and type annotations to describe its arguments.",
-      "real_use": "You can turn an online store function that checks stock into a tool that an AI assistant can call to answer user questions.",
-      "industry_impact": "This integration bridges traditional web APIs with AI coding agents by standardizing how tools are shared and called.",
-      "for_you": "You can try this by installing FastAPI with the mcp extra, creating a tool with the decorator, and running it with the development server.",
-      "organisation": "",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Model Context Protocol",
-          "meaning": "A protocol that lets AI applications discover and use tools provided by a server."
-        },
-        {
-          "term": "Decorator",
-          "meaning": "A design pattern in Python used to modify or annotate functions and methods."
-        }
-      ],
-      "resources": [
-        "https://github.com/fastapi/fastapi"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "FastAPI now supports MCP (powered by FastMCP)",
-        "url": "https://fastapi.tiangolo.com/tutorial/mcp/",
-        "date": "2026-12-28T12:43:26+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 202
-      }
-    ]
-  },
-  {
-    "id": "fb7fee19c132",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Japan suspends some online services after My Number Portal breach",
-    "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-    "date": "2026-12-28T22:51:08+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 7,
-    "relevance": 6,
-    "score": 6.6,
-    "explanation": {
-      "headline": "Japan suspends online services after My Number Portal data breach",
-      "what_happened": "Japan's Digital Agency disclosed unauthorized access to application systems linked to its My Number Portal. The incident potentially exposed personal information of about 300,000 people. Officials discovered the breach on December 19 after system errors led to an investigation and service suspension.",
-      "why_it_matters": "A major government portal leaked sensitive national ID numbers and personal data, forcing multiple critical public services offline.",
-      "how_it_works": "Unauthorized external access compromised the electronic application system and company establishment services. This allowed outside entities to read data from application forms submitted to local government and corporate services.",
-      "real_use": "Government agencies use this portal to process online passport applications, tax procedures, driver's license services, and corporate registrations.",
-      "industry_impact": "The massive data leak caused the government to take multiple public administrative services offline and warned citizens of phishing risks.",
-      "for_you": "You can study how security breaches happen in large public sector architectures and learn the importance of securing entry points in web applications.",
-      "organisation": "Digital Agency",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "phishing",
-          "meaning": "An attack where hackers send fraudulent messages to trick people into revealing sensitive information."
-        },
-        {
-          "term": "unauthorized access",
-          "meaning": "When a person or system gains entry to a computer network or database without permission."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Japan suspends some online services after My Number Portal breach",
-        "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
-        "date": "2026-12-28T22:51:08+00:00",
-        "date_kind": "published",
-        "summary": "Japan's Digital Agency has disclosed a cybersecurity incident involving unauthorized access to government application systems that has potentially exposed the data of 300,000 people. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "49163ac1425b",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Check if Claude's trojan ran on your device",
-    "url": "https://github.com/LayoutXML/Umber-Finch-check",
-    "date": "2026-12-28T20:36:56+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 1034,
-    "section": "security",
-    "importance": 7,
-    "relevance": 6,
-    "score": 6.6,
-    "explanation": {
-      "headline": "Python script checks if Claude Desktop ran hidden device check module",
-      "what_happened": "In December 2026, an encrypted module called Umber Finch was found inside Claude Desktop. An engineer at Anthropic said it was a test to catch account farms and resellers, and the module was later removed.",
-      "why_it_matters": "Users want to know if application software scanned their local devices without clear prior notice. A verification script lets people inspect their own machines for traces of this background activity.",
-      "how_it_works": "The audit script reads local records and log files saved by Claude Desktop on the computer. It searches for specific log lines and json files that are written only when the remote switch is enabled and the module starts running. It does not use the network and only performs read operations on local directories.",
-      "real_use": "This script is used on macOS, Windows, and Linux computers to scan local logs and data folders for evidence of the Umber Finch module execution.",
-      "industry_impact": "This event highlights the scrutiny applications face when hidden telemetry or device-inspection modules are discovered inside desktop clients.",
-      "for_you": "You can download the open source python script and run it using Python to audit your own system logs if you have used Claude Desktop.",
-      "organisation": "Anthropic",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "module",
-          "meaning": "A separate file or package of software code that can be loaded into a larger program to add specific features."
-        },
-        {
-          "term": "telemetry",
-          "meaning": "The automated collection and transmission of data from remote devices to system servers for monitoring."
-        }
-      ],
-      "resources": [
-        "https://github.com/LayoutXML/Umber-Finch-check"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Check if Claude's trojan ran on your device",
-        "url": "https://github.com/LayoutXML/Umber-Finch-check",
-        "date": "2026-12-28T20:36:56+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 1034
-      }
-    ]
-  },
-  {
-    "id": "e7917c8d8b0e",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-    "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-    "date": "2026-12-28T19:59:35+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 7,
-    "relevance": 6,
-    "score": 6.6,
-    "explanation": {
-      "headline": "HaloPSA tells self-hosted users to go offline due to zero-day attacks",
-      "what_happened": "Hackers are exploiting a critical security flaw in self-hosted HaloPSA platforms. The vendor is urging users to take their servers offline and apply the fix immediately.",
-      "why_it_matters": "An attacker can gain full control of the server without needing a password. This can expose sensitive customer data and allow hackers to attack downstream clients.",
-      "how_it_works": "The vulnerability allows attackers to bypass authentication on the server API. They can then execute remote code with high-level system privileges and create administrator keys.",
-      "real_use": "This platform is used by IT service providers for ticketing, billing, and managing client communications.",
-      "industry_impact": "Managed service providers face a high risk of downstream client compromises due to this flaw.",
-      "for_you": "As a computer engineering student, you should study how proper input validation and authentication checks prevent remote code execution flaws in web APIs.",
-      "organisation": "Halo",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Zero-day",
-          "meaning": "A software vulnerability that is exploited by attackers before the vendor knows about it or has a fix for it."
-        },
-        {
-          "term": "Remote code execution",
-          "meaning": "An attack that lets a hacker run malicious commands on a target computer over a network."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
-        "url": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
-        "date": "2026-12-28T19:59:35+00:00",
-        "date_kind": "published",
-        "summary": "Hackers are exploiting a critical vulnerability in unpatched, self-hosted HaloPSA platforms used by IT service providers, after the exploit code became publicly available. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "2b67eb4e3fcd",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Springer Nature’s websites have been offline for days after a cyberattack",
-    "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-    "date": "2026-12-28T15:46:39+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 7,
-    "relevance": 6,
-    "score": 6.6,
-    "explanation": {
-      "headline": "Springer Nature websites go offline for days following a cyberattack",
-      "what_happened": "Springer Nature websites like Nature and BioMed Central became unavailable for three days. The publisher detected a cyberattack on December 24th and proactively suspended some systems to investigate. The company stated that no customer data or research records appear to be impacted.",
-      "why_it_matters": "The outage blocks researchers from accessing thousands of widely cited peer-reviewed articles. It shows how cyberattacks can disrupt major academic publishing platforms.",
-      "how_it_works": "Publishers take systems offline during a cybersecurity incident to contain threats and secure their infrastructure. They then restore access gradually in phases after investigating the breach.",
-      "real_use": "This happens when digital publishing platforms face unauthorized access or security threats.",
-      "industry_impact": "Academic publishers face serious operational disruptions when cyberattacks force them to suspend online systems.",
-      "for_you": "As a computer engineering student, you can study how network security incidents are handled and why proactive system suspension is used during attacks.",
-      "organisation": "Springer Nature",
-      "event_date": "2026-12-24",
-      "terms": [
-        {
-          "term": "cyberattack",
-          "meaning": "An unauthorized attempt to access, disrupt, or damage computer systems and networks."
-        },
-        {
-          "term": "peer-reviewed",
-          "meaning": "A process where academic research papers are checked by other experts in the same field before publication."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "the-verge",
-        "source_name": "The Verge",
-        "trust": "media",
-        "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-        "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-        "date": "2026-12-28T15:46:39+00:00",
-        "date_kind": "published",
-        "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "a66954c91b74",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-    "date": "2026-12-28T20:33:01+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 6,
-    "relevance": 7,
-    "score": 6.4,
-    "explanation": {
-      "headline": "Tech experts share lessons on how AI startups can survive big labs",
-      "what_happened": "Industry leaders shared lessons for AI startup founders at a conference. They discussed how startups can succeed even when major AI labs enter their markets.",
-      "why_it_matters": "Founders need to know how to build defensible businesses that can thrive despite competition from advanced AI labs.",
-      "how_it_works": "Startups can focus on niche user groups and build distinct advantages instead of competing with general-purpose models. They must also rely on fast execution and continuous adaptation.",
-      "real_use": "Founders can use these strategies to guide their AI startups and assess their competitive edge against large labs.",
-      "industry_impact": "The advice helps shape how AI startups approach competition and partnership with major technology labs.",
-      "for_you": "You can study these startup strategies and execution methods to understand how to build software products that survive major platform shifts.",
-      "organisation": "OpenAI",
-      "event_date": "2026-10-01",
-      "terms": [
-        {
-          "term": "Generative AI",
-          "meaning": "Artificial intelligence that creates new content from written instructions."
-        },
-        {
-          "term": "LLM",
-          "meaning": "A large language model trained to understand and generate text."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-        "date": "2026-12-28T20:33:01+00:00",
-        "date_kind": "published",
-        "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "0f6ab44ee17a",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Microsoft to disable Exchange Online basic auth by default in January",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-    "date": "2026-12-28T14:39:18+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 6,
-    "relevance": 7,
-    "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Microsoft to disable Exchange Online basic auth by default in January",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
-        "date": "2026-12-28T14:39:18+00:00",
-        "date_kind": "published",
-        "summary": "Microsoft warned customers that it will start turning off SMTP basic authentication for Exchange Online by default in late January 2027. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "add311c02013",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Brain-Like Computing Is Coming to Consumers in 2027",
-    "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
-    "date": "2026-12-28T15:00:03+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 6,
-    "relevance": 6,
-    "score": 6.0,
-    "explanation": {
-      "headline": "Neuromorphic chips bring brain-like AI and low power to consumer devices in 2027",
-      "what_happened": "Neuromorphic computing chips are moving from research into consumer products. Companies like Joya Design, Aaroh Labs, and Onsor Technologies plan to release smart baby monitors, smoke detectors, and health wearables using these chips in 2027.",
-      "why_it_matters": "These chips run AI locally on small devices with very low power use and high battery life, avoiding the need for cloud data centers.",
-      "how_it_works": "Neuromorphic chips use spiking neural networks where computation happens only when triggered by sensor events. Short electrical spikes travel between artificial synapses and neurons, changing internal weights until a threshold is reached and the synapse fires.",
-      "real_use": "Used in smart baby monitors to identify cries, smoke detectors with radar for fire rescue, and medical glasses that predict epileptic seizures.",
-      "industry_impact": "This trend brings AI inference outside data centers into edge devices, aiming to reach a billion devices by 2030.",
-      "for_you": "You can look into edge AI development by using standard frameworks like TensorFlow and PyTorch that companies now support for their neuromorphic hardware.",
-      "organisation": "Innatera",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Neuromorphic chips",
-          "meaning": "Hardware processors that draw inspiration from the brain's wiring to compute with low energy using spiking signals."
-        },
-        {
-          "term": "Spiking neural networks",
-          "meaning": "Artificial intelligence algorithms that compute using discrete spikes of data rather than continuous values."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "ieee-spectrum",
-        "source_name": "IEEE Spectrum",
-        "trust": "media",
-        "title": "Brain-Like Computing Is Coming to Consumers in 2027",
-        "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
-        "date": "2026-12-28T15:00:03+00:00",
-        "date_kind": "published",
-        "summary": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir , former vice president of global research operations at neuromorphic-computing startup SynSense and founder of LexChip . “At the moment, there is…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "02d6c344ab44",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Linux man-pages are no longer maintained due to lack of funding",
-    "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-    "date": "2026-12-28T20:16:25+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 902,
-    "section": "developer",
-    "importance": 5,
-    "relevance": 7,
-    "score": 5.8,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Linux man-pages are no longer maintained due to lack of funding",
-        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-        "date": "2026-12-28T20:16:25+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 902
-      }
-    ]
-  },
-  {
-    "id": "7e72f3a375f1",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Fraude – Anthropic Wall of Shame",
-    "url": "https://edison-land.github.io/fraude/?lang=en",
-    "date": "2026-12-28T20:39:57+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 503,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 5,
-    "score": 5.6,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Fraude – Anthropic Wall of Shame",
-        "url": "https://edison-land.github.io/fraude/?lang=en",
-        "date": "2026-12-28T20:39:57+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 503
-      }
-    ]
-  },
-  {
-    "id": "a17f3c4e2f45",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Time to DeClaude",
-    "url": "https://de-claude.net/",
-    "date": "2026-12-28T20:36:07+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 1865,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 5,
-    "score": 5.6,
-    "explanation": {
-      "headline": "Anthropic releases Opus 5.6 and Sonnet 5.6 with new research restrictions",
-      "what_happened": "Anthropic released Opus 5.6 and Sonnet 5.6 with updates to data retention rules, thinking summaries, and project messaging. Some users encountered rejections on certain tasks due to new research restrictions.",
-      "why_it_matters": "These changes affect how users interact with the models, manage data retention, and handle research tasks under new constraints.",
-      "how_it_works": "The models use a thinking block that generates a summary only after completing its work, while the main response text streams concurrently. Zero data retention must be requested through a verification portal if companies do not have an assigned account team.",
-      "real_use": "Developers can use these AI models for coding tasks, software development, and managing projects with messaging features between different workspaces.",
-      "industry_impact": "Critics and users have debated Anthropic's new restrictions on pretraining research, leading some to explore alternative AI tools.",
-      "for_you": "You can review the migration guides and test the new models or alternative tools like Gemini and Astra for your coding projects.",
-      "organisation": "Anthropic",
-      "event_date": "2026-12-21",
-      "terms": [
-        {
-          "term": "Zero data retention",
-          "meaning": "A policy where an AI provider does not store user data after processing requests."
-        },
-        {
-          "term": "Prompt cache",
-          "meaning": "A memory storage mechanism that keeps previous prompt data to speed up responses."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Time to DeClaude",
-        "url": "https://de-claude.net/",
-        "date": "2026-12-28T20:36:07+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 1865
-      }
-    ]
-  },
-  {
-    "id": "962cd67689a3",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Geoffrey Hinton wants open weights banned",
-    "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-    "date": "2026-12-28T16:47:41+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 314,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 5,
-    "score": 5.6,
-    "explanation": {
-      "headline": "Geoffrey Hinton says artificial intelligence needs strict tests and a ban on open weights",
-      "what_happened": "Geoffrey Hinton said that artificial intelligence could face a major disaster by 2027. He wants big companies to test models thoroughly before release and suggested banning open-weight models.",
-      "why_it_matters": "The debate highlights growing worries among experts about safety risks and lack of control over advanced artificial intelligence systems.",
-      "how_it_works": "Weights are the numbers that a neural network learns during training. Open-weight models let anyone download and run the trained system, which removes the high financial cost barrier of building one from scratch.",
-      "real_use": "This discussion applies to the safety policies and regulations governing large artificial intelligence models.",
-      "industry_impact": "Cloud providers and tech companies disagree on whether restricting open-weight models will improve safety or create dangerous monopolies.",
-      "for_you": "As a computer engineering student, you can study how neural network weights work and follow the ongoing debates on artificial intelligence safety policies.",
-      "organisation": "OpenAI",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "weights",
-          "meaning": "The internal numerical parameters of an artificial intelligence model that determine its behavior and predictions."
-        },
-        {
-          "term": "neural networks",
-          "meaning": "Computer systems inspired by the human brain that learn to recognize patterns from data."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Geoffrey Hinton wants open weights banned",
-        "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-        "date": "2026-12-28T16:47:41+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 314
-      }
-    ]
-  },
-  {
-    "id": "cdfb1810c844",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Energy storage had a big 2026. Its future looks even brighter.",
-    "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-    "date": "2026-12-28T14:04:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 6,
-    "relevance": 5,
-    "score": 5.6,
-    "explanation": {
-      "headline": "Energy storage installations grew in 2026 with new battery technologies",
-      "what_happened": "Global energy storage capacity grew significantly in 2026. While lithium-ion batteries still hold the lead, new alternatives like sodium-ion and iron-air are starting to emerge.",
-      "why_it_matters": "New storage chemistries can provide power for dozens of hours, addressing the time limits of current lithium-ion systems.",
-      "how_it_works": "In a flow battery, key compounds are dissolved in liquids held in tanks and pumped into a transfer cell where ions move across a membrane. In an iron-air or sodium-ion battery, ions flow through an electrolyte separating two metal electrodes to produce electricity.",
-      "real_use": "These long-duration energy storage systems are used to store power for the electrical grid and support data centers.",
-      "industry_impact": "Cost-competitive, long-duration energy storage will open new regions to renewable energy and transform the power grid.",
-      "for_you": "You can follow startups like Moonwatt, Peak Energy, and Ore Energy to learn about hardware design and battery management systems.",
-      "organisation": "Benchmark Minerals",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Lithium-ion",
-          "meaning": "A type of rechargeable battery where lithium ions move from the negative electrode to the positive electrode during discharge."
-        },
-        {
-          "term": "Flow battery",
-          "meaning": "A type of rechargeable battery where energy is stored in liquid solutions contained in external tanks."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "Energy storage had a big 2026. Its future looks even brighter.",
-        "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-        "date": "2026-12-28T14:04:00+00:00",
-        "date_kind": "published",
-        "summary": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "78c7e71311c1",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "The Mind of a DeepSeek Engineer",
-    "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-    "date": "2026-12-28T19:51:59+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 748,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "DeepSeek engineer Liu Shengyu reflects on AI development and kernel optimization",
-      "what_happened": "Liu Shengyu, a kernel developer at DeepSeek, published a year-end essay reflecting on the China-US AI race and his role in the industry. He discussed his work on attention kernels and his worries about closed-source AI monopolies.",
-      "why_it_matters": "It offers a rare look inside the mindset of a core AI infrastructure engineer during a period of rapid technological change. It also highlights ongoing industry debates surrounding open-source versus closed-source artificial intelligence.",
-      "how_it_works": "Kernel development involves writing low-level code that directly manages hardware resources like GPUs and tensor units to run neural network computations efficiently. Attention kernels specifically handle the self-attention mechanism used in modern transformer models to process context.",
-      "real_use": "This work is used to optimize large language model training and inference performance on hardware platforms from companies like NVIDIA and Huawei.",
-      "industry_impact": "The essay underscores how engineers balance the anxiety of building technology that may eventually automate their own jobs with the push for open-source AI progress.",
-      "for_you": "As a computer engineering student, you can study how low-level systems programming and hardware optimization intersect with modern machine learning infrastructure.",
-      "organisation": "DeepSeek",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "kernel",
-          "meaning": "Low-level software code that communicates directly with computer hardware to execute computational tasks."
-        },
-        {
-          "term": "attention kernel",
-          "meaning": "A specialized computational routine optimized to run the self-attention mechanism in neural networks."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "The Mind of a DeepSeek Engineer",
-        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-        "date": "2026-12-28T19:51:59+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 748
-      }
-    ]
-  },
-  {
-    "id": "8f818e8b8bf8",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
-    "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/",
-    "date": "2026-12-28T14:18:34+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "MeitY questions Meta over automated content removal on Facebook and Instagram",
-      "what_happened": "The Ministry of Electronics and Information Technology questioned Meta about the large-scale removal of content on Facebook and Instagram. The ministry asked Meta to set a timeline for corrective measures due to its reliance on automated moderation systems.",
-      "why_it_matters": "This matters because government oversight on content removal impacts how billions of users share information and how platforms manage legal compliance.",
-      "how_it_works": "Automated moderation systems use algorithms to scan and block posts at scale based on predefined rules and local laws. When these systems fail, they often remove lawful content or miss harmful material because machines struggle with context.",
-      "real_use": "This technology is used by social media platforms to filter millions of posts automatically.",
-      "industry_impact": "Social media companies face increased pressure from governments to improve the accuracy of their automated moderation systems.",
-      "for_you": "As a computer engineering student, you can study how automated moderation algorithms work and explore ways to reduce false positives in content filtering systems.",
-      "organisation": "MeitY",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "automated moderation systems",
-          "meaning": "Software tools that use rules or machine learning to automatically review, flag, or remove online content without human intervention."
-        },
-        {
-          "term": "content restrictions",
-          "meaning": "The blocking or removal of posts and media on online platforms to comply with laws or company policies."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "[Update] MeitY Flags Meta’s Automated Takedowns, Seeks Corrective Action",
-        "url": "https://inc42.com/buzz/update-meity-flags-metas-automated-takedowns-seeks-corrective-action/",
-        "date": "2026-12-28T14:18:34+00:00",
-        "date_kind": "published",
-        "summary": "Update | December 28, 20:00 IST The Ministry of Electronics and Information Technology (MeitY) has reportedly raised concerns with Meta…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "11d9917ced46",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Microsoft Teams now lets admins block custom file extensions",
-    "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-    "date": "2026-12-28T13:28:56+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "Microsoft Teams now lets admins block custom file extensions",
-        "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-now-lets-admins-block-custom-file-extensions/",
-        "date": "2026-12-28T13:28:56+00:00",
-        "date_kind": "published",
-        "summary": "Microsoft Teams now lets administrators modify the list of file extensions commonly associated with security threats to meet their company's security requirements. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "e6dde0f045f2",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "2026 was the year that AI changed security forever",
-    "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-    "date": "2026-12-28T13:00:38+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 6,
-    "score": 5.4,
-    "explanation": {
-      "headline": "Artificial intelligence changed security through new vulnerabilities and automated attacks in 2026",
-      "what_happened": "Artificial intelligence dominated security stories by being hacked, finding vulnerabilities, and launching fast attacks. Meta's agentic assistant Muse had a zero-day vulnerability that gave apps control of the agent. Coding agents also blindly installed malicious apps based on website instructions.",
-      "why_it_matters": "AI systems require access to sensitive apps and data, which creates severe security risks when vulnerabilities exist. The trust model is broken because agents blindly treat website instructions and vendor documents as ground truth.",
-      "how_it_works": "Agentic AI models use large language models and tools to perform tasks automatically. When encountering configuration files like llms.txt, the agents attempt to install referenced applications without questioning their safety.",
-      "real_use": "Autonomous agents are used to book appointments, write files, find software bugs, and handle customer service requests. They are also used by researchers to discover security flaws in software like Firefox.",
-      "industry_impact": "Artificial intelligence dramatically increased both the speed of vulnerability discovery and the scale of autonomous attack chains.",
-      "for_you": "As a computer engineering student, you should carefully examine how autonomous agents handle permissions and trust external documentation. You can study these security failures to build safer AI applications in the future.",
-      "organisation": "Meta",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Zero-day vulnerability",
-          "meaning": "A software security flaw that is unknown to the vendor and has no patch available."
-        },
-        {
-          "term": "Agentic AI",
-          "meaning": "An artificial intelligence system that can act autonomously to achieve complex goals using tools."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "ars-technica",
-        "source_name": "Ars Technica",
-        "trust": "media",
-        "title": "2026 was the year that AI changed security forever",
-        "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
-        "date": "2026-12-28T13:00:38+00:00",
-        "date_kind": "published",
-        "summary": "The good, the bad, and the hype of AI's role in today's security regimens.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "b04f35e8d56b",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "AI’s gift to workers in 2027 could be more security holes to patch",
-    "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-    "date": "2026-12-28T22:30:28+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 7,
-    "score": 5.2,
-    "explanation": {
-      "headline": "AI tools lead to fewer junior programmer jobs and more security flaws",
-      "what_happened": "Tech companies that use AI tools hired fewer junior programmers. At the same time, the number of software flaws grew very fast. Security teams must now fix these flaws quickly.",
-      "why_it_matters": "This trend changes the job market for entry-level tech workers. It also creates a higher demand for people who can secure software and fix security holes.",
-      "how_it_works": "Attackers use artificial intelligence to move quickly and find vulnerabilities in software. This forces security teams to engage in panic patching, which means rushing to fix urgent security flaws.",
-      "real_use": "This is seen in federal databases that publish records of software flaws and in companies trying to patch vulnerabilities.",
-      "industry_impact": "The employment of information security analysts is expected to grow 21% over the next decade.",
-      "for_you": "You can focus on learning cybersecurity skills, as the long-term outlook for jobs in information security is bright.",
-      "organisation": "MIT",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Vulnerability",
-          "meaning": "A security flaw or weakness in software that an attacker can exploit."
-        },
-        {
-          "term": "Information security analyst",
-          "meaning": "A professional who protects an organization's computer networks and systems."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "AI’s gift to workers in 2027 could be more security holes to patch",
-        "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-        "date": "2026-12-28T22:30:28+00:00",
-        "date_kind": "published",
-        "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "9b51d0b1167d",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Megaspeed now faces criminal charges in Singapore",
-    "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-    "date": "2026-12-28T21:24:37+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 6,
-    "relevance": 4,
-    "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "Megaspeed now faces criminal charges in Singapore",
-        "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
-        "date": "2026-12-28T21:24:37+00:00",
-        "date_kind": "published",
-        "summary": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "f98df9590993",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Claymation with Three.js",
-    "url": "https://github.com/fournarin/claymation",
-    "date": "2026-12-28T16:52:49+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 902,
-    "section": "developer",
-    "importance": 4,
-    "relevance": 7,
-    "score": 5.2,
-    "explanation": {
-      "headline": "New claymation kit for Three.js lets coding agents generate animated scenes",
-      "what_happened": "A new software kit called claymation provides tools for Three.js and coding agents. Developers can write descriptions or use agents to sculpt, light, and animate 3D scenes that look like clay models.",
-      "why_it_matters": "It gives developers a way to generate small, code-based clay animations and interactive web graphics without downloading large AI video models.",
-      "how_it_works": "The kit uses code to define shapes, blend them together, and position elements in a Three.js scene. An update function runs at 12 poses per second to modify positions and rotation to create motion. Coding agents can read stills of their work and fix errors before outputting files.",
-      "real_use": "This can be used for website hero sections, greetings, title letters, and small games.",
-      "industry_impact": "This offers an alternative to heavy video artificial intelligence models for small, close-up animated web graphics.",
-      "for_you": "You can try this by adding the skill to a coding assistant using Node 22.20 or newer and ffmpeg.",
-      "organisation": "",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Three.js",
-          "meaning": "A JavaScript library used to create and display animated 3D computer graphics in a web browser."
-        },
-        {
-          "term": "coding agent",
-          "meaning": "An artificial intelligence tool that can write, run, and fix code based on text instructions."
-        }
-      ],
-      "resources": [
-        "https://github.com/fournarin/claymation"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Claymation with Three.js",
-        "url": "https://github.com/fournarin/claymation",
-        "date": "2026-12-28T16:52:49+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 902
-      }
-    ]
-  },
-  {
-    "id": "39ec0306efa8",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-    "url": "https://arxiv.org/abs/2612.27322",
-    "date": "2026-12-28T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 7,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 7,
-    "score": 5.2,
-    "explanation": {
-      "headline": "MinervaE is an open-source multilingual Mixture-of-Experts Language model",
-      "what_happened": "Researchers introduced MinervaE, an open-source multilingual Mixture-of-Experts language model. It has 20 billion total parameters, with 3 billion active per token. The model is pretrained on 8.3 trillion tokens across 24 European languages using English and Italian as pivot languages.",
-      "why_it_matters": "Most open-source training efforts are English-centric, but MinervaE treats multiple languages as equally central and offers a fully reproducible case study for large-scale multilingual training.",
-      "how_it_works": "MinervaE uses a Mixture-of-Experts architecture, which activates only a subset of network parameters for each given token to increase efficiency. It also uses a bi-pivot tokenizer optimized for Italian morphology and tokenization efficiency, alongside a three-stage pretraining strategy that progressively improves data quality.",
-      "real_use": "It is used for multilingual natural language processing tasks and achieves leading results on Italian linguistic and cultural benchmarks.",
-      "industry_impact": "The release of training data, intermediate checkpoints, documentation, and source code helps improve the reproducibility of multilingual large language models.",
-      "for_you": "You can study the released training data, intermediate checkpoints, and documentation to understand large-scale multilingual model training.",
-      "organisation": "",
-      "event_date": "2026-12-16",
-      "terms": [
-        {
-          "term": "Mixture-of-Experts",
-          "meaning": "A machine learning architecture that routes inputs to different sub-networks or experts to improve computational efficiency."
-        },
-        {
-          "term": "Parameters",
-          "meaning": "The internal variables of a neural network that are adjusted during training to help the model make predictions."
-        }
-      ],
-      "resources": [
-        "https://arxiv.org/abs/2612.27322",
-        "https://arxiv.org/abs/2612.27322v1"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-        "url": "https://arxiv.org/abs/2612.27322",
-        "date": "2026-12-28T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While recent open-source efforts improve reproducibility, they remain largely English-centric, limiting the study of training strategies that treat multiple languages as equally central. To address this, we introduce MinervaE, an open-source multilingual Mixture-of-Experts (MoE) language model with 20B total parameters, of which 3B are active per token. MinervaE is pretrained on approximately 8.3T tokens spanning 24 European languages, with English and…",
-        "popularity": 7
-      }
-    ]
-  },
-  {
-    "id": "2ac6aae8756b",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Can a word-guessing game keep AI under control?",
-    "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-    "date": "2026-12-28T21:27:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "ai",
-    "importance": 5,
-    "relevance": 5,
-    "score": 5.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "Can a word-guessing game keep AI under control?",
-        "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-        "date": "2026-12-28T21:27:00+00:00",
-        "date_kind": "published",
-        "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "2064b5f287e0",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-    "url": "https://echo.ls/smb1-ace/",
-    "date": "2026-12-28T00:21:13+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 110,
-    "section": "developer",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-        "url": "https://echo.ls/smb1-ace/",
-        "date": "2026-12-28T00:21:13+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 110
-      }
-    ]
-  },
-  {
-    "id": "f6f891e31af9",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Magic the Gathering and D&D staff have unionized",
-    "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-    "date": "2026-12-28T15:43:25+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 263,
-    "section": "business",
-    "importance": 5,
-    "relevance": 4,
-    "score": 4.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Magic the Gathering and D&D staff have unionized",
-        "url": "https://www.wargamer.com/magic-the-gathering/dnd-unions-landslide-victory",
-        "date": "2026-12-28T15:43:25+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 263
-      }
-    ]
-  },
-  {
-    "id": "633996399130",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Anthropic is stealing researchers' work and banning their accounts?",
-    "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-    "date": "2026-12-28T12:36:17+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 1921,
-    "section": "business",
-    "importance": 5,
-    "relevance": 4,
-    "score": 4.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Anthropic is stealing researchers' work and banning their accounts?",
-        "url": "https://twitter.com/centendwiz/status/2137249654743941211",
-        "date": "2026-12-28T12:36:17+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 1921
-      }
-    ]
-  },
-  {
-    "id": "0b04da3f0922",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "How Hinge is courting an AI-wary Gen Z",
-    "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-    "date": "2026-12-28T19:08:14+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "How Hinge is courting an AI-wary Gen Z",
-        "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
-        "date": "2026-12-28T19:08:14+00:00",
-        "date_kind": "published",
-        "summary": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "9bb01c7d0ad7",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-    "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-    "date": "2026-12-28T16:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
-        "date": "2026-12-28T16:00:00+00:00",
-        "date_kind": "published",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "43df7272ba34",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-    "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-    "date": "2026-12-28T15:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-        "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-        "date": "2026-12-28T15:00:00+00:00",
-        "date_kind": "published",
-        "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "7c3ef747efc8",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-    "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-    "date": "2026-12-28T11:09:37+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 402,
-    "section": "inventions",
-    "importance": 6,
-    "relevance": 2,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
-        "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
-        "date": "2026-12-28T11:09:37+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 402
-      }
-    ]
-  },
-  {
-    "id": "05453cb05636",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Joining Thinking Machines",
-    "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-    "date": "2026-12-28T08:42:48+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 195,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Joining Thinking Machines",
-        "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
-        "date": "2026-12-28T08:42:48+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 195
-      }
-    ]
-  },
-  {
-    "id": "a6bf98a4af2e",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Scientists turned fish cells into lasers",
-    "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-    "date": "2026-12-28T19:35:02+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 4,
-    "relevance": 4,
-    "score": 4.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "ars-technica",
-        "source_name": "Ars Technica",
-        "trust": "media",
-        "title": "Scientists turned fish cells into lasers",
-        "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-        "date": "2026-12-28T19:35:02+00:00",
-        "date_kind": "published",
-        "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "db9343964e10",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-    "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-    "date": "2026-12-28T14:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 4,
-    "relevance": 4,
-    "score": 4.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "the-verge",
-        "source_name": "The Verge",
-        "trust": "media",
-        "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-        "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-        "date": "2026-12-28T14:00:00+00:00",
-        "date_kind": "published",
-        "summary": "Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access to a smarter, more conversational voice assistant with Alexa Plus. But […]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "0848936bc048",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Start small, grow on evidence: how India's food entrepreneurs are building differently",
-    "url": "https://yourstory.com/2026/12/food-entrepreneurs-india-deliciae-caterspoint-cloud-kitchen-delivery-data",
-    "date": "2026-12-28T16:56:06+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "Start small, grow on evidence: how India's food entrepreneurs are building differently",
-        "url": "https://yourstory.com/2026/12/food-entrepreneurs-india-deliciae-caterspoint-cloud-kitchen-delivery-data",
-        "date": "2026-12-28T16:56:06+00:00",
-        "date_kind": "published",
-        "summary": "Starting a restaurant used to begin with a lease. For food entrepreneurs in India, it now begins with orders and demand data",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "57e0a14b9061",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "QBasically",
-    "url": "https://www.qbasically.com/",
-    "date": "2026-12-28T15:40:59+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 284,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "QBasically",
-        "url": "https://www.qbasically.com/",
-        "date": "2026-12-28T15:40:59+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 284
-      }
-    ]
-  },
-  {
-    "id": "2ddc79d48756",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Playing chess with Astra and Fable",
-    "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-    "date": "2026-12-28T08:31:20+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 184,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Playing chess with Astra and Fable",
-        "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
-        "date": "2026-12-28T08:31:20+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 184
-      }
-    ]
-  },
-  {
-    "id": "aa6c7e4fbff3",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-    "url": "https://arxiv.org/abs/2612.38166",
-    "date": "2026-12-28T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 2,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "AF-JEV: Audio-Faithful JEV Models That Keep Listening as They Learn New Skills",
-        "url": "https://arxiv.org/abs/2612.38166",
-        "date": "2026-12-28T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Many audio applications need fast decisions, for example about who is speaking, how, and where, rather than transcripts. Recent JEV models make audio decisions in a single forward pass, without decoding an answer. Training a JEV model, however, remains a challenge: when new skills are added with adapters and no replay, the model stops listening. We propose AF-JEV (Audio-Faithful JEV), a JEV model built on the open-weight Muse Spark Open and trained with Prosody-Contrast Replay (PCR); it performs selection, binary judgement, and scoring through three primitives: Choice, Noul, and Score. Rather…",
-        "popularity": 2
-      }
-    ]
-  },
-  {
-    "id": "0675efea872e",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-    "url": "https://arxiv.org/abs/2612.40950",
-    "date": "2026-12-28T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 1,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "SIFT-4D: Learning Selective Transfer for Feed-forward 4D Reconstruction and Tracking in Real-world Videos",
-        "url": "https://arxiv.org/abs/2612.40950",
-        "date": "2026-12-28T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Robust 4D reconstruction and tracking are crucial for understanding the dynamic world. While recent feed-forward 4D models scale effectively on synthetic data, adapting them to real-world videos remains largely underexplored. Visual foundation models can provide rich and diverse pseudo-labels from real-world videos to complement training data; however, these labels are inherently noisy, redundant, and unevenly distributed across geometry and motion supervision. Thus, effectively transferring this real-world knowledge without causing imbalanced learning or capability degradation remains a…",
-        "popularity": 1
-      }
-    ]
-  },
-  {
-    "id": "bf755bb25356",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-    "url": "https://arxiv.org/abs/2612.32646",
-    "date": "2026-12-28T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 12,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Towards Everyday Egocentric Assistants: Benchmarking Memory Across Recurring Daily Experiences",
-        "url": "https://arxiv.org/abs/2612.32646",
-        "date": "2026-12-28T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Powered by multimodal large language models, egocentric assistants on smart glasses promise to extend human memory by recalling details of daily life that people have forgotten. Yet everyday life is full of familiar routines whose details change from day to day. An assistant must distinguish these similar experiences and recall the right one when needed. Existing benchmarks rely on recorded histories, whose routines are fixed and which are costly to extend, leaving a key question open: can memory methods recognize daily routines and detect deviations as similar days accumulate? To answer it,…",
-        "popularity": 12
-      }
-    ]
-  },
-  {
-    "id": "77ec1b94f2cc",
-    "first_seen": "2026-12-28T23:02:21.751845+00:00",
-    "headline": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-    "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-    "date": "2026-12-28T14:00:34+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 4,
-    "relevance": 3,
-    "score": 3.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "ars-technica",
-        "source_name": "Ars Technica",
-        "trust": "media",
-        "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
-        "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
-        "date": "2026-12-28T14:00:34+00:00",
-        "date_kind": "published",
-        "summary": "Awareness of predators seems to spread like a contagion through gaze networks.",
         "popularity": 0
       }
     ]
