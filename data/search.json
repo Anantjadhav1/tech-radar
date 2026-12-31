@@ -1,5 +1,75 @@
 [
   {
+    "id": "d57690a4c77f",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "ChatGPT Desktop uploads local code even with privacy switches turned off",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "404acf78cbe8",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Ecommerce startups in India raised $1.53 Bn across 238 deals in 2026",
+    "organisation": ""
+  },
+  {
+    "id": "d3d197ac4bb8",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Sri Lankan academy trains hundreds to make profit from racist AI content",
+    "organisation": "Meta"
+  },
+  {
+    "id": "4bbe45586c8b",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Claude Desktop cache files show data sent to third-party tracker",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "3a193d2d10d0",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "India Flags foreign AI risks and names homegrown models for official use",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "bc9528991f26",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "Vim flaw lets crafted text files run commands on Linux and macOS",
+    "organisation": "Vim"
+  },
+  {
+    "id": "9e3f543d68b0",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "California outlaws free AI tools that lack image tagging features",
+    "organisation": ""
+  },
+  {
+    "id": "4d94f2438b8d",
+    "day": "2026-12-31",
+    "section": "developer",
+    "headline": "Picgrep tool lets you search images using text commands and filters",
+    "organisation": ""
+  },
+  {
+    "id": "bc86fb1f6da7",
+    "day": "2026-12-31",
+    "section": "inventions",
+    "headline": "LAT Aerospace tests new aircraft with under 10-metre take-off",
+    "organisation": "LAT Aerospace"
+  },
+  {
+    "id": "3c92af67d6d7",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "WhatsApp for Mac metadata collection undermines end-to-end encryption security",
+    "organisation": "WhatsApp"
+  },
+  {
     "id": "1c82633517ee",
     "day": "2026-12-31",
     "section": "security",
@@ -103,6 +173,13 @@
     "section": "security",
     "headline": "A 26-year-old glibc bug lets users get root access without a password",
     "organisation": "Wakefield"
+  },
+  {
+    "id": "3a16f318cad0",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Multiple artificial intelligence labs faced major security incidents and hired external safety auditors",
+    "organisation": "OpenAI"
   },
   {
     "id": "d4fb97fe2fe2",
