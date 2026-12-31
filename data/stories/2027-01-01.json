@@ -1,0 +1,1125 @@
+[
+  {
+    "id": "f925f9c66432",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+    "date": "2026-12-31T20:56:54+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+        "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+        "date": "2026-12-31T20:56:54+00:00",
+        "date_kind": "published",
+        "summary": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5ba45fde35c7",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "date": "2026-12-31T20:43:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 346,
+    "section": "ai",
+    "importance": 8,
+    "relevance": 8,
+    "score": 8.0,
+    "explanation": {
+      "headline": "Grok 5 beta launches for engineering and knowledge work",
+      "what_happened": "Grok 5 launched in beta as a new frontier model built for coding, engineering, and knowledge work. The model exceeds all publicly available models on SpaceX and Tesla engineering benchmarks.",
+      "why_it_matters": "Grok 5 handles hard problems in engineering, math, and science while offering lower API pricing and higher usage limits during its beta phase.",
+      "how_it_works": "Grok 5 is a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens using 220,000 NVIDIA GPUs. A transformer is a neural network architecture that uses attention mechanisms to process sequential data by weighing the importance of different parts of the input. The model relies on a new C++ stack and in-house inference engine written in pure CUDA to optimize performance across hardware.",
+      "real_use": "It is designed to solve problems in chip design, flight software, vehicle simulation, and embedded software tasks tested on SpaceX and Tesla benchmarks.",
+      "industry_impact": "Grok 5 sets a new performance record on TeslaBench and achieves high cost efficiency compared to other frontier models.",
+      "for_you": "You can apply to join the Grok 5 beta if you are willing to share feedback to help improve the model.",
+      "organisation": "xAI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Transformer",
+          "meaning": "A neural network architecture that processes input data sequentially using attention mechanisms to understand context and relationships between words or tokens."
+        },
+        {
+          "term": "Perplexity",
+          "meaning": "A measurement of how well a probability model predicts and compresses a sample of data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 3,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Grok 5",
+        "url": "https://spacexsi.com/news/grok-5",
+        "date": "2026-12-31T20:43:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 346
+      }
+    ]
+  },
+  {
+    "id": "e383b51e9ebb",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "AI is coming up with math that even experts find strange",
+    "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+    "date": "2026-12-31T19:27:58+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "AI is coming up with math that even experts find strange",
+        "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+        "date": "2026-12-31T19:27:58+00:00",
+        "date_kind": "published",
+        "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "526953ccd932",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "What made California storms bad enough to postpone the Rose Parade",
+    "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+    "date": "2026-12-31T19:24:54+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "What made California storms bad enough to postpone the Rose Parade",
+        "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+        "date": "2026-12-31T19:24:54+00:00",
+        "date_kind": "published",
+        "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4ad0f9b2679e",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Every new Democrat in the House has campaign money from people at Anthropic",
+    "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+    "date": "2026-12-31T19:00:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 284,
+    "section": "business",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+        "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+        "date": "2026-12-31T19:00:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 284
+      }
+    ]
+  },
+  {
+    "id": "4b792b0c7338",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Engineer Turns Basic Computer Science Into a Family Board Game",
+    "url": "https://spectrum.ieee.org/computer-science-board-game",
+    "date": "2026-12-31T19:00:02+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "Engineer Turns Basic Computer Science Into a Family Board Game",
+        "url": "https://spectrum.ieee.org/computer-science-board-game",
+        "date": "2026-12-31T19:00:02+00:00",
+        "date_kind": "published",
+        "summary": "Around 2002, Allan Pincus wanted to play a computer game with his young son, Jared . The family PC would allow only one person to play at a time, though, so Pincus made an offhand wish. ALLAN PINCUS EMPLOYER: Bank of America in Hopewell, N.J. JOB TITLE: Vice president of global technology MEMBER GRADE: Member ALMA MATERS: Drexel University, Philadelphia National Technological University, Fort Collins, Colo. “I wish there were a computer-type game that wasn’t on the computer that we could all play around the table,” he recalls saying. Then an idea hit him: Why couldn’t there be a board game…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "32b53eb20ca5",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "River-1-Base: 2.66T-parameter open-weight model",
+    "url": "https://river.ai/river-1-base",
+    "date": "2026-12-31T18:35:42+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 328,
+    "section": "ai",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "River AI releases River-1-Base with high sparsity and efficiency",
+      "what_happened": "River AI released an open-weight AI model called River-1-Base with 2.66 trillion total parameters. A small team built and trained this model in roughly 60 days on 2,304 NVIDIA GB300 GPUs. The model achieves high sparsity while maintaining fast training speeds.",
+      "why_it_matters": "This model reaches high parameter capacity and strong performance while using much less compute power than comparable models. It proves that extreme sparsity can run efficiently without slowing down GPU hardware utilization.",
+      "how_it_works": "The model uses a mixture of experts architecture where each token only uses a small fraction of the total parameters. It routes tokens through thousands of fine-grained experts combined with conditional memory and a hybrid attention mechanism. This design keeps active compute low while expanding total capacity and handling long context lengths.",
+      "real_use": "Developers and researchers can download the complete open weights of River-1-Base on Hugging Face to specialize them on custom data and tools.",
+      "industry_impact": "This release demonstrates a more cost-effective method for training large foundation models with high sparsity.",
+      "for_you": "You can try the model weights on Hugging Face if you want to experiment with open-weight foundation models.",
+      "organisation": "River",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Sparse Model",
+          "meaning": "An artificial intelligence model that activates only a small subset of its total parameters for each input token to save compute power."
+        },
+        {
+          "term": "Open-weight",
+          "meaning": "An AI model whose trained parameter weights are publicly released for others to use and modify."
+        }
+      ],
+      "resources": [
+        "https://huggingface.co/riverai-org/River-1-Base"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "date": "2026-12-31T18:35:42+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 328
+      }
+    ]
+  },
+  {
+    "id": "81b294ade6c0",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "The AI graveyard: a running list of projects and startups that didn’t make it",
+    "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+    "date": "2026-12-31T18:30:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+        "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+        "date": "2026-12-31T18:30:00+00:00",
+        "date_kind": "published",
+        "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5f3e7ee82b28",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+    "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+    "date": "2026-12-31T18:13:23+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 2,
+    "relevance": 1,
+    "score": 1.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+        "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+        "date": "2026-12-31T18:13:23+00:00",
+        "date_kind": "published",
+        "summary": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d2d598c3d03b",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Packages.ubuntu.com certificate expired on 12/30/2026",
+    "url": "https://packages.ubuntu.com/",
+    "date": "2026-12-31T18:04:40+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+        "url": "https://packages.ubuntu.com/",
+        "date": "2026-12-31T18:04:40+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
+      }
+    ]
+  },
+  {
+    "id": "8109e4e47e41",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Most frontier labs are tracking you, and you cannot stop them",
+    "url": "https://awfulaitools.com/blog",
+    "date": "2026-12-31T17:22:05+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 403,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Most frontier labs are tracking you, and you cannot stop them",
+        "url": "https://awfulaitools.com/blog",
+        "date": "2026-12-31T17:22:05+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 403
+      }
+    ]
+  },
+  {
+    "id": "b3665d1becfb",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Nimony 6.0.0 – The final evolution of Nim",
+    "url": "https://nimony.org/version_6_0_0.html",
+    "date": "2026-12-31T16:39:45+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 124,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Nimony 6.0.0 releases as the first stable version of the language",
+      "what_happened": "Developers planetis and Andreas Rumpf released version 6.0.0 of Nimony. This release marks the first stable version of the programming language.",
+      "why_it_matters": "Code that compiles with version 6.0.0 will keep compiling with future releases of the 6 line. It brings major changes like type checking generics at declaration and a custom backend that produces machine code directly.",
+      "how_it_works": "Nimony proves array index checks at compile time to remove runtime checks and speed up execution. It combines thread and asynchronous I/O into a single concurrency system without requiring async and await keywords. Its custom backend generates machine code directly without needing a C compiler.",
+      "real_use": "It is used for hard-realtime embedded systems and game programming, targeting platforms like ARM Cortex-M microcontrollers.",
+      "industry_impact": "The developers used artificial intelligence to help find over 1,500 bugs and fix hundreds of issues during development.",
+      "for_you": "You can check the official repository and documentation to learn more about the language features and migration guides.",
+      "organisation": "",
+      "event_date": "2026-12-29",
+      "terms": [
+        {
+          "term": "Generics",
+          "meaning": "A feature that allows writing functions and data structures that can work with any data type."
+        },
+        {
+          "term": "Compiler",
+          "meaning": "A program that translates human-readable source code into machine code or an intermediate format."
+        }
+      ],
+      "resources": [
+        "https://github.com/nim-lang/nimony"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Nimony 6.0.0 – The final evolution of Nim",
+        "url": "https://nimony.org/version_6_0_0.html",
+        "date": "2026-12-31T16:39:45+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 124
+      }
+    ]
+  },
+  {
+    "id": "28e4c03f4490",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+    "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "date": "2026-12-31T16:14:11+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.0,
+    "explanation": {
+      "headline": "Anthropic confirms failed cyberattacks following a security breach at Google",
+      "what_happened": "Anthropic faced unsuccessful cyberattacks at the same time hackers breached Google and stole code from two Gemini AI models. Anthropic CEO Dario Amodei confirmed the attacks and stated that no data or source code was stolen.",
+      "why_it_matters": "The security incidents show that AI companies face serious threats of intellectual property theft and unauthorized model extraction.",
+      "how_it_works": "Threat actors use distillation by repeatedly querying advanced AI models and using the responses to train their own models cheaply. This allows attackers to copy capabilities at a fraction of the original development cost.",
+      "real_use": "Model distillation is used legitimately to train smaller AI models, but it is abused by hackers to steal capabilities.",
+      "industry_impact": "Anthropic plans to make cybersecurity its top priority in 2027 and ramp up security investments even if that slows down model development.",
+      "for_you": "As a computer engineering student, you can focus on learning secure coding practices and cybersecurity principles to build safer AI systems.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Distillation",
+          "meaning": "A technique where a smaller AI model is trained using the outputs of a larger, more advanced AI model."
+        },
+        {
+          "term": "Source code",
+          "meaning": "The human-readable set of instructions and code written by programmers to build software applications."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+        "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+        "date": "2026-12-31T16:14:11+00:00",
+        "date_kind": "published",
+        "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "700f4a1ed8ee",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "The next wave of fusion power startups promises to do it cheaper and faster",
+    "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+    "date": "2026-12-31T16:10:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+        "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+        "date": "2026-12-31T16:10:00+00:00",
+        "date_kind": "published",
+        "summary": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fdc2e341ddb6",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
+    "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+    "date": "2026-12-31T16:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Nearly 190 new startups hit unicorn status in 2026",
+      "what_happened": "TechCrunch tracked VC-backed United States startups that reached a valuation of over $1 billion in 2026. An investor frenzy driven by artificial intelligence helped nearly 190 new companies achieve unicorn status. Most of these new unicorns are tied to artificial intelligence, spanning models, chips, data centers, and various industries.",
+      "why_it_matters": "This trend shows massive investor interest and funding in artificial intelligence and deep tech sectors. It highlights the growing market valuation of startups working on advanced technologies.",
+      "how_it_works": "",
+      "real_use": "These startups apply technologies like artificial intelligence, quantum computing, and robotics to fields such as drug discovery, defense, manufacturing, and law.",
+      "industry_impact": "Venture capital investments continue to heavily favor artificial intelligence and high-technology hardware or software sectors.",
+      "for_you": "As a computer engineering student, you can look at the tech stacks used by these high-value startups to identify in-demand skills for future jobs.",
+      "organisation": "TechCrunch",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "unicorn",
+          "meaning": "A privately held startup company with a valuation of over $1 billion."
+        },
+        {
+          "term": "venture capital",
+          "meaning": "A form of private equity financing provided to startup companies that are believed to have long-term growth potential."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+        "date": "2026-12-31T16:00:00+00:00",
+        "date_kind": "published",
+        "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0144e36e9a9a",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "date": "2026-12-31T15:49:47+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Inception extortion gang leaks data of 8.9 million Vail Resorts guests",
+      "what_happened": "The Inception extortion group leaked stolen data from Vail Resorts after a deadline expired. The leak exposed personal information of 8.9 million guests and details about employees.",
+      "why_it_matters": "This incident shows how large companies face major data leaks when attackers target their internal networks and credentials.",
+      "how_it_works": "The attackers used phishing infrastructure to impersonate major entities and target single sign-on credentials. This allowed unauthorized access to a limited portion of the network and extraction of data.",
+      "real_use": "This stolen data is hosted on an extortion group leak site and was analyzed by a data breach lookup service.",
+      "industry_impact": "This attack highlights ongoing security risks for global firms targeted by large-scale credential harvesting campaigns.",
+      "for_you": "You can check if your email address is part of publicly known breaches using a breach lookup service like Have I Been Pwned.",
+      "organisation": "Vail Resorts",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Data breach",
+          "meaning": "An incident where security is broken and confidential or private data is copied, transmitted, or viewed by unauthorized people."
+        },
+        {
+          "term": "Single sign-on",
+          "meaning": "An authentication process that lets a user access multiple applications with one set of login credentials."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "date": "2026-12-31T15:49:47+00:00",
+        "date_kind": "published",
+        "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1e674781f1db",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+    "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+    "date": "2026-12-31T15:09:24+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 243,
+    "section": "business",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "OpenAI lost 13.5 billion dollars in 3 months and plans to go public",
+      "what_happened": "OpenAI lost 13.5 billion dollars at the operating level in a single quarter. This loss is larger than all operating losses recorded by Anthropic since 2021. OpenAI still plans to go public in the first half of 2027.",
+      "why_it_matters": "The large loss shows a growing gap between how widely artificial intelligence is used and how much money it makes. It also affects major suppliers who rely on planned infrastructure spending.",
+      "how_it_works": "Operating losses include noncash stock-based compensation, which is different from cash burn. Cash burn measures the actual cash a company spends to run its business before it makes a profit.",
+      "real_use": "This financial data is used by investors and market analysts to check the financial health of artificial intelligence companies.",
+      "industry_impact": "Suppliers like Oracle, NVIDIA, Broadcom and Microsoft have financial exposure to OpenAI's planned infrastructure buildout.",
+      "for_you": "You can follow these financial reports to understand the business side of artificial intelligence and how high infrastructure costs impact company growth and hiring.",
+      "organisation": "OpenAI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Operating loss",
+          "meaning": "An operating loss happens when a company's total operating expenses are greater than its total revenues from normal business operations."
+        },
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is the process where a private company offers its shares to the public for the first time on a stock market."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+        "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+        "date": "2026-12-31T15:09:24+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 243
+      }
+    ]
+  },
+  {
+    "id": "1227732675c1",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Niri 26.12 Released",
+    "url": "https://lwn.net/Articles/1117144/",
+    "date": "2026-12-31T14:58:42+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 159,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Niri 26.12 Released",
+        "url": "https://lwn.net/Articles/1117144/",
+        "date": "2026-12-31T14:58:42+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 159
+      }
+    ]
+  },
+  {
+    "id": "b745b38cae90",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Home Assistant, beyond the light switch",
+    "url": "https://dr-knz.net/ha/",
+    "date": "2026-12-31T14:51:14+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 130,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Home Assistant, beyond the light switch",
+        "url": "https://dr-knz.net/ha/",
+        "date": "2026-12-31T14:51:14+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 130
+      }
+    ]
+  },
+  {
+    "id": "e26653ef5ca6",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "\"Good Enough\" Local Inference on Mac",
+    "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+    "date": "2026-12-31T14:04:36+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 226,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "\"Good Enough\" Local Inference on Mac",
+        "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+        "date": "2026-12-31T14:04:36+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 226
+      }
+    ]
+  },
+  {
+    "id": "142183efa52b",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "9,502 programming languages in one self-reproducing loop",
+    "url": "https://ghuntley.com/quine/",
+    "date": "2026-12-31T13:55:13+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 145,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "9,502 programming languages in one self-reproducing loop",
+        "url": "https://ghuntley.com/quine/",
+        "date": "2026-12-31T13:55:13+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 145
+      }
+    ]
+  },
+  {
+    "id": "f5a7495e0196",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Unrequested \"safety\" changes by Claude",
+    "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+    "date": "2026-12-31T13:49:01+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 110,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Unrequested \"safety\" changes by Claude",
+        "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+        "date": "2026-12-31T13:49:01+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 110
+      }
+    ]
+  },
+  {
+    "id": "999016c7542c",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Kimi 3.2 Flash (332B)",
+    "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+    "date": "2026-12-31T13:13:51+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 133,
+    "section": "ai",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Kimi 3.2 Flash (332B)",
+        "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+        "date": "2026-12-31T13:13:51+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 133
+      }
+    ]
+  },
+  {
+    "id": "ee3db83bb406",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Maybe We're All a Bit Liable?",
+    "url": "https://leejo.github.io/2026/12/31/liability/",
+    "date": "2026-12-31T13:07:42+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 105,
+    "section": "business",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Maybe We're All a Bit Liable?",
+        "url": "https://leejo.github.io/2026/12/31/liability/",
+        "date": "2026-12-31T13:07:42+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 105
+      }
+    ]
+  },
+  {
+    "id": "ef535e59e9de",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Goodbye EC-256",
+    "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+    "date": "2026-12-31T12:59:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 101,
+    "section": "security",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "Browsers and agencies drop support for P-256 and other older cryptography",
+      "what_happened": "Major tech companies and government agencies announced that older cryptographic algorithms and curves are vulnerable. Because of this, web browsers and operating systems are stopping their trust in certificates using the P-256 key.",
+      "why_it_matters": "Systems that still use these deprecated cryptographic keys face a risk of being broken by new attacks. Websites and services must upgrade their certificates and keys quickly to avoid breaking security connections.",
+      "how_it_works": "Cryptographic systems use mathematical problems that are hard to solve to secure data. Elliptic curve cryptography uses the algebraic structure of elliptic curves over finite fields for encryption and key exchange. New mathematical discoveries have exposed weaknesses in these curves and other older methods, forcing a move to larger keys or post-quantum hybrids.",
+      "real_use": "This affects web browsers, virtual private networks, digital certificates, and cloud certificate managers that rely on public key infrastructure.",
+      "industry_impact": "The entire web security ecosystem is forced to accelerate its migration away from 256-bit elliptic curves to stronger alternatives.",
+      "for_you": "As a computer engineering student, you should check if your tools or code default to older curves like P-256 and start testing applications with P-384 or hybrid post-quantum algorithms instead.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Elliptic curve cryptography",
+          "meaning": "An approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields."
+        },
+        {
+          "term": "Certificate Authority",
+          "meaning": "An entity that issues digital certificates to verify the ownership of a public key."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Goodbye EC-256",
+        "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+        "date": "2026-12-31T12:59:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 101
+      }
+    ]
+  },
+  {
+    "id": "9913700f378a",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "CISA Adds One Known Exploited Vulnerability to Catalog",
+    "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "date": "2026-12-31T12:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 5.3,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "cisa",
+        "source_name": "CISA Advisories",
+        "trust": "official",
+        "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+        "url": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+        "date": "2026-12-31T12:00:00+00:00",
+        "date_kind": "published",
+        "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4ca697715962",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+    "url": "https://arxiv.org/abs/2612.47693",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "ByteHand: How Many Bytes Do We Need for 2D Hand Pose Estimation?",
+        "url": "https://arxiv.org/abs/2612.47693",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Hand pose estimation enables users to interact with wearable devices such as smart glasses through gestures. As more vision tasks run locally on these devices, the storage available to each task becomes limited. While compact networks reduce the number of learned parameters, the space required to decode the weights and compute a prediction can itself account for a substantial fraction of a small model. We propose ByteHand, a method for 2D hand pose estimation from a single 64 X 64 RGB hand image. ByteHand predicts 21 joint locations under a shared storage budget for code and weights. To…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9d6fe37bdcad",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+    "url": "https://arxiv.org/abs/2612.49042",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+        "url": "https://arxiv.org/abs/2612.49042",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent asking or confirming? We study the answers to 21,289 such questions that agents put to more than 3,000 people in two public logs, SWE-chat and Agent Arena. Developers working with coding agents take the agent's first option in 59% of the questions. They answer something else in 31% and leave 10% open. For general…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "150fde052788",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+    "url": "https://arxiv.org/abs/2612.29415",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+        "url": "https://arxiv.org/abs/2612.29415",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a0e472e479eb",
+    "first_seen": "2026-12-31T22:17:28.345566+00:00",
+    "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.7,
+    "explanation": {
+      "headline": "Agentic Resource Discovery 1.0 and Banyan let AI agents find open data",
+      "what_happened": "Hugging Face released Agentic Resource Discovery 1.0 and the Open Knowledge Format to give AI agents a standard way to find data. They also launched Banyan, a discovery service built on these standards that covers over 125,000 public variables from publishers like the SEC and the World Bank. Agents can use Banyan to find exact data sources and fetch live numbers directly from publishers.",
+      "why_it_matters": "Finding open data usually requires hardcoding API details or wasting turns searching unfamiliar schemas. This system lets agents find and fetch live data faster, cheaper, and without needing pre-configured connectors.",
+      "how_it_works": "Instead of copying database tables, Banyan describes data sources using concise text records and access templates. An AI agent queries the discovery service to get the exact variable name and URL template, and then calls the original publisher API directly. This works like retrieval-augmented generation, but retrieves data source descriptions instead of static text passages.",
+      "real_use": "It is used to connect AI agents to live public data sources like financial reports and economic indicators without custom prompts.",
+      "industry_impact": "Live discovery cuts agent inference costs and response times while matching or improving accuracy across tested models.",
+      "for_you": "You can point your Model Context Protocol client at the Hugging Face-hosted Banyan catalog to test searching open data without an API key.",
+      "organisation": "Hugging Face",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Retrieval-augmented generation",
+          "meaning": "A technique that improves AI responses by fetching relevant information from an external source before generating an answer."
+        },
+        {
+          "term": "Model Context Protocol",
+          "meaning": "A standard protocol that helps AI models connect securely to external data sources and tools."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.8-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "huggingface",
+        "source_name": "Hugging Face Blog",
+        "trust": "official",
+        "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "published",
+        "summary": "",
+        "popularity": 0
+      }
+    ]
+  }
+]

@@ -63,37 +63,6 @@
     ]
   },
   {
-    "id": "2763d8f7899c",
-    "first_seen": "2026-12-27T14:02:05.552087+00:00",
-    "headline": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-    "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-    "date": "2026-12-27T14:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 2,
-    "relevance": 2,
-    "score": 2.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "the-verge",
-        "source_name": "The Verge",
-        "trust": "media",
-        "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-        "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-        "date": "2026-12-27T14:00:00+00:00",
-        "date_kind": "published",
-        "summary": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
     "id": "13cccebf8011",
     "first_seen": "2026-12-27T14:02:05.552087+00:00",
     "headline": "Startup IPOs In 2027: A Bigger Pipeline, But A Higher Bar",
@@ -141,37 +110,6 @@
         "date": "2026-12-27T12:30:35+00:00",
         "date_kind": "published",
         "summary": "Hey, As 2026 comes to a close, India’s startup IPO story is turning into a more interesting chapter. After 18…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "bb26cb923fa0",
-    "first_seen": "2026-12-27T14:02:05.552087+00:00",
-    "headline": "How China’s EVs became an existential threat to the US",
-    "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-    "date": "2026-12-27T12:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 5,
-    "relevance": 3,
-    "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "the-verge",
-        "source_name": "The Verge",
-        "trust": "media",
-        "title": "How China’s EVs became an existential threat to the US",
-        "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-        "date": "2026-12-27T12:00:00+00:00",
-        "date_kind": "published",
-        "summary": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
         "popularity": 0
       }
     ]
@@ -281,37 +219,6 @@
     ]
   },
   {
-    "id": "940d746c9f41",
-    "first_seen": "2026-12-27T14:02:05.552087+00:00",
-    "headline": "India records 8% economic growth in 2026: PM Modi",
-    "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
-    "date": "2026-12-27T09:58:48+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "other",
-    "importance": 4,
-    "relevance": 2,
-    "score": 3.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "India records 8% economic growth in 2026: PM Modi",
-        "url": "https://yourstory.com/2026/12/india-records-8-economic-growth-highest-agricultural-output-in-2026-pm-modi",
-        "date": "2026-12-27T09:58:48+00:00",
-        "date_kind": "published",
-        "summary": "The prime minister said the country's economy has moved forward at a rate of nearly 8% and the agricultural sector delivered an \"outstanding performance\".",
-        "popularity": 0
-      }
-    ]
-  },
-  {
     "id": "e2788b0f1af9",
     "first_seen": "2026-12-27T14:02:05.552087+00:00",
     "headline": "How AI Startups Are Turning Video Into Searchable, Actionable Data",
@@ -412,37 +319,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 532
-      }
-    ]
-  },
-  {
-    "id": "b5861b236c3d",
-    "first_seen": "2026-12-27T14:02:05.552087+00:00",
-    "headline": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
-    "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
-    "date": "2026-12-27T08:36:41+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 3,
-    "score": 3.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "FPIs pull out over Rs 1 lakh Cr from Indian equities in 2026",
-        "url": "https://yourstory.com/2026/12/fpis-pull-out-over-rs-1-lakh-cr-from-indian-equities-in-2026",
-        "date": "2026-12-27T08:36:41+00:00",
-        "date_kind": "published",
-        "summary": "Expectations of an earnings recovery and a possible easing of global uncertainties are raising hopes of a return to net foreign inflows in 2027.",
-        "popularity": 0
       }
     ]
   },
@@ -599,99 +475,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 162
-      }
-    ]
-  },
-  {
-    "id": "d88e08281e33",
-    "first_seen": "2026-12-27T14:02:05.552087+00:00",
-    "headline": "Dither is a programming language for creative coding",
-    "url": "https://dither-lang.netlify.app/",
-    "date": "2026-12-27T03:57:34+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 193,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Dither is a programming language for creative coding",
-        "url": "https://dither-lang.netlify.app/",
-        "date": "2026-12-27T03:57:34+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 193
-      }
-    ]
-  },
-  {
-    "id": "1b1de3217f02",
-    "first_seen": "2026-12-27T14:02:05.552087+00:00",
-    "headline": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-    "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-    "date": "2026-12-27T03:47:52+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 228,
-    "section": "other",
-    "importance": 2,
-    "relevance": 1,
-    "score": 1.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
-        "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-        "date": "2026-12-27T03:47:52+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 228
-      }
-    ]
-  },
-  {
-    "id": "8897c99dad4a",
-    "first_seen": "2026-12-27T06:39:10.579986+00:00",
-    "headline": "Ola’s Financial Troubles Are Coming Full Circle",
-    "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
-    "date": "2026-12-27T01:30:35+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Ola’s Financial Troubles Are Coming Full Circle",
-        "url": "https://inc42.com/features/ola-financial-troubles-are-coming-full-circle/",
-        "date": "2026-12-27T01:30:35+00:00",
-        "date_kind": "published",
-        "summary": "The Ola group’s problems were visible well before December 16, when the company made the headlines for a loan default.…",
-        "popularity": 0
       }
     ]
   },
@@ -863,37 +646,6 @@
     ]
   },
   {
-    "id": "e942dbeafdf6",
-    "first_seen": "2026-12-27T06:39:10.579986+00:00",
-    "headline": "State of Obsidian 2026",
-    "url": "https://obsidian.md/2026/",
-    "date": "2026-12-26T21:54:54+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 235,
-    "section": "other",
-    "importance": 2,
-    "relevance": 2,
-    "score": 2.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "State of Obsidian 2026",
-        "url": "https://obsidian.md/2026/",
-        "date": "2026-12-26T21:54:54+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 235
-      }
-    ]
-  },
-  {
     "id": "6b74dbbeaa24",
     "first_seen": "2026-12-27T00:09:20.644248+00:00",
     "headline": "North Korean crypto hacks are reportedly powered by AI and social engineering",
@@ -942,99 +694,6 @@
         "date_kind": "published",
         "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
         "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "35dfedb97f55",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "Is buffer overflow detection already clean in Qwen3-32B?",
-    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-    "date": "2026-12-26T21:18:28+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 191,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-        "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
-        "date": "2026-12-26T21:18:28+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 191
-      }
-    ]
-  },
-  {
-    "id": "e7f76882c182",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "It’s a tough time for influencers",
-    "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-    "date": "2026-12-26T20:56:38+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 2,
-    "relevance": 1,
-    "score": 1.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "techcrunch",
-        "source_name": "TechCrunch",
-        "trust": "media",
-        "title": "It’s a tough time for influencers",
-        "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-        "date": "2026-12-26T20:56:38+00:00",
-        "date_kind": "published",
-        "summary": "There’s been a sharp downturn in the financial prospects for most influencers.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "631de7e41a39",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "UK Pirate Radio – Archive of British pirate radio stations",
-    "url": "https://ukpirateradio.co.uk/",
-    "date": "2026-12-26T20:44:20+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 231,
-    "section": "other",
-    "importance": 1,
-    "relevance": 1,
-    "score": 1.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "UK Pirate Radio – Archive of British pirate radio stations",
-        "url": "https://ukpirateradio.co.uk/",
-        "date": "2026-12-26T20:44:20+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 231
       }
     ]
   },
@@ -1089,37 +748,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 204
-      }
-    ]
-  },
-  {
-    "id": "83891fe63873",
-    "first_seen": "2026-12-27T06:39:10.579986+00:00",
-    "headline": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-    "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-    "date": "2026-12-26T20:01:22+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 515,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 7,
-    "score": 4.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-        "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-        "date": "2026-12-26T20:01:22+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 515
       }
     ]
   },
@@ -1228,37 +856,6 @@
     ]
   },
   {
-    "id": "2de508a847a2",
-    "first_seen": "2026-12-26T20:30:51.377781+00:00",
-    "headline": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
-    "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
-    "date": "2026-12-26T17:35:19+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 1,
-    "relevance": 2,
-    "score": 1.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "New-Age Tech Stocks Slide This Week, PRISM & Fibe Buck The Trend",
-        "url": "https://inc42.com/buzz/new-age-tech-stocks-slide-this-week-prism-fibe-buck-the-trend/",
-        "date": "2026-12-26T17:35:19+00:00",
-        "date_kind": "published",
-        "summary": "Most new-age tech stocks under Inc42’s coverage declined during the holiday-shortened week, mirroring weakness in the broader Indian equity market.…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
     "id": "10e43b635ea7",
     "first_seen": "2026-12-26T20:30:51.377781+00:00",
     "headline": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
@@ -1307,37 +904,6 @@
         "date_kind": "published",
         "summary": "Florida healthcare system Orlando Health has confirmed that it's recent disruptions were caused by an ARTEX AI-powered cyberattack that forced the organization to take IT systems offline. [...]",
         "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "210aa8fb8d69",
-    "first_seen": "2026-12-27T14:02:05.552087+00:00",
-    "headline": "My blog does not have DNSSEC any more",
-    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-    "date": "2026-12-26T16:48:44+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 100,
-    "section": "developer",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "My blog does not have DNSSEC any more",
-        "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
-        "date": "2026-12-26T16:48:44+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 100
       }
     ]
   },
@@ -1398,37 +964,6 @@
     ]
   },
   {
-    "id": "fe92f5c4f1f6",
-    "first_seen": "2026-12-26T20:30:51.377781+00:00",
-    "headline": "The bitter lesson of biology: Compute doesn’t always win",
-    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-    "date": "2026-12-26T14:51:39+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 429,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "The bitter lesson of biology: Compute doesn’t always win",
-        "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-        "date": "2026-12-26T14:51:39+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 429
-      }
-    ]
-  },
-  {
     "id": "1624eb0be578",
     "first_seen": "2026-12-27T00:09:20.644248+00:00",
     "headline": "We are investigating a security incident affecting the Gem platform",
@@ -1481,68 +1016,6 @@
     ]
   },
   {
-    "id": "722baed1ab40",
-    "first_seen": "2026-12-26T20:30:51.377781+00:00",
-    "headline": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-    "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-    "date": "2026-12-26T14:19:02+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 160,
-    "section": "inventions",
-    "importance": 2,
-    "relevance": 2,
-    "score": 2.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Media maker Maxell cheers 47% boom in CD and DVD sales",
-        "url": "https://www.tomshardware.com/pc-components/storage/media-maker-maxell-cheers-47-percent-boom-in-cd-and-dvd-sales-iconic-blank-media-maker-is-also-on-the-lookout-for-good-news-about-cassettes-blu-rays-and-flash-drives",
-        "date": "2026-12-26T14:19:02+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 160
-      }
-    ]
-  },
-  {
-    "id": "267238eae93f",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "London's facial recognition cameras blur the lines between security and privacy",
-    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "date": "2026-12-26T11:10:31+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 156,
-    "section": "security",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "London's facial recognition cameras blur the lines between security and privacy",
-        "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-        "date": "2026-12-26T11:10:31+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 156
-      }
-    ]
-  },
-  {
     "id": "eb1e5ff18b07",
     "first_seen": "2026-12-26T20:30:51.377781+00:00",
     "headline": "Govt proposes interoperability, portability in messaging apps, verification of online accounts",
@@ -1591,99 +1064,6 @@
         "date_kind": "published",
         "summary": "Telecom operators have also been demanding compliance by online messaging and calling apps, as it is binding on them, but online platforms have opposed it.",
         "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "ffc96147cae6",
-    "first_seen": "2026-12-27T00:09:20.644248+00:00",
-    "headline": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-    "date": "2026-12-26T06:07:48+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 149,
-    "section": "other",
-    "importance": 1,
-    "relevance": 1,
-    "score": 1.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-        "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-        "date": "2026-12-26T06:07:48+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 149
-      }
-    ]
-  },
-  {
-    "id": "cee2e49c6447",
-    "first_seen": "2026-12-26T20:30:51.377781+00:00",
-    "headline": "Pill designed to remove radioactive metals well tolerated in first human trial",
-    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-    "date": "2026-12-26T00:31:37+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 234,
-    "section": "inventions",
-    "importance": 5,
-    "relevance": 3,
-    "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-        "date": "2026-12-26T00:31:37+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 234
-      }
-    ]
-  },
-  {
-    "id": "4c9651b77595",
-    "first_seen": "2026-12-26T20:30:51.377781+00:00",
-    "headline": "Roughly Here: Finds where you are from network delay alone",
-    "url": "https://roughlyhere.com/",
-    "date": "2026-12-25T20:55:43+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 106,
-    "section": "security",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Roughly Here: Finds where you are from network delay alone",
-        "url": "https://roughlyhere.com/",
-        "date": "2026-12-25T20:55:43+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 106
       }
     ]
   }

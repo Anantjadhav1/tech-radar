@@ -1,5 +1,68 @@
 [
   {
+    "id": "5ba45fde35c7",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "Grok 5 beta launches for engineering and knowledge work",
+    "organisation": "xAI"
+  },
+  {
+    "id": "32b53eb20ca5",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "River AI releases River-1-Base with high sparsity and efficiency",
+    "organisation": "River"
+  },
+  {
+    "id": "b3665d1becfb",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Nimony 6.0.0 releases as the first stable version of the language",
+    "organisation": ""
+  },
+  {
+    "id": "28e4c03f4490",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Anthropic confirms failed cyberattacks following a security breach at Google",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "fdc2e341ddb6",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Nearly 190 new startups hit unicorn status in 2026",
+    "organisation": "TechCrunch"
+  },
+  {
+    "id": "0144e36e9a9a",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Inception extortion gang leaks data of 8.9 million Vail Resorts guests",
+    "organisation": "Vail Resorts"
+  },
+  {
+    "id": "1e674781f1db",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "OpenAI lost 13.5 billion dollars in 3 months and plans to go public",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "ef535e59e9de",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Browsers and agencies drop support for P-256 and other older cryptography",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "a0e472e479eb",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "Agentic Resource Discovery 1.0 and Banyan let AI agents find open data",
+    "organisation": "Hugging Face"
+  },
+  {
     "id": "d57690a4c77f",
     "day": "2026-12-31",
     "section": "ai",
@@ -7,10 +70,24 @@
     "organisation": "OpenAI"
   },
   {
+    "id": "a2ff3cd64881",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Meta's Louisiana AI data center project expands to a $50 billion investment",
+    "organisation": "Meta"
+  },
+  {
     "id": "404acf78cbe8",
     "day": "2026-12-31",
     "section": "business",
     "headline": "Ecommerce startups in India raised $1.53 Bn across 238 deals in 2026",
+    "organisation": ""
+  },
+  {
+    "id": "1109eb742aab",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "ARTEX attacks use AI tools and common software for security breaches",
     "organisation": ""
   },
   {

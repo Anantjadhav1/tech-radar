@@ -1015,7 +1015,7 @@
     "date": "2026-12-30T12:00:04+00:00",
     "date_kind": "published",
     "support": "multiple",
-    "popularity": 0,
+    "popularity": 375,
     "section": "business",
     "importance": 4,
     "relevance": 3,
@@ -1046,6 +1046,17 @@
         "date_kind": "published",
         "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the […]",
         "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+        "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+        "date": "2026-12-31T14:48:13+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 375
       }
     ]
   },
