@@ -1,5 +1,1008 @@
 [
   {
+    "id": "972f9a1a2115",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Zoho hit by data breach, customer logins unaffected",
+    "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+    "date": "2026-12-31T04:00:18+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.5,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Zoho hit by data breach, customer logins unaffected",
+        "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+        "date": "2026-12-31T04:00:18+00:00",
+        "date_kind": "published",
+        "summary": "Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+        "url": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/",
+        "date": "2026-12-31T05:31:05+00:00",
+        "date_kind": "published",
+        "summary": "Enterprise SaaS major Zoho has disclosed a security incident involving the potential exposure of customer information after two of its…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4a3f926f0aec",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+    "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
+    "date": "2026-12-31T06:00:53+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+        "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
+        "date": "2026-12-31T06:00:53+00:00",
+        "date_kind": "published",
+        "summary": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "869561d1ab97",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Snap to pay up to $500M in US child safety settlement",
+    "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement",
+    "date": "2026-12-31T05:50:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 3,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Snap to pay up to $500M in US child safety settlement",
+        "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement",
+        "date": "2026-12-31T05:50:05+00:00",
+        "date_kind": "published",
+        "summary": "Snap Inc, the parent company of Snapchat, has agreed to pay up to $500 million to settle claims brought by US state authorities over allegations concerning the platform's impact on children and teenagers. Under the agreement announced on December 30, the company will initially pay approximately $3",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cdeb0bc8013c",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+    "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
+    "date": "2026-12-31T02:30:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+        "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
+        "date": "2026-12-31T02:30:48+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "704d1c73ebf5",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "url": "https://arxiv.org/abs/2612.48821",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+        "url": "https://arxiv.org/abs/2612.48821",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "8f8f521206c4",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "url": "https://arxiv.org/abs/2612.47164",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 56,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+        "url": "https://arxiv.org/abs/2612.47164",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request…",
+        "popularity": 56
+      }
+    ]
+  },
+  {
+    "id": "e83d6673d9d8",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "url": "https://arxiv.org/abs/2612.48731",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 10,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+        "url": "https://arxiv.org/abs/2612.48731",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies…",
+        "popularity": 10
+      }
+    ]
+  },
+  {
+    "id": "9576d2681824",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+    "url": "https://arxiv.org/abs/2612.47240",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "url": "https://arxiv.org/abs/2612.47240",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "f89285683398",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "url": "https://arxiv.org/abs/2612.47191",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 31,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+        "url": "https://arxiv.org/abs/2612.47191",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and…",
+        "popularity": 31
+      }
+    ]
+  },
+  {
+    "id": "8c6f1a318728",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "date": "2026-12-30T19:51:05+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 158,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Terminal Graphics Kit",
+        "url": "https://www.tgk.dev/",
+        "date": "2026-12-30T19:51:05+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 158
+      }
+    ]
+  },
+  {
+    "id": "4ff19c566459",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Concord: End-to-end encrypted communities on Nostr",
+    "url": "https://concordprotocol.org/",
+    "date": "2026-12-30T15:14:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Concord: End-to-end encrypted communities on Nostr",
+        "url": "https://concordprotocol.org/",
+        "date": "2026-12-30T15:14:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
+      }
+    ]
+  },
+  {
+    "id": "f806c592fe92",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Anthropic Claude Desktop Privacy Class Action Complaint",
+    "url": "https://www.hallattorneys.com/dockets/anthropic",
+    "date": "2026-12-31T05:56:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 165,
+    "section": "security",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+        "url": "https://www.hallattorneys.com/dockets/anthropic",
+        "date": "2026-12-31T05:56:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 165
+      }
+    ]
+  },
+  {
+    "id": "d740413d4048",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+    "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
+    "date": "2026-12-30T23:30:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 7,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+        "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
+        "date": "2026-12-30T23:30:22+00:00",
+        "date_kind": "published",
+        "summary": "Hyderabad pulled ahead of India’s other emerging startup hubs in 2026, recording growth in both funding and deal activity. Meanwhile,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7f497dfd93c6",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "date": "2026-12-30T22:34:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 123,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+        "url": "https://arxiv.org/abs/2612.40127",
+        "date": "2026-12-30T22:34:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 123
+      }
+    ]
+  },
+  {
+    "id": "512ee3a36158",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "date": "2026-12-31T01:14:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 446,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "date": "2026-12-31T01:14:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 446
+      }
+    ]
+  },
+  {
+    "id": "7c1036171ade",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+    "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+    "date": "2026-12-31T05:39:26+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+        "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+        "date": "2026-12-31T05:39:26+00:00",
+        "date_kind": "published",
+        "summary": "B2B procurement marketplace ProcMart has raised Rs 50 crore ($5.3 million) through a mix of equity and debt from existing investors Fundamentum and Alteria Capital. According to regulatory filings accessed by Entrackr , the company's board has allotted 3,617 Series B1 compulsorily convertible preference shares (CCPS) at an issue price of Rs 96,776 each to raise Rs 35 crore from Fundamentum. Separately, ProcMart has raised Rs 15 crore in debt from Alteria Capital through the issuance of 1,500 non-convertible debentures (NCDs) at a face value of Rs 1 lakh each. As per Entrackr's estimates, the…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "191d1cb446ca",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+    "url": "https://arxiv.org/abs/2612.46283",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+        "url": "https://arxiv.org/abs/2612.46283",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "5efdaec30780",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Omni Agents' Last Exam",
+    "url": "https://arxiv.org/abs/2612.48994",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 43,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Omni Agents' Last Exam",
+        "url": "https://arxiv.org/abs/2612.48994",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional…",
+        "popularity": 43
+      }
+    ]
+  },
+  {
+    "id": "6fd5e2e83a8f",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+    "url": "https://arxiv.org/abs/2612.48151",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+        "url": "https://arxiv.org/abs/2612.48151",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "f38832d84d21",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+    "url": "https://arxiv.org/abs/2612.47800",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+        "url": "https://arxiv.org/abs/2612.47800",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "621ae19828bd",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+    "url": "https://arxiv.org/abs/2612.45939",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 13,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+        "url": "https://arxiv.org/abs/2612.45939",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants…",
+        "popularity": 13
+      }
+    ]
+  },
+  {
+    "id": "9c344d1c54e0",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+    "url": "https://arxiv.org/abs/2612.43824",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+        "url": "https://arxiv.org/abs/2612.43824",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edits to intact components. We introduce BlenderWorks, a benchmark grounded in real engineering practice for end-to-end 3D work in Blender. Comprising 67 tasks curated from measured drawings, technical manuals, and patents, it spans three core workflows: from-scratch construction (Build), procedural…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "09920addae68",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "url": "https://arxiv.org/abs/2612.45391",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 28,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "url": "https://arxiv.org/abs/2612.45391",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for…",
+        "popularity": 28
+      }
+    ]
+  },
+  {
+    "id": "7ac1a2d0a1b1",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "OCR Without Neural Nets",
+    "url": "https://arxiv.org/abs/2612.47867",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 7,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "OCR Without Neural Nets",
+        "url": "https://arxiv.org/abs/2612.47867",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next begins. With fonts as its only training data, our reader outperforms Tesseract on 16 of 35 tasks across…",
+        "popularity": 7
+      }
+    ]
+  },
+  {
+    "id": "aa760e27748c",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+    "url": "https://arxiv.org/abs/2612.28931",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+        "url": "https://arxiv.org/abs/2612.28931",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive. We present InMem, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection. During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches. At query time, integrated gradients estimate each block's contribution to answer predictions and guide selection under a fixed…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "a6016e1cec9a",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.44628",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 9,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.44628",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall…",
+        "popularity": 9
+      }
+    ]
+  },
+  {
+    "id": "430473a4fd75",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+    "url": "https://arxiv.org/abs/2612.47551",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+        "url": "https://arxiv.org/abs/2612.47551",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "f24626b85295",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "url": "https://arxiv.org/abs/2612.47118",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+        "url": "https://arxiv.org/abs/2612.47118",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "e66a3ae9f92e",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "date": "2026-12-30T09:22:20+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 134,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Why I love Julia",
+        "url": "https://blog.ofdisorder.de/blogs/006.html",
+        "date": "2026-12-30T09:22:20+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 134
+      }
+    ]
+  },
+  {
+    "id": "6418f88b642f",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+    "url": "https://arxiv.org/abs/2612.41775",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+        "url": "https://arxiv.org/abs/2612.41775",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient global geocoding framework that requires no external geographic resources at inference time. To accommodate diverse address systems, GeoExperts adopts an expert specialization…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "5f20227a11b3",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "url": "https://arxiv.org/abs/2612.46914",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+        "url": "https://arxiv.org/abs/2612.46914",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional:…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "ecc785412e61",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "url": "https://massr.net/maths/two-synthetic-rh/",
+    "date": "2026-12-30T19:38:51+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 100,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+        "url": "https://massr.net/maths/two-synthetic-rh/",
+        "date": "2026-12-30T19:38:51+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 100
+      }
+    ]
+  },
+  {
     "id": "4ab23487c2ed",
     "first_seen": "2026-12-31T00:08:31.953556+00:00",
     "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
@@ -163,14 +1166,35 @@
     "date": "2026-12-30T22:47:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 513,
     "section": "security",
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "NIST accelerates transition to post-quantum cryptography standards",
+      "what_happened": "NIST has updated its cryptographic algorithm transition guidelines due to urgent security needs. It is moving away from quantum-vulnerable public-key algorithms to new standards like ML-KEM, ML-DSA, and SLH-DSA.",
+      "why_it_matters": "Progress toward quantum computers and new research make traditional public-key algorithms unsafe. Organizations must migrate to post-quantum cryptography to protect their data.",
+      "how_it_works": "Public-key cryptography uses mathematical problems that are hard for classical computers to solve. Post-quantum cryptography uses new algorithms designed to resist attacks from quantum computers.",
+      "real_use": "Organizations use these guidelines to replace outdated cryptographic algorithms and key sizes with secure standards.",
+      "industry_impact": "The industry must accelerate its migration to new post-quantum cryptography standards to meet updated government and security timelines.",
+      "for_you": "You should learn about post-quantum cryptography and new standards like ML-KEM as part of your computer engineering studies. This skill will be important for securing future software and systems.",
+      "organisation": "NIST",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Post-quantum cryptography",
+          "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
+        },
+        {
+          "term": "Public-key algorithm",
+          "meaning": "A cryptographic system that uses a pair of keys, one public and one private, for encryption and decryption."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -182,7 +1206,7 @@
         "date": "2026-12-30T22:47:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 513
       }
     ]
   },
@@ -194,14 +1218,35 @@
     "date": "2026-12-30T22:10:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 116,
+    "popularity": 198,
     "section": "security",
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "US government urges accelerated migration to Post-quantum cryptography standards",
+      "what_happened": "The US Government issued a follow-up joint statement calling for an accelerated migration to Post-Quantum Cryptography standards. The statement provides the private sector with detailed guidance on specific cryptographic algorithms that must be prioritized.",
+      "why_it_matters": "New mathematical discoveries by frontier labs pose a risk to traditional public-key cryptography algorithms. Systems need updates to protect sensitive information from future quantum computer attacks.",
+      "how_it_works": "Public-key cryptography uses complex mathematical problems that are hard for normal computers to solve. Quantum computers use quantum mechanics principles to solve these problems much faster, which breaks traditional encryption methods.",
+      "real_use": "Organizations use post-quantum cryptography standards to secure sensitive information, high-value assets, and national security systems. It is applied when replacing vulnerable algorithms like DSA and deprecated Diffie-Hellman groups.",
+      "industry_impact": "The private sector must quickly transition their cryptographic algorithms and prioritize high-value assets according to updated guidelines.",
+      "for_you": "You can study these new post-quantum cryptographic standards and guidelines to understand how to secure modern systems against future threats.",
+      "organisation": "National Security Agency",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Post-Quantum Cryptography",
+          "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
+        },
+        {
+          "term": "Public-key cryptography",
+          "meaning": "A cryptographic system that uses pairs of keys: public keys which may be disseminated widely, and private keys which are known only to the owner."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -213,7 +1258,7 @@
         "date": "2026-12-30T22:10:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 116
+        "popularity": 198
       }
     ]
   },
@@ -225,7 +1270,7 @@
     "date": "2026-12-30T18:09:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 416,
+    "popularity": 505,
     "section": "ai",
     "importance": 6,
     "relevance": 6,
@@ -244,7 +1289,7 @@
         "date": "2026-12-30T18:09:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 416
+        "popularity": 505
       }
     ]
   },
@@ -256,14 +1301,35 @@
     "date": "2026-12-30T17:52:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 244,
+    "popularity": 318,
     "section": "business",
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "IBM ends visa sponsorship for most consulting division positions",
+      "what_happened": "IBM decided to end U.S. visa and green card sponsorship for most sponsored positions in its consulting division. Affected employees were given until December 31, 2026, to relocate abroad or leave the company.",
+      "why_it_matters": "This policy change puts foreign tech workers relying on employer sponsorship at risk of losing their jobs and legal status to remain in the United States.",
+      "how_it_works": "",
+      "real_use": "This policy applies to roles within IBM Consulting in the United States.",
+      "industry_impact": "This move reflects broader changes in employer-sponsored immigration across the technology sector.",
+      "for_you": "As a student planning your career, this news highlights how immigration policies can impact job opportunities and visa sponsorships at large multinational tech firms.",
+      "organisation": "IBM",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "H-1B Visa",
+          "meaning": "A United States nonimmigrant visa that permits eligible foreign nationals to perform temporary services in specialty occupations through an employer petition."
+        },
+        {
+          "term": "Lawful Permanent Resident",
+          "meaning": "A noncitizen who has been lawfully granted the privilege of residing permanently in the United States under immigration law."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -275,7 +1341,7 @@
         "date": "2026-12-30T17:52:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 244
+        "popularity": 318
       }
     ]
   },
@@ -287,7 +1353,7 @@
     "date": "2026-12-30T17:30:17+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 216,
+    "popularity": 249,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -306,7 +1372,7 @@
         "date": "2026-12-30T17:30:17+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 216
+        "popularity": 249
       }
     ]
   },
@@ -349,7 +1415,7 @@
     "date": "2026-12-30T17:21:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 285,
+    "popularity": 395,
     "section": "inventions",
     "importance": 4,
     "relevance": 5,
@@ -368,7 +1434,7 @@
         "date": "2026-12-30T17:21:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 285
+        "popularity": 395
       }
     ]
   },
@@ -380,7 +1446,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 28,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -399,7 +1465,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a…",
-        "popularity": 6
+        "popularity": 28
       }
     ]
   },
@@ -411,7 +1477,7 @@
     "date": "2026-12-30T07:44:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 102,
+    "popularity": 120,
     "section": "business",
     "importance": 5,
     "relevance": 3,
@@ -430,7 +1496,7 @@
         "date": "2026-12-30T07:44:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 102
+        "popularity": 120
       }
     ]
   },
@@ -442,7 +1508,7 @@
     "date": "2026-12-30T16:34:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 359,
+    "popularity": 508,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -461,7 +1527,7 @@
         "date": "2026-12-30T16:34:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 359
+        "popularity": 508
       }
     ]
   },
@@ -634,9 +1700,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 6.3,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Jio Payments Bank faces cyber incident in vendor system with no major impact",
+      "what_happened": "Jio Payments Bank reported a cyber incident that involved one of its vendor systems. The affected system was shut down within 32 minutes, and the bank completed corrective measures including a forensic investigation.",
+      "why_it_matters": "It shows how third-party vendor systems can become security weak points for large financial institutions. It also highlights recent cyberattacks hitting Indian banks.",
+      "how_it_works": "A cyber incident in a vendor system means an unauthorized party gained access to a software or hardware platform managed by an external partner. Companies use network segmentation to shut down compromised components quickly and prevent the breach from spreading to core banking databases.",
+      "real_use": "This security response is used by financial institutions to contain breaches in business correspondent networks and vendor integrations.",
+      "industry_impact": "Several Indian banks and financial firms faced cyber incidents and outages during December 2026.",
+      "for_you": "As a computer engineering student, you can study how network segmentation and rapid incident response help limit damage during a security breach.",
+      "organisation": "Jio Payments Bank",
+      "event_date": "2026-12-19",
+      "terms": [
+        {
+          "term": "Business Correspondent network",
+          "meaning": "A system of intermediaries used by banks to provide financial services in different locations."
+        },
+        {
+          "term": "CERT-In",
+          "meaning": "The national agency in India that deals with cybersecurity threats and computer security incidents."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -723,7 +1810,7 @@
     "date": "2026-12-30T07:55:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 197,
+    "popularity": 204,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -766,7 +1853,7 @@
         "date": "2026-12-30T07:55:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 197
+        "popularity": 204
       }
     ]
   },
@@ -783,9 +1870,30 @@
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Apache Software Foundation discloses security breach affecting internal systems and backups",
+      "what_happened": "The Apache Software Foundation disclosed a security breach discovered on 2026-12-08. Attackers exploited a high-severity software flaw in an online demo to gain access to internal systems, backups, and credentials.",
+      "why_it_matters": "The breach exposed internal credentials and backups of an influential organization supporting hundreds of open-source projects. It highlights the security risks posed by publicly accessible test or demo environments.",
+      "how_it_works": "Attackers exploited a vulnerability tracked as CVE-2026-149407 in the ConnId CMD connector bundle. This flaw allowed administrators with certain entitlements to execute arbitrary commands with the privileges of the Syncope Core process.",
+      "real_use": "Identity and access management systems manage user digital identities and control access to enterprise resources.",
+      "industry_impact": "Open-source foundations must secure demo instances and test environments to prevent unauthorized access to internal infrastructure.",
+      "for_you": "You should ensure that all test and demo instances are properly isolated and updated when building or deploying applications.",
+      "organisation": "Apache Software Foundation",
+      "event_date": "2026-12-08",
+      "terms": [
+        {
+          "term": "Identity and Access Management",
+          "meaning": "A framework of policies and technologies for ensuring that the right users have the appropriate access to technology resources."
+        },
+        {
+          "term": "Arbitrary commands",
+          "meaning": "Commands chosen or executed by an attacker without constraints, allowing them to perform unauthorized actions on a system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -897,9 +2005,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Starlink, Jio and OneWeb await spectrum allocation for satellite broadband",
+      "what_happened": "Starlink, Jio Satellite and OneWeb hold licences for satellite internet in India. They still await spectrum allocation to start commercial operations. The government stated that spectrum will be allocated administratively rather than through auctions.",
+      "why_it_matters": "These companies cannot offer commercial satellite broadband services to customers until they receive their spectrum allocation.",
+      "how_it_works": "Spectrum allocation gives companies specific radio frequencies to transmit data. Administrative allocation assigns these frequencies directly instead of selling them to the highest bidder.",
+      "real_use": "Satellite broadband services will help bridge connectivity gaps in remote and underserved parts of India.",
+      "industry_impact": "The government follows international best practices by using administrative allocation for the shareable nature of satellite broadband spectrum.",
+      "for_you": "You can follow how telecommunications regulations and satellite communication policies develop in India for your networking studies.",
+      "organisation": "Department of Telecommunications",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "Spectrum",
+          "meaning": "Radio frequencies used to transmit wireless signals and data."
+        },
+        {
+          "term": "GMPCS",
+          "meaning": "Global Mobile Personal Communication by Satellite authorisation allows mobile satellite communication services."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -928,9 +2057,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Fintech and AI secure nearly 40 percent of India startup funding in 2026",
+      "what_happened": "Indian fintech startups raised $2.24 billion across 100 deals in 2026. Artificial intelligence startups secured $2.19 billion across 153 rounds.",
+      "why_it_matters": "Fintech and artificial intelligence together attracted nearly 40 percent of all startup funding in India during the year. This shows a major shift in where investors place their money.",
+      "how_it_works": "",
+      "real_use": "Application-layer startups used existing models to build products, leading both funding and deal activity within artificial intelligence.",
+      "industry_impact": "Overall Indian startup funding reached a four-year high of $11.1 billion in 2026.",
+      "for_you": "You can look at application-layer development for job opportunities, as investors see it as a major area for creating value.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Fintech",
+          "meaning": "Technology used to deliver financial services and products."
+        },
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that typically require human intellect."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -959,9 +2109,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "MeitY consultation paper explores accountability and safeguards for AI systems in India",
+      "what_happened": "MeitY released a consultation paper on December 24, 2026, to seek views on whether India needs an AI-specific law. The paper asks who should explain outcomes, investigate mistakes, and provide redress when AI systems cause harm. Comments are open until January 31, 2027.",
+      "why_it_matters": "It addresses how to protect users and businesses from AI errors, such as incorrect loan rejections or payment mistakes, by assigning clear responsibilities to the companies involved.",
+      "how_it_works": "An AI-powered service involves multiple parties like model developers, application builders, and infrastructure providers. The consultation considers assigning responsibilities based on each party's knowledge, control, and ability to prevent harm, while requiring testing beyond just the base model.",
+      "real_use": "This policy framework will apply to AI systems used for customer service, loan applications, hiring decisions, and automated payments in India.",
+      "industry_impact": "Companies developing and deploying AI in India may face new legal responsibilities, mandatory testing requirements, incident reporting rules, and requirements for local representation.",
+      "for_you": "As a computer engineering student, you should understand how AI deployment involves multiple layers of software and infrastructure that may require formal testing and regulatory compliance.",
+      "organisation": "MeitY",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "Fine-tuning",
+          "meaning": "The process of adapting a pre-trained machine learning model on a smaller, specific dataset to improve its performance for a particular task."
+        },
+        {
+          "term": "Frontier models",
+          "meaning": "Advanced artificial intelligence models that sit at the cutting edge of capabilities."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1099,14 +2270,35 @@
     "date": "2026-12-30T16:38:29+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 659,
+    "popularity": 938,
     "section": "ai",
     "importance": 4,
     "relevance": 8,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "A visual guide explains how bigram language models and transformer-based LLMs work",
+      "what_happened": "An online guide explains how large language models predict the next word in a sentence. It starts with simple bigram language models and shows how they use probability tables.",
+      "why_it_matters": "Understanding these basic text prediction models helps build a clear foundation for learning advanced artificial intelligence systems.",
+      "how_it_works": "A bigram language model counts consecutive pairs of tokens to create a probability table for the next word. A token is a basic element like a word or punctuation mark. The model uses this table to choose the most likely next token in an autoregressive way, meaning it feeds each new choice back into the next prediction. Bigram models fail when they lack context or encounter unseen word sequences.",
+      "real_use": "This method is used in text generation applications to predict and write text one token at a time.",
+      "industry_impact": "This guide breaks down core machine learning concepts that power modern natural language processing tools.",
+      "for_you": "You can read the guide online to build your intuition for how token probabilities and transformer models function.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Bigram language model",
+          "meaning": "A simple model that predicts the next word using a table of probabilities based only on the current single word."
+        },
+        {
+          "term": "Token",
+          "meaning": "A single element in the model vocabulary, such as a word, part of a word, punctuation mark, or end marker."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1118,7 +2310,7 @@
         "date": "2026-12-30T16:38:29+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 659
+        "popularity": 938
       }
     ]
   },
@@ -1234,14 +2426,38 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 11,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Cast improves multi-agent LLM serving efficiency using locality-aware co-location",
+      "what_happened": "Researchers introduced Cast, a system for efficient multi-agent LLM serving. It uses a cost model to group agents and adapts placement at runtime.",
+      "why_it_matters": "Proper agent placement reduces work and execution cost for serving systems. Across four workflows, Cast reduces mean call latency by up to 44 percent and job completion time by up to 42 percent relative to Agentix.",
+      "how_it_works": "Cast determines agent placement using a cost model that predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. It groups agents to improve prefix KV reuse and expert-weight sharing on Mixture-of-Experts models. Its runtime adapts placement as workloads change while keeping reusable KV.",
+      "real_use": "This can be used in multi-agent workflows running large language models to decrease latency and job completion time.",
+      "industry_impact": "Cast offers a way to optimize multi-agent LLM serving and reduce execution costs compared to existing methods like Agentix.",
+      "for_you": "You can read the research paper to understand how locality-aware co-location and cost models manage prefix KV reuse in distributed systems.",
+      "organisation": "",
+      "event_date": "2026-12-29",
+      "terms": [
+        {
+          "term": "KV cache",
+          "meaning": "A memory cache used in transformer models to store key and value states of previous tokens to speed up text generation."
+        },
+        {
+          "term": "Mixture-of-Experts",
+          "meaning": "A machine learning architecture where different sub-networks or experts handle different parts of the input data."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.46239",
+        "https://arxiv.org/abs/2612.46239v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1253,7 +2469,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to…",
-        "popularity": 9
+        "popularity": 11
       }
     ]
   },
@@ -1265,7 +2481,7 @@
     "date": "2026-12-30T16:50:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 850,
+    "popularity": 1080,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -1284,7 +2500,7 @@
         "date": "2026-12-30T16:50:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 850
+        "popularity": 1080
       }
     ]
   },
@@ -1358,7 +2574,7 @@
     "date": "2026-12-30T10:37:45+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 365,
+    "popularity": 383,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -1377,7 +2593,7 @@
         "date": "2026-12-30T10:37:45+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 365
+        "popularity": 383
       }
     ]
   },
@@ -1420,7 +2636,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1439,7 +2655,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H^2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -1482,7 +2698,7 @@
     "date": "2026-12-30T14:15:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 515,
+    "popularity": 560,
     "section": "business",
     "importance": 5,
     "relevance": 4,
@@ -1501,7 +2717,7 @@
         "date": "2026-12-30T14:15:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 515
+        "popularity": 560
       }
     ]
   },
@@ -1741,7 +2957,7 @@
     "date": "2026-12-30T13:37:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 170,
+    "popularity": 195,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -1760,7 +2976,7 @@
         "date": "2026-12-30T13:37:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 170
+        "popularity": 195
       }
     ]
   },
@@ -1896,7 +3112,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 11,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1915,7 +3131,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a…",
-        "popularity": 8
+        "popularity": 11
       }
     ]
   },
@@ -1932,9 +3148,32 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "BunkerBuster Linux kernel flaw lets attackers bypass firewall rules",
+      "what_happened": "A 12-year-old security flaw named BunkerBuster affects the Linux kernel. Remote attackers can use it to bypass host-based IPv6 firewall rules and reach restricted network services.",
+      "why_it_matters": "Attackers can connect to protected services like SSH even when external connections are blocked by the firewall.",
+      "how_it_works": "The Linux host firewall checks fields like the protocol and destination port to filter packets. When reassembling IPv6 packets with certain extension headers, the kernel records the wrong position for the transport header. An attacker exploits this mismatch to make a malicious packet match allowed traffic while the TCP stack still reads the actual port.",
+      "real_use": "Researchers successfully demonstrated the exploit on Ubuntu and Arch Linux to reach a blocked service over the internet.",
+      "industry_impact": "This security issue potentially affects virtually all Linux distributions.",
+      "for_you": "You can temporarily mitigate the flaw on unpatched systems by disabling IPv6 packet handling, but note that this may break applications depending on IPv6.",
+      "organisation": "Ikotas Labs",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Netfilter",
+          "meaning": "A subsystem of the Linux kernel that provides packet filtering and firewall operations."
+        },
+        {
+          "term": "IPv6",
+          "meaning": "The sixth revision of the Internet Protocol that provides identification and location systems for computers on networks."
+        }
+      ],
+      "resources": [
+        "https://github.com/torvalds/linux"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2093,7 +3332,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 32,
+    "popularity": 38,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2137,7 +3376,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open…",
-        "popularity": 32
+        "popularity": 38
       }
     ]
   },
@@ -2340,7 +3579,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2359,7 +3598,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -2402,7 +3641,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 20,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2421,7 +3660,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes…",
-        "popularity": 20
+        "popularity": 22
       }
     ]
   },
@@ -3157,7 +4396,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3176,7 +4415,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, these methods rely on initial exploratory sampling to estimate per-item variances, which is often inaccurate under tight budgets; meanwhile, maintaining unbiasedness under conventional weighting schemes easily leads to uneven within-item weights. To address these issues, we propose Multi-Model Neyman…",
-        "popularity": 1
+        "popularity": 10
       }
     ]
   },
@@ -3219,7 +4458,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3238,7 +4477,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space…",
-        "popularity": 7
+        "popularity": 9
       }
     ]
   },
@@ -3630,9 +4869,30 @@
     "importance": 5,
     "relevance": 5,
     "score": 5.5,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Meta AI Chief Alexandr Wang predicted a future where AI replaces human work",
+      "what_happened": "Meta AI chief Alexandr Wang spoke at a private event about the future of artificial intelligence. A recording showed that he predicted AI would outrun human capabilities and replace human workers. He later stated that his comments were provocative scenarios taken out of context.",
+      "why_it_matters": "This shows a contrast between public company messaging and private discussions among industry leaders regarding the risks of artificial intelligence.",
+      "how_it_works": "",
+      "real_use": "",
+      "industry_impact": "The leak highlights ongoing debates among tech executives about the long-term societal effects of automated systems.",
+      "for_you": "As a student, you can study these discussions to understand the broader ethical and economic debates surrounding large language models and automation.",
+      "organisation": "Meta",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "The development of computer systems able to perform tasks that typically require human cognition."
+        },
+        {
+          "term": "startup",
+          "meaning": "A newly formed company designed to grow fast and build innovative products."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -6992,296 +8252,6 @@
         "date_kind": "listed",
         "summary": "Looped Transformers give each token more computation by applying the same layers repeatedly. Existing approaches typically train looped models from scratch or adapt pretrained base models to use loops. We introduce ReDAPT, a two-stage pipeline that converts fully post-trained non-recurrent Transformers into looped models with three passes through their middle layers. Supervised fine-tuning (SFT) first adapts the model to recurrence. On-policy distillation (OPD) then uses feedback on the model's own responses to help it reason more effectively with the added depth. We apply ReDAPT to six…",
         "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "5297a5f5403a",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI",
-    "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
-    "date": "2026-12-29T02:00:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 5,
-    "relevance": 9,
-    "score": 6.6,
-    "explanation": {
-      "headline": "AWS Executive Asa Kalavade Discusses Why Forward-Deployed Engineering Is Growing In AI",
-      "what_happened": "AWS executive Asa Kalavade discussed the role of Forward-Deployed Engineering in solving enterprise AI adoption challenges. She noted that AWS is growing its FDE team in India to help customers close the last mile gap.",
-      "why_it_matters": "Enterprise AI adoption often slows down between standard cloud infrastructure and custom business workflows. FDE teams bridge this gap to help companies achieve results faster than traditional IT timelines.",
-      "how_it_works": "Forward-deployed engineers work directly in the field with customers to build custom connectors, fine-tune models, and update code for specific environments. AWS uses structured phases like discovery, readiness, build, deploy, and operate to deliver solutions through 45-day sprints.",
-      "real_use": "This approach is used to help large enterprises modernize legacy systems, such as updating COBOL environments or integrating custom AI agents.",
-      "industry_impact": "The demand for specialized engineers who can bridge complex cloud infrastructure and custom workflows is making FDE a key function in AI deployment.",
-      "for_you": "As a computer engineering student, you can look into how specialized deployment roles combine product engineering and direct customer problem-solving.",
-      "organisation": "AWS",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Forward-Deployed Engineering",
-          "meaning": "An engineering function where technical staff work directly on-site with customers to deploy and customize software and cloud solutions."
-        },
-        {
-          "term": "COBOL",
-          "meaning": "An older programming language heavily used in legacy business and financial systems."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "‘We are the ninjas’: AWS’ Asa Kalavade on why FDE is the hottest job in AI",
-        "url": "https://yourstory.com/2026/12/we-are-the-ninjas-aws-asa-kalavade-on-why-fde-is-the-hottest-job-in-ai",
-        "date": "2026-12-29T02:00:00+00:00",
-        "date_kind": "published",
-        "summary": "AWS’ Asa Kalavade discusses India’s potential as a global FDE hub, and how the company is tackling enterprise AI’s “last mile” gap through 45-day sprints.",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "f6f7b11ceb81",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-    "url": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
-    "date": "2026-12-29T02:34:10+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 7,
-    "score": 5.2,
-    "explanation": {
-      "headline": "UNMANND raises 5 million dollars in seed funding for defense tech",
-      "what_happened": "UNMANND has raised about 46.5 crore rupees in its seed funding round led by Accel. The defense tech startup plans to use this money to build its aerial interceptor system called FURY, double its headcount, and expand its manufacturing capabilities.",
-      "why_it_matters": "This fundraise shows growing investor interest in indigenous defense manufacturing in India.",
-      "how_it_works": "The company develops counter-drone systems and heavy-lift aerial platforms for defense applications. It also manufactures heavy-lift drones for cargo delivery.",
-      "real_use": "These systems are used for defense applications and cargo delivery.",
-      "industry_impact": "The funding highlights the Centre's push to reduce import dependence and strengthen domestic defense capabilities.",
-      "for_you": "You can watch out for career and hiring opportunities as the startup plans to double its headcount.",
-      "organisation": "UNMANND",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "seed funding",
-          "meaning": "This is the very first official money a startup raises to help launch its business."
-        },
-        {
-          "term": "aerial interceptor system",
-          "meaning": "This is a device or vehicle designed to find and stop airborne threats like drones."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "Year Of Hiring Reset, UNMANND Nets $5 Mn & More",
-        "url": "https://inc42.com/buzz/year-of-hiring-reset-unmannd-nets-5-mn-more/",
-        "date": "2026-12-29T02:34:10+00:00",
-        "date_kind": "published",
-        "summary": "The 2027 Startup Hiring Reset The Indian startup hiring landscape is undergoing a major shift. Founders are aggressively using AI…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "c6014077b139",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
-    "url": "https://arxiv.org/abs/2612.41890",
-    "date": "2026-12-29T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 13,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Chronicle: A Unified Data, Post-Training, and Evaluation Framework for Real-Time Dual-Brain Voice Agents",
-        "url": "https://arxiv.org/abs/2612.41890",
-        "date": "2026-12-29T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "We introduce Chronicle and WavAgentBench, a unified data synthesis, post-training, and evaluation framework for voice agents that coordinate a real-time full-duplex front-brain with an asynchronous generalist back-brain. WavAgentBench comprises 1,007 live sandbox instances (749 single-turn snapshots and 258 end-to-end tasks) across code and generalist domains; through a harness-agnostic design, it enables decoupled evaluation of standalone front-brains, single-harness cross-model generalization, and full system performance across direct chat, local tool use, and asynchronous delegation. For…",
-        "popularity": 13
-      }
-    ]
-  },
-  {
-    "id": "ecb031323e13",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "The recovery of the Morris Worm's original source code, after 38 years",
-    "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-    "date": "2026-12-28T22:13:22+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 376,
-    "section": "security",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "The recovery of the Morris Worm's original source code, after 38 years",
-        "url": "https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm",
-        "date": "2026-12-28T22:13:22+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 376
-      }
-    ]
-  },
-  {
-    "id": "020dd90de200",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "Improving Generalist Policies via Contrastive Flow at Test-Time",
-    "url": "https://arxiv.org/abs/2612.27445",
-    "date": "2026-12-29T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 10,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
-        "url": "https://arxiv.org/abs/2612.27445",
-        "date": "2026-12-29T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Generalist robot policies often generate actions that follow the action distribution learned in the training scenes, even when the current observation differs. We make an interesting observation: such a policy already localizes the action-relevant visual regions in its text-to-vision attention, yet the generated actions remain under-conditioned on those regions. To ground the actions in these regions, we propose ContrastFlow, a test-time method that needs no additional training and no auxiliary models. ContrastFlow masks the attended visual tokens to obtain a negative reference from the…",
-        "popularity": 10
-      }
-    ]
-  },
-  {
-    "id": "ab227109fa92",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "Code2World2Action: Code-Guided World Action Models",
-    "url": "https://arxiv.org/abs/2612.42338",
-    "date": "2026-12-29T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 6,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "Code2World2Action: Code-Guided World Action Models",
-        "url": "https://arxiv.org/abs/2612.42338",
-        "date": "2026-12-29T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "World action models (WAMs) control robots by predicting a video of how a manipulation task will unfold and acting on this prediction. To generate this video, the model must infer a feasible sequence of robot motions from a language instruction. Errors in the predicted motion can then propagate to the robot's actions. Recent methods guide the prediction with a human video of the task, but the WAM must still adapt the shown motion to the robot's embodiment and current scene. We instead follow a Code2World2Action pipeline, in which a coding agent solves the task in code and in a simulated world…",
-        "popularity": 6
-      }
-    ]
-  },
-  {
-    "id": "851ff288e199",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-    "url": "https://arxiv.org/abs/2612.42213",
-    "date": "2026-12-29T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 27,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 4,
-    "score": 4.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "TerraWeld: Persistent 3D Worlds from Imperfect Generated Views",
-        "url": "https://arxiv.org/abs/2612.42213",
-        "date": "2026-12-29T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "World generation requires high-quality novel views as well as persistent 3D reconstructions that preserve scene structure and texture detail at novel viewpoints. We present TerraWeld, which reconstructs persistent 3D Gaussian scenes from sparse generated panoramas by first building a geometric scaffold and then welding visual details into it one location at a time. We refine geometry predicted by a camera-conditioned feed-forward 3D reconstruction model through patch-wise depth alignment (TerraAlign) to reduce cross-view surface separation and establish a coherent scene scaffold. A tailored…",
-        "popularity": 27
-      }
-    ]
-  },
-  {
-    "id": "43629c3d43f4",
-    "first_seen": "2026-12-29T04:59:22.194538+00:00",
-    "headline": "How Karan Jain is building Carrum into a profitable fleet management business",
-    "url": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business",
-    "date": "2026-12-29T02:05:00+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "yourstory",
-        "source_name": "YourStory",
-        "trust": "media",
-        "title": "How Karan Jain is building Carrum into a profitable fleet management business",
-        "url": "https://yourstory.com/2026/12/how-karan-jain-is-building-carrum-into-a-profitable-fleet-management-business",
-        "date": "2026-12-29T02:05:00+00:00",
-        "date_kind": "published",
-        "summary": "Founded in May 2024, Carrum Mobility has scaled to nearly 6,000 vehicles across seven cities, generating Rs 234 crore in revenue in FY26, with an EBITDA of Rs 57.6 crore.",
-        "popularity": 0
       }
     ]
   }

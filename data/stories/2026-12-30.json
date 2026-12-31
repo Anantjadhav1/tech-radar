@@ -12,9 +12,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Starlink, Jio and OneWeb await spectrum allocation for satellite broadband",
+      "what_happened": "Starlink, Jio Satellite and OneWeb hold licences for satellite internet in India. They still await spectrum allocation to start commercial operations. The government stated that spectrum will be allocated administratively rather than through auctions.",
+      "why_it_matters": "These companies cannot offer commercial satellite broadband services to customers until they receive their spectrum allocation.",
+      "how_it_works": "Spectrum allocation gives companies specific radio frequencies to transmit data. Administrative allocation assigns these frequencies directly instead of selling them to the highest bidder.",
+      "real_use": "Satellite broadband services will help bridge connectivity gaps in remote and underserved parts of India.",
+      "industry_impact": "The government follows international best practices by using administrative allocation for the shareable nature of satellite broadband spectrum.",
+      "for_you": "You can follow how telecommunications regulations and satellite communication policies develop in India for your networking studies.",
+      "organisation": "Department of Telecommunications",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "Spectrum",
+          "meaning": "Radio frequencies used to transmit wireless signals and data."
+        },
+        {
+          "term": "GMPCS",
+          "meaning": "Global Mobile Personal Communication by Satellite authorisation allows mobile satellite communication services."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -100,7 +121,7 @@
     "date": "2026-12-30T16:50:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 850,
+    "popularity": 1080,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -119,7 +140,7 @@
         "date": "2026-12-30T16:50:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 850
+        "popularity": 1080
       }
     ]
   },
@@ -162,14 +183,35 @@
     "date": "2026-12-30T16:38:29+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 659,
+    "popularity": 938,
     "section": "ai",
     "importance": 4,
     "relevance": 8,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "A visual guide explains how bigram language models and transformer-based LLMs work",
+      "what_happened": "An online guide explains how large language models predict the next word in a sentence. It starts with simple bigram language models and shows how they use probability tables.",
+      "why_it_matters": "Understanding these basic text prediction models helps build a clear foundation for learning advanced artificial intelligence systems.",
+      "how_it_works": "A bigram language model counts consecutive pairs of tokens to create a probability table for the next word. A token is a basic element like a word or punctuation mark. The model uses this table to choose the most likely next token in an autoregressive way, meaning it feeds each new choice back into the next prediction. Bigram models fail when they lack context or encounter unseen word sequences.",
+      "real_use": "This method is used in text generation applications to predict and write text one token at a time.",
+      "industry_impact": "This guide breaks down core machine learning concepts that power modern natural language processing tools.",
+      "for_you": "You can read the guide online to build your intuition for how token probabilities and transformer models function.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Bigram language model",
+          "meaning": "A simple model that predicts the next word using a table of probabilities based only on the current single word."
+        },
+        {
+          "term": "Token",
+          "meaning": "A single element in the model vocabulary, such as a word, part of a word, punctuation mark, or end marker."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -181,7 +223,7 @@
         "date": "2026-12-30T16:38:29+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 659
+        "popularity": 938
       }
     ]
   },
@@ -312,9 +354,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Fintech and AI secure nearly 40 percent of India startup funding in 2026",
+      "what_happened": "Indian fintech startups raised $2.24 billion across 100 deals in 2026. Artificial intelligence startups secured $2.19 billion across 153 rounds.",
+      "why_it_matters": "Fintech and artificial intelligence together attracted nearly 40 percent of all startup funding in India during the year. This shows a major shift in where investors place their money.",
+      "how_it_works": "",
+      "real_use": "Application-layer startups used existing models to build products, leading both funding and deal activity within artificial intelligence.",
+      "industry_impact": "Overall Indian startup funding reached a four-year high of $11.1 billion in 2026.",
+      "for_you": "You can look at application-layer development for job opportunities, as investors see it as a major area for creating value.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Fintech",
+          "meaning": "Technology used to deliver financial services and products."
+        },
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that typically require human intellect."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -436,9 +499,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "MeitY consultation paper explores accountability and safeguards for AI systems in India",
+      "what_happened": "MeitY released a consultation paper on December 24, 2026, to seek views on whether India needs an AI-specific law. The paper asks who should explain outcomes, investigate mistakes, and provide redress when AI systems cause harm. Comments are open until January 31, 2027.",
+      "why_it_matters": "It addresses how to protect users and businesses from AI errors, such as incorrect loan rejections or payment mistakes, by assigning clear responsibilities to the companies involved.",
+      "how_it_works": "An AI-powered service involves multiple parties like model developers, application builders, and infrastructure providers. The consultation considers assigning responsibilities based on each party's knowledge, control, and ability to prevent harm, while requiring testing beyond just the base model.",
+      "real_use": "This policy framework will apply to AI systems used for customer service, loan applications, hiring decisions, and automated payments in India.",
+      "industry_impact": "Companies developing and deploying AI in India may face new legal responsibilities, mandatory testing requirements, incident reporting rules, and requirements for local representation.",
+      "for_you": "As a computer engineering student, you should understand how AI deployment involves multiple layers of software and infrastructure that may require formal testing and regulatory compliance.",
+      "organisation": "MeitY",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "Fine-tuning",
+          "meaning": "The process of adapting a pre-trained machine learning model on a smaller, specific dataset to improve its performance for a particular task."
+        },
+        {
+          "term": "Frontier models",
+          "meaning": "Advanced artificial intelligence models that sit at the cutting edge of capabilities."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -493,7 +577,7 @@
     "date": "2026-12-30T14:15:09+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 515,
+    "popularity": 560,
     "section": "business",
     "importance": 5,
     "relevance": 4,
@@ -512,7 +596,7 @@
         "date": "2026-12-30T14:15:09+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 515
+        "popularity": 560
       }
     ]
   },
@@ -560,9 +644,30 @@
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Apache Software Foundation discloses security breach affecting internal systems and backups",
+      "what_happened": "The Apache Software Foundation disclosed a security breach discovered on 2026-12-08. Attackers exploited a high-severity software flaw in an online demo to gain access to internal systems, backups, and credentials.",
+      "why_it_matters": "The breach exposed internal credentials and backups of an influential organization supporting hundreds of open-source projects. It highlights the security risks posed by publicly accessible test or demo environments.",
+      "how_it_works": "Attackers exploited a vulnerability tracked as CVE-2026-149407 in the ConnId CMD connector bundle. This flaw allowed administrators with certain entitlements to execute arbitrary commands with the privileges of the Syncope Core process.",
+      "real_use": "Identity and access management systems manage user digital identities and control access to enterprise resources.",
+      "industry_impact": "Open-source foundations must secure demo instances and test environments to prevent unauthorized access to internal infrastructure.",
+      "for_you": "You should ensure that all test and demo instances are properly isolated and updated when building or deploying applications.",
+      "organisation": "Apache Software Foundation",
+      "event_date": "2026-12-08",
+      "terms": [
+        {
+          "term": "Identity and Access Management",
+          "meaning": "A framework of policies and technologies for ensuring that the right users have the appropriate access to technology resources."
+        },
+        {
+          "term": "Arbitrary commands",
+          "meaning": "Commands chosen or executed by an attacker without constraints, allowing them to perform unauthorized actions on a system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -617,7 +722,7 @@
     "date": "2026-12-30T13:37:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 170,
+    "popularity": 195,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -636,7 +741,7 @@
         "date": "2026-12-30T13:37:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 170
+        "popularity": 195
       }
     ]
   },
@@ -1154,9 +1259,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 6.3,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Jio Payments Bank faces cyber incident in vendor system with no major impact",
+      "what_happened": "Jio Payments Bank reported a cyber incident that involved one of its vendor systems. The affected system was shut down within 32 minutes, and the bank completed corrective measures including a forensic investigation.",
+      "why_it_matters": "It shows how third-party vendor systems can become security weak points for large financial institutions. It also highlights recent cyberattacks hitting Indian banks.",
+      "how_it_works": "A cyber incident in a vendor system means an unauthorized party gained access to a software or hardware platform managed by an external partner. Companies use network segmentation to shut down compromised components quickly and prevent the breach from spreading to core banking databases.",
+      "real_use": "This security response is used by financial institutions to contain breaches in business correspondent networks and vendor integrations.",
+      "industry_impact": "Several Indian banks and financial firms faced cyber incidents and outages during December 2026.",
+      "for_you": "As a computer engineering student, you can study how network segmentation and rapid incident response help limit damage during a security breach.",
+      "organisation": "Jio Payments Bank",
+      "event_date": "2026-12-19",
+      "terms": [
+        {
+          "term": "Business Correspondent network",
+          "meaning": "A system of intermediaries used by banks to provide financial services in different locations."
+        },
+        {
+          "term": "CERT-In",
+          "meaning": "The national agency in India that deals with cybersecurity threats and computer security incidents."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1274,7 +1400,7 @@
     "date": "2026-12-30T10:37:45+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 365,
+    "popularity": 383,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -1293,7 +1419,7 @@
         "date": "2026-12-30T10:37:45+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 365
+        "popularity": 383
       }
     ]
   },
@@ -1559,9 +1685,32 @@
     "importance": 6,
     "relevance": 7,
     "score": 6.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "BunkerBuster Linux kernel flaw lets attackers bypass firewall rules",
+      "what_happened": "A 12-year-old security flaw named BunkerBuster affects the Linux kernel. Remote attackers can use it to bypass host-based IPv6 firewall rules and reach restricted network services.",
+      "why_it_matters": "Attackers can connect to protected services like SSH even when external connections are blocked by the firewall.",
+      "how_it_works": "The Linux host firewall checks fields like the protocol and destination port to filter packets. When reassembling IPv6 packets with certain extension headers, the kernel records the wrong position for the transport header. An attacker exploits this mismatch to make a malicious packet match allowed traffic while the TCP stack still reads the actual port.",
+      "real_use": "Researchers successfully demonstrated the exploit on Ubuntu and Arch Linux to reach a blocked service over the internet.",
+      "industry_impact": "This security issue potentially affects virtually all Linux distributions.",
+      "for_you": "You can temporarily mitigate the flaw on unpatched systems by disabling IPv6 packet handling, but note that this may break applications depending on IPv6.",
+      "organisation": "Ikotas Labs",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Netfilter",
+          "meaning": "A subsystem of the Linux kernel that provides packet filtering and firewall operations."
+        },
+        {
+          "term": "IPv6",
+          "meaning": "The sixth revision of the Internet Protocol that provides identification and location systems for computers on networks."
+        }
+      ],
+      "resources": [
+        "https://github.com/torvalds/linux"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1585,7 +1734,7 @@
     "date": "2026-12-30T07:55:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 197,
+    "popularity": 204,
     "section": "developer",
     "importance": 5,
     "relevance": 8,
@@ -1628,7 +1777,7 @@
         "date": "2026-12-30T07:55:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 197
+        "popularity": 204
       }
     ]
   },
@@ -2159,7 +2308,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2178,7 +2327,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Vision-language-action models (VLAs) often struggle with precise manipulation because image observations do not directly provide the metric 3D geometry of the physical environment. We introduce PointmapVLA, the first VLA pretrained at scale with robot-centric pointmaps for joint 3D spatial understanding and robot control. Because pretrained VLM backbones lack a prior for interpreting pointmaps, we jointly pretrain on pointmap-augmented robot demonstrations and 3D spatial VQA, supervising 3D grounding, metric localization, and spatial relation reasoning alongside action prediction. To support…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -2283,7 +2432,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 32,
+    "popularity": 38,
     "section": "ai",
     "importance": 5,
     "relevance": 7,
@@ -2327,7 +2476,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present HyperCLOVA X OMNI, a multimodal model built to work as an agent on real-world services. It takes text, images, video, and audio, replies with text and tool calls, and is built to be useful, affordable, and controllable. On K-OnlineWebArena, our internal web agent benchmark of 692 tasks on 24 live Korean sites, it completes 88.3% in a vision-based mode, within 3.9 points of the best commercial API model we compare. Its efficient mixture-of-experts architecture and vision-based input keep one task at 0.46 US cents at the GPU rental price, the lowest of six measured models. Among open…",
-        "popularity": 32
+        "popularity": 38
       }
     ]
   },
@@ -2339,7 +2488,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 10,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2358,7 +2507,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Evaluating large language models (LLMs) involves both response stochasticity and high repeated-sampling costs, making variance reduction under a fixed budget a practical challenge. A common approach is Neyman allocation and its variants, which assign more samples to high-variance items. However, these methods rely on initial exploratory sampling to estimate per-item variances, which is often inaccurate under tight budgets; meanwhile, maintaining unbiasedness under conventional weighting schemes easily leads to uneven within-item weights. To address these issues, we propose Multi-Model Neyman…",
-        "popularity": 1
+        "popularity": 10
       }
     ]
   },
@@ -2401,7 +2550,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 7,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2420,7 +2569,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space…",
-        "popularity": 7
+        "popularity": 9
       }
     ]
   },
@@ -2463,7 +2612,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 20,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -2482,7 +2631,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream diffusion can still alter the prescribed motion. We observe that LLMs can write code not only to model a scene and its physical dynamics, but also to directly output the resulting RGB frames. Building on this observation, we introduce PixelWorld, a simple, training-free framework for pixel programming, in which an LLM writes…",
-        "popularity": 20
+        "popularity": 22
       }
     ]
   },
@@ -3138,14 +3287,38 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 9,
+    "popularity": 11,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Cast improves multi-agent LLM serving efficiency using locality-aware co-location",
+      "what_happened": "Researchers introduced Cast, a system for efficient multi-agent LLM serving. It uses a cost model to group agents and adapts placement at runtime.",
+      "why_it_matters": "Proper agent placement reduces work and execution cost for serving systems. Across four workflows, Cast reduces mean call latency by up to 44 percent and job completion time by up to 42 percent relative to Agentix.",
+      "how_it_works": "Cast determines agent placement using a cost model that predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. It groups agents to improve prefix KV reuse and expert-weight sharing on Mixture-of-Experts models. Its runtime adapts placement as workloads change while keeping reusable KV.",
+      "real_use": "This can be used in multi-agent workflows running large language models to decrease latency and job completion time.",
+      "industry_impact": "Cast offers a way to optimize multi-agent LLM serving and reduce execution costs compared to existing methods like Agentix.",
+      "for_you": "You can read the research paper to understand how locality-aware co-location and cost models manage prefix KV reuse in distributed systems.",
+      "organisation": "",
+      "event_date": "2026-12-29",
+      "terms": [
+        {
+          "term": "KV cache",
+          "meaning": "A memory cache used in transformer models to store key and value states of previous tokens to speed up text generation."
+        },
+        {
+          "term": "Mixture-of-Experts",
+          "meaning": "A machine learning architecture where different sub-networks or experts handle different parts of the input data."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.46239",
+        "https://arxiv.org/abs/2612.46239v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3157,7 +3330,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to…",
-        "popularity": 9
+        "popularity": 11
       }
     ]
   },
@@ -3231,7 +3404,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 11,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -3250,7 +3423,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Latent scene representations have emerged as a promising alternative for novel view synthesis, encoding multi-view observations into learned features without relying on predefined geometric primitives or rendering operations. Despite their promise, realizing them with modern neural architectures, such as transformers, often incurs substantial rendering cost. As the number and resolution of source views increase, every target token repeatedly attends to a growing set of source tokens through a deep neural renderer, causing the rendering cost to grow rapidly. We present FlashLVSM, a…",
-        "popularity": 8
+        "popularity": 11
       }
     ]
   },
@@ -3262,7 +3435,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 5,
+    "popularity": 6,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -3281,7 +3454,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ability controllability, and existing benchmarks rarely measure it on live web services. We introduce H^2WA, a benchmark of 283 tasks on 15 live websites, in English and Korean, where helpfulness to the user and harmlessness to…",
-        "popularity": 5
+        "popularity": 6
       }
     ]
   },
@@ -3422,9 +3595,30 @@
     "importance": 5,
     "relevance": 5,
     "score": 5.5,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Meta AI Chief Alexandr Wang predicted a future where AI replaces human work",
+      "what_happened": "Meta AI chief Alexandr Wang spoke at a private event about the future of artificial intelligence. A recording showed that he predicted AI would outrun human capabilities and replace human workers. He later stated that his comments were provocative scenarios taken out of context.",
+      "why_it_matters": "This shows a contrast between public company messaging and private discussions among industry leaders regarding the risks of artificial intelligence.",
+      "how_it_works": "",
+      "real_use": "",
+      "industry_impact": "The leak highlights ongoing debates among tech executives about the long-term societal effects of automated systems.",
+      "for_you": "As a student, you can study these discussions to understand the broader ethical and economic debates surrounding large language models and automation.",
+      "organisation": "Meta",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "The development of computer systems able to perform tasks that typically require human cognition."
+        },
+        {
+          "term": "startup",
+          "meaning": "A newly formed company designed to grow fast and build innovative products."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {

@@ -1,10 +1,31 @@
 [
   {
+    "id": "1c82633517ee",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "NIST accelerates transition to post-quantum cryptography standards",
+    "organisation": "NIST"
+  },
+  {
     "id": "e28f322b229d",
     "day": "2026-12-31",
     "section": "security",
     "headline": "NSA confirms that AI discoveries put cryptographic algorithms at risk",
     "organisation": "NSA"
+  },
+  {
+    "id": "0359b99218ff",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "US government urges accelerated migration to Post-quantum cryptography standards",
+    "organisation": "National Security Agency"
+  },
+  {
+    "id": "81acb73efc3e",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "IBM ends visa sponsorship for most consulting division positions",
+    "organisation": "IBM"
   },
   {
     "id": "5e0fe9018121",
@@ -21,11 +42,46 @@
     "organisation": "CISA"
   },
   {
+    "id": "9d2cc19bef93",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Starlink, Jio and OneWeb await spectrum allocation for satellite broadband",
+    "organisation": "Department of Telecommunications"
+  },
+  {
+    "id": "2fb9a93658d9",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "A visual guide explains how bigram language models and transformer-based LLMs work",
+    "organisation": ""
+  },
+  {
     "id": "43b9adbb118a",
     "day": "2026-12-30",
     "section": "developer",
     "headline": "GitHub Blog reviews top AI coding agents and Git stories",
     "organisation": "GitHub"
+  },
+  {
+    "id": "9ddf0250f16d",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Fintech and AI secure nearly 40 percent of India startup funding in 2026",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "bdabe57bac5f",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "MeitY consultation paper explores accountability and safeguards for AI systems in India",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "e02ba8023279",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Apache Software Foundation discloses security breach affecting internal systems and backups",
+    "organisation": "Apache Software Foundation"
   },
   {
     "id": "2e63cefffa7f",
@@ -63,6 +119,13 @@
     "organisation": ""
   },
   {
+    "id": "9cd432935d36",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Jio Payments Bank faces cyber incident in vendor system with no major impact",
+    "organisation": "Jio Payments Bank"
+  },
+  {
     "id": "243f2c702254",
     "day": "2026-12-30",
     "section": "business",
@@ -91,6 +154,13 @@
     "organisation": "Ministry of Finance"
   },
   {
+    "id": "8a0bfed23ded",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "BunkerBuster Linux kernel flaw lets attackers bypass firewall rules",
+    "organisation": "Ikotas Labs"
+  },
+  {
     "id": "c0fcd7263519",
     "day": "2026-12-30",
     "section": "developer",
@@ -117,6 +187,20 @@
     "section": "ai",
     "headline": "SWE-Xplorer uses Iterative tree search to scale coding agents",
     "organisation": ""
+  },
+  {
+    "id": "e4943bd0fd51",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Cast improves multi-agent LLM serving efficiency using locality-aware co-location",
+    "organisation": ""
+  },
+  {
+    "id": "6ead18ef7300",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Meta AI Chief Alexandr Wang predicted a future where AI replaces human work",
+    "organisation": "Meta"
   },
   {
     "id": "8a09e8507d39",

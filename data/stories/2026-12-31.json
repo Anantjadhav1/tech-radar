@@ -1,5 +1,1318 @@
 [
   {
+    "id": "b4a6976fe15e",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Connection, community: How multi-city art exhibitions strengthen the creative economy",
+    "url": "https://yourstory.com/2026/12/connection-community-art-exhibitions-creative-economy-photography",
+    "date": "2026-12-31T07:05:23+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Connection, community: How multi-city art exhibitions strengthen the creative economy",
+        "url": "https://yourstory.com/2026/12/connection-community-art-exhibitions-creative-economy-photography",
+        "date": "2026-12-31T07:05:23+00:00",
+        "date_kind": "published",
+        "summary": "In this photo essay series, we feature highlights from IAF 2026 in Bengaluru, and artist insights.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c78e94d2ad3b",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "The Souled Store crosses Rs 700 Cr revenue in FY26; profit jumps 2.6X",
+    "url": "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049",
+    "date": "2026-12-31T06:01:37+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "The Souled Store crosses Rs 700 Cr revenue in FY26; profit jumps 2.6X",
+        "url": "https://entrackr.com/fintrackr/the-souled-store-crosses-rs-700-cr-revenue-in-fy26-profit-jumps-26x-12968049",
+        "date": "2026-12-31T06:01:37+00:00",
+        "date_kind": "published",
+        "summary": "After reporting a decline in profitability in FY25, direct-to-consumer (D2C) fashion brand The Souled Store bounced back in FY26, with revenue crossing the Rs 700 crore mark, while its net profit surged 2.6X year-on-year in the same period. The Souled Store's revenue from operations rose 42.5% year-on-year to Rs 701 crore in FY26 from Rs 492 crore in FY25, according to its annual financial statements sourced from the Registrar of Companies (RoC). Founded in 2014, The Souled Store designs and sells pop-culture-inspired apparel, drawing from themes across superheroes, movies and television…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4a3f926f0aec",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+    "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
+    "date": "2026-12-31T06:00:53+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Fintech Funding Stays Flat At $2.2 Bn As Deal Count Tanks",
+        "url": "https://inc42.com/buzz/fintech-funding-stays-flat-at-2-2-bn-as-deal-count-tanks/",
+        "date": "2026-12-31T06:00:53+00:00",
+        "date_kind": "published",
+        "summary": "The fintech sector continued to dominate India’s startup funding charts in 2026, even as investor interest tilted towards lending platforms,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f806c592fe92",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Anthropic Claude Desktop Privacy Class Action Complaint",
+    "url": "https://www.hallattorneys.com/dockets/anthropic",
+    "date": "2026-12-31T05:56:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 165,
+    "section": "security",
+    "importance": 5,
+    "relevance": 4,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic Claude Desktop Privacy Class Action Complaint",
+        "url": "https://www.hallattorneys.com/dockets/anthropic",
+        "date": "2026-12-31T05:56:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 165
+      }
+    ]
+  },
+  {
+    "id": "869561d1ab97",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Snap to pay up to $500M in US child safety settlement",
+    "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement",
+    "date": "2026-12-31T05:50:05+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 3,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Snap to pay up to $500M in US child safety settlement",
+        "url": "https://yourstory.com/2026/12/snapchat-agrees-pay-up-to-500-million-us-child-safety-settlement",
+        "date": "2026-12-31T05:50:05+00:00",
+        "date_kind": "published",
+        "summary": "Snap Inc, the parent company of Snapchat, has agreed to pay up to $500 million to settle claims brought by US state authorities over allegations concerning the platform's impact on children and teenagers. Under the agreement announced on December 30, the company will initially pay approximately $3",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7c1036171ade",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+    "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+    "date": "2026-12-31T05:39:26+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Exclusive: ProcMart raises Rs 50 Cr from Fundamentum and Alteria Capital",
+        "url": "https://entrackr.com/exclusive/exclusive-procmart-raises-rs-50-cr-from-fundamentum-and-alteria-capital-12968138",
+        "date": "2026-12-31T05:39:26+00:00",
+        "date_kind": "published",
+        "summary": "B2B procurement marketplace ProcMart has raised Rs 50 crore ($5.3 million) through a mix of equity and debt from existing investors Fundamentum and Alteria Capital. According to regulatory filings accessed by Entrackr , the company's board has allotted 3,617 Series B1 compulsorily convertible preference shares (CCPS) at an issue price of Rs 96,776 each to raise Rs 35 crore from Fundamentum. Separately, ProcMart has raised Rs 15 crore in debt from Alteria Capital through the issuance of 1,500 non-convertible debentures (NCDs) at a face value of Rs 1 lakh each. As per Entrackr's estimates, the…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c9a043f8ac97",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Unacademy’s revenue drops 23% in FY26, losses stands at Rs 420 Cr",
+    "url": "https://entrackr.com/fintrackr/unacademys-revenue-drops-23-in-fy26-losses-stands-at-rs-420-cr-12967996",
+    "date": "2026-12-31T05:27:03+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Unacademy’s revenue drops 23% in FY26, losses stands at Rs 420 Cr",
+        "url": "https://entrackr.com/fintrackr/unacademys-revenue-drops-23-in-fy26-losses-stands-at-rs-420-cr-12967996",
+        "date": "2026-12-31T05:27:03+00:00",
+        "date_kind": "published",
+        "summary": "Unacademy’s revenue continued to decline in FY26, marking the third straight year of contraction as the edtech company struggled with a challenging business environment ahead of its integration with UpGrad. Following a 16.4% decline in FY25, the company's operating revenue fell another 23.4% in FY26, while its net losses remained elevated despite efforts to rationalise costs. The financial performance comes shortly after UpGrad completed its acquisition of Unacademy in an all-stock deal valued at just over $200 million, a steep markdown from the edtech firm's peak valuation of $3.4 billion in…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "178eeb5c7fa8",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Request Your Claude Data",
+    "url": "https://declauding.org/",
+    "date": "2026-12-31T04:22:03+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 232,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Request Your Claude Data",
+        "url": "https://declauding.org/",
+        "date": "2026-12-31T04:22:03+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 232
+      }
+    ]
+  },
+  {
+    "id": "f60e37649380",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "We live in a poorly written sci-fi movie",
+    "url": "https://galshaya.com/sci-fi",
+    "date": "2026-12-31T04:10:11+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 110,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "We live in a poorly written sci-fi movie",
+        "url": "https://galshaya.com/sci-fi",
+        "date": "2026-12-31T04:10:11+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 110
+      }
+    ]
+  },
+  {
+    "id": "972f9a1a2115",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Zoho hit by data breach, customer logins unaffected",
+    "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+    "date": "2026-12-31T04:00:18+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.5,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Zoho hit by data breach, customer logins unaffected",
+        "url": "https://yourstory.com/2026/12/zoho-customer-data-breach",
+        "date": "2026-12-31T04:00:18+00:00",
+        "date_kind": "published",
+        "summary": "Zoho has disclosed a customer data breach after two employee accounts were compromised. Customer login credentials and application data remain unaffected.",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Zoho Customer Records Copied After Hackers Breach Employee Accounts",
+        "url": "https://inc42.com/buzz/zoho-customer-records-copied-after-hackers-breach-employee-accounts/",
+        "date": "2026-12-31T05:31:05+00:00",
+        "date_kind": "published",
+        "summary": "Enterprise SaaS major Zoho has disclosed a security incident involving the potential exposure of customer information after two of its…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cdeb0bc8013c",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+    "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
+    "date": "2026-12-31T02:30:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Bengaluru Retains Startup Funding Crown In 2026, Mumbai Leads IPOs",
+        "url": "https://inc42.com/buzz/bengaluru-retains-startup-funding-crown-in-2026-mumbai-leads-ipos/",
+        "date": "2026-12-31T02:30:48+00:00",
+        "date_kind": "published",
+        "summary": "Bengaluru retained its position as India’s most-funded startup hub in 2026, attracting nearly half of the capital raised during the…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "bd6a2198bca7",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Computer, Please",
+    "url": "https://computerplease.dev/",
+    "date": "2026-12-31T01:19:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 156,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Computer, Please",
+        "url": "https://computerplease.dev/",
+        "date": "2026-12-31T01:19:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 156
+      }
+    ]
+  },
+  {
+    "id": "512ee3a36158",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+    "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+    "date": "2026-12-31T01:14:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 446,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 3,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic replaced the spyware Umber Finch with another: Glistening Summit",
+        "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+        "date": "2026-12-31T01:14:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 446
+      }
+    ]
+  },
+  {
+    "id": "bdaf91bb37a4",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "PAMPA: Photos And Multilingual Polygon Annotations",
+    "url": "https://arxiv.org/abs/2612.48898",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PAMPA: Photos And Multilingual Polygon Annotations",
+        "url": "https://arxiv.org/abs/2612.48898",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "82ff48119a2a",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+    "url": "https://arxiv.org/abs/2612.46857",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Soft-Matte Sky Purification for Low-Frequency Mottling in AI-Generated Images",
+        "url": "https://arxiv.org/abs/2612.46857",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "AI-generated images can exhibit faint, non-periodic luminance blotches across large flat skies. Replacing the sky through a hard mask can leave adjacent sky pixels under different processing rules, creating a gray-blue canopy halo that global edge metrics miss. We present soft-matte sky purification (SMSP), a training-free post-processing method that fits a robust quadratic sky field, composites it through a continuous color-likelihood matte, recalls foliage-enclosed sky under chroma and vertical extent constraints, and withholds blending when an applicability gate finds the sky core too…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "704d1c73ebf5",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "url": "https://arxiv.org/abs/2612.48821",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+        "url": "https://arxiv.org/abs/2612.48821",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "8cf5a29ae13f",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+    "url": "https://arxiv.org/abs/2612.48799",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 7,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "CineLong: Consistent Long-Horizon Multi-Shot Audio-Visual Generation",
+        "url": "https://arxiv.org/abs/2612.48799",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Generating coherent long-form audio-visual narratives requires preserving character and scene identities while maintaining the continuity of motion and sound across shots. This calls for training data annotations that connect local events across a narrative and a memory mechanism that retrieves useful context from an expanding, imperfect generation history. To this end, we construct CineLong-709K, a long-video dataset comprising 708,794 videos totaling approximately 20k hours, with individual sequences lasting up to 148 seconds. Its global-to-local annotations link persistent identities to…",
+        "popularity": 7
+      }
+    ]
+  },
+  {
+    "id": "8f8f521206c4",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "url": "https://arxiv.org/abs/2612.47164",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 56,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+        "url": "https://arxiv.org/abs/2612.47164",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request…",
+        "popularity": 56
+      }
+    ]
+  },
+  {
+    "id": "af1262a678d2",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+    "url": "https://arxiv.org/abs/2612.47616",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 16,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Learning Motion Correspondence for Generative Line-Art Inbetweening",
+        "url": "https://arxiv.org/abs/2612.47616",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Generating intermediate frames from keyframes can reduce the manual workload of hand-drawn animation, but it requires preserving clean lines during the transition to support downstream applications. Sparse line structures make reliable endpoint correspondence challenging, and even correctly matched endpoints leave the motion trajectories. We present SketchInbetween, a generative line-art inbetweening framework that uses the video synthesis objective to train its sparse point trajectory predictor, helping preserve fine strokes and contour continuity across intermediate frames. An…",
+        "popularity": 16
+      }
+    ]
+  },
+  {
+    "id": "353744d3f478",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+    "url": "https://arxiv.org/abs/2612.46912",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 8,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+        "url": "https://arxiv.org/abs/2612.46912",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often enter or leave partway through a shot, and users need interactive control over the cast as the video unfolds over a long horizon. We therefore extend R2V to Streaming Reference-to-Video (SR2V), which keeps the horizon open and lets references be added or removed as generation proceeds, and identify two challenges that both peak at the moment of interaction. First, history frames carry the…",
+        "popularity": 8
+      }
+    ]
+  },
+  {
+    "id": "e83d6673d9d8",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+    "url": "https://arxiv.org/abs/2612.48731",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 10,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "VisionCoder: Reinforcing Physical Understanding by Reconstructing the World as Executable Code",
+        "url": "https://arxiv.org/abs/2612.48731",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies…",
+        "popularity": 10
+      }
+    ]
+  },
+  {
+    "id": "191d1cb446ca",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+    "url": "https://arxiv.org/abs/2612.46283",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Instant-RUA: Less Reasoning through Skill and Program Reuse",
+        "url": "https://arxiv.org/abs/2612.46283",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robot-use agents (RUAs) reduce latency through speculative decoding or by overlapping inference with motion. Yet they may still plan the same task from scratch each time. Instant-RUA shifts the focus from faster reasoning to less reasoning. It reuses successful programs by aligning each contact independently and calls a language model when transfer or local repair fails. With a fixed library and geometric skills, it achieves 4.81x-19.02x speedups over Fast-RUA* across six simulation suites (8.44x pooled) and raises success from 82.6% to 95.9%. On LIBERO, it delivers 2.70x-32.14x speedups over…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "5efdaec30780",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Omni Agents' Last Exam",
+    "url": "https://arxiv.org/abs/2612.48994",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 43,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Omni Agents' Last Exam",
+        "url": "https://arxiv.org/abs/2612.48994",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional…",
+        "popularity": 43
+      }
+    ]
+  },
+  {
+    "id": "516444e74802",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+    "url": "https://arxiv.org/abs/2612.48085",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model",
+        "url": "https://arxiv.org/abs/2612.48085",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "6fd5e2e83a8f",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+    "url": "https://arxiv.org/abs/2612.48151",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+        "url": "https://arxiv.org/abs/2612.48151",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multi-turn reasoning agents must coordinate information gathering and action execution to complete a task. Learning from their own interactions requires preserving episode-level feedback across long histories that mix policy actions with environment observations. We introduce Multi-Turn FlowBalance and Multi-Turn FlowRL for outcome-grounded self-improvement. Both methods score only policy actions against a frozen reference, construct targets from complete episodes of the same task, and carry those targets into training segments through fixed group offsets and action-token weights. FlowRL uses…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "f38832d84d21",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+    "url": "https://arxiv.org/abs/2612.47800",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "TOWER: A Physically Grounded Benchmark for Contact-Rich, Long-Horizon Bimanual Manipulation",
+        "url": "https://arxiv.org/abs/2612.47800",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Complex robotic manipulation requires interpreting visual scenes and reasoning over physical interactions whose consequences compound across steps, yet existing benchmarks largely focus on short-horizon skills where actions remain weakly coupled. We introduce TOWER, a physically grounded benchmark for contact-rich, long-horizon bimanual manipulation, in which actions alter object contacts, structural stability, and the feasibility of subsequent interactions. Built on repeatable Jenga structures, TOWER defines six configurable task families spanning bimanual coordination and tool use across…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "621ae19828bd",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+    "url": "https://arxiv.org/abs/2612.45939",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 13,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Does Looping Really Reduce Chain-of-Thought Length in Reasoning LLMs?",
+        "url": "https://arxiv.org/abs/2612.45939",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Looped Transformers repeatedly apply a shared block of layers per token, which inherently entails parameter reuse. Although recent looped LLMs report higher accuracy alongside shorter Chain-of-Thought (CoT) responses, prior studies do not isolate the effect of parameter reuse, leaving open whether parameter reuse itself yields these gains. Across six open-weight models under an identical long-CoT SFT setup, we test this directly by comparing weight-tied (Shared) pretrained looped models against their untied (Expanded) counterparts, alongside Vanilla, Shared-loop, and untied (Growth) variants…",
+        "popularity": 13
+      }
+    ]
+  },
+  {
+    "id": "2cf83e669907",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Learning the dynamics of clinical trajectories during hospitalization",
+    "url": "https://arxiv.org/abs/2612.47620",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 34,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Learning the dynamics of clinical trajectories during hospitalization",
+        "url": "https://arxiv.org/abs/2612.47620",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Modern healthcare generates vast amounts of heterogeneous clinical data, yet integrating these data into unified patient representations that generalize across clinical tasks remains a fundamental challenge. During hospitalization, this challenge is compounded by the high temporal density and irregular timing of diverse clinical observations and therapeutic interventions. Here we present LYNIC, a medical world model that learns the dynamics of inpatient clinical trajectories. We assembled a corpus of 506.4 million clinical events, and pretrained LYNIC on 2.09 million stays from 1.49 million…",
+        "popularity": 34
+      }
+    ]
+  },
+  {
+    "id": "96de89d7c0c8",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+    "url": "https://arxiv.org/abs/2612.47186",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 11,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WorldBind: Surfel-Anchored Memory for Persistent World Generation",
+        "url": "https://arxiv.org/abs/2612.47186",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Generating persistent scenes across viewpoint changes in video world models requires memory that can reliably consolidate generated observations. Existing explicit 3D memories associate surfaces by noisy 3D proximity and suffer from false splits/merges and in-place overwriting, whereas retrieval-based memories lack consistent 3D surface alignment across novel views and accumulate drifted revisit observations that contaminate future rollouts. We present WorldBind, a video world model equipped with a hybrid surfel-anchored memory that couples explicit 3D surfel geometry with historical keyframe…",
+        "popularity": 11
+      }
+    ]
+  },
+  {
+    "id": "35ee0bdd7d45",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "url": "https://arxiv.org/abs/2612.46430",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 22,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+        "url": "https://arxiv.org/abs/2612.46430",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multimodal assistants are evolving toward full-duplex, omni interaction--seeing, listening, and speaking concurrently. Yet large-scale open datasets that capture the continuous alignment between ongoing speech and evolving visual scenes remain scarce. To bridge this gap, we introduce VisualFD, a scalable framework for synthesizing audio-visual full-duplex dialogue from real-world videos. We curate videos suitable for sustained interaction from 1.7 million source videos and leverage 620K user personas to construct role-specific hierarchical visual contexts. Streaming Causal Vision-Speech…",
+        "popularity": 22
+      }
+    ]
+  },
+  {
+    "id": "9c344d1c54e0",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+    "url": "https://arxiv.org/abs/2612.43824",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "BlenderWorks: Can Multimodal Agents Do Real Work in Blender?",
+        "url": "https://arxiv.org/abs/2612.43824",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multimodal coding agents can already generate plausible 3D assets and scenes in Blender, but whether they can handle real production work remains unclear. A working 3D project is far more than a convincing render: favorable camera angles can hide geometric errors, non-rigid motion, or unintended edits to intact components. We introduce BlenderWorks, a benchmark grounded in real engineering practice for end-to-end 3D work in Blender. Comprising 67 tasks curated from measured drawings, technical manuals, and patents, it spans three core workflows: from-scratch construction (Build), procedural…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "db6162d0c3af",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+    "url": "https://arxiv.org/abs/2612.31360",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "WEAVE: Warp Every Angle via 3D Geometry for Reference-Guided Image Completion",
+        "url": "https://arxiv.org/abs/2612.31360",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Reference-guided image completion uses auxiliary views of a scene to reconstruct missing image content faithfully. Existing approaches often require per-scene optimization, pairwise alignment, or a fixed number of reference images, limiting their flexibility and practical use. We introduce WEAVE, a feed-forward framework that supports variable numbers of references without per-scene fine-tuning. WEAVE uses camera poses and depths predicted by a strong frozen geometry model to reproject each reference into the target view. These projections form two complementary conditioning inputs: a merged…",
+        "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "09920addae68",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+    "url": "https://arxiv.org/abs/2612.45391",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 28,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+        "url": "https://arxiv.org/abs/2612.45391",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specified in code while faithfully reproducing the proxy video's crude appearance. This makes it difficult to handcraft a general strategy for deciding what code should explicitly control, to what extent, and how to convey these constraints to the video model. Thus, we propose Reelvolve, a framework for…",
+        "popularity": 28
+      }
+    ]
+  },
+  {
+    "id": "7ac1a2d0a1b1",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "OCR Without Neural Nets",
+    "url": "https://arxiv.org/abs/2612.47867",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 7,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "OCR Without Neural Nets",
+        "url": "https://arxiv.org/abs/2612.47867",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Deep learning has transformed optical character recognition (OCR), yet much of the process by which a machine reads remains hidden inside a black box. OCR Without Neural Nets is an ambitious experiment in making the entire act of reading open to inspection. We return to classical image processing to explore how far we can take a simple visual intuition. The shapes of characters and the spaces between them provide clues to both what we are reading and where one character ends and the next begins. With fonts as its only training data, our reader outperforms Tesseract on 16 of 35 tasks across…",
+        "popularity": 7
+      }
+    ]
+  },
+  {
+    "id": "bbacc503672a",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+    "url": "https://arxiv.org/abs/2612.44220",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Improving Audio Grounding in Referring Audio-Visual Segmentation via Counterfactual Audio-Text Intervention",
+        "url": "https://arxiv.org/abs/2612.44220",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Referring Audio-Visual Segmentation (Ref-AVS) aims to segment object described by natural-language expressions in audio-visual scenes. A central challenge is audio grounding: even when expressions require acoustic evidence (e.g., the loudest sounding object), models may ignore audio by simply exploiting spurious visual-text correlations. To mitigate shortcut learning in Ref-AVS, we propose CATI, a data-centric counterfactual augmentation pipeline that re-pairs acoustic states with matched expressions via Counterfactual Audio-Text Intervention with three functional stages: isolating sound…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "aa760e27748c",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+    "url": "https://arxiv.org/abs/2612.28931",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "InMem: Your VLM Already Knows What to Remember in Streaming Video",
+        "url": "https://arxiv.org/abs/2612.28931",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Streaming video understanding requires retaining visual history before future queries are known and identifying relevant evidence once they arrive. We present InMem, a framework that uses a frozen answering model's forward representations to organize history and backward prediction signals to guide evidence selection. During streaming, InMem detects event transitions in decoder hidden states and groups frames into event blocks with compact low-resolution caches. At query time, integrated gradients estimate each block's contribution to answer predictions and guide selection under a fixed…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "9576d2681824",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+    "url": "https://arxiv.org/abs/2612.47240",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 6,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Dory2.0 4B: A Looped Language Model That Teaches Itself",
+        "url": "https://arxiv.org/abs/2612.47240",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present Dory2.0, a 4B-parameter looped language model whose accuracy improves with the number of loops per token. Dory2.0 is a hybrid model that combines Gated DeltaProduct and attention layers and applies a shared recurrent block one to four times, allowing a single checkpoint to serve multiple inference compute budgets without adding parameters. Its looping mechanism includes an adaptive-delta update that learns how far each token's hidden state moves in each loop, and loop conditioning that tells the recurrent block its position within the requested loop count. We also introduce depth…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "a6016e1cec9a",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+    "url": "https://arxiv.org/abs/2612.44628",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 9,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "GoodRUA: A Practical Recipe for Efficient Post-Training of Robot-Use Agents",
+        "url": "https://arxiv.org/abs/2612.44628",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robot-use agents (RUAs) leverage the reasoning and coding capabilities of vision-language models to perform robotic manipulation through closed-loop interactions. While online reinforcement learning (RL) has shown promise in improving RUAs, low learning efficiency and limited generalization remain key challenges. Under binary terminal rewards, group relative policy optimization (GRPO) suffers from two sources of inefficiency: all-success rollout groups waste computational resources on already-mastered layouts, while all-failure groups provide no learning signal, causing exploration to stall…",
+        "popularity": 9
+      }
+    ]
+  },
+  {
+    "id": "430473a4fd75",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+    "url": "https://arxiv.org/abs/2612.47551",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DECAF: Cost-based Dynamic Agentic Planning under Budget Constraints",
+        "url": "https://arxiv.org/abs/2612.47551",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Searching for a cheaper plan can consume the budget needed to execute it. DECAF coordinates three decisions on a plan graph under one budget. It reserves funds for execution before expanding the graph, prices feasible paths, and requests repairs when progress falls sufficiently short of predictions. On five benchmarks, we compare DECAF with baselines selected under equal tuning budgets. Controllers see only public tasks, observations and their own histories, and we charge every online call. DECAF spends less, with native success gains on four benchmarks and a tie on the fifth. A separate…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "f24626b85295",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "url": "https://arxiv.org/abs/2612.47118",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 4,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+        "url": "https://arxiv.org/abs/2612.47118",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based…",
+        "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "f89285683398",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "url": "https://arxiv.org/abs/2612.47191",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 31,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+        "url": "https://arxiv.org/abs/2612.47191",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Existing unified multimodal models (UMMs) struggle with fine-grained image generation and editing, such as multi-object composition and precise spatial manipulation. This limitation mainly stems from an internal capability disconnect: although the understanding tower exhibits strong visual grounding and planning, UMMs lack an effective mechanism to transfer these priors to the generation tower for precise synthesis. To bridge this gap, we propose PreciseGen, a Plan-and-Execute framework where the understanding tower constructs an explicit object-level plan of bounding box coordinates and…",
+        "popularity": 31
+      }
+    ]
+  },
+  {
+    "id": "d740413d4048",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+    "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
+    "date": "2026-12-30T23:30:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 7,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Beyond The Big Three: Hyderabad Bucks Startup Funding Slowdown In 2026",
+        "url": "https://inc42.com/buzz/beyond-the-big-three-hyderabad-bucks-startup-funding-slowdown-in-2026/",
+        "date": "2026-12-30T23:30:22+00:00",
+        "date_kind": "published",
+        "summary": "Hyderabad pulled ahead of India’s other emerging startup hubs in 2026, recording growth in both funding and deal activity. Meanwhile,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "70e73d061da6",
     "first_seen": "2026-12-31T00:08:31.953556+00:00",
     "headline": "The EPA won’t pull the plug on its online archive just yet",
@@ -38,14 +1351,35 @@
     "date": "2026-12-30T22:47:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 513,
     "section": "security",
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "NIST accelerates transition to post-quantum cryptography standards",
+      "what_happened": "NIST has updated its cryptographic algorithm transition guidelines due to urgent security needs. It is moving away from quantum-vulnerable public-key algorithms to new standards like ML-KEM, ML-DSA, and SLH-DSA.",
+      "why_it_matters": "Progress toward quantum computers and new research make traditional public-key algorithms unsafe. Organizations must migrate to post-quantum cryptography to protect their data.",
+      "how_it_works": "Public-key cryptography uses mathematical problems that are hard for classical computers to solve. Post-quantum cryptography uses new algorithms designed to resist attacks from quantum computers.",
+      "real_use": "Organizations use these guidelines to replace outdated cryptographic algorithms and key sizes with secure standards.",
+      "industry_impact": "The industry must accelerate its migration to new post-quantum cryptography standards to meet updated government and security timelines.",
+      "for_you": "You should learn about post-quantum cryptography and new standards like ML-KEM as part of your computer engineering studies. This skill will be important for securing future software and systems.",
+      "organisation": "NIST",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Post-quantum cryptography",
+          "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
+        },
+        {
+          "term": "Public-key algorithm",
+          "meaning": "A cryptographic system that uses a pair of keys, one public and one private, for encryption and decryption."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -57,7 +1391,7 @@
         "date": "2026-12-30T22:47:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 513
       }
     ]
   },
@@ -114,6 +1448,37 @@
     ]
   },
   {
+    "id": "7f497dfd93c6",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "url": "https://arxiv.org/abs/2612.40127",
+    "date": "2026-12-30T22:34:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 123,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+        "url": "https://arxiv.org/abs/2612.40127",
+        "date": "2026-12-30T22:34:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 123
+      }
+    ]
+  },
+  {
     "id": "0359b99218ff",
     "first_seen": "2026-12-31T00:08:31.953556+00:00",
     "headline": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
@@ -121,14 +1486,35 @@
     "date": "2026-12-30T22:10:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 116,
+    "popularity": 198,
     "section": "security",
     "importance": 6,
     "relevance": 6,
     "score": 6.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "US government urges accelerated migration to Post-quantum cryptography standards",
+      "what_happened": "The US Government issued a follow-up joint statement calling for an accelerated migration to Post-Quantum Cryptography standards. The statement provides the private sector with detailed guidance on specific cryptographic algorithms that must be prioritized.",
+      "why_it_matters": "New mathematical discoveries by frontier labs pose a risk to traditional public-key cryptography algorithms. Systems need updates to protect sensitive information from future quantum computer attacks.",
+      "how_it_works": "Public-key cryptography uses complex mathematical problems that are hard for normal computers to solve. Quantum computers use quantum mechanics principles to solve these problems much faster, which breaks traditional encryption methods.",
+      "real_use": "Organizations use post-quantum cryptography standards to secure sensitive information, high-value assets, and national security systems. It is applied when replacing vulnerable algorithms like DSA and deprecated Diffie-Hellman groups.",
+      "industry_impact": "The private sector must quickly transition their cryptographic algorithms and prioritize high-value assets according to updated guidelines.",
+      "for_you": "You can study these new post-quantum cryptographic standards and guidelines to understand how to secure modern systems against future threats.",
+      "organisation": "National Security Agency",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Post-Quantum Cryptography",
+          "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
+        },
+        {
+          "term": "Public-key cryptography",
+          "meaning": "A cryptographic system that uses pairs of keys: public keys which may be disseminated widely, and private keys which are known only to the owner."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -140,7 +1526,69 @@
         "date": "2026-12-30T22:10:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 116
+        "popularity": 198
+      }
+    ]
+  },
+  {
+    "id": "654b8cf3a3e0",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+    "date": "2026-12-30T22:09:49+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 154,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+        "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+        "date": "2026-12-30T22:09:49+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 154
+      }
+    ]
+  },
+  {
+    "id": "6d0b5df65903",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+    "date": "2026-12-30T21:55:29+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 160,
+    "section": "security",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Cryptography's Main-Character-Syndrome Problem",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "date": "2026-12-30T21:55:29+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 160
       }
     ]
   },
@@ -214,7 +1662,7 @@
     "date": "2026-12-30T20:12:23+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 275,
+    "popularity": 388,
     "section": "developer",
     "importance": 3,
     "relevance": 4,
@@ -233,7 +1681,7 @@
         "date": "2026-12-30T20:12:23+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 275
+        "popularity": 388
       }
     ]
   },
@@ -265,6 +1713,68 @@
         "date_kind": "published",
         "summary": "The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity…",
         "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8c6f1a318728",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev/",
+    "date": "2026-12-30T19:51:05+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 158,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Terminal Graphics Kit",
+        "url": "https://www.tgk.dev/",
+        "date": "2026-12-30T19:51:05+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 158
+      }
+    ]
+  },
+  {
+    "id": "ecc785412e61",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+    "url": "https://massr.net/maths/two-synthetic-rh/",
+    "date": "2026-12-30T19:38:51+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 100,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+        "url": "https://massr.net/maths/two-synthetic-rh/",
+        "date": "2026-12-30T19:38:51+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 100
       }
     ]
   },
@@ -338,7 +1848,7 @@
     "date": "2026-12-30T18:09:34+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 416,
+    "popularity": 505,
     "section": "ai",
     "importance": 6,
     "relevance": 6,
@@ -357,7 +1867,7 @@
         "date": "2026-12-30T18:09:34+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 416
+        "popularity": 505
       }
     ]
   },
@@ -369,14 +1879,35 @@
     "date": "2026-12-30T17:52:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 244,
+    "popularity": 318,
     "section": "business",
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "IBM ends visa sponsorship for most consulting division positions",
+      "what_happened": "IBM decided to end U.S. visa and green card sponsorship for most sponsored positions in its consulting division. Affected employees were given until December 31, 2026, to relocate abroad or leave the company.",
+      "why_it_matters": "This policy change puts foreign tech workers relying on employer sponsorship at risk of losing their jobs and legal status to remain in the United States.",
+      "how_it_works": "",
+      "real_use": "This policy applies to roles within IBM Consulting in the United States.",
+      "industry_impact": "This move reflects broader changes in employer-sponsored immigration across the technology sector.",
+      "for_you": "As a student planning your career, this news highlights how immigration policies can impact job opportunities and visa sponsorships at large multinational tech firms.",
+      "organisation": "IBM",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "H-1B Visa",
+          "meaning": "A United States nonimmigrant visa that permits eligible foreign nationals to perform temporary services in specialty occupations through an employer petition."
+        },
+        {
+          "term": "Lawful Permanent Resident",
+          "meaning": "A noncitizen who has been lawfully granted the privilege of residing permanently in the United States under immigration law."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -388,7 +1919,7 @@
         "date": "2026-12-30T17:52:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 244
+        "popularity": 318
       }
     ]
   },
@@ -400,7 +1931,7 @@
     "date": "2026-12-30T17:30:17+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 216,
+    "popularity": 249,
     "section": "security",
     "importance": 4,
     "relevance": 6,
@@ -419,7 +1950,7 @@
         "date": "2026-12-30T17:30:17+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 216
+        "popularity": 249
       }
     ]
   },
@@ -431,7 +1962,7 @@
     "date": "2026-12-30T17:21:28+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 285,
+    "popularity": 395,
     "section": "inventions",
     "importance": 4,
     "relevance": 5,
@@ -450,7 +1981,38 @@
         "date": "2026-12-30T17:21:28+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 285
+        "popularity": 395
+      }
+    ]
+  },
+  {
+    "id": "f940be347cff",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Vegetables are now half as nutritious than 60 years ago?",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "date": "2026-12-30T16:38:42+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 334,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Vegetables are now half as nutritious than 60 years ago?",
+        "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+        "date": "2026-12-30T16:38:42+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 334
       }
     ]
   },
@@ -462,7 +2024,7 @@
     "date": "2026-12-30T16:34:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 359,
+    "popularity": 508,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -481,7 +2043,38 @@
         "date": "2026-12-30T16:34:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 359
+        "popularity": 508
+      }
+    ]
+  },
+  {
+    "id": "4ff19c566459",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Concord: End-to-end encrypted communities on Nostr",
+    "url": "https://concordprotocol.org/",
+    "date": "2026-12-30T15:14:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "security",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Concord: End-to-end encrypted communities on Nostr",
+        "url": "https://concordprotocol.org/",
+        "date": "2026-12-30T15:14:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
       }
     ]
   },
@@ -545,7 +2138,7 @@
     "date": "2026-12-30T14:28:52+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 102,
+    "popularity": 116,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -564,7 +2157,7 @@
         "date": "2026-12-30T14:28:52+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 102
+        "popularity": 116
       }
     ]
   },
@@ -621,6 +2214,37 @@
     ]
   },
   {
+    "id": "e66a3ae9f92e",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "date": "2026-12-30T09:22:20+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 134,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Why I love Julia",
+        "url": "https://blog.ofdisorder.de/blogs/006.html",
+        "date": "2026-12-30T09:22:20+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 134
+      }
+    ]
+  },
+  {
     "id": "c9cdcad53eca",
     "first_seen": "2026-12-31T00:08:31.953556+00:00",
     "headline": "Surging electricity investment is transforming life in the global south",
@@ -628,7 +2252,7 @@
     "date": "2026-12-30T07:44:12+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 102,
+    "popularity": 120,
     "section": "business",
     "importance": 5,
     "relevance": 3,
@@ -647,7 +2271,7 @@
         "date": "2026-12-30T07:44:12+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 102
+        "popularity": 120
       }
     ]
   },
@@ -659,7 +2283,7 @@
     "date": "2026-12-30T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 6,
+    "popularity": 28,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -678,7 +2302,7 @@
         "date": "2026-12-30T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a…",
-        "popularity": 6
+        "popularity": 28
       }
     ]
   },
@@ -710,6 +2334,99 @@
         "date_kind": "listed",
         "summary": "Astronomical surveys observe the sky at different wavelengths, spatial resolutions, and depths. These differences complicate the transfer of learned representations across instruments, particularly for models that assume a fixed set of photometric bands. We introduce Astreon, a self-supervised learning framework for multi-band astronomical imaging. Astreon encodes each band independently through a shared tokenizer conditioned on its effective wavelength and combines the resulting representations through cross-band attention. This design accommodates variable filter sets and incomplete band…",
         "popularity": 4
+      }
+    ]
+  },
+  {
+    "id": "6418f88b642f",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+    "url": "https://arxiv.org/abs/2612.41775",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 5,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "GeoExperts: Scaling Global Geocoding with Region-Aware LoRA Experts",
+        "url": "https://arxiv.org/abs/2612.41775",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Geocoding means converting addresses or natural-language location descriptions into geographic coordinates and supports applications, such as map search, route planning, and logistics. However, existing APIs are costly and impose substantial deployment overhead, while current models struggle to combine global coverage with robustness to complex inputs. To address these issues, we propose GeoExperts, an efficient global geocoding framework that requires no external geographic resources at inference time. To accommodate diverse address systems, GeoExperts adopts an expert specialization…",
+        "popularity": 5
+      }
+    ]
+  },
+  {
+    "id": "c90f03961cb4",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+    "url": "https://arxiv.org/abs/2612.41708",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MoganOCR-TR and TurkishOCR-Bench: A Vision-Language OCR Model and a Page-Level Benchmark for Turkish Document Parsing",
+        "url": "https://arxiv.org/abs/2612.41708",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Open OCR models are trained mostly on English and Chinese documents, and the small ones make many errors on Turkish letters, handwriting and degraded scans. Metrics based on edit distance average these errors out. On a page of 2,000 characters, 32 wrong characters lower the score by only 1.6 points. In our data, about 41 percent of the errors on Turkish characters turn one valid word into another, which a spell checker does not catch. We present a model and a benchmark for Turkish document OCR. MoganOCR-TR is a 2B-parameter vision-language model that converts a page image into Markdown with…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "5f20227a11b3",
+    "first_seen": "2026-12-31T07:27:36.266704+00:00",
+    "headline": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+    "url": "https://arxiv.org/abs/2612.46914",
+    "date": "2026-12-30T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MnemBound: Fragment-Faithful, Event-False Recall in Multi-Tenant Agent Memory",
+        "url": "https://arxiv.org/abs/2612.46914",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multi-tenant agent memory systems face a security property distinct from cross-tenant leakage: even when access control is enforced and every retrieved fragment carries valid provenance to a real record in a real tenant, the agent's downstream recall of the event described by those fragments may fabricate facts across confidentiality boundaries. We call this fragment-faithful, event-false recall: every output component may be supported by a real retrieved fragment, yet the composed event does not correspond to any single event within one tenant boundary. The problem is compositional:…",
+        "popularity": 1
       }
     ]
   }
