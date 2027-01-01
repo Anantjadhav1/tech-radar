@@ -1,0 +1,1232 @@
+[
+  {
+    "id": "ec4782b36af7",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
+    "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+    "date": "2027-01-01T19:01:50+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+        "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+        "date": "2027-01-01T19:01:50+00:00",
+        "date_kind": "published",
+        "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ec72346c2fa8",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "OoOpsie: A new project from Matt Godbolt",
+    "url": "https://ooopsie.dev/#program=sum-array",
+    "date": "2027-01-01T18:32:25+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 193,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "OoOpsie: A new project from Matt Godbolt",
+        "url": "https://ooopsie.dev/#program=sum-array",
+        "date": "2027-01-01T18:32:25+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 193
+      }
+    ]
+  },
+  {
+    "id": "2291b81c9943",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Google raises Pixel 11 prices by up to $350",
+    "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+    "date": "2027-01-01T18:03:32+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Google raises Pixel 11 prices by up to $350",
+        "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+        "date": "2027-01-01T18:03:32+00:00",
+        "date_kind": "published",
+        "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0766e752331b",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "How to regain control of your feed if you’re sticking with social media",
+    "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+    "date": "2027-01-01T18:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "How to regain control of your feed if you’re sticking with social media",
+        "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+        "date": "2027-01-01T18:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "58a05c8a5c52",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "SpaceX takes ownership of all inputs to Grok",
+    "url": "https://twitter.com/Senerman/status/2138786177440219534",
+    "date": "2027-01-01T17:37:41+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 145,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "SpaceX takes ownership of all inputs to Grok",
+        "url": "https://twitter.com/Senerman/status/2138786177440219534",
+        "date": "2027-01-01T17:37:41+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 145
+      }
+    ]
+  },
+  {
+    "id": "38a852207035",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "TRELLIS.3",
+    "url": "https://microsoft.github.io/TRELLIS.3/",
+    "date": "2027-01-01T17:06:58+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 359,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "TRELLIS.3 model lets agents and creators generate and edit 3D geometry",
+      "what_happened": "Microsoft released TRELLIS.3, which is a unified 3D generation model. It operates directly on explicit geometry and allows creators or agents to compose 3D workflows at inference time. The model can generate whole shapes, edit local regions, and refine details using the same weights.",
+      "why_it_matters": "This matters because it decouples model training from workflow design. It lets agents inspect a result and decide what region to change next.",
+      "how_it_works": "TRELLIS.3 divides a 3D grid into blocks of 16^3 voxels and generates geometry within a specified target domain. It uses an explicit surface displacement field instead of inside-outside labels. A sparse Transformer with 3.88 billion parameters processes noisy target blocks alongside geometric context.",
+      "real_use": "It can be used to draft whole shapes on a coarse grid and then refine specific blocks on a finer grid. It is also used to let agents fix errors like fused fingers on statues or design marketplaces.",
+      "industry_impact": "This approach allows AI agents to dynamically build and modify 3D assets in a step-by-step pipeline.",
+      "for_you": "You can check the official GitHub repository and research paper to study how sparse Transformers handle 3D flow matching.",
+      "organisation": "Microsoft",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Voxel",
+          "meaning": "A voxel is a graphic unit that represents a value in a three-dimensional space, similar to a 2D pixel."
+        },
+        {
+          "term": "Flow matching",
+          "meaning": "Flow matching is a generative modeling method that learns vector fields to map a simple distribution to complex data."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.49085",
+        "https://github.com/microsoft/TRELLIS.3"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "TRELLIS.3",
+        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "date": "2027-01-01T17:06:58+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 359
+      }
+    ]
+  },
+  {
+    "id": "d7c6e25870c3",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Bacterial debris can reset cells' internal clocks",
+    "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+    "date": "2027-01-01T17:01:02+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Bacterial debris can reset cells' internal clocks",
+        "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+        "date": "2027-01-01T17:01:02+00:00",
+        "date_kind": "published",
+        "summary": "Different cells respond differently, and we don't know what mediates the effect.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "89528f46d090",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "SPACs are back, and robot makers are lining up to use them",
+    "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+    "date": "2027-01-01T17:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "SPACs are back, and robot makers are lining up to use them",
+        "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+        "date": "2027-01-01T17:00:00+00:00",
+        "date_kind": "published",
+        "summary": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5d0fe405d58",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Newer Claude seems more willing to implement user tracking",
+    "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+    "date": "2027-01-01T16:38:30+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 162,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Newer Claude seems more willing to implement user tracking",
+        "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+        "date": "2027-01-01T16:38:30+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 162
+      }
+    ]
+  },
+  {
+    "id": "a647b6b5e596",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Chongqing on Cyberpunk 35mm",
+    "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+    "date": "2027-01-01T16:32:13+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 149,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Chongqing on Cyberpunk 35mm",
+        "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+        "date": "2027-01-01T16:32:13+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 149
+      }
+    ]
+  },
+  {
+    "id": "1b340afaee70",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Meet the NSA's top secret hidden figures: the Queens of Code",
+    "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+    "date": "2027-01-01T16:21:15+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Meet the NSA's top secret hidden figures: the Queens of Code",
+        "url": "https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/",
+        "date": "2027-01-01T16:21:15+00:00",
+        "date_kind": "published",
+        "summary": "Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "82278e72ecbe",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "What if the bottleneck is software demand, not supply?",
+    "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+    "date": "2027-01-01T15:43:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 250,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "What if the bottleneck is software demand, not supply?",
+        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+        "date": "2027-01-01T15:43:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 250
+      }
+    ]
+  },
+  {
+    "id": "8bf2abc6987b",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "The frustrations of Show HN in the AI age",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "date": "2027-01-01T15:42:20+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 196,
+    "section": "developer",
+    "importance": 2,
+    "relevance": 4,
+    "score": 2.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The frustrations of Show HN in the AI age",
+        "url": "https://timjansen.id/p/feed/post/21",
+        "date": "2027-01-01T15:42:20+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 196
+      }
+    ]
+  },
+  {
+    "id": "8d9224b80942",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+    "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+    "date": "2027-01-01T15:28:42+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "NPCI extends UPI market share cap deadline to December 2027",
+      "what_happened": "The National Payments Corporation of India gave third-party UPI apps another year until December 31, 2027, to meet a 30% market share cap. This gives leading apps like PhonePe and Google Pay more time to comply. Meanwhile, UPI processed a record 2585 Cr transactions worth ₹32.4 Lakh Cr in December.",
+      "why_it_matters": "The extension prevents sudden disruptions for top apps that still handle over three-fourths of all UPI transactions. It allows more time for the market to spread out safely.",
+      "how_it_works": "A market share cap sets a limit on the maximum percentage of transactions a single application provider can handle on the network. This prevents a single point of failure and reduces concentration risk in a large financial system.",
+      "real_use": "This rule applies to digital payment apps operating on the UPI network in India.",
+      "industry_impact": "Payment apps have more time to reduce their transaction volume shares while new participants continue to join the network.",
+      "for_you": "As a computer engineering student, you can study how large-scale financial transaction systems manage load distribution and regulatory limits across multiple apps.",
+      "organisation": "NPCI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "TPAP",
+          "meaning": "Third-party application provider refers to apps that let users make digital payments using the UPI network."
+        },
+        {
+          "term": "Market share cap",
+          "meaning": "A rule that limits the maximum percentage of total transactions a single company is allowed to handle."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+        "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+        "date": "2027-01-01T15:28:42+00:00",
+        "date_kind": "published",
+        "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c29700553d61",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "We exposed customer account details on December 30",
+    "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+    "date": "2027-01-01T15:11:12+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 111,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "37signals leaks customer account details after exposing an internal key in code",
+      "what_happened": "An outside person used an internal key to read details of 75,868 customer accounts from a billing system. The company had mistakenly placed this key in public source code more than a year earlier. They fixed the issue by replacing the key and restricting network access.",
+      "why_it_matters": "Exposing internal keys in public code lets unauthorized users access private customer data and billing details. It shows why proper secrets management and code reviews are critical for software security.",
+      "how_it_works": "A software application often uses an API key to talk to a backend billing system. If developers hardcode this credential into source code and make the repository public, anyone can copy the key and send requests to the server. Without proper network restrictions or privilege limits, that key can grant access to sensitive databases from anywhere on the internet.",
+      "real_use": "This happens when software teams accidentally push environment secrets or internal authentication tokens to public repositories like GitHub.",
+      "industry_impact": "Companies must enforce strict automated scanning, network-level restrictions, and least-privilege access for all internal keys.",
+      "for_you": "As a student, you should always store sensitive credentials in environment variables and use tools to scan your repositories for accidental secret leaks.",
+      "organisation": "37signals",
+      "event_date": "2026-12-30",
+      "terms": [
+        {
+          "term": "API key",
+          "meaning": "A unique code used to identify and authenticate an application or user trying to access a system."
+        },
+        {
+          "term": "production",
+          "meaning": "The live environment where real users interact with software and where real data is processed."
+        }
+      ],
+      "resources": [
+        "https://github.com/basecamp/fizzy"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "We exposed customer account details on December 30",
+        "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+        "date": "2027-01-01T15:11:12+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 111
+      }
+    ]
+  },
+  {
+    "id": "6afaa0a9bde2",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Public Domain Day 2027 in Literature",
+    "url": "https://standardebooks.org/blog/public-domain-day-2027",
+    "date": "2027-01-01T15:09:29+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 140,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Public Domain Day 2027 in Literature",
+        "url": "https://standardebooks.org/blog/public-domain-day-2027",
+        "date": "2027-01-01T15:09:29+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 140
+      }
+    ]
+  },
+  {
+    "id": "0949993507e5",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Disney rings in the new year with full trailer for Ahsoka S2",
+    "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+    "date": "2027-01-01T14:11:07+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Disney rings in the new year with full trailer for Ahsoka S2",
+        "url": "https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/",
+        "date": "2027-01-01T14:11:07+00:00",
+        "date_kind": "published",
+        "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "658e9c0c1626",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+    "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+    "date": "2027-01-01T14:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+        "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+        "date": "2027-01-01T14:00:00+00:00",
+        "date_kind": "published",
+        "summary": "The new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in addition to sound recordings from 1926, are free to reuse and repurpose in the US. 2027 is […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d6b3f33beb91",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+    "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+    "date": "2027-01-01T13:31:39+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "New d0wnp0ur exploit kit targets iPhones to steal session cookies",
+      "what_happened": "A new iOS exploit kit named d0wnp0ur was discovered on hacked websites. It targets vulnerable iPhones to steal session cookies and hijack online accounts.",
+      "why_it_matters": "Attackers can use stolen session cookies to log into online accounts without needing the victim's password or multi-factor authentication.",
+      "how_it_works": "The exploit kit uses malicious JavaScript loaded on hacked websites to run code on vulnerable devices. It targets a WebKit vulnerability, which is a flaw in the browser engine used to render web pages.",
+      "real_use": "The exploit kit was deployed on low-traffic websites, including Turkish-language streaming sites and an Arabic-language adult video website, to test and develop the malicious code.",
+      "industry_impact": "Security researchers believe the rapid development of the exploit kit indicates that the attackers are using AI tools to write and update their malicious code quickly.",
+      "for_you": "You can check if your iPhone or iPad is running a vulnerable software version by visiting d0wnp0ur.com, and you should update your device software to stay secure.",
+      "organisation": "Report URI",
+      "event_date": "2026-12-28",
+      "terms": [
+        {
+          "term": "exploit kit",
+          "meaning": "A software toolkit that attackers use to find and take advantage of security flaws in a device or browser."
+        },
+        {
+          "term": "session cookie",
+          "meaning": "A small piece of data stored by a browser that keeps a user logged into an online account."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+        "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+        "date": "2027-01-01T13:31:39+00:00",
+        "date_kind": "published",
+        "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "38cd7b0f9ada",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Meet the new tech laws of 2027",
+    "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+    "date": "2027-01-01T13:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "New tech and AI laws take effect in several states",
+      "what_happened": "New rules for artificial intelligence and social media began in many states to limit online mental health hazards and rising energy costs. The legislation includes bans on algorithmic feeds for children, transparency demands for frontier AI models, and rules for chatbot interactions.",
+      "why_it_matters": "These laws change how internet platforms and AI systems operate across multiple states and provide data points for future regulations.",
+      "how_it_works": "Algorithms process user data and behavior to generate personalized content feeds or automated decisions. Operating systems use user-entered age ranges to send signals to apps for age-appropriate features.",
+      "real_use": "Social media platforms and AI chatbot developers must modify their software to verify user ages and add disclosure labels to AI-generated content.",
+      "industry_impact": "Large technology companies and AI model developers must adjust their transparency, energy reporting, and safety frameworks to comply with state rules.",
+      "for_you": "You can study how policy frameworks attempt to govern software features like recommendation engines and automated decision systems.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "algorithmic feed",
+          "meaning": "An automated system that selects and orders content for users based on data analysis."
+        },
+        {
+          "term": "frontier AI model",
+          "meaning": "A highly advanced artificial intelligence system with broad capabilities."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Meet the new tech laws of 2027",
+        "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+        "date": "2027-01-01T13:00:00+00:00",
+        "date_kind": "published",
+        "summary": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model companies, and restrictions on how AI […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ee50bbedacab",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "What to expect at CES 2027",
+    "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+    "date": "2027-01-01T13:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "What to expect at CES 2027",
+        "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+        "date": "2027-01-01T13:00:00+00:00",
+        "date_kind": "published",
+        "summary": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (mostly) hope […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "674f992e3b7c",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Strange prehistoric squid was the chunkiest of its kind",
+    "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+    "date": "2027-01-01T13:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 2,
+    "relevance": 1,
+    "score": 1.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Strange prehistoric squid was the chunkiest of its kind",
+        "url": "https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/",
+        "date": "2027-01-01T13:00:00+00:00",
+        "date_kind": "published",
+        "summary": "A \"relict branch\" of the squid family tree bulked up in a new environment.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "909f5227281f",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "localhost has automatic subdomains",
+    "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+    "date": "2027-01-01T12:46:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 721,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 8,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Localhost has automatic subdomains that resolve to your device",
+      "what_happened": "Localhost has automatic subdomains that all resolve to 127.0.0.1. You can use any name before localhost, or even have many nested subdomains.",
+      "why_it_matters": "This saves time because you do not need to tinker with the hosts file. Browsers also treat these subdomains as secure even without HTTPS.",
+      "how_it_works": "A subdomain is a domain that is part of a larger domain. Localhost refers to your own local computer and is standard for testing software.",
+      "real_use": "This is handy for development of non-trivial web apps, sites, or services that involve a few different domains.",
+      "industry_impact": "Web developers can test multi-domain local environments more easily without manual host configurations.",
+      "for_you": "You can try this in your projects by using any subdomain before localhost in your browser during local web development.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "subdomain",
+          "meaning": "A domain that is part of a primary domain in the Domain Name System."
+        },
+        {
+          "term": "localhost",
+          "meaning": "A hostname that means this computer and lets tests run locally."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "localhost has automatic subdomains",
+        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+        "date": "2027-01-01T12:46:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 721
+      }
+    ]
+  },
+  {
+    "id": "1a0caabf3dab",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+    "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+    "date": "2027-01-01T12:00:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Physical AI systems and autonomous robots grew in 2026 despite limits",
+      "what_happened": "Robots and drones became common in 2026 through deployments in warehouses, war zones, and deliveries. These systems used AI models to sense and respond to real-world conditions.",
+      "why_it_matters": "Companies spent billions on physical AI, but current systems still struggle with real-world chaos and lack human-level general-purpose skills.",
+      "how_it_works": "Physical AI uses onboard computing and AI models to process sensor data so machines can navigate and perform tasks. Without reliable cloud services, these systems depend heavily on limited local power and scarce training data.",
+      "real_use": "Autonomous drones and wheeled robots are used for package delivery, warehouse sorting, and wartime missions.",
+      "industry_impact": "Large technology and manufacturing companies continue to scale up robotic deployments despite high costs, safety concerns, and hardware limitations.",
+      "for_you": "You can study robotics, computer vision, and embedded systems to build skills for engineering roles in automation.",
+      "organisation": "Amazon",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Physical AI",
+          "meaning": "Artificial intelligence systems embedded in physical machines like robots and drones that interact with the real world."
+        },
+        {
+          "term": "Humanoid robot",
+          "meaning": "A robot built with a physical form designed to emulate a human."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ars-technica",
+        "source_name": "Ars Technica",
+        "trust": "media",
+        "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+        "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+        "date": "2027-01-01T12:00:59+00:00",
+        "date_kind": "published",
+        "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "392b17958d30",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Welp, my thesis problem is probably solved now",
+    "url": "https://juliptic.github.io/posts/2026/12/welp/",
+    "date": "2027-01-01T09:35:36+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 159,
+    "section": "other",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Welp, my thesis problem is probably solved now",
+        "url": "https://juliptic.github.io/posts/2026/12/welp/",
+        "date": "2027-01-01T09:35:36+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 159
+      }
+    ]
+  },
+  {
+    "id": "358b1d2e3e05",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+    "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+    "date": "2027-01-01T08:13:18+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 308,
+    "section": "security",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+        "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+        "date": "2027-01-01T08:13:18+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 308
+      }
+    ]
+  },
+  {
+    "id": "aaaaa5494c38",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "The Joy of Kintsugi",
+    "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+    "date": "2027-01-01T04:28:53+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 112,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The Joy of Kintsugi",
+        "url": "https://www.autodidacts.io/the-joy-of-kintsugi/",
+        "date": "2027-01-01T04:28:53+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 112
+      }
+    ]
+  },
+  {
+    "id": "6c148d31fac1",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "The $25B Eigenvector (2006) [pdf]",
+    "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+    "date": "2027-01-01T00:33:49+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "other",
+    "importance": 2,
+    "relevance": 3,
+    "score": 2.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The $25B Eigenvector (2006) [pdf]",
+        "url": "https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf",
+        "date": "2027-01-01T00:33:49+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
+      }
+    ]
+  },
+  {
+    "id": "f886e2fa3436",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+    "url": "https://arxiv.org/abs/2612.48539",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+        "url": "https://arxiv.org/abs/2612.48539",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "02f0f6883be3",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+    "url": "https://arxiv.org/abs/2612.51060",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 2,
+    "section": "security",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "url": "https://arxiv.org/abs/2612.51060",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data…",
+        "popularity": 2
+      }
+    ]
+  },
+  {
+    "id": "81c4d2d637a2",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+    "url": "https://arxiv.org/abs/2612.49350",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+        "url": "https://arxiv.org/abs/2612.49350",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "db2c205e26f1",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+    "url": "https://arxiv.org/abs/2612.49429",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Serbian Parliament 2013-2022: 2,150.7 Hours of Speech with the Time of Every Word and Every Letter",
+        "url": "https://arxiv.org/abs/2612.49429",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU;…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "a1e55b266e38",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "url": "https://arxiv.org/abs/2612.51119",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 20,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "RoboITT method improves Robot success rates by learning from replayed Failures",
+      "what_happened": "Researchers introduced RoboITT, a post-training method for robots. It uses proactive and reactive takeovers to learn from failed trials. Tests show higher success rates on tasks.",
+      "why_it_matters": "A failed trial shows where a robot struggles but does not provide a better action. This method helps the robot learn how to prevent and recover from errors.",
+      "how_it_works": "The system replays a failed trial at two points. A proactive takeover teaches prevention before an error happens, and a reactive takeover teaches recovery when an error starts. It masks defective actions, trains on the remaining segments, and repeats the process with the updated policy.",
+      "real_use": "This method can be used in simulation environments and on physical hardware to improve robot task execution.",
+      "industry_impact": "It significantly raises task success rates for robots in both simulation and physical tests.",
+      "for_you": "You can read the paper to understand how post-training methods improve robot policies using failure replays.",
+      "organisation": "",
+      "event_date": "2026-12-31",
+      "terms": [
+        {
+          "term": "vision-language-action policy",
+          "meaning": "A model that connects visual input and language understanding to robot actions."
+        },
+        {
+          "term": "post-training",
+          "meaning": "Additional training given to a model after its initial training phase to improve its performance."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.51119",
+        "https://arxiv.org/abs/2612.51119v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+        "url": "https://arxiv.org/abs/2612.51119",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and…",
+        "popularity": 20
+      }
+    ]
+  },
+  {
+    "id": "02fd0ac8a7fa",
+    "first_seen": "2027-01-01T20:32:59.246149+00:00",
+    "headline": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+    "url": "https://arxiv.org/abs/2612.47860",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 3,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "HiBlock: Learning Hierarchical Block-Size Policy for Cross-Domain Generalisation in Diffusion Large Language Models",
+        "url": "https://arxiv.org/abs/2612.47860",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters.…",
+        "popularity": 3
+      }
+    ]
+  }
+]

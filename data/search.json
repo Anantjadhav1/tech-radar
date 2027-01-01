@@ -1,5 +1,61 @@
 [
   {
+    "id": "38a852207035",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "TRELLIS.3 model lets agents and creators generate and edit 3D geometry",
+    "organisation": "Microsoft"
+  },
+  {
+    "id": "8d9224b80942",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "NPCI extends UPI market share cap deadline to December 2027",
+    "organisation": "NPCI"
+  },
+  {
+    "id": "c29700553d61",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "37signals leaks customer account details after exposing an internal key in code",
+    "organisation": "37signals"
+  },
+  {
+    "id": "d6b3f33beb91",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "New d0wnp0ur exploit kit targets iPhones to steal session cookies",
+    "organisation": "Report URI"
+  },
+  {
+    "id": "38cd7b0f9ada",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "New tech and AI laws take effect in several states",
+    "organisation": ""
+  },
+  {
+    "id": "909f5227281f",
+    "day": "2027-01-02",
+    "section": "developer",
+    "headline": "Localhost has automatic subdomains that resolve to your device",
+    "organisation": ""
+  },
+  {
+    "id": "1a0caabf3dab",
+    "day": "2027-01-02",
+    "section": "inventions",
+    "headline": "Physical AI systems and autonomous robots grew in 2026 despite limits",
+    "organisation": "Amazon"
+  },
+  {
+    "id": "a1e55b266e38",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "RoboITT method improves Robot success rates by learning from replayed Failures",
+    "organisation": ""
+  },
+  {
     "id": "6d971e87471a",
     "day": "2027-01-01",
     "section": "business",
@@ -26,6 +82,13 @@
     "section": "business",
     "headline": "Indian SaaS funding drops 60% year over year to $520 million in 2026",
     "organisation": "Inc42"
+  },
+  {
+    "id": "357dd605c7c3",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "India startup funding reached 11.1 billion dollars with 3one4 Capital leading deals",
+    "organisation": "3one4 Capital"
   },
   {
     "id": "1f8772e59c8f",
@@ -140,11 +203,25 @@
     "organisation": "Anthropic"
   },
   {
+    "id": "9913700f378a",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "CISA adds new authentication Bypass vulnerability to its catalog",
+    "organisation": "CISA"
+  },
+  {
     "id": "a0e472e479eb",
     "day": "2027-01-01",
     "section": "ai",
     "headline": "Agentic Resource Discovery 1.0 and Banyan let AI agents find open data",
     "organisation": "Hugging Face"
+  },
+  {
+    "id": "4bbe45586c8b",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Claude Desktop cache files show data sent to third-party tracker",
+    "organisation": "Anthropic"
   },
   {
     "id": "d57690a4c77f",
@@ -187,13 +264,6 @@
     "section": "ai",
     "headline": "Sri Lankan academy trains hundreds to make profit from racist AI content",
     "organisation": "Meta"
-  },
-  {
-    "id": "4bbe45586c8b",
-    "day": "2026-12-31",
-    "section": "ai",
-    "headline": "Claude Desktop cache files show data sent to third-party tracker",
-    "organisation": "Anthropic"
   },
   {
     "id": "3a193d2d10d0",
@@ -270,6 +340,13 @@
     "day": "2026-12-31",
     "section": "ai",
     "headline": "Research paper surveys text and visual data Foundations for Multimodal Intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "a25d27371bab",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Wsp-compiler brings deterministic programming to neural network weights",
     "organisation": ""
   },
   {

@@ -1,5 +1,70 @@
 [
   {
+    "id": "4bbe45586c8b",
+    "first_seen": "2026-12-31T15:47:31.933371+00:00",
+    "headline": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+    "date": "2027-01-01T16:56:47+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 946,
+    "section": "ai",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Claude Desktop cache files show data sent to third-party tracker",
+      "what_happened": "Cache files extracted from macOS Claude Desktop show that a third-party tracker named Sift Science received user data. The data included plaintext private chat titles, account UUIDs, and hardware fingerprints.",
+      "why_it_matters": "Private chat titles and device details were sent to an external fraud detection service. This raises privacy questions about how desktop applications handle user data.",
+      "how_it_works": "Applications can use CNAME cloaking to make third-party network traffic look like first-party traffic by routing requests through a subdomain. A beacon script then collects browser and hardware parameters, known as device fingerprinting, along with session identifiers and sends them to an external server.",
+      "real_use": "This method is used to inspect local application cache files on macOS to audit outbound network traffic and third-party data tracking.",
+      "industry_impact": "This case highlights the privacy risks of using third-party fraud detection tools that collect metadata and user activity inside desktop applications.",
+      "for_you": "You can check your own local application cache files on macOS using terminal commands to see if your local client sends similar data.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "CNAME cloaking",
+          "meaning": "A technique where a website or application routes third-party network requests through its own domain name to bypass content blockers and privacy protections."
+        },
+        {
+          "term": "Device fingerprinting",
+          "meaning": "A method of collecting specific hardware and software information from a user device to create a unique identifier for tracking purposes."
+        }
+      ],
+      "resources": [
+        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "date": "2026-12-31T08:50:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 946
+      },
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+        "date": "2027-01-01T16:56:47+00:00",
+        "date_kind": "published",
+        "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and Business Insider. Sift's website says it […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "d57690a4c77f",
     "first_seen": "2026-12-31T15:47:31.933371+00:00",
     "headline": "ChatGPT Desktop uploads local code with training and analytics off",
@@ -784,60 +849,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 500
-      }
-    ]
-  },
-  {
-    "id": "4bbe45586c8b",
-    "first_seen": "2026-12-31T15:47:31.933371+00:00",
-    "headline": "Claude Sift Beacon Evidence",
-    "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-    "date": "2026-12-31T08:50:46+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 946,
-    "section": "ai",
-    "importance": 7,
-    "relevance": 8,
-    "score": 7.4,
-    "explanation": {
-      "headline": "Claude Desktop cache files show data sent to third-party tracker",
-      "what_happened": "Cache files extracted from macOS Claude Desktop show that a third-party tracker named Sift Science received user data. The data included plaintext private chat titles, account UUIDs, and hardware fingerprints.",
-      "why_it_matters": "Private chat titles and device details were sent to an external fraud detection service. This raises privacy questions about how desktop applications handle user data.",
-      "how_it_works": "Applications can use CNAME cloaking to make third-party network traffic look like first-party traffic by routing requests through a subdomain. A beacon script then collects browser and hardware parameters, known as device fingerprinting, along with session identifiers and sends them to an external server.",
-      "real_use": "This method is used to inspect local application cache files on macOS to audit outbound network traffic and third-party data tracking.",
-      "industry_impact": "This case highlights the privacy risks of using third-party fraud detection tools that collect metadata and user activity inside desktop applications.",
-      "for_you": "You can check your own local application cache files on macOS using terminal commands to see if your local client sends similar data.",
-      "organisation": "Anthropic",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "CNAME cloaking",
-          "meaning": "A technique where a website or application routes third-party network requests through its own domain name to bypass content blockers and privacy protections."
-        },
-        {
-          "term": "Device fingerprinting",
-          "meaning": "A method of collecting specific hardware and software information from a user device to create a unique identifier for tracking purposes."
-        }
-      ],
-      "resources": [
-        "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
-      ]
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 1,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Claude Sift Beacon Evidence",
-        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
-        "date": "2026-12-31T08:50:46+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 946
       }
     ]
   },
@@ -1778,7 +1789,7 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 53,
+    "popularity": 61,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1797,7 +1808,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Computer-use agents rely on vision-language models to map screenshots to actions. Generating a reasoning trace before every click delays execution. We introduce SkyCUA, a dual-speed framework that learns direct action prediction while preserving explicit reasoning on a shared frozen backbone. First, learned thinking slots and structured heads let a fast policy predict clicks in one forward pass. Second, we distill a slow teacher's pre-action hidden state into the fast action slot so the fast policy can act without generating a rationale. Third, fast-slow collaboration routes difficult steps…",
-        "popularity": 53
+        "popularity": 61
       }
     ]
   },
@@ -1840,7 +1851,7 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 111,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1859,7 +1870,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Frontier vision-language models (VLMs) can control robots through their native text interface even on tasks that require memory and reasoning. On RoboMME, zero-shot success reaches 92.1% for GPT-6 Astra but only 2.6-18.5% for the three open-weight robot control VLMs we evaluate. We introduce WoRV-0, a compact 9B VLM trained in simulation to remember, reason and act. It remembers evidence that is no longer visible, infers rules from the outcomes of its actions and controls the robot through Adaptive Keypose, a text-based action representation that specifies how to move and when to request…",
-        "popularity": 110
+        "popularity": 111
       }
     ]
   },
@@ -1933,7 +1944,7 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 14,
+    "popularity": 15,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1952,7 +1963,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Current approaches to reinforcing physical understanding in multimodal large language models (MLLMs) follow two tracks: physical question answering (QA) training and agentic robot training. The former scales easily but lacks physical interaction; the latter enables physical interaction, yet couples supervision to specific embodiments, scenes, and tasks, limiting generalization and scalability. We bridge this gap with Code as Generator, a paradigm in which an MLLM reconstructs an interactive 3D object from video as an executable simulation program. Executing it in a physics engine verifies…",
-        "popularity": 14
+        "popularity": 15
       }
     ]
   },
@@ -1995,7 +2006,7 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 94,
+    "popularity": 96,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -2014,7 +2025,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "While multimodal foundation models and autonomous agents advance rapidly in joint audio-visual perception and tool execution, their ability to independently complete real-world professional audio-visual workflows remains largely unexplored. Existing benchmarks focus mainly on audio-visual question answering, software tasks without joint audio-visual necessity, or isolated media edits, failing to capture the interdependent decisions and production standards required in practice. To bridge this gap, we introduce Omni Agents' Last Exam (OmniALE), a benchmark of 88 long-horizon professional…",
-        "popularity": 94
+        "popularity": 96
       }
     ]
   },
@@ -2584,7 +2595,7 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 1,
     "section": "security",
     "importance": 3,
     "relevance": 6,
@@ -2603,7 +2614,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "This paper shows how analysts can use MISP, an open-source threat intelligence platform, to investigate foreign information manipulation and interference (FIMI) and disinformation. Evidence that a message circulated may tell us little about who coordinated its spread or what effect it had. The MISP standard lets analysts record these as separate questions and link each assessment to the evidence that supports or challenges it. Recent additions to MISP and its data libraries support this work from initial collection through review, correction and sharing with partners. We map guidance from the…",
-        "popularity": 0
+        "popularity": 1
       }
     ]
   },
@@ -2882,14 +2893,38 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 4,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Wsp-compiler brings deterministic programming to neural network weights",
+      "what_happened": "Researchers introduced wsp-compiler, an open-source framework for deterministic weight-space programming. It separates writing Python logic from generating PyTorch weights without using gradient descent or large language model floats.",
+      "why_it_matters": "Prior methods relied on closed-source models that were expensive and lacked formal guarantees. This compiler achieves high scores on tasks while avoiding those issues.",
+      "how_it_works": "The compiler treats weight-space programming tasks as simple deterministic operations like splicing, fingerprinting, abstract syntax tree lowering, and pruning. It transforms high-level logic into direct neural network weights without training loops.",
+      "real_use": "It is used to produce formally verified looped Transformers and a single-neuron safety LoRA that blocks biosecurity prompts.",
+      "industry_impact": "This approach bridges traditional compilation with machine learning, offering an alternative to standard training methods.",
+      "for_you": "As a student, you can study how this tool combines compiler design with neural networks to manipulate model weights directly.",
+      "organisation": "",
+      "event_date": "2026-12-29",
+      "terms": [
+        {
+          "term": "Weight-Space Programming",
+          "meaning": "An approach that reads, edits, or writes neural network weights directly as if they were code."
+        },
+        {
+          "term": "PyTorch",
+          "meaning": "An open-source machine learning library used for deep learning applications."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.46094",
+        "https://arxiv.org/abs/2612.46094v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2901,7 +2936,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recent work on Weight-Space Programming (WSP) asks frontier LLMs to read, edit, or write neural network weights directly as if they were code. Because this relies on closed-source models iterating over repeated rollouts, the process is opaque, expensive, and carries no formal guarantees. We introduce wsp-compiler, an open-source framework for deterministic weight-space programming that separates writing readable Python logic from generating PyTorch weights, using neither gradient descent nor LLM-written floats. From a compilation perspective, the main WSP tasks reduce to simple deterministic…",
-        "popularity": 4
+        "popularity": 5
       }
     ]
   },
@@ -3154,7 +3189,7 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 26,
+    "popularity": 27,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -3173,7 +3208,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Diffusion models have primarily scaled along two axes: increasing the number of model estimations and increasing the capacity of the denoiser. The former exhibits diminishing returns as sampling depth grows, while the latter improves generation at the cost of increasingly large parameter and memory footprints. We introduce Recursive Diffusion Transformer (R-DiT), which introduces recursion depth as an additional compute-scaling axis. R-DiT repeatedly refines its hidden representation through shared Transformer blocks, increasing within-step computational depth without a proportional increase…",
-        "popularity": 26
+        "popularity": 27
       }
     ]
   },
