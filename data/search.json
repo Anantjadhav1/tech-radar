@@ -1,5 +1,19 @@
 [
   {
+    "id": "1f8772e59c8f",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "India's digital economy aims for $1 trillion by 2031 with growing startup investments",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "f925f9c66432",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "organisation": "Virginia"
+  },
+  {
     "id": "5ba45fde35c7",
     "day": "2027-01-01",
     "section": "ai",
@@ -12,6 +26,13 @@
     "section": "ai",
     "headline": "River AI releases River-1-Base with high sparsity and efficiency",
     "organisation": "River"
+  },
+  {
+    "id": "11fe55f7e3ee",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Kubernetes v1.38 adds conditions to report node drain progress",
+    "organisation": "Kubernetes"
   },
   {
     "id": "b3665d1becfb",
@@ -49,6 +70,13 @@
     "organisation": "OpenAI"
   },
   {
+    "id": "e26653ef5ca6",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "Run local AI models on Mac using Splash and Qwen",
+    "organisation": "Inco"
+  },
+  {
     "id": "ef535e59e9de",
     "day": "2027-01-01",
     "section": "security",
@@ -68,6 +96,13 @@
     "section": "ai",
     "headline": "ChatGPT Desktop uploads local code even with privacy switches turned off",
     "organisation": "OpenAI"
+  },
+  {
+    "id": "9dd3350a22f2",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Brendan Gregg shares AI performance engineering prompts and talks for 2026",
+    "organisation": ""
   },
   {
     "id": "a2ff3cd64881",
@@ -147,6 +182,34 @@
     "organisation": "WhatsApp"
   },
   {
+    "id": "4a3f926f0aec",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Indian fintech startup funding stayed flat at $2.2 Bn as deal counts dropped",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "869561d1ab97",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Snap agrees to pay 500 million dollars in child safety settlement",
+    "organisation": "Snap Inc"
+  },
+  {
+    "id": "891ce3f8350d",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "SessionFarmer creates software engineering benchmarks from wild coding sessions",
+    "organisation": ""
+  },
+  {
+    "id": "dbe35a0e9588",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Youtu-VL-GUI agent controls desktop operating systems using only screenshots, mouse, and keyboard",
+    "organisation": ""
+  },
+  {
     "id": "1c82633517ee",
     "day": "2026-12-31",
     "section": "security",
@@ -194,6 +257,13 @@
     "section": "business",
     "headline": "Starlink, Jio and OneWeb await spectrum allocation for satellite broadband",
     "organisation": "Department of Telecommunications"
+  },
+  {
+    "id": "da296a7535e0",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Cyberattacks surged in 2026 driven by AI tools and major breaches",
+    "organisation": "Binance"
   },
   {
     "id": "2fb9a93658d9",
@@ -285,6 +355,13 @@
     "section": "business",
     "headline": "Dixon Technologies ends joint venture with HKC Overseas to manufacture independently",
     "organisation": "Dixon Technologies"
+  },
+  {
+    "id": "7152e36e1dc2",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Jio Financial Services confirms cyberattack at Jio Payments Bank",
+    "organisation": "Jio Financial Services"
   },
   {
     "id": "9b2beba68ea0",

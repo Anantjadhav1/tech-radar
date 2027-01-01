@@ -95,9 +95,30 @@
     "importance": 6,
     "relevance": 5,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Cyberattacks surged in 2026 driven by AI tools and major breaches",
+      "what_happened": "TechCrunch reported on the worst hacks, breaches, and cyberattacks of 2026. The year saw an increase in automated attacks due to artificial intelligence, alongside high-profile incidents involving government agencies and cryptocurrency platforms.",
+      "why_it_matters": "These cyberattacks show that digital infrastructure is vulnerable due to outdated systems and AI-driven hacking tools.",
+      "how_it_works": "",
+      "real_use": "These incidents highlight vulnerabilities in water providers, medical device makers, government databases, and cryptocurrency exchanges.",
+      "industry_impact": "Cybersecurity leaders are facing exhaustion and growing pressure as automated attacks outpace defense resources.",
+      "for_you": "As a computer engineering student, you can focus on strengthening security and learning modern defensive techniques to address technical debt.",
+      "organisation": "Binance",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "technical debt",
+          "meaning": "The implied cost of additional rework caused by choosing an easy solution now instead of using a better approach that would take longer."
+        },
+        {
+          "term": "ransomware",
+          "meaning": "A type of malicious software that blocks access to a computer system until a sum of money is paid."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1015,7 +1036,7 @@
     "date": "2026-12-30T12:00:04+00:00",
     "date_kind": "published",
     "support": "multiple",
-    "popularity": 375,
+    "popularity": 412,
     "section": "business",
     "importance": 4,
     "relevance": 3,
@@ -1056,7 +1077,7 @@
         "date": "2026-12-31T14:48:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 375
+        "popularity": 412
       }
     ]
   },
@@ -1406,9 +1427,30 @@
     "importance": 5,
     "relevance": 7,
     "score": 5.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Jio Financial Services confirms cyberattack at Jio Payments Bank",
+      "what_happened": "Jio Financial Services confirmed a cyberattack at its subsidiary, Jio Payments Bank. The incident affected a vendor system used for the Business Correspondent network. The bank shut down the affected system within 32 minutes of finding the issue.",
+      "why_it_matters": "Banks rely on third-party software and vendors, making supply chain security a critical risk for financial institutions. Attacks on these systems can lead to unauthorized money transfers and data security threats.",
+      "how_it_works": "Hackers can compromise third-party software providers that handle bank transactions and business correspondent agents. Once inside, attackers exploit payment interfaces or protocols to divert funds into unauthorized or mule accounts.",
+      "real_use": "This involves banking networks, payment systems, and fraud risk monitoring teams that detect and stop unauthorized transfers.",
+      "industry_impact": "Financial institutions are facing increased cyberattacks, prompting lenders to temporarily restrict digital services and conduct security reviews.",
+      "for_you": "As a computer engineering student, you can study how third-party software vulnerabilities and supply chain security affect large-scale enterprise applications.",
+      "organisation": "Jio Financial Services",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Business Correspondent",
+          "meaning": "A representative appointed by a bank to provide banking services in locations without a bank branch."
+        },
+        {
+          "term": "Mule account",
+          "meaning": "A bank account used to transfer and launder illegally acquired money on behalf of others."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {

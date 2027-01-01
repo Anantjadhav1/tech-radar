@@ -1,5 +1,305 @@
 [
   {
+    "id": "1f8772e59c8f",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+    "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+    "date": "2027-01-01T01:30:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "India's digital economy aims for $1 trillion by 2031 with growing startup investments",
+      "what_happened": "Inc42 reports that India's digital economy is projected to reach $1 trillion by the financial year 2031. Startup funding is expected to grow to $12.1 billion in 2027, with artificial intelligence overtaking fintech as the most funded sector.",
+      "why_it_matters": "This growth shows that Indian startups are recovering from cost-cutting years and moving towards profitability. It also highlights major funding and public market listing opportunities for tech companies.",
+      "how_it_works": "Artificial intelligence startups are shifting from basic software trials to outcome-based pricing where customers pay only for verified results. Meanwhile, deeptech companies are preparing to scale from initial launches into regular production.",
+      "real_use": "These market trends apply to digital platforms, quick commerce, and enterprise artificial intelligence deployments across India.",
+      "industry_impact": "Investors are becoming more selective, and artificial intelligence is projected to surpass fintech in total sector funding.",
+      "for_you": "As a computer engineering student, you can focus on building practical skills in artificial intelligence, deeptech, and cybersecurity to match the hiring demand in growing startups.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Deeptech",
+          "meaning": "Technology startups based on substantial scientific advances or engineering innovation rather than simple business model changes."
+        },
+        {
+          "term": "IPO",
+          "meaning": "Initial Public Offering, which is the process of offering shares of a private corporation to the public in a new stock issuance."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+        "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+        "date": "2027-01-01T01:30:00+00:00",
+        "date_kind": "published",
+        "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "782ddf09d23a",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "The government squeezes in one more startup stake before 2027",
+    "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+    "date": "2027-01-01T00:27:13+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "The government squeezes in one more startup stake before 2027",
+        "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+        "date": "2027-01-01T00:27:13+00:00",
+        "date_kind": "published",
+        "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "055560ba6ea1",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "In Search of Lost Consistency in Dataset Distillation",
+    "url": "https://arxiv.org/abs/2612.43762",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "In Search of Lost Consistency in Dataset Distillation",
+        "url": "https://arxiv.org/abs/2612.43762",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data rank hyperparameters or architectures as the full dataset does. To study this, we introduce the…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "5d937d6ab43c",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "Compiling Omni-Modality via Unified Programmatic Representation",
+    "url": "https://arxiv.org/abs/2612.48314",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Compiling Omni-Modality via Unified Programmatic Representation",
+        "url": "https://arxiv.org/abs/2612.48314",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "369a6bc67e3a",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "What Do People Do All Day?",
+    "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+    "date": "2026-12-31T23:45:18+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 244,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "What Do People Do All Day?",
+        "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+        "date": "2026-12-31T23:45:18+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 244
+      }
+    ]
+  },
+  {
+    "id": "3e50ed414482",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+    "date": "2026-12-31T22:05:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 142,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 3,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+        "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+        "date": "2026-12-31T22:05:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 142
+      }
+    ]
+  },
+  {
+    "id": "d19cabea5cb8",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "Fil-C Forks",
+    "url": "https://fil-c.org/forks",
+    "date": "2026-12-31T21:41:33+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 107,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Fil-C Forks",
+        "url": "https://fil-c.org/forks",
+        "date": "2026-12-31T21:41:33+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 107
+      }
+    ]
+  },
+  {
+    "id": "685d964b9f98",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+    "url": "https://twitter.com/thdxr/status/2138493207973376212",
+    "date": "2026-12-31T21:12:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 358,
+    "section": "ai",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Opus 5.6 refuses to engage in jokes about Anthropic or Dario",
+        "url": "https://twitter.com/thdxr/status/2138493207973376212",
+        "date": "2026-12-31T21:12:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 358
+      }
+    ]
+  },
+  {
+    "id": "4b71cfe50ea1",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "No One Knows What's Coming",
+    "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+    "date": "2026-12-31T21:00:27+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 143,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "No One Knows What's Coming",
+        "url": "https://journal.stuffwithstuff.com/2026/12/31/no-one-knows-whats-coming/",
+        "date": "2026-12-31T21:00:27+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 143
+      }
+    ]
+  },
+  {
     "id": "f925f9c66432",
     "first_seen": "2026-12-31T22:17:28.345566+00:00",
     "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
@@ -12,9 +312,30 @@
     "importance": 6,
     "relevance": 5,
     "score": 5.6,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "what_happened": "Virginia Governor Abigail Spanberger declared a state of emergency due to cyberattacks fueled by artificial intelligence. The declaration authorizes up to $12 million in funding and activates the Virginia National Guard to support cybersecurity operations.",
+      "why_it_matters": "Artificial intelligence is increasing the speed and scale of cyberattacks, making existing state response capabilities insufficient.",
+      "how_it_works": "Threat actors use AI-powered penetration testing frameworks and AI agents to automate reconnaissance, vulnerability discovery, exploitation, and data theft with minimal human intervention. This allows attacks to move from initial targeting to privileged access in a very short time.",
+      "real_use": "State agencies can bypass normal procurement procedures to expedite acquiring cybersecurity services and technology, waive certain state regulations, and request emergency assistance from other states.",
+      "industry_impact": "Multiple U.S. states have declared states of emergency in response to a global surge in automated cyberattacks driven by AI tools.",
+      "for_you": "As a computer engineering student, you can study how automated AI agents execute penetration testing and learn to build automated defenses to keep pace with rapid cyberattacks.",
+      "organisation": "Virginia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems able to perform tasks that normally require human intelligence, such as learning and problem-solving."
+        },
+        {
+          "term": "Penetration testing",
+          "meaning": "An authorized simulated cyberattack on a computer system to evaluate its security."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -38,7 +359,7 @@
     "date": "2026-12-31T20:43:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 346,
+    "popularity": 758,
     "section": "ai",
     "importance": 8,
     "relevance": 8,
@@ -78,7 +399,7 @@
         "date": "2026-12-31T20:43:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 346
+        "popularity": 758
       }
     ]
   },
@@ -214,7 +535,7 @@
     "date": "2026-12-31T18:35:42+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 328,
+    "popularity": 644,
     "section": "ai",
     "importance": 7,
     "relevance": 8,
@@ -256,7 +577,7 @@
         "date": "2026-12-31T18:35:42+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 328
+        "popularity": 644
       }
     ]
   },
@@ -287,6 +608,60 @@
         "date": "2026-12-31T18:30:00+00:00",
         "date_kind": "published",
         "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "11fe55f7e3ee",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "Kubernetes v1.38: Reporting Node Drain Progress",
+    "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+    "date": "2026-12-31T18:30:00+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.7,
+    "explanation": {
+      "headline": "Kubernetes v1.38 adds conditions to report node drain progress",
+      "what_happened": "Kubernetes v1.38 introduces an alpha feature to report node drain progress. It uses two node lifecycle conditions named DrainInProgress and Drained to show status.",
+      "why_it_matters": "Dashboards and automation tools can now easily see if a node drain is running or finished without guessing from other resources.",
+      "how_it_works": "An administrator sets an environment variable to enable condition reporting during a kubectl drain or uncordon command. The tool then updates the node status subresource with the correct state and reason.",
+      "real_use": "Administrators and automation controllers use this to monitor maintenance and node removal processes.",
+      "industry_impact": "This standardizes node lifecycle signals across the Kubernetes ecosystem.",
+      "for_you": "You can try this feature by setting KUBECTL_DRAIN_NODE_CONDITIONS=true when running kubectl v1.38.",
+      "organisation": "Kubernetes",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "node drain",
+          "meaning": "Safely evicting all pods from a node so it can be taken down for maintenance."
+        },
+        {
+          "term": "alpha capability",
+          "meaning": "An early-stage software feature that is disabled by default and may change in the future."
+        }
+      ],
+      "resources": [
+        "https://github.com/kubernetes/kubernetes"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "kubernetes",
+        "source_name": "Kubernetes Blog",
+        "trust": "official",
+        "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+        "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+        "date": "2026-12-31T18:30:00+00:00",
+        "date_kind": "published",
+        "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that lets kubectl drain publish that context through two well-known Node lifecycle conditions : DrainInProgress and Drained .…",
         "popularity": 0
       }
     ]
@@ -330,7 +705,7 @@
     "date": "2026-12-31T18:04:40+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 106,
+    "popularity": 141,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -349,7 +724,7 @@
         "date": "2026-12-31T18:04:40+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 106
+        "popularity": 141
       }
     ]
   },
@@ -361,7 +736,7 @@
     "date": "2026-12-31T17:22:05+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 403,
+    "popularity": 442,
     "section": "security",
     "importance": 5,
     "relevance": 6,
@@ -380,7 +755,7 @@
         "date": "2026-12-31T17:22:05+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 403
+        "popularity": 442
       }
     ]
   },
@@ -392,7 +767,7 @@
     "date": "2026-12-31T16:39:45+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 124,
+    "popularity": 156,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -434,7 +809,7 @@
         "date": "2026-12-31T16:39:45+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 124
+        "popularity": 156
       }
     ]
   },
@@ -685,7 +1060,7 @@
     "date": "2026-12-31T14:58:42+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 180,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -704,7 +1079,7 @@
         "date": "2026-12-31T14:58:42+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 180
       }
     ]
   },
@@ -716,7 +1091,7 @@
     "date": "2026-12-31T14:51:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 130,
+    "popularity": 145,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -735,7 +1110,7 @@
         "date": "2026-12-31T14:51:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 130
+        "popularity": 145
       }
     ]
   },
@@ -747,14 +1122,39 @@
     "date": "2026-12-31T14:04:36+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 226,
+    "popularity": 253,
     "section": "ai",
     "importance": 5,
     "relevance": 8,
     "score": 6.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Run local AI models on Mac using Splash and Qwen",
+      "what_happened": "A technology consultancy tested local AI inference on consumer Mac hardware using the Splash desktop app, Qwen 3.6, and the Pi harness. They achieved a usable speed of 70-80 tokens per second on a Mac Mini with an M4 CPU and 24 GB of RAM. This local setup can supplement cloud-based AI subscriptions for tasks like coding and refactoring.",
+      "why_it_matters": "Running models locally on regular laptops helps developers do AI-assisted coding without relying entirely on paid cloud services. It gives a practical alternative for simple software engineering tasks.",
+      "how_it_works": "Local inference runs AI models directly on your device hardware instead of remote servers. Quantization reduces model size by using lower-precision numbers, which saves memory and speeds up processing. Speculative decoding uses a smaller draft model to guess tokens quickly while a larger main model verifies them.",
+      "real_use": "Developers can use this setup on a Mac to handle local coding tasks, simple refactoring, and AI chat sessions without a constant internet connection.",
+      "industry_impact": "Improvements in model runtimes and hardware efficiency are making local AI inference practical for everyday software development work.",
+      "for_you": "You can try downloading the open-source Splash desktop app on a Mac to experiment with local models like Qwen for your coding projects.",
+      "organisation": "Inco",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Quantization",
+          "meaning": "A technique that reduces the memory size of a machine learning model by storing its weights with fewer bits."
+        },
+        {
+          "term": "Token",
+          "meaning": "A basic chunk of text, such as a word or part of a word, that an AI model reads or generates."
+        }
+      ],
+      "resources": [
+        "https://github.com/incoai/splash",
+        "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+        "https://huggingface.co/incoai/Qwen3.6-35B-A3B-DFlash2"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
     "corrections": 0,
     "articles": [
       {
@@ -766,7 +1166,7 @@
         "date": "2026-12-31T14:04:36+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 226
+        "popularity": 253
       }
     ]
   },
@@ -778,7 +1178,7 @@
     "date": "2026-12-31T13:55:13+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 145,
+    "popularity": 164,
     "section": "developer",
     "importance": 3,
     "relevance": 6,
@@ -797,7 +1197,7 @@
         "date": "2026-12-31T13:55:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 145
+        "popularity": 164
       }
     ]
   },
@@ -809,7 +1209,7 @@
     "date": "2026-12-31T13:49:01+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 110,
+    "popularity": 122,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -828,7 +1228,7 @@
         "date": "2026-12-31T13:49:01+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 110
+        "popularity": 122
       }
     ]
   },
@@ -902,7 +1302,7 @@
     "date": "2026-12-31T12:59:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 101,
+    "popularity": 109,
     "section": "security",
     "importance": 6,
     "relevance": 8,
@@ -942,7 +1342,7 @@
         "date": "2026-12-31T12:59:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 101
+        "popularity": 109
       }
     ]
   },
@@ -1066,6 +1466,130 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Full-duplex spoken dialogue models listen and speak at once, and every audio frame of both speakers appends key-value states to the cache, so its memory grows with elapsed session time, even during silence, rather than only with the amount of speech exchanged. We first analyze what this cache holds on two full-duplex models, MiniCPM-o 4.5 and Raon-SpeechChat. The cost of losing a token depends not only on its recency and accumulated attention but also on its content and on whether the token belongs to the user or to the agent. Eviction under a budget can also leave the model taking the turn…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "bfc16350195e",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+    "url": "https://arxiv.org/abs/2612.45789",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents",
+        "url": "https://arxiv.org/abs/2612.45789",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90%…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0f623db1346e",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+    "url": "https://arxiv.org/abs/2612.48191",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Force-guided flow matching unlocks transition-state kinetics for heterogeneous catalyst discovery",
+        "url": "https://arxiv.org/abs/2612.48191",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "84d72dc72a72",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+    "url": "https://arxiv.org/abs/2612.36047",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 3,
+    "score": 3.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "pyKMC: A modular framework for adaptive kinetic Monte Carlo",
+        "url": "https://arxiv.org/abs/2612.36047",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Atomistic simulations of thermally activated processes, such as the annealing of radiation damage, must reach time scales far beyond those accessible to molecular dynamics (MD). We present pyKMC, an open-source Python framework for adaptive off-lattice kinetic Monte Carlo (KMC) that builds its event catalog on the fly, without assuming a lattice or a predefined set of mechanisms. Local atomic environments are classified by the topology of their neighbor graphs using NAUTY, so that mechanisms discovered once are reused wherever the same environment recurs. Saddle points are found with the…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d6b2626e02ba",
+    "first_seen": "2027-01-01T03:18:25.346890+00:00",
+    "headline": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+    "url": "https://arxiv.org/abs/2612.33914",
+    "date": "2026-12-31T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "A Scale-Normalized Riemannian Descriptor Metric for Potential Energy Surface Exploration",
+        "url": "https://arxiv.org/abs/2612.33914",
+        "date": "2026-12-31T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Relaxation, path optimization and saddle search on a potential energy surface take steps whose length a metric sets. Cartesian coordinates weight stiff stretches, soft torsions and rigid rotations alike, and bonded internal coordinates may fail when bonds break. Here, we present a Riemannian metric obtained by pulling symmetry-invariant descriptors back through their analytic Jacobians, regularized in closed form by Oracle Approximating Shrinkage. Any positive-definite metric preserves every stationary point, its Morse index and the barriers entering adaptive kinetic Monte Carlo. The basins…",
         "popularity": 0
       }
     ]
