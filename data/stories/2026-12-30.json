@@ -1036,7 +1036,7 @@
     "date": "2026-12-30T12:00:04+00:00",
     "date_kind": "published",
     "support": "multiple",
-    "popularity": 412,
+    "popularity": 430,
     "section": "business",
     "importance": 4,
     "relevance": 3,
@@ -1077,7 +1077,7 @@
         "date": "2026-12-31T14:48:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 412
+        "popularity": 430
       }
     ]
   },

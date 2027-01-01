@@ -1,5 +1,514 @@
 [
   {
+    "id": "8a83817f9d4a",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+    "url": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027",
+    "date": "2027-01-01T11:13:44+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Quick commerce, food delivery platforms clock record orders as India rings in 2027",
+        "url": "https://yourstory.com/2027/01/quick-commerce-food-delivery-platforms-clock-record-orders-as-india-rings-in-2027",
+        "date": "2027-01-01T11:13:44+00:00",
+        "date_kind": "published",
+        "summary": "Consumers across the country ordered food, groceries and other essentials to celebrate the arrival of 2027.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a1b6f9fab0f3",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Until breathing feels good",
+    "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+    "date": "2027-01-01T10:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "mit-tech-review",
+        "source_name": "MIT Technology Review",
+        "trust": "media",
+        "title": "Until breathing feels good",
+        "url": "https://www.technologyreview.com/2027/01/01/1152392/fiction-until-breathing-feels-good/",
+        "date": "2027-01-01T10:00:00+00:00",
+        "date_kind": "published",
+        "summary": "“Potential homicide on a farm,” Huxley says from the wallscreen. “Three suspects, all of them still on site. Come on, Cu. The fresh air will do you good.” He signs it simultaneously, either to butter her up or because he has his daughter this week and his hands are in the habit. Cu’s lost track…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6d971e87471a",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+    "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+    "date": "2027-01-01T09:27:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "Adani Group invests in nuclear power and AI data centres",
+      "what_happened": "The Adani Group announced a major expansion into five strategic sectors including nuclear power and artificial intelligence infrastructure. Chairman Gautam Adani outlined plans to invest over Rs 2.5 lakh crore in nuclear energy and commit $100 billion to green-powered AI data centres.",
+      "why_it_matters": "This massive investment aims to position the conglomerate in industries critical to India's future economic and technological competitiveness. It also seeks to secure long-term energy supplies and strengthen the country's capabilities in artificial intelligence.",
+      "how_it_works": "Data centres use physical servers and storage hardware to process and store large amounts of digital information. By powering these centres with green energy and expanding into compute-as-a-service, companies can provide cloud computing resources and artificial intelligence models over the internet.",
+      "real_use": "The initiative plans to build 10 gigawatts of nuclear power capacity and develop 5 gigawatts of green-powered sovereign AI data centres by 2035.",
+      "industry_impact": "The group aims to move beyond physical infrastructure into higher-value artificial intelligence services like compute-as-a-service and model-as-a-service platforms.",
+      "for_you": "As a computer engineering student, you can watch for emerging job roles and skill requirements in artificial intelligence infrastructure, compute services, and hardware partnerships as these projects grow.",
+      "organisation": "Adani Group",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Compute-as-a-service",
+          "meaning": "A cloud computing model that provides users with remote access to processing power and hardware over the internet."
+        },
+        {
+          "term": "Model-as-a-service",
+          "meaning": "A service that lets developers use pre-trained artificial intelligence models via an application programming interface without hosting them locally."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+        "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+        "date": "2027-01-01T09:27:22+00:00",
+        "date_kind": "published",
+        "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "d755b65b7814",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+    "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+    "date": "2027-01-01T08:53:46+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Ashwini Vaishnaw warns AI threats require total redesign of IT systems",
+      "what_happened": "Electronics and Information Technology Minister Ashwini Vaishnaw stated that increasingly powerful artificial intelligence models create new cyber threats. These threats can expose weaknesses in security mechanisms built over several decades and force organisations to redesign their infrastructure.",
+      "why_it_matters": "Current digital security systems may fail against advanced AI, making it necessary to rethink how digital systems are built and secured.",
+      "how_it_works": "Artificial intelligence models can analyse patterns in large datasets to find flaws in existing algorithms and security mechanisms. This allows them to bypass traditional cybersecurity defences that were created over the past several decades.",
+      "real_use": "Organisations may need to take some digital systems offline and make massive new investments to rebuild their information technology infrastructure.",
+      "industry_impact": "Companies will face pressure to reassess security systems and invest in entirely new ways of protecting digital infrastructure.",
+      "for_you": "As a computer engineering student, you should focus on learning about how advanced AI models interact with and test security architectures.",
+      "organisation": "Ministry of Electronics and Information Technology",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "Computer systems designed to perform tasks that typically require human intelligence."
+        },
+        {
+          "term": "cybersecurity",
+          "meaning": "The practice of protecting systems, networks, and programs from digital attacks."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+        "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+        "date": "2027-01-01T08:53:46+00:00",
+        "date_kind": "published",
+        "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it necessary to rethink the architecture of digital systems.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5ef954bd1171",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Zepto raises Rs 444 Cr in pre-IPO placement, allots shares to 10 investors",
+    "url": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298",
+    "date": "2027-01-01T08:39:05+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.7,
+    "explanation": {
+      "headline": "Zepto raises Rs 444 crore in pre-IPO placement by allotting shares",
+      "what_happened": "Quick commerce company Zepto has raised Rs 444.36 crore through a pre-IPO placement. It allotted shares to 10 investors, including Glade Brook Capital, Goodwater Capital and Avra Fund.",
+      "why_it_matters": "This funding round reduces the fresh issue component of Zepto's upcoming initial public offering. It shows how companies secure private funding before listing shares on public stock exchanges.",
+      "how_it_works": "",
+      "real_use": "The raised funds will be adjusted against the fresh issue component of the company's proposed initial public offering.",
+      "industry_impact": "This placement alters the proposed fresh issue size of the company's upcoming public offering.",
+      "for_you": "As a computer engineering student, you can study how financial structures like preference shares and initial public offerings work in technology startups.",
+      "organisation": "Zepto",
+      "event_date": "2026-12-31",
+      "terms": [
+        {
+          "term": "Pre-IPO placement",
+          "meaning": "A private sale of shares to selected investors before a company offers its shares to the general public."
+        },
+        {
+          "term": "Compulsorily convertible preference shares",
+          "meaning": "A type of share that must be converted into common equity shares after a set period of time."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Zepto raises Rs 444 Cr in pre-IPO placement, allots shares to 10 investors",
+        "url": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298",
+        "date": "2027-01-01T08:39:05+00:00",
+        "date_kind": "published",
+        "summary": "Quick commerce company Zepto has raised Rs 444.36 crore through the first tranche of its pre-IPO placement, allotting compulsorily convertible preference shares (CCPS) to 10 investors, including existing backers Glade Brook Capital, Goodwater Capital and Avra Fund. According to a public announcement published on December 31, 2026, Zepto allotted 14,50,82,771 CCPS at an issue price of Rs 30.63 per share. The shares carry a face value of Rs 10 each. Glade Brook Private Investors XXIV LP emerged as the largest investor in the placement, subscribing to 7.80 crore CCPS worth Rs 238.90 crore.…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+        "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+        "date": "2027-01-01T09:45:21+00:00",
+        "date_kind": "published",
+        "summary": "The company allotted 145 million compulsorily convertible preference shares of face value Rs 10 each at Rs 30.63 apiece on December 31, 2026.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0558dc21f4b2",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec",
+    "url": "https://yourstory.com/2027/01/gross-gst-collections-up-24-to-over-rs-216-lakh-cr-in-dec",
+    "date": "2027-01-01T07:39:26+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Gross GST collections up 24% to over Rs 2.16 lakh cr in Dec",
+        "url": "https://yourstory.com/2027/01/gross-gst-collections-up-24-to-over-rs-216-lakh-cr-in-dec",
+        "date": "2027-01-01T07:39:26+00:00",
+        "date_kind": "published",
+        "summary": "Gross GST collection grew on buoyant domestic transactions and imports.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ffbceaf36b72",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+    "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+    "date": "2027-01-01T07:30:04+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 8,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Indian SaaS funding drops 60% year over year to $520 million in 2026",
+      "what_happened": "Indian SaaS startups raised $520 million in 2026, which is down 60% from the previous year. The number of funding deals also fell to 49 from 82.",
+      "why_it_matters": "This drop shows a major slowdown in investor interest for enterprise software compared to previous years. Part of this shift happened because a separate AI category was created in July 2025.",
+      "how_it_works": "",
+      "real_use": "Startups can focus on new opportunities in data protection compliance, vertical software for regulated industries, and cybersecurity tools.",
+      "industry_impact": "Investors currently favor deeptech over enterprise software, meaning founders must rely on customer renewals rather than easy funding.",
+      "for_you": "As a computer engineering student, you can look for skills in areas like data tracing, cybersecurity, and specialized software modules where startups still see demand.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SaaS",
+          "meaning": "Software as a Service is a method of software delivery where applications are hosted remotely and accessed via the internet."
+        },
+        {
+          "term": "YoY",
+          "meaning": "Year over year compares performance from one period to the same period in the previous year."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+        "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+        "date": "2027-01-01T07:30:04+00:00",
+        "date_kind": "published",
+        "summary": "It was a turbulent 2026 for Indian SaaS startups. According to Inc42’s Annual Indian Tech & Startup Trends Report, 2026,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "be9ce3d2e4db",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Ola Electric slips to eighth spot as EV two-wheeler sales fall 18% in December",
+    "url": "https://entrackr.com/news/ola-electric-slips-to-eighth-spot-as-ev-two-wheeler-sales-fall-18-in-december-12974928",
+    "date": "2027-01-01T07:03:32+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Ola Electric slips to eighth spot as EV two-wheeler sales fall 18% in December",
+        "url": "https://entrackr.com/news/ola-electric-slips-to-eighth-spot-as-ev-two-wheeler-sales-fall-18-in-december-12974928",
+        "date": "2027-01-01T07:03:32+00:00",
+        "date_kind": "published",
+        "summary": "India's electric two-wheeler market declined 18% month-on-month in December 2026, with total sales falling to 1.85 lakh units from 2.25 lakh units in November. Most major players reported a significant drop in sales during the month, although TVS Motor retained its position as the largest seller. Ola Electric, meanwhile, slipped to the eighth position, remaining outside the top five. According to the data, TVS Motor recorded 48,285 units in December, down 18.41% from 59,179 units in the previous month. It accounted for 26.08% of the electric two-wheeler market. Bajaj Auto retained the second…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6ef86c6a04cb",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+    "url": "https://yourstory.com/2027/01/stock-markets-begin-first-trading-session-of-2027-on-bearish-note",
+    "date": "2027-01-01T06:13:08+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 2,
+    "relevance": 1,
+    "score": 1.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Stock markets begin first trading session of 2027 on bearish note amid sharp rally in oil prices",
+        "url": "https://yourstory.com/2027/01/stock-markets-begin-first-trading-session-of-2027-on-bearish-note",
+        "date": "2027-01-01T06:13:08+00:00",
+        "date_kind": "published",
+        "summary": "The 30-share BSE Sensex declined 281.76 points to 81,967.43 during early trade. The 50-share NSE Nifty dropped 108.70 points to 25,201.20.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "af6d5e3ab503",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "UPI hits record 25.85 Bn transactions in December, monthly volume rises 4.5%",
+    "url": "https://entrackr.com/news/upi-hits-record-2585-bn-transactions-in-december-monthly-volume-rises-45-12974698",
+    "date": "2027-01-01T05:59:13+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.9,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "UPI hits record 25.85 Bn transactions in December, monthly volume rises 4.5%",
+        "url": "https://entrackr.com/news/upi-hits-record-2585-bn-transactions-in-december-monthly-volume-rises-45-12974698",
+        "date": "2027-01-01T05:59:13+00:00",
+        "date_kind": "published",
+        "summary": "Unified Payments Interface (UPI) recorded its highest-ever monthly transaction volume in December 2026, processing 25.85 billion transactions worth Rs 32.37 lakh crore, according to data released by the National Payments Corporation of India (NPCI). UPI transaction volume increased 4.5% month-on-month (MoM) from 24.72 billion transactions in November. Transaction value also grew 4% from Rs 31.13 lakh crore during the same period. The increase comes after UPI recorded a 2.9% monthly decline in transaction volume in November, when the number of transactions fell from 25.47 billion in October…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "UPI transactions hit record high of Rs 32.4 lakh crore in December 2026",
+        "url": "https://yourstory.com/2027/01/upi-transactions-hit-record-high-of-rs-324-lakh-cr-in-december-2026",
+        "date": "2027-01-01T06:40:37+00:00",
+        "date_kind": "published",
+        "summary": "On a year-on-year basis, UPI transaction volume grew 20% in December, while transaction value increased 16%,",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ac1541914fcc",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+    "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+    "date": "2027-01-01T05:54:22+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 221,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 1,
+    "score": 2.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+        "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+        "date": "2027-01-01T05:54:22+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 221
+      }
+    ]
+  },
+  {
+    "id": "357dd605c7c3",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+    "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+    "date": "2027-01-01T04:31:56+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "From 3one4 To Antler: Who Backed The Most Startups In 2026",
+        "url": "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
+        "date": "2027-01-01T04:31:56+00:00",
+        "date_kind": "published",
+        "summary": "India’s startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "eba11b47362a",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+    "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
+    "date": "2027-01-01T03:30:58+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "MoveInSync: A Look At Shareholding Pattern & Key Personnel",
+        "url": "https://inc42.com/buzz/moveinsync-a-look-at-shareholding-pattern-key-personnel/",
+        "date": "2027-01-01T03:30:58+00:00",
+        "date_kind": "published",
+        "summary": "Earlier this week, employee commute solutions provider MoveInSync Technology Solutions filed its draft red herring prospectus (DRHP) with SEBI for…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
     "id": "1f8772e59c8f",
     "first_seen": "2027-01-01T03:18:25.346890+00:00",
     "headline": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
@@ -48,6 +557,61 @@
         "date_kind": "published",
         "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
         "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "db649eb0a721",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Keeping SSH keys off my laptop",
+    "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+    "date": "2027-01-01T01:13:03+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 139,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 8,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Pocket Signer app helps keep ssh keys safe on phones",
+      "what_happened": "A developer created Pocket Signer, an open-source app that acts as an SSH agent on an iPhone. It keeps private keys off laptops and uses Face ID to sign things securely.",
+      "why_it_matters": "Keeping private keys on a laptop exposes them to theft by malicious scripts or third-party packages. Hardware-isolated keys on a phone protect your credentials much better.",
+      "how_it_works": "An SSH agent manages cryptographic keys for user authentication. Instead of storing key files on disk where software can read them, the app keeps keys inside a secure hardware chip. The chip signs data internally and never shares the raw private key bytes with the operating system.",
+      "real_use": "This tool is used by developers to log into servers securely without storing vulnerable private key files on their local development machines.",
+      "industry_impact": "This highlights a growing need to move away from vulnerable local key files and prepare for future post-quantum security standards.",
+      "for_you": "You can check the open-source repository on GitHub to study how hardware-backed authentication works and try managing your own keys more securely.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SSH agent",
+          "meaning": "A background program that holds private keys used for public key authentication."
+        },
+        {
+          "term": "Secure Enclave",
+          "meaning": "A dedicated hardware security chip inside Apple devices that isolates sensitive data and keys from the main operating system."
+        }
+      ],
+      "resources": [
+        "https://github.com/transpire-dev/pocket-signer",
+        "https://github.com/pq-code-package/mldsa-native"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Keeping SSH keys off my laptop",
+        "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+        "date": "2027-01-01T01:13:03+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 139
       }
     ]
   },
@@ -121,7 +685,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 6,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -140,7 +704,224 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal…",
+        "popularity": 6
+      }
+    ]
+  },
+  {
+    "id": "a0e69f902947",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+    "url": "https://arxiv.org/abs/2612.50249",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+        "url": "https://arxiv.org/abs/2612.50249",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "8105f900f4e2",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+    "url": "https://arxiv.org/abs/2612.47348",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+        "url": "https://arxiv.org/abs/2612.47348",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f63ee27fbc4b",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+    "url": "https://arxiv.org/abs/2609.37656",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Tracing the Evidence: Faithful Token Attribution Through Vision-Language Reasoning",
+        "url": "https://arxiv.org/abs/2609.37656",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Large vision-language models (LVLMs) exhibit strong reasoning capabilities, yet the visual and textual evidence supporting the generated responses remains difficult to identify. Faithful token attribution explains an LVLM's response by assigning scores that rank image and prompt tokens by how much the model relies on them, such that removing higher-ranked tokens causes the likelihood of the generated response to drop more rapidly. However, existing token-attribution methods have been developed mainly for text-based language models, and our empirical study reveals two challenges when complex…",
         "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "340dc5788e12",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "url": "https://arxiv.org/abs/2612.51192",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 24,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+        "url": "https://arxiv.org/abs/2612.51192",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time…",
+        "popularity": 24
+      }
+    ]
+  },
+  {
+    "id": "f9d5ff057a06",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+    "url": "https://arxiv.org/abs/2612.47935",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 10,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Reflex-RUA: Fast and Cost-Effective Robot Use Agents via Co-Evolved Wrappers and Mixture-of-Policies",
+        "url": "https://arxiv.org/abs/2612.47935",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Robot Use Agents (RUAs) enable vision-language models (VLMs) to control robots through closed-loop planning, tool use, and verification, but calling a large VLM at every control step is slow and costly. Pairing a frontier VLM (System 2) with a fast action policy (System 1) promises lower runtime and cost, yet existing hierarchical RUAs still face instruction mismatch, frequent and costly VLM verification, and poor failure recovery in novel scenes. To address these issues, we present Reflex-RUA, an efficient hierarchical RUA built on three core designs. First, a fast-slow mixture-of-policies…",
+        "popularity": 10
+      }
+    ]
+  },
+  {
+    "id": "f17025160bac",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+    "url": "https://arxiv.org/abs/2612.49296",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 7,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+        "url": "https://arxiv.org/abs/2612.49296",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and…",
+        "popularity": 7
+      }
+    ]
+  },
+  {
+    "id": "f8a38bb6c130",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+    "url": "https://arxiv.org/abs/2612.44359",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 16,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "webProgramBench: Can Coding Agents Reconstruct Live Applications from Scratch via Black-Box Interaction?",
+        "url": "https://arxiv.org/abs/2612.44359",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench,…",
+        "popularity": 16
       }
     ]
   },
@@ -152,7 +933,7 @@
     "date": "2026-12-31T23:45:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 244,
+    "popularity": 331,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -171,7 +952,38 @@
         "date": "2026-12-31T23:45:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 244
+        "popularity": 331
+      }
+    ]
+  },
+  {
+    "id": "cd9e54167950",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Open Problems in History",
+    "url": "https://historyproblems.com/about",
+    "date": "2026-12-31T22:28:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 179,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Open Problems in History",
+        "url": "https://historyproblems.com/about",
+        "date": "2026-12-31T22:28:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 179
       }
     ]
   },
@@ -183,7 +995,7 @@
     "date": "2026-12-31T22:05:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 142,
+    "popularity": 203,
     "section": "inventions",
     "importance": 4,
     "relevance": 3,
@@ -202,7 +1014,7 @@
         "date": "2026-12-31T22:05:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 142
+        "popularity": 203
       }
     ]
   },
@@ -214,7 +1026,7 @@
     "date": "2026-12-31T21:41:33+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 107,
+    "popularity": 134,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -233,7 +1045,38 @@
         "date": "2026-12-31T21:41:33+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 107
+        "popularity": 134
+      }
+    ]
+  },
+  {
+    "id": "f112b2d0270f",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Squid reveal a different evolutionary route to complex nervous systems",
+    "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+    "date": "2026-12-31T21:37:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 122,
+    "section": "inventions",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Squid reveal a different evolutionary route to complex nervous systems",
+        "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+        "date": "2026-12-31T21:37:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 122
       }
     ]
   },
@@ -245,7 +1088,7 @@
     "date": "2026-12-31T21:12:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 358,
+    "popularity": 395,
     "section": "ai",
     "importance": 2,
     "relevance": 2,
@@ -264,7 +1107,7 @@
         "date": "2026-12-31T21:12:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 358
+        "popularity": 395
       }
     ]
   },
@@ -359,7 +1202,7 @@
     "date": "2026-12-31T20:43:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 758,
+    "popularity": 1037,
     "section": "ai",
     "importance": 8,
     "relevance": 8,
@@ -399,7 +1242,7 @@
         "date": "2026-12-31T20:43:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 758
+        "popularity": 1037
       }
     ]
   },
@@ -435,6 +1278,37 @@
     ]
   },
   {
+    "id": "d339c55133ad",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Humans will walk on the Moon again before HS2 is finished",
+    "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+    "date": "2026-12-31T19:26:24+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 113,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Humans will walk on the Moon again before HS2 is finished",
+        "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+        "date": "2026-12-31T19:26:24+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 113
+      }
+    ]
+  },
+  {
     "id": "526953ccd932",
     "first_seen": "2026-12-31T22:17:28.345566+00:00",
     "headline": "What made California storms bad enough to postpone the Rose Parade",
@@ -462,6 +1336,110 @@
         "date_kind": "published",
         "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
         "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "162fa7713cde",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+    "url": "https://orlp.net/blog/anchorsort/",
+    "date": "2026-12-31T19:20:25+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 106,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 9,
+    "score": 6.0,
+    "explanation": {
+      "headline": "Anchorsort is a simple stable in-place sorting algorithm",
+      "what_happened": "A developer published a new sorting algorithm called anchorsort. It is stable, works in-place, and has a worst-case runtime of O(n log n).",
+      "why_it_matters": "Most previous algorithms that achieve this are very complicated and hard to understand, but anchorsort is designed to be direct and fits in under 100 lines of code.",
+      "how_it_works": "The algorithm uses mergesort as a base and splits the input into sorted blocks. It then rearranges these blocks so that smaller elements come before larger ones. Finally, it repeatedly merges the blocks from right to left into a growing output.",
+      "real_use": "It can be used in software applications where you need to sort data predictably without using extra memory.",
+      "industry_impact": "It offers a simpler way to understand and implement optimal sorting without complex fallback strategies.",
+      "for_you": "You can read the provided source code to study how an in-place stable merge sort is implemented in Rust.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "stable sorting algorithm",
+          "meaning": "An algorithm that keeps elements that are equal in the same order as they were in the input."
+        },
+        {
+          "term": "in-place",
+          "meaning": "Using little or no extra memory beyond what the input array takes."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+        "url": "https://orlp.net/blog/anchorsort/",
+        "date": "2026-12-31T19:20:25+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 106
+      }
+    ]
+  },
+  {
+    "id": "b091b03af6fa",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "The Last Shelf – A Project to Decentralize Anna's Archive",
+    "url": "https://thelastshelf.org/",
+    "date": "2026-12-31T19:19:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 624,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "The Last Shelf app helps users share and store books together",
+      "what_happened": "A new project called The Last Shelf was released to decentralize Anna's Archive. The app lets users keep the books they care about and share them while other people store different books.",
+      "why_it_matters": "It prevents digital books from being lost when single websites go dark or get seized.",
+      "how_it_works": "The system uses peer-to-peer sharing through torrents to distribute large collections of files across many computers. Instead of one server holding everything, different users store and share small parts of the total data.",
+      "real_use": "It is used to preserve and share books and papers so that they survive even if servers go offline.",
+      "industry_impact": "This project offers a new way to build resilient digital archives without relying on central servers.",
+      "for_you": "You can try the app to help store and share books you care about.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Torrents",
+          "meaning": "Files that allow peer-to-peer file sharing where users download from and upload to each other."
+        },
+        {
+          "term": "Decentralize",
+          "meaning": "To move control and data storage away from a single central location to many different places."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+        "url": "https://thelastshelf.org/",
+        "date": "2026-12-31T19:19:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 624
       }
     ]
   },
@@ -528,6 +1506,68 @@
     ]
   },
   {
+    "id": "b5180d170b52",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Optimus Gen 3 plays soccer [video]",
+    "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+    "date": "2026-12-31T19:00:02+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 162,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {},
+    "basis": "none",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Optimus Gen 3 plays soccer [video]",
+        "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+        "date": "2026-12-31T19:00:02+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 162
+      }
+    ]
+  },
+  {
+    "id": "4cb7e41da058",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Bliss lies on the other side of boredom",
+    "url": "https://www.henrikkarlsson.xyz/p/boredom",
+    "date": "2026-12-31T18:36:08+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 155,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Bliss lies on the other side of boredom",
+        "url": "https://www.henrikkarlsson.xyz/p/boredom",
+        "date": "2026-12-31T18:36:08+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 155
+      }
+    ]
+  },
+  {
     "id": "32b53eb20ca5",
     "first_seen": "2026-12-31T22:17:28.345566+00:00",
     "headline": "River-1-Base: 2.66T-parameter open-weight model",
@@ -535,7 +1575,7 @@
     "date": "2026-12-31T18:35:42+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 644,
+    "popularity": 892,
     "section": "ai",
     "importance": 7,
     "relevance": 8,
@@ -577,7 +1617,7 @@
         "date": "2026-12-31T18:35:42+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 644
+        "popularity": 892
       }
     ]
   },
@@ -741,9 +1781,34 @@
     "importance": 5,
     "relevance": 6,
     "score": 5.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "AI tools track users with stable IDs even after opting out",
+      "what_happened": "Popular AI developer tools continue to send stable user identification data and workspace details even when users turn off analytics. Testing found that tools from companies like OpenAI and Anthropic included machine identifiers and prompt tracking details despite opt-out settings.",
+      "why_it_matters": "User privacy is compromised when applications secretly track device usage without honest consent. Software engineers lose control over their own data when development environments send usage information in the background.",
+      "how_it_works": "Applications send diagnostic data and unique identification strings inside HTTP headers or API requests during normal operation. Even when configuration flags disable telemetry, hardcoded scripts can still transmit installation IDs and workspace paths to remote servers.",
+      "real_use": "Developers use these command-line tools and desktop applications for writing and debugging code with artificial intelligence assistance.",
+      "industry_impact": "This practice highlights ongoing privacy concerns regarding how major technology companies collect and retain user telemetry data.",
+      "for_you": "You can inspect outgoing network traffic from your development environment using local proxies to see what data your coding tools transmit.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Telemetry",
+          "meaning": "The automated collection and transmission of data from remote devices to system administrators for monitoring."
+        },
+        {
+          "term": "Device fingerprinting",
+          "meaning": "Collecting specific information about a computer setup to identify a unique user or device."
+        }
+      ],
+      "resources": [
+        "https://github.com/openai/codex",
+        "https://github.com/google/differential-privacy",
+        "https://github.com/ajbt200128/awful-ai-tools"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -767,7 +1832,7 @@
     "date": "2026-12-31T16:39:45+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 156,
+    "popularity": 163,
     "section": "developer",
     "importance": 5,
     "relevance": 7,
@@ -809,7 +1874,7 @@
         "date": "2026-12-31T16:39:45+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 156
+        "popularity": 163
       }
     ]
   },
@@ -1060,7 +2125,7 @@
     "date": "2026-12-31T14:58:42+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 180,
+    "popularity": 186,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -1079,7 +2144,7 @@
         "date": "2026-12-31T14:58:42+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 180
+        "popularity": 186
       }
     ]
   },
@@ -1091,7 +2156,7 @@
     "date": "2026-12-31T14:51:14+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 145,
+    "popularity": 180,
     "section": "developer",
     "importance": 4,
     "relevance": 6,
@@ -1110,7 +2175,38 @@
         "date": "2026-12-31T14:51:14+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 145
+        "popularity": 180
+      }
+    ]
+  },
+  {
+    "id": "09a2d5cfee89",
+    "first_seen": "2027-01-01T11:53:28.875153+00:00",
+    "headline": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+    "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+    "date": "2026-12-31T14:36:05+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 2,
+    "score": 2.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Brain scans show children with ADHD fall into 2 opposite neurological profiles",
+        "url": "https://www.sciencealert.com/brain-scans-suggest-children-with-adhd-actually-fall-into-2-opposite-neurological-profiles",
+        "date": "2026-12-31T14:36:05+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
       }
     ]
   },
@@ -1122,7 +2218,7 @@
     "date": "2026-12-31T14:04:36+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 253,
+    "popularity": 271,
     "section": "ai",
     "importance": 5,
     "relevance": 8,
@@ -1166,7 +2262,7 @@
         "date": "2026-12-31T14:04:36+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 253
+        "popularity": 271
       }
     ]
   },
@@ -1178,7 +2274,7 @@
     "date": "2026-12-31T13:55:13+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 164,
+    "popularity": 173,
     "section": "developer",
     "importance": 3,
     "relevance": 6,
@@ -1197,7 +2293,7 @@
         "date": "2026-12-31T13:55:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 164
+        "popularity": 173
       }
     ]
   },
@@ -1302,7 +2398,7 @@
     "date": "2026-12-31T12:59:39+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 109,
+    "popularity": 113,
     "section": "security",
     "importance": 6,
     "relevance": 8,
@@ -1342,7 +2438,7 @@
         "date": "2026-12-31T12:59:39+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 109
+        "popularity": 113
       }
     ]
   },
@@ -1509,7 +2605,7 @@
     "date": "2026-12-31T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 5,
     "section": "inventions",
     "importance": 3,
     "relevance": 2,
@@ -1528,7 +2624,7 @@
         "date": "2026-12-31T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Heterogeneous catalyst discovery depends on activation barriers across thermodynamically exposed facets and competing active sites, yet computational kinetics remains split between slow trajectory searches and fast, structure-free barrier regressors. Here we introduce CatPass, a physics-in-the-loop generative framework trained on CatPass-239k, comprising 239,000 periodic climbing-image nudged elastic band (CI-NEB) pathways spanning 3,296 exposed intermetallic facets, four adsorption-site modes, 88 templates, and 55 elements. Extending weight-tied looping from reasoning and structural-biology…",
-        "popularity": 1
+        "popularity": 5
       }
     ]
   },

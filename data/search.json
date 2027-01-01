@@ -1,10 +1,45 @@
 [
   {
+    "id": "6d971e87471a",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Adani Group invests in nuclear power and AI data centres",
+    "organisation": "Adani Group"
+  },
+  {
+    "id": "d755b65b7814",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Ashwini Vaishnaw warns AI threats require total redesign of IT systems",
+    "organisation": "Ministry of Electronics and Information Technology"
+  },
+  {
+    "id": "5ef954bd1171",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Zepto raises Rs 444 crore in pre-IPO placement by allotting shares",
+    "organisation": "Zepto"
+  },
+  {
+    "id": "ffbceaf36b72",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Indian SaaS funding drops 60% year over year to $520 million in 2026",
+    "organisation": "Inc42"
+  },
+  {
     "id": "1f8772e59c8f",
     "day": "2027-01-01",
     "section": "business",
     "headline": "India's digital economy aims for $1 trillion by 2031 with growing startup investments",
     "organisation": "Inc42"
+  },
+  {
+    "id": "db649eb0a721",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Pocket Signer app helps keep ssh keys safe on phones",
+    "organisation": ""
   },
   {
     "id": "f925f9c66432",
@@ -21,6 +56,20 @@
     "organisation": "xAI"
   },
   {
+    "id": "162fa7713cde",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Anchorsort is a simple stable in-place sorting algorithm",
+    "organisation": ""
+  },
+  {
+    "id": "b091b03af6fa",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "The Last Shelf app helps users share and store books together",
+    "organisation": ""
+  },
+  {
     "id": "32b53eb20ca5",
     "day": "2027-01-01",
     "section": "ai",
@@ -33,6 +82,13 @@
     "section": "developer",
     "headline": "Kubernetes v1.38 adds conditions to report node drain progress",
     "organisation": "Kubernetes"
+  },
+  {
+    "id": "8109e4e47e41",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "AI tools track users with stable IDs even after opting out",
+    "organisation": "Anthropic"
   },
   {
     "id": "b3665d1becfb",
@@ -196,10 +252,31 @@
     "organisation": "Snap Inc"
   },
   {
+    "id": "972f9a1a2115",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "Zoho disclosed a customer data breach caused by an employee social engineering attack",
+    "organisation": "Zoho"
+  },
+  {
     "id": "891ce3f8350d",
     "day": "2026-12-31",
     "section": "ai",
     "headline": "SessionFarmer creates software engineering benchmarks from wild coding sessions",
+    "organisation": ""
+  },
+  {
+    "id": "400f31a2d516",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Research paper surveys text and visual data Foundations for Multimodal Intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "e9d06b4e337b",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "NEO-Omni model processes audio, visual, and text tokens together",
     "organisation": ""
   },
   {
