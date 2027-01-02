@@ -1,8 +1,8 @@
 {
-  "finished": "2027-01-02T08:34:23.584077+00:00",
+  "finished": "2027-01-02T15:54:19.003501+00:00",
   "window_hours": 24,
-  "recent_articles": 70,
-  "new_stories": 12,
+  "recent_articles": 58,
+  "new_stories": 11,
   "projects": {
     "ok": true,
     "error": "",
@@ -111,7 +111,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 6
+      "recent": 3
     },
     {
       "id": "ars-technica",
@@ -119,7 +119,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 6
+      "recent": 3
     },
     {
       "id": "mit-tech-review",
@@ -127,7 +127,7 @@
       "ok": true,
       "error": "",
       "found": 10,
-      "recent": 1
+      "recent": 0
     },
     {
       "id": "ieee-spectrum",
@@ -151,7 +151,7 @@
       "ok": true,
       "error": "",
       "found": 24,
-      "recent": 4
+      "recent": 2
     },
     {
       "id": "yourstory",
@@ -159,7 +159,7 @@
       "ok": true,
       "error": "",
       "found": 20,
-      "recent": 6
+      "recent": 2
     },
     {
       "id": "entrackr",
@@ -167,15 +167,15 @@
       "ok": true,
       "error": "",
       "found": 50,
-      "recent": 2
+      "recent": 1
     },
     {
       "id": "hacker-news",
       "name": "Hacker News",
       "ok": true,
       "error": "",
-      "found": 40,
-      "recent": 20
+      "found": 53,
+      "recent": 22
     },
     {
       "id": "hf-papers",

@@ -1,5 +1,12 @@
 [
   {
+    "id": "66d7f782b7e8",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "International law enforcement agencies disrupt multiple major hacking operations",
+    "organisation": "FBI"
+  },
+  {
     "id": "4c91c48221dc",
     "day": "2027-01-02",
     "section": "business",
@@ -28,6 +35,13 @@
     "organisation": ""
   },
   {
+    "id": "ea0d36135a7e",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "SpaceXSI updates terms of service for Grok and related AI offerings",
+    "organisation": "SpaceX Super Intelligence LLC"
+  },
+  {
     "id": "e004b87e8182",
     "day": "2027-01-02",
     "section": "security",
@@ -53,6 +67,13 @@
     "day": "2027-01-02",
     "section": "business",
     "headline": "Robotics and hardware startups are using SPACs to raise capital",
+    "organisation": ""
+  },
+  {
+    "id": "2b491daad687",
+    "day": "2027-01-02",
+    "section": "developer",
+    "headline": "Exsul runs Linux Wi-Fi drivers in userspace",
     "organisation": ""
   },
   {
