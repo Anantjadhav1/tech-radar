@@ -430,9 +430,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Electric two-wheeler registrations in India fall in December as Ola Electric drops",
+      "what_happened": "India recorded 1.8 Lakh units of electric two-wheeler registrations in December, marking a 21.2% decline from November. Ola Electric saw its registrations drop to 5,759 units, causing the company to slip to the eighth spot in the market rankings. Other manufacturers like TVS Motor, Bajaj Auto, and Ather Energy also faced sequential declines in their registration numbers.",
+      "why_it_matters": "The drop shows a wider market correction in electric vehicle registrations across India after months of steady growth. Changes in sales networks and fluctuating monthly demand affect company rankings and market shares.",
+      "how_it_works": "",
+      "real_use": "Vehicle registration data helps track the adoption rates and market performance of electric two-wheeler brands across India.",
+      "industry_impact": "Manufacturers are adjusting their distribution networks and exploring new components like rare-earth-free motors to manage costs.",
+      "for_you": "You can analyze public transport and vehicle registration datasets to study trends in the growing Indian electric vehicle market.",
+      "organisation": "Ola Electric",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Registrations",
+          "meaning": "The official recording of new vehicles with transport authorities before they hit the road."
+        },
+        {
+          "term": "Market share",
+          "meaning": "The portion of a market controlled by a particular company or product."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2631,9 +2652,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "VividWorld framework builds explorable 3D worlds from text prompts",
+      "what_happened": "Researchers introduced VividWorld, a multi-agent framework that builds dynamic 3D worlds from a single text prompt. A planner agent does research and creates a specification, while builder agents model assets. Reviewer agents evaluate the results, and a supervisor agent directs revisions.",
+      "why_it_matters": "Traditional 3D world creation requires manual effort for spatial layout, asset modeling, and animation. This framework automates the process using multiple collaborating agents.",
+      "how_it_works": "Large multimodal models act as agents that operate 3D tools and inspect rendered results. Explicit 3D representations maintain consistency across different viewpoints and time through persistent geometry and motion. Independent reviewer agents check rendered views and motion clips, and a supervisor agent oversees updates.",
+      "real_use": "The resulting 3D worlds can be freely explored, edited, and extended.",
+      "industry_impact": "This approach reduces the manual effort needed to design and animate 3D scenes.",
+      "for_you": "You can read the research paper to understand how multi-agent systems and large multimodal models are applied to 3D graphics.",
+      "organisation": "",
+      "event_date": "2026-12-29",
+      "terms": [
+        {
+          "term": "multi-agent framework",
+          "meaning": "A system where multiple artificial intelligence agents work together to solve complex tasks."
+        },
+        {
+          "term": "large multimodal models",
+          "meaning": "Artificial intelligence models that can process and understand multiple types of data like text and images."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.46643",
+        "https://arxiv.org/abs/2612.46643v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2724,9 +2769,32 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "RoboVIF benchmark tests if Robots Follow visual instructions",
+      "what_happened": "Researchers have introduced RoboVIF, which is a new benchmark to test visual instruction following in robots. The benchmark covers 22 robotic manipulation families of tasks and includes over 10000000 distinct missions. It pairs each execution environment with multiple distinct visual instructions to test robot policies.",
+      "why_it_matters": "This matters because a real test for a robot is whether changing a visual demonstration changes its behavior as intended across different scenes. RoboVIF provides a shared testbed for the robotics community to advance embodied intelligence.",
+      "how_it_works": "Visual instruction following means inferring task requirements from a visual demonstration and fulfilling them in an agent's own environment. A benchmark systematically varies both visual instructions and execution environments to test if a policy follows the specified intent. This helps evaluate generalization to unseen environments and new missions not seen during training.",
+      "real_use": "It is used to evaluate representative robot policies across diverse robotic manipulation tasks.",
+      "industry_impact": "RoboVIF gives the robotics community a shared testbed to advance visual instruction following.",
+      "for_you": "You can read the research paper to understand how visual instruction following benchmarks are designed for robotic manipulation tasks.",
+      "organisation": "",
+      "event_date": "2026-12-21",
+      "terms": [
+        {
+          "term": "benchmark",
+          "meaning": "A standard test used to compare the performance of different systems or models."
+        },
+        {
+          "term": "embodied intelligence",
+          "meaning": "A field of artificial intelligence focused on building physical agents like robots that can interact with the real world."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.35352"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2811,9 +2879,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "A new survey compares speech, audio-visual and embodied data for AI training",
+      "what_happened": "A research paper studies how to construct speech, audio-visual and embodied data for AI models. It compares these data types by looking at what each sample keeps, what the model predicts and how to check the target. The survey includes 15 overview tables with 287 resource entries.",
+      "why_it_matters": "This research helps guide how developers choose evaluation splits and understand training exposure across different recordings and trajectories. It highlights key limits in current datasets, such as how transcripts may miss speaker IDs or how robot actions need coordinate frames.",
+      "how_it_works": "Pretraining involves training a model on a large raw dataset before fine-tuning it for specific tasks. Mid-training uses intermediate data stages to further shape model capabilities. The paper compares how different recordings and annotations move between datasets during these training phases.",
+      "real_use": "This work is used by AI researchers to choose better evaluation splits and compare training exposure across various datasets.",
+      "industry_impact": "It helps the AI industry build better multimodal intelligence systems by improving data foundations.",
+      "for_you": "You can read the research paper to understand how multimodal datasets are structured and evaluated.",
+      "organisation": "",
+      "event_date": "2026-12-30",
+      "terms": [
+        {
+          "term": "Pretraining",
+          "meaning": "Training a model on a large raw dataset before fine-tuning it for specific tasks."
+        },
+        {
+          "term": "Multimodal intelligence",
+          "meaning": "AI systems that can process and combine multiple types of information like text, speech and visuals."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.47699",
+        "https://arxiv.org/abs/2612.47699v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {

@@ -1,10 +1,38 @@
 [
   {
+    "id": "e004b87e8182",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "Plaud reports a data breach affecting user recordings and AI transcripts",
+    "organisation": "Plaud"
+  },
+  {
+    "id": "c4733010a8e5",
+    "day": "2027-01-02",
+    "section": "developer",
+    "headline": "Code-VAD detects speech without neural networks in 18 KiB of C99",
+    "organisation": ""
+  },
+  {
     "id": "38a852207035",
     "day": "2027-01-02",
     "section": "ai",
     "headline": "TRELLIS.3 model lets agents and creators generate and edit 3D geometry",
     "organisation": "Microsoft"
+  },
+  {
+    "id": "89528f46d090",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "Robotics and hardware startups are using SPACs to raise capital",
+    "organisation": ""
+  },
+  {
+    "id": "82278e72ecbe",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "App store data shows software demand is the real bottleneck",
+    "organisation": ""
   },
   {
     "id": "8d9224b80942",
@@ -49,6 +77,20 @@
     "organisation": "Amazon"
   },
   {
+    "id": "f886e2fa3436",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "ReconViaGen-Agent improves open-weight vision-language models for editable scene reconstruction",
+    "organisation": ""
+  },
+  {
+    "id": "02f0f6883be3",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "ARM-FAT method defends Federated learning systems against adversarial attacks",
+    "organisation": ""
+  },
+  {
     "id": "a1e55b266e38",
     "day": "2027-01-02",
     "section": "ai",
@@ -82,6 +124,13 @@
     "section": "business",
     "headline": "Indian SaaS funding drops 60% year over year to $520 million in 2026",
     "organisation": "Inc42"
+  },
+  {
+    "id": "af6d5e3ab503",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "UPI hits record 25.85 billion transactions in December 2026",
+    "organisation": "National Payments Corporation of India"
   },
   {
     "id": "357dd605c7c3",
@@ -210,6 +259,13 @@
     "organisation": "CISA"
   },
   {
+    "id": "150fde052788",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "DuplexKV helps manage memory in full-duplex speech models",
+    "organisation": ""
+  },
+  {
     "id": "a0e472e479eb",
     "day": "2027-01-01",
     "section": "ai",
@@ -243,6 +299,13 @@
     "section": "business",
     "headline": "Meta's Louisiana AI data center project expands to a $50 billion investment",
     "organisation": "Meta"
+  },
+  {
+    "id": "4d64268d584a",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Electric two-wheeler registrations in India fall in December as Ola Electric drops",
+    "organisation": "Ola Electric"
   },
   {
     "id": "404acf78cbe8",
@@ -329,10 +392,31 @@
     "organisation": "Zoho"
   },
   {
+    "id": "51534a63c154",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "VividWorld framework builds explorable 3D worlds from text prompts",
+    "organisation": ""
+  },
+  {
+    "id": "b0cd277aa492",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "RoboVIF benchmark tests if Robots Follow visual instructions",
+    "organisation": ""
+  },
+  {
     "id": "891ce3f8350d",
     "day": "2026-12-31",
     "section": "ai",
     "headline": "SessionFarmer creates software engineering benchmarks from wild coding sessions",
+    "organisation": ""
+  },
+  {
+    "id": "d891178ab99b",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "A new survey compares speech, audio-visual and embodied data for AI training",
     "organisation": ""
   },
   {

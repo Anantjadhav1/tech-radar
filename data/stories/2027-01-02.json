@@ -1,5 +1,143 @@
 [
   {
+    "id": "e004b87e8182",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "date": "2027-01-01T21:08:31+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Plaud reports a data breach affecting user recordings and AI transcripts",
+      "what_happened": "Plaud announced a cybersecurity incident where an unauthorized actor accessed certain customer recordings, transcriptions, and AI summaries. The company detected this incident on December 15th and stated that its AWS cloud storage has now been secured.",
+      "why_it_matters": "This breach exposes sensitive private conversations and voice data belonging to Plaud users, raising serious privacy concerns.",
+      "how_it_works": "An unauthorized actor gained access to data stored on Plaud's AWS cloud storage, which houses customer voice files and AI summaries. Cloud storage refers to remote servers hosted on the internet to store, manage, and process data instead of a local hard drive.",
+      "real_use": "This technology is used in standalone AI voice recorders and notetakers to automatically record and transcribe conversations.",
+      "industry_impact": "This incident highlights the growing security risks associated with storing large amounts of sensitive voice and AI summary data in the cloud.",
+      "for_you": "As a computer engineering student, you can study cloud security and encryption methods to help prevent similar unauthorized data access in future systems.",
+      "organisation": "Plaud",
+      "event_date": "2026-12-15",
+      "terms": [
+        {
+          "term": "Cloud storage",
+          "meaning": "Cloud storage is a model of computer data storage in which digital data is stored on pooled servers hosted by a third party over the internet."
+        },
+        {
+          "term": "Data breach",
+          "meaning": "A data breach is a security incident where information is accessed or taken from a system without authorization."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "date": "2027-01-01T21:08:31+00:00",
+        "date_kind": "published",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c4733010a8e5",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "date": "2027-01-01T20:54:03+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 138,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Code-VAD detects speech without neural networks in 18 KiB of C99",
+      "what_happened": "Researchers introduced code-vad, a voice activity detection library written in C99. It runs without neural networks, external runtimes, or dynamic memory allocation. The library achieves high accuracy while taking up a tiny fraction of the size of existing models.",
+      "why_it_matters": "Traditional voice detectors use heavy neural networks that are hard to audit and explain. This pure-code approach is fully inspectable, extremely small, and very fast, making it ideal for resource-constrained systems.",
+      "how_it_works": "The library uses classical signal processing and mathematical models instead of deep learning. It extracts acoustic features like pitch motion and harmonic phases, and processes them using statistical classifiers and a hidden Markov model. This allows it to detect speech frames efficiently on a single CPU core without relying on heavy tensor runtimes.",
+      "real_use": "This can be used in embedded systems, microcontrollers, and audio applications where memory and computing power are strictly limited.",
+      "industry_impact": "It proves that traditional statistical methods can match or beat neural networks in specific audio tasks while using significantly fewer resources.",
+      "for_you": "You can read the research paper to understand how to replace heavy machine learning models with efficient mathematical signal processing in your systems projects.",
+      "organisation": "",
+      "event_date": "2026-12-30",
+      "terms": [
+        {
+          "term": "Voice activity detection",
+          "meaning": "A technique used in speech processing to detect the presence or absence of human speech in audio signals."
+        },
+        {
+          "term": "C99",
+          "meaning": "An older and widely used standard version of the C programming language."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.49265",
+        "https://arxiv.org/abs/2612.49265v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "date": "2027-01-01T20:54:03+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 138
+      }
+    ]
+  },
+  {
+    "id": "a7a472d80104",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+    "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+    "date": "2027-01-01T20:14:16+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 152,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "date": "2027-01-01T20:14:16+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 152
+      }
+    ]
+  },
+  {
     "id": "ec4782b36af7",
     "first_seen": "2027-01-01T20:32:59.246149+00:00",
     "headline": "Exotic quantum vortexes can be modeled with soap bubbles",
@@ -131,7 +269,7 @@
     "date": "2027-01-01T17:37:41+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 145,
+    "popularity": 269,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -150,7 +288,7 @@
         "date": "2027-01-01T17:37:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 145
+        "popularity": 269
       }
     ]
   },
@@ -162,7 +300,7 @@
     "date": "2027-01-01T17:06:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 359,
+    "popularity": 676,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -205,7 +343,7 @@
         "date": "2027-01-01T17:06:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 359
+        "popularity": 676
       }
     ]
   },
@@ -253,9 +391,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Robotics and hardware startups are using SPACs to raise capital",
+      "what_happened": "In 2026, robotics and hardware startups turned to special purpose acquisition companies to raise money. Several companies in defense, space, and transportation went public by merging with these shell companies.",
+      "why_it_matters": "Hardware companies need a lot of money for physical supplies and machinery, which traditional venture capitalists often avoid funding.",
+      "how_it_works": "A special purpose acquisition company is a shell company with no business of its own that lists on a stock exchange. A private company then merges with it to become publicly traded without going through a traditional initial public offering.",
+      "real_use": "This method is used by startups building humanoid robots, autonomous trucks, spacecraft, and delivery drones to fund their operations.",
+      "industry_impact": "Hardware startups gain access to public capital markets and increased transparency for government and enterprise customers.",
+      "for_you": "As a computer engineering student, you can watch how hard tech startups fund their hardware and software projects through public markets.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SPAC",
+          "meaning": "A special purpose acquisition company is a shell company set up with no business of its own to take private companies public through a merger."
+        },
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is the traditional process where a private company sells stock to the public for the first time."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -279,7 +438,7 @@
     "date": "2027-01-01T16:38:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 162,
+    "popularity": 258,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -298,7 +457,7 @@
         "date": "2027-01-01T16:38:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 162
+        "popularity": 258
       }
     ]
   },
@@ -310,7 +469,7 @@
     "date": "2027-01-01T16:32:13+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 149,
+    "popularity": 204,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -329,7 +488,38 @@
         "date": "2027-01-01T16:32:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 149
+        "popularity": 204
+      }
+    ]
+  },
+  {
+    "id": "e68de4290595",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Crusader Kings III and AI Use",
+    "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+    "date": "2027-01-01T16:24:32+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 100,
+    "section": "other",
+    "importance": 2,
+    "relevance": 2,
+    "score": 2.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Crusader Kings III and AI Use",
+        "url": "https://forum.paradoxplaza.com/forum/threads/crusader-kings-iii-and-ai-use.1954809/",
+        "date": "2027-01-01T16:24:32+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 100
       }
     ]
   },
@@ -372,14 +562,31 @@
     "date": "2027-01-01T15:43:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 250,
+    "popularity": 470,
     "section": "business",
     "importance": 4,
     "relevance": 6,
     "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "App store data shows software demand is the real bottleneck",
+      "what_happened": "App store data shows that faster software creation has not increased user demand. Users are not downloading or using more apps despite quicker additions.",
+      "why_it_matters": "It suggests that the main limit is user attention and demand, not the speed of writing code.",
+      "how_it_works": "Code generation tools use large language models to write code faster. However, faster code writing cannot create human attention or market demand out of nothing.",
+      "real_use": "Developers can use this insight to focus on finding valuable problems to solve instead of just speeding up code generation.",
+      "industry_impact": "The industry may shift focus from building faster code factories to understanding unmet user needs.",
+      "for_you": "You can focus on learning how to identify real user problems rather than only building software quickly.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "LLM",
+          "meaning": "A large language model is an artificial intelligence system that can generate text and code."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -391,7 +598,7 @@
         "date": "2027-01-01T15:43:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 250
+        "popularity": 470
       }
     ]
   },
@@ -403,7 +610,7 @@
     "date": "2027-01-01T15:42:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 196,
+    "popularity": 290,
     "section": "developer",
     "importance": 2,
     "relevance": 4,
@@ -422,7 +629,7 @@
         "date": "2027-01-01T15:42:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 196
+        "popularity": 290
       }
     ]
   },
@@ -540,7 +747,7 @@
     "date": "2027-01-01T15:09:29+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 140,
+    "popularity": 173,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -559,7 +766,7 @@
         "date": "2027-01-01T15:09:29+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 140
+        "popularity": 173
       }
     ]
   },
@@ -799,7 +1006,7 @@
     "date": "2027-01-01T12:46:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 721,
+    "popularity": 882,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -839,7 +1046,7 @@
         "date": "2027-01-01T12:46:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 721
+        "popularity": 882
       }
     ]
   },
@@ -896,6 +1103,37 @@
     ]
   },
   {
+    "id": "bc7a67575a02",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "date": "2027-01-01T10:46:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 108,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "url": "https://github.com/ianchitdas/Cadence",
+        "date": "2027-01-01T10:46:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 108
+      }
+    ]
+  },
+  {
     "id": "392b17958d30",
     "first_seen": "2027-01-01T20:32:59.246149+00:00",
     "headline": "Welp, my thesis problem is probably solved now",
@@ -903,7 +1141,7 @@
     "date": "2027-01-01T09:35:36+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 159,
+    "popularity": 205,
     "section": "other",
     "importance": 2,
     "relevance": 3,
@@ -922,7 +1160,7 @@
         "date": "2027-01-01T09:35:36+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 159
+        "popularity": 205
       }
     ]
   },
@@ -934,7 +1172,7 @@
     "date": "2027-01-01T08:13:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 308,
+    "popularity": 334,
     "section": "security",
     "importance": 4,
     "relevance": 5,
@@ -953,7 +1191,7 @@
         "date": "2027-01-01T08:13:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 308
+        "popularity": 334
       }
     ]
   },
@@ -1032,9 +1270,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "ReconViaGen-Agent improves open-weight vision-language models for editable scene reconstruction",
+      "what_happened": "Researchers introduced ReconViaGen-Agent, a framework that improves the scene reconstruction skills of open-weight vision-language models. They also built a dataset called ReconSceneNet to train a dedicated object model on real-world indoor scenes. These updates help models like DeepSeek-V4.1-Flash and Mistral 5 Flash achieve better rendering quality and depth accuracy.",
+      "why_it_matters": "Open-weight models often lack geometric accuracy when trying to reconstruct full indoor scenes as code. This framework solves the problem by letting a dedicated 3D model handle complex objects while the vision-language model focuses on room structure and lighting.",
+      "how_it_works": "A vision-language model processes images and text to understand room layouts. A separate object model generates 3D meshes using RGB-D views, which capture both color and depth data. Geometric alignment then refines the object positions before a coding agent builds the rest of the scene.",
+      "real_use": "This framework is used to reconstruct indoor scenes into executable programs where every object, material, and light remains editable.",
+      "industry_impact": "It narrows the performance gap between open-weight and closed vision-language models in 3D scene understanding tasks.",
+      "for_you": "You can read the research paper to understand how to combine vision-language models with 3D object generation for computer vision projects.",
+      "organisation": "",
+      "event_date": "2026-12-30",
+      "terms": [
+        {
+          "term": "vision-language models",
+          "meaning": "Artificial intelligence models that can process and understand both images and text inputs."
+        },
+        {
+          "term": "RGB-D",
+          "meaning": "Data that includes standard color pixel information alongside distance values from a depth sensor."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.48539",
+        "https://arxiv.org/abs/2612.48539v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1063,10 +1325,34 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
+    "explanation": {
+      "headline": "ARM-FAT method defends Federated learning systems against adversarial attacks",
+      "what_happened": "Researchers proposed ARM-FAT, a new defense mechanism for federated learning. It protects models against adversarial attacks that exploit distributed system vulnerabilities.",
+      "why_it_matters": "Distributed machine learning systems often face security risks from malicious inputs. This method improves reliability and keeps user data private.",
+      "how_it_works": "Federated learning trains models across multiple decentralized devices without sharing raw data. ARM-FAT builds on the AVmixup algorithm by using a clean data loss, a robustness loss, and an adaptive coefficient based on cosine similarity. This scales the loss term dynamically to train robust models.",
+      "real_use": "It can be applied in real-world scenarios where machine learning models are trained across distributed datasets while maintaining privacy.",
+      "industry_impact": "This approach provides a scalable defense framework to make distributed learning systems more secure.",
+      "for_you": "You can check the official implementation to study how the training loop and loss functions are written.",
+      "organisation": "",
+      "event_date": "2026-12-31",
+      "terms": [
+        {
+          "term": "Federated Learning",
+          "meaning": "A machine learning setting where multiple clients collaboratively train a model under the coordination of a central server while keeping their training data decentralized."
+        },
+        {
+          "term": "Adversarial Attacks",
+          "meaning": "Inputs crafted with malicious intent to fool machine learning models into making incorrect predictions."
+        }
+      ],
+      "resources": [
+        "https://github.com/Skyress1/ARM-FAT.",
+        "https://github.com/Skyress1/ARM-FAT"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hf-papers",
@@ -1120,7 +1406,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -1139,7 +1425,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU;…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1226,6 +1512,192 @@
         "date_kind": "listed",
         "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters.…",
         "popularity": 3
+      }
+    ]
+  },
+  {
+    "id": "74bd9227129b",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+    "url": "https://arxiv.org/abs/2612.36489",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+        "url": "https://arxiv.org/abs/2612.36489",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are widespread and harmful, and present an end-to-end, policy-free physical health-check and repair framework for robot demonstrations. First, our health check stress-tests recorded end-effector targets in closed loop under randomized mass and friction, measuring…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c1340f12bc1e",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+    "url": "https://arxiv.org/abs/2612.49288",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+        "url": "https://arxiv.org/abs/2612.49288",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter fitting. We introduce MatDuet, which generates executable procedural shader programs from an image of a material and/or a text prompt. In our full pipeline, a finetuned video generator acts as a \"virtual gonioreflectometer\", converting the image or text prompt into an 81-frame sequence under prescribed illuminations and…",
+        "popularity": 1
+      }
+    ]
+  },
+  {
+    "id": "d9b1b9a3873b",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+    "url": "https://arxiv.org/abs/2612.41929",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "ACGaussian: Atlas-Compressed Object Semantics for 3D Gaussian Splatting",
+        "url": "https://arxiv.org/abs/2612.41929",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Semantic 3D Gaussian Splatting (3DGS) attaches high-dimensional features to Gaussian primitives but also brings critical challenges such as excessive storage overhead and limited transmission bandwidth. Existing compact-field methods typically redesign field construction, whereas generic vector codecs ignore the 3D structure shared by feature rows. In this paper, we develop ACGaussian, a post-hoc codec that reconstructs a semantic vector for every original Gaussian while leaving the geometry and downstream rendering interface unchanged. Concretely, we design a regional sharing strategy that…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ff1c51f9a4ac",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+    "url": "https://arxiv.org/abs/2612.48018",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+        "url": "https://arxiv.org/abs/2612.48018",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fc72da349868",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "url": "https://arxiv.org/abs/2612.49973",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 23,
+    "section": "ai",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+        "url": "https://arxiv.org/abs/2612.49973",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that…",
+        "popularity": 23
+      }
+    ]
+  },
+  {
+    "id": "59918c6026ce",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "MetaEnv: Learning to Build an Agent-Native World",
+    "url": "https://arxiv.org/abs/2612.39189",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 31,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MetaEnv: Learning to Build an Agent-Native World",
+        "url": "https://arxiv.org/abs/2612.39189",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared…",
+        "popularity": 31
       }
     ]
   }

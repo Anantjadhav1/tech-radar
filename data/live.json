@@ -1,5 +1,236 @@
 [
   {
+    "id": "e004b87e8182",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+    "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+    "date": "2027-01-01T21:08:31+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Plaud reports a data breach affecting user recordings and AI transcripts",
+      "what_happened": "Plaud announced a cybersecurity incident where an unauthorized actor accessed certain customer recordings, transcriptions, and AI summaries. The company detected this incident on December 15th and stated that its AWS cloud storage has now been secured.",
+      "why_it_matters": "This breach exposes sensitive private conversations and voice data belonging to Plaud users, raising serious privacy concerns.",
+      "how_it_works": "An unauthorized actor gained access to data stored on Plaud's AWS cloud storage, which houses customer voice files and AI summaries. Cloud storage refers to remote servers hosted on the internet to store, manage, and process data instead of a local hard drive.",
+      "real_use": "This technology is used in standalone AI voice recorders and notetakers to automatically record and transcribe conversations.",
+      "industry_impact": "This incident highlights the growing security risks associated with storing large amounts of sensitive voice and AI summary data in the cloud.",
+      "for_you": "As a computer engineering student, you can study cloud security and encryption methods to help prevent similar unauthorized data access in future systems.",
+      "organisation": "Plaud",
+      "event_date": "2026-12-15",
+      "terms": [
+        {
+          "term": "Cloud storage",
+          "meaning": "Cloud storage is a model of computer data storage in which digital data is stored on pooled servers hosted by a third party over the internet."
+        },
+        {
+          "term": "Data breach",
+          "meaning": "A data breach is a security incident where information is accessed or taken from a system without authorization."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+        "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+        "date": "2027-01-01T21:08:31+00:00",
+        "date_kind": "published",
+        "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c4733010a8e5",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Detecting speech without AI in just 18 KiB of C",
+    "url": "https://arxiv.org/abs/2612.49265",
+    "date": "2027-01-01T20:54:03+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 138,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Code-VAD detects speech without neural networks in 18 KiB of C99",
+      "what_happened": "Researchers introduced code-vad, a voice activity detection library written in C99. It runs without neural networks, external runtimes, or dynamic memory allocation. The library achieves high accuracy while taking up a tiny fraction of the size of existing models.",
+      "why_it_matters": "Traditional voice detectors use heavy neural networks that are hard to audit and explain. This pure-code approach is fully inspectable, extremely small, and very fast, making it ideal for resource-constrained systems.",
+      "how_it_works": "The library uses classical signal processing and mathematical models instead of deep learning. It extracts acoustic features like pitch motion and harmonic phases, and processes them using statistical classifiers and a hidden Markov model. This allows it to detect speech frames efficiently on a single CPU core without relying on heavy tensor runtimes.",
+      "real_use": "This can be used in embedded systems, microcontrollers, and audio applications where memory and computing power are strictly limited.",
+      "industry_impact": "It proves that traditional statistical methods can match or beat neural networks in specific audio tasks while using significantly fewer resources.",
+      "for_you": "You can read the research paper to understand how to replace heavy machine learning models with efficient mathematical signal processing in your systems projects.",
+      "organisation": "",
+      "event_date": "2026-12-30",
+      "terms": [
+        {
+          "term": "Voice activity detection",
+          "meaning": "A technique used in speech processing to detect the presence or absence of human speech in audio signals."
+        },
+        {
+          "term": "C99",
+          "meaning": "An older and widely used standard version of the C programming language."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.49265",
+        "https://arxiv.org/abs/2612.49265v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "date": "2027-01-01T20:54:03+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 138
+      }
+    ]
+  },
+  {
+    "id": "ff1c51f9a4ac",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+    "url": "https://arxiv.org/abs/2612.48018",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Remembering Can Cause Forgetting, and Should: Retrieval-Induced Inhibition Against Proactive Interference in LLMs",
+        "url": "https://arxiv.org/abs/2612.48018",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "74bd9227129b",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+    "url": "https://arxiv.org/abs/2612.36489",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Successful, but Lucky: Policy-Free Physical Health Checks and Repair for Robot Demonstrations",
+        "url": "https://arxiv.org/abs/2612.36489",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Imitation-learning datasets record whether a demonstration succeeded, not whether that success holds if the object becomes slightly heavier or contact more slippery. Because such physical deviations are routine in manipulation, fragile training data weaken downstream policies under physical shifts. We show that fragile successes are widespread and harmful, and present an end-to-end, policy-free physical health-check and repair framework for robot demonstrations. First, our health check stress-tests recorded end-effector targets in closed loop under randomized mass and friction, measuring…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "59918c6026ce",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "MetaEnv: Learning to Build an Agent-Native World",
+    "url": "https://arxiv.org/abs/2612.39189",
+    "date": "2027-01-01T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 31,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "MetaEnv: Learning to Build an Agent-Native World",
+        "url": "https://arxiv.org/abs/2612.39189",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared…",
+        "popularity": 31
+      }
+    ]
+  },
+  {
+    "id": "bc7a67575a02",
+    "first_seen": "2027-01-02T01:43:23.724403+00:00",
+    "headline": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+    "url": "https://github.com/ianchitdas/Cadence",
+    "date": "2027-01-01T10:46:35+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 108,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 5,
+    "score": 3.8,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+        "url": "https://github.com/ianchitdas/Cadence",
+        "date": "2027-01-01T10:46:35+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 108
+      }
+    ]
+  },
+  {
     "id": "8d9224b80942",
     "first_seen": "2027-01-01T20:32:59.246149+00:00",
     "headline": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
@@ -111,7 +342,7 @@
     "date": "2027-01-01T12:46:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 721,
+    "popularity": 882,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -151,7 +382,7 @@
         "date": "2027-01-01T12:46:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 721
+        "popularity": 882
       }
     ]
   },
@@ -163,7 +394,7 @@
     "date": "2027-01-01T17:06:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 359,
+    "popularity": 676,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -206,7 +437,7 @@
         "date": "2027-01-01T17:06:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 359
+        "popularity": 676
       }
     ]
   },
@@ -329,9 +560,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "ReconViaGen-Agent improves open-weight vision-language models for editable scene reconstruction",
+      "what_happened": "Researchers introduced ReconViaGen-Agent, a framework that improves the scene reconstruction skills of open-weight vision-language models. They also built a dataset called ReconSceneNet to train a dedicated object model on real-world indoor scenes. These updates help models like DeepSeek-V4.1-Flash and Mistral 5 Flash achieve better rendering quality and depth accuracy.",
+      "why_it_matters": "Open-weight models often lack geometric accuracy when trying to reconstruct full indoor scenes as code. This framework solves the problem by letting a dedicated 3D model handle complex objects while the vision-language model focuses on room structure and lighting.",
+      "how_it_works": "A vision-language model processes images and text to understand room layouts. A separate object model generates 3D meshes using RGB-D views, which capture both color and depth data. Geometric alignment then refines the object positions before a coding agent builds the rest of the scene.",
+      "real_use": "This framework is used to reconstruct indoor scenes into executable programs where every object, material, and light remains editable.",
+      "industry_impact": "It narrows the performance gap between open-weight and closed vision-language models in 3D scene understanding tasks.",
+      "for_you": "You can read the research paper to understand how to combine vision-language models with 3D object generation for computer vision projects.",
+      "organisation": "",
+      "event_date": "2026-12-30",
+      "terms": [
+        {
+          "term": "vision-language models",
+          "meaning": "Artificial intelligence models that can process and understand both images and text inputs."
+        },
+        {
+          "term": "RGB-D",
+          "meaning": "Data that includes standard color pixel information alongside distance values from a depth sensor."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.48539",
+        "https://arxiv.org/abs/2612.48539v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -360,10 +615,34 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
+    "explanation": {
+      "headline": "ARM-FAT method defends Federated learning systems against adversarial attacks",
+      "what_happened": "Researchers proposed ARM-FAT, a new defense mechanism for federated learning. It protects models against adversarial attacks that exploit distributed system vulnerabilities.",
+      "why_it_matters": "Distributed machine learning systems often face security risks from malicious inputs. This method improves reliability and keeps user data private.",
+      "how_it_works": "Federated learning trains models across multiple decentralized devices without sharing raw data. ARM-FAT builds on the AVmixup algorithm by using a clean data loss, a robustness loss, and an adaptive coefficient based on cosine similarity. This scales the loss term dynamically to train robust models.",
+      "real_use": "It can be applied in real-world scenarios where machine learning models are trained across distributed datasets while maintaining privacy.",
+      "industry_impact": "This approach provides a scalable defense framework to make distributed learning systems more secure.",
+      "for_you": "You can check the official implementation to study how the training loop and loss functions are written.",
+      "organisation": "",
+      "event_date": "2026-12-31",
+      "terms": [
+        {
+          "term": "Federated Learning",
+          "meaning": "A machine learning setting where multiple clients collaboratively train a model under the coordination of a central server while keeping their training data decentralized."
+        },
+        {
+          "term": "Adversarial Attacks",
+          "meaning": "Inputs crafted with malicious intent to fool machine learning models into making incorrect predictions."
+        }
+      ],
+      "resources": [
+        "https://github.com/Skyress1/ARM-FAT.",
+        "https://github.com/Skyress1/ARM-FAT"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
     "articles": [
       {
         "source_id": "hf-papers",
@@ -441,7 +720,7 @@
     "date": "2027-01-01T17:37:41+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 145,
+    "popularity": 269,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
@@ -460,7 +739,7 @@
         "date": "2027-01-01T17:37:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 145
+        "popularity": 269
       }
     ]
   },
@@ -524,14 +803,31 @@
     "date": "2027-01-01T15:43:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 250,
+    "popularity": 470,
     "section": "business",
     "importance": 4,
     "relevance": 6,
     "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "App store data shows software demand is the real bottleneck",
+      "what_happened": "App store data shows that faster software creation has not increased user demand. Users are not downloading or using more apps despite quicker additions.",
+      "why_it_matters": "It suggests that the main limit is user attention and demand, not the speed of writing code.",
+      "how_it_works": "Code generation tools use large language models to write code faster. However, faster code writing cannot create human attention or market demand out of nothing.",
+      "real_use": "Developers can use this insight to focus on finding valuable problems to solve instead of just speeding up code generation.",
+      "industry_impact": "The industry may shift focus from building faster code factories to understanding unmet user needs.",
+      "for_you": "You can focus on learning how to identify real user problems rather than only building software quickly.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "LLM",
+          "meaning": "A large language model is an artificial intelligence system that can generate text and code."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -543,7 +839,7 @@
         "date": "2027-01-01T15:43:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 250
+        "popularity": 470
       }
     ]
   },
@@ -622,9 +918,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Robotics and hardware startups are using SPACs to raise capital",
+      "what_happened": "In 2026, robotics and hardware startups turned to special purpose acquisition companies to raise money. Several companies in defense, space, and transportation went public by merging with these shell companies.",
+      "why_it_matters": "Hardware companies need a lot of money for physical supplies and machinery, which traditional venture capitalists often avoid funding.",
+      "how_it_works": "A special purpose acquisition company is a shell company with no business of its own that lists on a stock exchange. A private company then merges with it to become publicly traded without going through a traditional initial public offering.",
+      "real_use": "This method is used by startups building humanoid robots, autonomous trucks, spacecraft, and delivery drones to fund their operations.",
+      "industry_impact": "Hardware startups gain access to public capital markets and increased transparency for government and enterprise customers.",
+      "for_you": "As a computer engineering student, you can watch how hard tech startups fund their hardware and software projects through public markets.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SPAC",
+          "meaning": "A special purpose acquisition company is a shell company set up with no business of its own to take private companies public through a merger."
+        },
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is the traditional process where a private company sells stock to the public for the first time."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -648,7 +965,7 @@
     "date": "2027-01-01T16:38:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 162,
+    "popularity": 258,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -667,7 +984,7 @@
         "date": "2027-01-01T16:38:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 162
+        "popularity": 258
       }
     ]
   },
@@ -679,7 +996,7 @@
     "date": "2027-01-01T08:13:18+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 308,
+    "popularity": 334,
     "section": "security",
     "importance": 4,
     "relevance": 5,
@@ -698,7 +1015,7 @@
         "date": "2027-01-01T08:13:18+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 308
+        "popularity": 334
       }
     ]
   },
@@ -772,7 +1089,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 2,
     "section": "ai",
     "importance": 3,
     "relevance": 5,
@@ -791,7 +1108,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We present a set of 2,150.7 hours of Serbian parliamentary speech in 457,865 pieces, made from 419 sitting days of the National Assembly of the Republic of Serbia between 2013-08-30 and 2022-12-26. The set holds only days that are not in the Serbian ParlaSpeech corpus and keeps its columns, so the two can be used together. The text is the official stenographic record, or the text of ParlaMint for days whose record is not on the site of the Assembly. Text and sound are paired by the date of the sitting and aligned with the CAWN Etalon Aligner (ECA), which uses no trained model and no GPU;…",
-        "popularity": 1
+        "popularity": 2
       }
     ]
   },
@@ -1280,9 +1597,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.9,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "UPI hits record 25.85 billion transactions in December 2026",
+      "what_happened": "Unified Payments Interface (UPI) processed 25.85 billion transactions worth Rs 32.37 lakh crore in December 2026. This is the highest-ever monthly transaction volume recorded. National Payments Corporation of India (NPCI) released this data.",
+      "why_it_matters": "The volume rose by 4.5% compared to November, showing continued growth in digital payments. It also keeps the market share cap debate alive because big apps control most of the volume.",
+      "how_it_works": "Unified Payments Interface (UPI) is an instant payment system that lets users transfer funds between bank accounts using a mobile device. A third-party application provider (TPAP) acts as an interface for users to access the UPI payment network.",
+      "real_use": "People use UPI for daily payments through apps like PhonePe and Google Pay.",
+      "industry_impact": "The heavy concentration of transactions among the largest players keeps the discussion around market share limits ongoing.",
+      "for_you": "As a computer engineering student, you can study how large-scale transaction systems handle high volumes and daily peaks.",
+      "organisation": "National Payments Corporation of India",
+      "event_date": "2026-12-01",
+      "terms": [
+        {
+          "term": "Unified Payments Interface",
+          "meaning": "An instant payment system that powers multiple bank accounts into a single mobile application."
+        },
+        {
+          "term": "Third-party application provider",
+          "meaning": "A service provider that lets users access UPI payment services through their own apps."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -1317,7 +1655,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 21,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1336,7 +1674,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench,…",
-        "popularity": 21
+        "popularity": 22
       }
     ]
   },
@@ -1379,7 +1717,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 30,
+    "popularity": 34,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1398,7 +1736,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time…",
-        "popularity": 30
+        "popularity": 34
       }
     ]
   },
@@ -1640,7 +1978,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1659,7 +1997,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },
@@ -2488,9 +2826,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "DuplexKV helps manage memory in full-duplex speech models",
+      "what_happened": "Researchers introduced DuplexKV to manage memory in full-duplex speech models. These models listen and speak at the same time, which causes their memory use to grow constantly. DuplexKV uses a lightweight gate and a new tuning method to pick which data to keep in memory.",
+      "why_it_matters": "Spoken dialogue models run out of memory during long conversations because their cache keeps growing even during silence. This method helps the models keep important data so they can respond correctly and handle interruptions.",
+      "how_it_works": "A KV cache stores key-value states for previous tokens to speed up generation, but it takes up a lot of RAM over time. DuplexKV uses an L0-gate trained with a fixed cache budget to decide which cached states to evict. It also uses Judged Eviction Tuning, which uses an LLM judge to check the quality of the model replies.",
+      "real_use": "This method is used in full-duplex spoken dialogue models like MiniCPM-o 4.5 and Raon-SpeechChat during long conversations.",
+      "industry_impact": "This improves how speech models handle long sessions and user interruptions.",
+      "for_you": "You can read the research paper to understand how cache eviction works in modern speech AI systems.",
+      "organisation": "",
+      "event_date": "2026-12-17",
+      "terms": [
+        {
+          "term": "KV cache",
+          "meaning": "A memory cache that stores key and value states in transformer models to avoid recomputing past tokens."
+        },
+        {
+          "term": "Full-duplex",
+          "meaning": "A communication system that allows transmission in both directions at the same time."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.29415",
+        "https://arxiv.org/abs/2612.29415v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3624,9 +3986,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "VividWorld framework builds explorable 3D worlds from text prompts",
+      "what_happened": "Researchers introduced VividWorld, a multi-agent framework that builds dynamic 3D worlds from a single text prompt. A planner agent does research and creates a specification, while builder agents model assets. Reviewer agents evaluate the results, and a supervisor agent directs revisions.",
+      "why_it_matters": "Traditional 3D world creation requires manual effort for spatial layout, asset modeling, and animation. This framework automates the process using multiple collaborating agents.",
+      "how_it_works": "Large multimodal models act as agents that operate 3D tools and inspect rendered results. Explicit 3D representations maintain consistency across different viewpoints and time through persistent geometry and motion. Independent reviewer agents check rendered views and motion clips, and a supervisor agent oversees updates.",
+      "real_use": "The resulting 3D worlds can be freely explored, edited, and extended.",
+      "industry_impact": "This approach reduces the manual effort needed to design and animate 3D scenes.",
+      "for_you": "You can read the research paper to understand how multi-agent systems and large multimodal models are applied to 3D graphics.",
+      "organisation": "",
+      "event_date": "2026-12-29",
+      "terms": [
+        {
+          "term": "multi-agent framework",
+          "meaning": "A system where multiple artificial intelligence agents work together to solve complex tasks."
+        },
+        {
+          "term": "large multimodal models",
+          "meaning": "Artificial intelligence models that can process and understand multiple types of data like text and images."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.46643",
+        "https://arxiv.org/abs/2612.46643v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3655,9 +4041,32 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "RoboVIF benchmark tests if Robots Follow visual instructions",
+      "what_happened": "Researchers have introduced RoboVIF, which is a new benchmark to test visual instruction following in robots. The benchmark covers 22 robotic manipulation families of tasks and includes over 10000000 distinct missions. It pairs each execution environment with multiple distinct visual instructions to test robot policies.",
+      "why_it_matters": "This matters because a real test for a robot is whether changing a visual demonstration changes its behavior as intended across different scenes. RoboVIF provides a shared testbed for the robotics community to advance embodied intelligence.",
+      "how_it_works": "Visual instruction following means inferring task requirements from a visual demonstration and fulfilling them in an agent's own environment. A benchmark systematically varies both visual instructions and execution environments to test if a policy follows the specified intent. This helps evaluate generalization to unseen environments and new missions not seen during training.",
+      "real_use": "It is used to evaluate representative robot policies across diverse robotic manipulation tasks.",
+      "industry_impact": "RoboVIF gives the robotics community a shared testbed to advance visual instruction following.",
+      "for_you": "You can read the research paper to understand how visual instruction following benchmarks are designed for robotic manipulation tasks.",
+      "organisation": "",
+      "event_date": "2026-12-21",
+      "terms": [
+        {
+          "term": "benchmark",
+          "meaning": "A standard test used to compare the performance of different systems or models."
+        },
+        {
+          "term": "embodied intelligence",
+          "meaning": "A field of artificial intelligence focused on building physical agents like robots that can interact with the real world."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.35352"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -3686,9 +4095,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "A new survey compares speech, audio-visual and embodied data for AI training",
+      "what_happened": "A research paper studies how to construct speech, audio-visual and embodied data for AI models. It compares these data types by looking at what each sample keeps, what the model predicts and how to check the target. The survey includes 15 overview tables with 287 resource entries.",
+      "why_it_matters": "This research helps guide how developers choose evaluation splits and understand training exposure across different recordings and trajectories. It highlights key limits in current datasets, such as how transcripts may miss speaker IDs or how robot actions need coordinate frames.",
+      "how_it_works": "Pretraining involves training a model on a large raw dataset before fine-tuning it for specific tasks. Mid-training uses intermediate data stages to further shape model capabilities. The paper compares how different recordings and annotations move between datasets during these training phases.",
+      "real_use": "This work is used by AI researchers to choose better evaluation splits and compare training exposure across various datasets.",
+      "industry_impact": "It helps the AI industry build better multimodal intelligence systems by improving data foundations.",
+      "for_you": "You can read the research paper to understand how multimodal datasets are structured and evaluated.",
+      "organisation": "",
+      "event_date": "2026-12-30",
+      "terms": [
+        {
+          "term": "Pretraining",
+          "meaning": "Training a model on a large raw dataset before fine-tuning it for specific tasks."
+        },
+        {
+          "term": "Multimodal intelligence",
+          "meaning": "AI systems that can process and combine multiple types of information like text, speech and visuals."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.47699",
+        "https://arxiv.org/abs/2612.47699v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -4059,9 +4492,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Electric two-wheeler registrations in India fall in December as Ola Electric drops",
+      "what_happened": "India recorded 1.8 Lakh units of electric two-wheeler registrations in December, marking a 21.2% decline from November. Ola Electric saw its registrations drop to 5,759 units, causing the company to slip to the eighth spot in the market rankings. Other manufacturers like TVS Motor, Bajaj Auto, and Ather Energy also faced sequential declines in their registration numbers.",
+      "why_it_matters": "The drop shows a wider market correction in electric vehicle registrations across India after months of steady growth. Changes in sales networks and fluctuating monthly demand affect company rankings and market shares.",
+      "how_it_works": "",
+      "real_use": "Vehicle registration data helps track the adoption rates and market performance of electric two-wheeler brands across India.",
+      "industry_impact": "Manufacturers are adjusting their distribution networks and exploring new components like rare-earth-free motors to manage costs.",
+      "for_you": "You can analyze public transport and vehicle registration datasets to study trends in the growing Indian electric vehicle market.",
+      "organisation": "Ola Electric",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Registrations",
+          "meaning": "The official recording of new vehicles with transport authorities before they hit the road."
+        },
+        {
+          "term": "Market share",
+          "meaning": "The portion of a market controlled by a particular company or product."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -5461,535 +5915,6 @@
         "date_kind": "listed",
         "summary": "",
         "popularity": 106
-      }
-    ]
-  },
-  {
-    "id": "4ab23487c2ed",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-    "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-    "date": "2026-12-30T12:00:00+00:00",
-    "date_kind": "published",
-    "support": "official",
-    "popularity": 0,
-    "section": "security",
-    "importance": 7,
-    "relevance": 7,
-    "score": 7.5,
-    "explanation": {
-      "headline": "CISA adds 8 new Security flaws to its active exploitation list",
-      "what_happened": "CISA has added 8 new security flaws to its Known Exploited Vulnerabilities Catalog. These flaws come from products like Trellix HX Console, PaperCut, and Broadcom VMware vCenter.",
-      "why_it_matters": "These flaws pose serious risks to federal systems because malicious actors actively use them for cyber attacks. Federal agencies must quickly fix these high-risk security issues.",
-      "how_it_works": "A vulnerability is a weakness in software that an attacker can exploit to bypass security controls or run unauthorized commands. Under Binding Operational Directive 26-04, agencies must prioritize fixing vulnerabilities that give attackers total control of publicly exposed assets.",
-      "real_use": "Organizations use this catalog to identify high-risk security flaws and prioritize their software patching schedules.",
-      "industry_impact": "The catalog guides organizations to adopt risk-based vulnerability management and focus on fixing actively exploited flaws first.",
-      "for_you": "You can study these specific CVE entries to learn how real-world software flaws like server-side request forgery and command injection occur and how to prevent them in your code.",
-      "organisation": "CISA",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Vulnerability",
-          "meaning": "A weakness in a computer system that allows an attacker to compromise security."
-        },
-        {
-          "term": "Exploitation",
-          "meaning": "The act of taking advantage of a software weakness to gain unauthorized access."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "cisa",
-        "source_name": "CISA Advisories",
-        "trust": "official",
-        "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
-        "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
-        "date": "2026-12-30T12:00:00+00:00",
-        "date_kind": "published",
-        "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "e28f322b229d",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-    "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-    "date": "2026-12-30T22:47:28+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "security",
-    "importance": 7,
-    "relevance": 6,
-    "score": 6.6,
-    "explanation": {
-      "headline": "NSA confirms that AI discoveries put cryptographic algorithms at risk",
-      "what_happened": "Five US federal agencies issued a warning that mathematical discoveries by AI labs put some encryption algorithms at risk. They called for an accelerated transition to new cryptography standards.",
-      "why_it_matters": "The affected algorithms secure web traffic, software, and remote logins. If attackers exploit these weaknesses, they could decrypt private communications or forge digital signatures.",
-      "how_it_works": "Public-key cryptography uses mathematically related public and private keys that are hard to reverse without the private key. New mathematical findings make it easier to reverse this process and recover private keys.",
-      "real_use": "This technology is used to secure web traffic and remote logins.",
-      "industry_impact": "Organizations must move quickly to replace vulnerable encryption algorithms with post-quantum cryptography.",
-      "for_you": "As a computer engineering student, you should learn about post-quantum cryptography and how public-key algorithms work.",
-      "organisation": "NSA",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "public-key cryptography",
-          "meaning": "A cryptographic system that uses pairs of keys: public keys which may be widely distributed, and private keys which are kept secret."
-        },
-        {
-          "term": "post-quantum cryptography",
-          "meaning": "Cryptographic algorithms that are secure against attack by a quantum computer."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "bleeping-computer",
-        "source_name": "BleepingComputer",
-        "trust": "media",
-        "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
-        "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-        "date": "2026-12-30T22:47:28+00:00",
-        "date_kind": "published",
-        "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "5e0fe9018121",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "11 Engineering Milestones to Expect in 2027",
-    "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
-    "date": "2026-12-30T15:00:03+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "inventions",
-    "importance": 7,
-    "relevance": 5,
-    "score": 6.2,
-    "explanation": {
-      "headline": "Engineering Milestones planned for 2027 include fusion reactors and chip manufacturing",
-      "what_happened": "IEEE Spectrum published an outlook detailing 11 engineering milestones expected in 2027. These include new fusion reactors, spacecraft missions, and cooling technologies.",
-      "why_it_matters": "These upcoming engineering projects represent major advances in energy, computing, and space exploration that will shape global technology infrastructure.",
-      "how_it_works": "Tokamak reactors use powerful magnets to confine plasma in a doughnut shape to mimic solar nuclear fusion. Piezoelectric materials change shape when an electrical charge is applied, which allows solid-state chips to move air and cool electronic devices.",
-      "real_use": "These technologies will be applied in clean energy generation, electric vehicles, smartphone cooling, and space missions.",
-      "industry_impact": "Several new entities and startups are entering traditional heavy industries like semiconductor manufacturing and automotive production.",
-      "for_you": "You can follow these industry roadmaps to identify emerging skill demands in areas like fusion energy, robotics, and advanced semiconductor packaging.",
-      "organisation": "IEEE Spectrum",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Tokamak",
-          "meaning": "A doughnut-shaped reactor that uses powerful magnets to confine plasma for nuclear fusion."
-        },
-        {
-          "term": "Piezoelectric",
-          "meaning": "A material that changes shape when an electrical charge is applied to it."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.6-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "ieee-spectrum",
-        "source_name": "IEEE Spectrum",
-        "trust": "media",
-        "title": "11 Engineering Milestones to Expect in 2027",
-        "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
-        "date": "2026-12-30T15:00:03+00:00",
-        "date_kind": "published",
-        "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "1c82633517ee",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "NIST – Cryptographic Algorithm Transitions",
-    "url": "https://csrc.nist.gov/projects/crypto-transitions",
-    "date": "2026-12-30T22:47:32+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 694,
-    "section": "security",
-    "importance": 6,
-    "relevance": 6,
-    "score": 6.0,
-    "explanation": {
-      "headline": "NIST accelerates transition to post-quantum cryptography standards",
-      "what_happened": "NIST has updated its cryptographic algorithm transition guidelines due to urgent security needs. It is moving away from quantum-vulnerable public-key algorithms to new standards like ML-KEM, ML-DSA, and SLH-DSA.",
-      "why_it_matters": "Progress toward quantum computers and new research make traditional public-key algorithms unsafe. Organizations must migrate to post-quantum cryptography to protect their data.",
-      "how_it_works": "Public-key cryptography uses mathematical problems that are hard for classical computers to solve. Post-quantum cryptography uses new algorithms designed to resist attacks from quantum computers.",
-      "real_use": "Organizations use these guidelines to replace outdated cryptographic algorithms and key sizes with secure standards.",
-      "industry_impact": "The industry must accelerate its migration to new post-quantum cryptography standards to meet updated government and security timelines.",
-      "for_you": "You should learn about post-quantum cryptography and new standards like ML-KEM as part of your computer engineering studies. This skill will be important for securing future software and systems.",
-      "organisation": "NIST",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Post-quantum cryptography",
-          "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
-        },
-        {
-          "term": "Public-key algorithm",
-          "meaning": "A cryptographic system that uses a pair of keys, one public and one private, for encryption and decryption."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "NIST – Cryptographic Algorithm Transitions",
-        "url": "https://csrc.nist.gov/projects/crypto-transitions",
-        "date": "2026-12-30T22:47:32+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 694
-      }
-    ]
-  },
-  {
-    "id": "0359b99218ff",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-    "date": "2026-12-30T22:10:02+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 219,
-    "section": "security",
-    "importance": 6,
-    "relevance": 6,
-    "score": 6.0,
-    "explanation": {
-      "headline": "US government urges accelerated migration to Post-quantum cryptography standards",
-      "what_happened": "The US Government issued a follow-up joint statement calling for an accelerated migration to Post-Quantum Cryptography standards. The statement provides the private sector with detailed guidance on specific cryptographic algorithms that must be prioritized.",
-      "why_it_matters": "New mathematical discoveries by frontier labs pose a risk to traditional public-key cryptography algorithms. Systems need updates to protect sensitive information from future quantum computer attacks.",
-      "how_it_works": "Public-key cryptography uses complex mathematical problems that are hard for normal computers to solve. Quantum computers use quantum mechanics principles to solve these problems much faster, which breaks traditional encryption methods.",
-      "real_use": "Organizations use post-quantum cryptography standards to secure sensitive information, high-value assets, and national security systems. It is applied when replacing vulnerable algorithms like DSA and deprecated Diffie-Hellman groups.",
-      "industry_impact": "The private sector must quickly transition their cryptographic algorithms and prioritize high-value assets according to updated guidelines.",
-      "for_you": "You can study these new post-quantum cryptographic standards and guidelines to understand how to secure modern systems against future threats.",
-      "organisation": "National Security Agency",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "Post-Quantum Cryptography",
-          "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
-        },
-        {
-          "term": "Public-key cryptography",
-          "meaning": "A cryptographic system that uses pairs of keys: public keys which may be disseminated widely, and private keys which are known only to the owner."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
-        "date": "2026-12-30T22:10:02+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 219
-      }
-    ]
-  },
-  {
-    "id": "4ca3181cd777",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "SpaceX used Anthropic AI to train Grok",
-    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-    "date": "2026-12-30T18:09:34+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 547,
-    "section": "ai",
-    "importance": 6,
-    "relevance": 6,
-    "score": 6.0,
-    "explanation": {},
-    "basis": "none",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "SpaceX used Anthropic AI to train Grok",
-        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-        "date": "2026-12-30T18:09:34+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 547
-      }
-    ]
-  },
-  {
-    "id": "81acb73efc3e",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-    "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-    "date": "2026-12-30T17:52:33+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 353,
-    "section": "business",
-    "importance": 5,
-    "relevance": 7,
-    "score": 5.8,
-    "explanation": {
-      "headline": "IBM ends visa sponsorship for most consulting division positions",
-      "what_happened": "IBM decided to end U.S. visa and green card sponsorship for most sponsored positions in its consulting division. Affected employees were given until December 31, 2026, to relocate abroad or leave the company.",
-      "why_it_matters": "This policy change puts foreign tech workers relying on employer sponsorship at risk of losing their jobs and legal status to remain in the United States.",
-      "how_it_works": "",
-      "real_use": "This policy applies to roles within IBM Consulting in the United States.",
-      "industry_impact": "This move reflects broader changes in employer-sponsored immigration across the technology sector.",
-      "for_you": "As a student planning your career, this news highlights how immigration policies can impact job opportunities and visa sponsorships at large multinational tech firms.",
-      "organisation": "IBM",
-      "event_date": "",
-      "terms": [
-        {
-          "term": "H-1B Visa",
-          "meaning": "A United States nonimmigrant visa that permits eligible foreign nationals to perform temporary services in specialty occupations through an employer petition."
-        },
-        {
-          "term": "Lawful Permanent Resident",
-          "meaning": "A noncitizen who has been lawfully granted the privilege of residing permanently in the United States under immigration law."
-        }
-      ],
-      "resources": []
-    },
-    "basis": "article",
-    "checked_by": "gemini-3.5-flash",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
-        "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-        "date": "2026-12-30T17:52:33+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 353
-      }
-    ]
-  },
-  {
-    "id": "f7935c6fd86d",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "Withings' reverses banning GrapheneOS after pressure",
-    "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-    "date": "2026-12-30T17:30:17+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 274,
-    "section": "security",
-    "importance": 4,
-    "relevance": 6,
-    "score": 4.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Withings' reverses banning GrapheneOS after pressure",
-        "url": "https://support.withings.com/hc/en-us/community/posts/54581480694033",
-        "date": "2026-12-30T17:30:17+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 274
-      }
-    ]
-  },
-  {
-    "id": "e3fc67611c48",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
-    "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
-    "date": "2026-12-30T20:08:18+00:00",
-    "date_kind": "published",
-    "support": "single",
-    "popularity": 0,
-    "section": "business",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "inc42",
-        "source_name": "Inc42",
-        "trust": "media",
-        "title": "CoinSwitch’s ₹47,000 Cr Cross-Border Crypto Transactions Under ED Radar",
-        "url": "https://inc42.com/buzz/coinswitchs-%e2%82%b947000-cr-cross-border-crypto-transactions-under-ed-radar/",
-        "date": "2026-12-30T20:08:18+00:00",
-        "date_kind": "published",
-        "summary": "The Enforcement Directorate (ED) has flagged cross-border cryptocurrency transactions, worth ₹47,000 Cr, linked to Bitcipher Labs LLP, the parent entity…",
-        "popularity": 0
-      }
-    ]
-  },
-  {
-    "id": "4f8d70dc8e32",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "Down the USB-C rabbit hole",
-    "url": "https://chuck.is/usb-c/",
-    "date": "2026-12-30T17:21:28+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 485,
-    "section": "inventions",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Down the USB-C rabbit hole",
-        "url": "https://chuck.is/usb-c/",
-        "date": "2026-12-30T17:21:28+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 485
-      }
-    ]
-  },
-  {
-    "id": "b206f316ffe6",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-    "url": "https://arxiv.org/abs/2612.43775",
-    "date": "2026-12-30T00:00:00+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 31,
-    "section": "ai",
-    "importance": 4,
-    "relevance": 5,
-    "score": 4.4,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hf-papers",
-        "source_name": "Hugging Face Daily Papers",
-        "trust": "signal",
-        "title": "DesignX: Coding and Generation for Recommendation-Based Visual Design",
-        "url": "https://arxiv.org/abs/2612.43775",
-        "date": "2026-12-30T00:00:00+00:00",
-        "date_kind": "listed",
-        "summary": "Despite recent advances in AI visual generation, professional design still faces two challenges: enabling non-experts to create professional-quality designs and converting raster images into unified, editable representations of raster images, vector graphics, and text. To address these challenges, we present DesignX, a recommendation-based visual design agent that enables both professional design creation and raster image decomposition. For the visual design agent, we construct a large-scale template library covering diverse visual design categories and develop three specialized skills: a…",
-        "popularity": 31
-      }
-    ]
-  },
-  {
-    "id": "c9cdcad53eca",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "Surging electricity investment is transforming life in the global south",
-    "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-    "date": "2026-12-30T07:44:12+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 120,
-    "section": "business",
-    "importance": 5,
-    "relevance": 3,
-    "score": 4.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Surging electricity investment is transforming life in the global south",
-        "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
-        "date": "2026-12-30T07:44:12+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 120
-      }
-    ]
-  },
-  {
-    "id": "38e2de48d213",
-    "first_seen": "2026-12-31T00:08:31.953556+00:00",
-    "headline": "Shrooms.md – recreational drugs for your agent",
-    "url": "https://github.com/xraymemory/shrooms.md",
-    "date": "2026-12-30T16:34:35+00:00",
-    "date_kind": "listed",
-    "support": "single",
-    "popularity": 658,
-    "section": "ai",
-    "importance": 3,
-    "relevance": 5,
-    "score": 3.8,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
-    "corrections": 0,
-    "articles": [
-      {
-        "source_id": "hacker-news",
-        "source_name": "Hacker News",
-        "trust": "signal",
-        "title": "Shrooms.md – recreational drugs for your agent",
-        "url": "https://github.com/xraymemory/shrooms.md",
-        "date": "2026-12-30T16:34:35+00:00",
-        "date_kind": "listed",
-        "summary": "",
-        "popularity": 658
       }
     ]
   }

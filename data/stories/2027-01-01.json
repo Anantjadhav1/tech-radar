@@ -397,9 +397,30 @@
     "importance": 4,
     "relevance": 5,
     "score": 4.9,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "UPI hits record 25.85 billion transactions in December 2026",
+      "what_happened": "Unified Payments Interface (UPI) processed 25.85 billion transactions worth Rs 32.37 lakh crore in December 2026. This is the highest-ever monthly transaction volume recorded. National Payments Corporation of India (NPCI) released this data.",
+      "why_it_matters": "The volume rose by 4.5% compared to November, showing continued growth in digital payments. It also keeps the market share cap debate alive because big apps control most of the volume.",
+      "how_it_works": "Unified Payments Interface (UPI) is an instant payment system that lets users transfer funds between bank accounts using a mobile device. A third-party application provider (TPAP) acts as an interface for users to access the UPI payment network.",
+      "real_use": "People use UPI for daily payments through apps like PhonePe and Google Pay.",
+      "industry_impact": "The heavy concentration of transactions among the largest players keeps the discussion around market share limits ongoing.",
+      "for_you": "As a computer engineering student, you can study how large-scale transaction systems handle high volumes and daily peaks.",
+      "organisation": "National Payments Corporation of India",
+      "event_date": "2026-12-01",
+      "terms": [
+        {
+          "term": "Unified Payments Interface",
+          "meaning": "An instant payment system that powers multiple bank accounts into a single mobile application."
+        },
+        {
+          "term": "Third-party application provider",
+          "meaning": "A service provider that lets users access UPI payment services through their own apps."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -434,7 +455,7 @@
     "date": "2027-01-01T05:54:22+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 556,
+    "popularity": 606,
     "section": "inventions",
     "importance": 3,
     "relevance": 1,
@@ -453,7 +474,7 @@
         "date": "2027-01-01T05:54:22+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 556
+        "popularity": 606
       }
     ]
   },
@@ -717,7 +738,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -736,7 +757,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred from the inputs carries over into every output. However, unified models leave the two semantically misaligned, while agentic systems connect them through prompts whose unspecified details are sampled from each generator's learned distribution. To fill the gap, we introduce UniPR, a Unified Programmatic Representation that expresses omni-modal…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },
@@ -841,7 +862,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 30,
+    "popularity": 34,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -860,7 +881,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time…",
-        "popularity": 30
+        "popularity": 34
       }
     ]
   },
@@ -903,7 +924,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 8,
+    "popularity": 9,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -922,7 +943,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\ours{}, a simple historical regularization method for long-horizon video generation. Directly dropping a fixed subset of historical key-value (KV) tokens during training fails in practice: keeping the mask fixed across denoising steps permanently excludes the same historical tokens, while removing keys alters the softmax denominator and…",
-        "popularity": 8
+        "popularity": 9
       }
     ]
   },
@@ -934,7 +955,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 21,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -953,7 +974,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench,…",
-        "popularity": 21
+        "popularity": 22
       }
     ]
   },
@@ -2601,9 +2622,33 @@
     "importance": 4,
     "relevance": 7,
     "score": 5.2,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "DuplexKV helps manage memory in full-duplex speech models",
+      "what_happened": "Researchers introduced DuplexKV to manage memory in full-duplex speech models. These models listen and speak at the same time, which causes their memory use to grow constantly. DuplexKV uses a lightweight gate and a new tuning method to pick which data to keep in memory.",
+      "why_it_matters": "Spoken dialogue models run out of memory during long conversations because their cache keeps growing even during silence. This method helps the models keep important data so they can respond correctly and handle interruptions.",
+      "how_it_works": "A KV cache stores key-value states for previous tokens to speed up generation, but it takes up a lot of RAM over time. DuplexKV uses an L0-gate trained with a fixed cache budget to decide which cached states to evict. It also uses Judged Eviction Tuning, which uses an LLM judge to check the quality of the model replies.",
+      "real_use": "This method is used in full-duplex spoken dialogue models like MiniCPM-o 4.5 and Raon-SpeechChat during long conversations.",
+      "industry_impact": "This improves how speech models handle long sessions and user interruptions.",
+      "for_you": "You can read the research paper to understand how cache eviction works in modern speech AI systems.",
+      "organisation": "",
+      "event_date": "2026-12-17",
+      "terms": [
+        {
+          "term": "KV cache",
+          "meaning": "A memory cache that stores key and value states in transformer models to avoid recomputing past tokens."
+        },
+        {
+          "term": "Full-duplex",
+          "meaning": "A communication system that allows transmission in both directions at the same time."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.29415",
+        "https://arxiv.org/abs/2612.29415v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
