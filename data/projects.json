@@ -5,21 +5,10 @@
     "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
     "language": "Python",
     "license": "MIT",
-    "stars": 48779,
-    "stars_per_day": 2700,
+    "stars": 48920,
+    "stars_per_day": 2665,
     "created": "2026-12-15T00:03:35Z",
     "last_push": "2026-12-30T17:25:09Z"
-  },
-  {
-    "name": "DeadInternetStudios/wet-pixels",
-    "url": "https://github.com/DeadInternetStudios/wet-pixels",
-    "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
-    "language": "Python",
-    "license": "MIT",
-    "stars": 5313,
-    "stars_per_day": 2263,
-    "created": "2026-12-30T17:21:59Z",
-    "last_push": "2027-01-01T20:13:41Z"
   },
   {
     "name": "anthropics/rattle",
@@ -27,10 +16,21 @@
     "description": "",
     "language": "Rust",
     "license": "Apache-2.0",
-    "stars": 34860,
-    "stars_per_day": 2258,
+    "stars": 34885,
+    "stars_per_day": 2218,
     "created": "2026-12-17T15:10:54Z",
     "last_push": "2026-12-17T18:59:46Z"
+  },
+  {
+    "name": "DeadInternetStudios/wet-pixels",
+    "url": "https://github.com/DeadInternetStudios/wet-pixels",
+    "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 5611,
+    "stars_per_day": 2131,
+    "created": "2026-12-30T17:21:59Z",
+    "last_push": "2027-01-01T20:13:41Z"
   },
   {
     "name": "the-shop/mitnc",
@@ -38,8 +38,8 @@
     "description": "MIT + No Capture License (MITNC-1.1): MIT-style permissive license excluding Controlled Groups that impose asymmetric AI research restrictions or VIP gating",
     "language": "",
     "license": "NOASSERTION",
-    "stars": 26804,
-    "stars_per_day": 1984,
+    "stars": 26825,
+    "stars_per_day": 1944,
     "created": "2026-12-19T13:24:49Z",
     "last_push": "2026-12-28T10:53:04Z"
   },
@@ -49,8 +49,8 @@
     "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
     "language": "Rust",
     "license": "GPL-3.0",
-    "stars": 15451,
-    "stars_per_day": 1899,
+    "stars": 15877,
+    "stars_per_day": 1886,
     "created": "2026-12-24T22:29:12Z",
     "last_push": "2027-01-01T20:32:32Z"
   },
@@ -60,10 +60,10 @@
     "description": "A stupidly fast language for building anything.",
     "language": "C",
     "license": "MIT",
-    "stars": 35877,
-    "stars_per_day": 1708,
+    "stars": 36614,
+    "stars_per_day": 1719,
     "created": "2026-12-12T01:26:58Z",
-    "last_push": "2027-01-02T01:42:38Z"
+    "last_push": "2027-01-02T08:33:07Z"
   },
   {
     "name": "anomalyco/bloodshot",
@@ -71,8 +71,8 @@
     "description": "A code-first film studio written in Blood",
     "language": "C",
     "license": "MIT",
-    "stars": 9162,
-    "stars_per_day": 1282,
+    "stars": 9319,
+    "stars_per_day": 1254,
     "created": "2026-12-25T22:13:37Z",
     "last_push": "2027-01-01T22:29:50Z"
   },
@@ -82,10 +82,10 @@
     "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
     "language": "Rust",
     "license": "NOASSERTION",
-    "stars": 5407,
-    "stars_per_day": 1106,
+    "stars": 5734,
+    "stars_per_day": 1108,
     "created": "2026-12-28T04:20:34Z",
-    "last_push": "2027-01-02T00:59:04Z"
+    "last_push": "2027-01-02T08:28:54Z"
   },
   {
     "name": "tiann/iDroid",
@@ -93,10 +93,10 @@
     "description": "Run unmodified iOS natively on Android, in an ordinary app. Also iPadOS, macOS, watchOS and tvOS. No root, no emulation.",
     "language": "C++",
     "license": "GPL-3.0",
-    "stars": 25596,
-    "stars_per_day": 1088,
+    "stars": 25799,
+    "stars_per_day": 1083,
     "created": "2026-12-09T12:52:57Z",
-    "last_push": "2027-01-01T13:40:39Z"
+    "last_push": "2027-01-02T08:33:20Z"
   },
   {
     "name": "yetone/alma",
@@ -104,10 +104,10 @@
     "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
     "language": "Go",
     "license": "MIT",
-    "stars": 8605,
-    "stars_per_day": 1005,
+    "stars": 8656,
+    "stars_per_day": 978,
     "created": "2026-12-24T12:09:19Z",
-    "last_push": "2027-01-02T01:28:27Z"
+    "last_push": "2027-01-02T08:01:41Z"
   },
   {
     "name": "context-dot-dev/blood-browser",
@@ -115,21 +115,10 @@
     "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 6383,
-    "stars_per_day": 895,
+    "stars": 6467,
+    "stars_per_day": 872,
     "created": "2026-12-25T22:36:33Z",
-    "last_push": "2027-01-02T01:42:09Z"
-  },
-  {
-    "name": "constantterm/gln",
-    "url": "https://github.com/constantterm/gln",
-    "description": "",
-    "language": "Lean",
-    "license": "Apache-2.0",
-    "stars": 3148,
-    "stars_per_day": 825,
-    "created": "2026-12-29T06:10:22Z",
-    "last_push": "2026-12-29T06:49:31Z"
+    "last_push": "2027-01-02T08:23:47Z"
   },
   {
     "name": "jonathanmuller/NoModem",
@@ -137,21 +126,21 @@
     "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
     "language": "C",
     "license": "AGPL-3.0",
-    "stars": 12586,
-    "stars_per_day": 802,
+    "stars": 12601,
+    "stars_per_day": 788,
     "created": "2026-12-17T08:51:46Z",
     "last_push": "2027-01-01T21:51:11Z"
   },
   {
-    "name": "NarYuki/Droidmony",
-    "url": "https://github.com/NarYuki/Droidmony",
-    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
-    "language": "Kotlin",
-    "license": "AGPL-3.0",
-    "stars": 3644,
-    "stars_per_day": 770,
-    "created": "2026-12-28T08:05:24Z",
-    "last_push": "2027-01-01T21:59:22Z"
+    "name": "constantterm/gln",
+    "url": "https://github.com/constantterm/gln",
+    "description": "",
+    "language": "Lean",
+    "license": "Apache-2.0",
+    "stars": 3165,
+    "stars_per_day": 772,
+    "created": "2026-12-29T06:10:22Z",
+    "last_push": "2026-12-29T06:49:31Z"
   },
   {
     "name": "everettjf/PocketNT",
@@ -159,10 +148,21 @@
     "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
     "language": "C++",
     "license": "GPL-3.0",
-    "stars": 5265,
-    "stars_per_day": 749,
+    "stars": 5549,
+    "stars_per_day": 759,
     "created": "2026-12-26T01:02:34Z",
-    "last_push": "2027-01-02T01:38:11Z"
+    "last_push": "2027-01-02T08:07:04Z"
+  },
+  {
+    "name": "NarYuki/Droidmony",
+    "url": "https://github.com/NarYuki/Droidmony",
+    "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+    "language": "Kotlin",
+    "license": "AGPL-3.0",
+    "stars": 3724,
+    "stars_per_day": 742,
+    "created": "2026-12-28T08:05:24Z",
+    "last_push": "2027-01-02T08:12:01Z"
   },
   {
     "name": "21ar/open-ui",
@@ -170,8 +170,8 @@
     "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
     "language": "Python",
     "license": "MIT",
-    "stars": 7106,
-    "stars_per_day": 602,
+    "stars": 7147,
+    "stars_per_day": 591,
     "created": "2026-12-21T06:15:06Z",
     "last_push": "2026-12-28T22:38:26Z"
   },
@@ -181,10 +181,10 @@
     "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 10319,
-    "stars_per_day": 569,
+    "stars": 10357,
+    "stars_per_day": 562,
     "created": "2026-12-14T22:23:08Z",
-    "last_push": "2027-01-01T23:10:35Z"
+    "last_push": "2027-01-02T08:23:51Z"
   },
   {
     "name": "azakhary/humanoit",
@@ -192,8 +192,8 @@
     "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 9463,
-    "stars_per_day": 544,
+    "stars": 9500,
+    "stars_per_day": 537,
     "created": "2026-12-15T16:09:30Z",
     "last_push": "2027-01-01T08:41:41Z"
   },
@@ -203,8 +203,8 @@
     "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
     "language": "Python",
     "license": "MIT",
-    "stars": 10213,
-    "stars_per_day": 456,
+    "stars": 10253,
+    "stars_per_day": 452,
     "created": "2026-12-10T16:25:28Z",
     "last_push": "2026-12-28T07:22:11Z"
   },
@@ -214,8 +214,8 @@
     "description": "Native Rust alternative to OpenAI Skydive (<= 25 MiB) for Linux, macOS & Windows. Reuse your coding agent subscription or connect live voice and vision models.",
     "language": "Rust",
     "license": "Apache-2.0",
-    "stars": 7608,
-    "stars_per_day": 431,
+    "stars": 7645,
+    "stars_per_day": 426,
     "created": "2026-12-15T09:45:49Z",
     "last_push": "2027-01-01T19:27:35Z"
   },
@@ -225,10 +225,10 @@
     "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
     "language": "JavaScript",
     "license": "Apache-2.0",
-    "stars": 9208,
-    "stars_per_day": 421,
+    "stars": 9262,
+    "stars_per_day": 418,
     "created": "2026-12-11T04:21:45Z",
-    "last_push": "2027-01-02T01:42:34Z"
+    "last_push": "2027-01-02T08:02:04Z"
   },
   {
     "name": "Bndrwe/bob",
@@ -236,10 +236,10 @@
     "description": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
     "language": "Python",
     "license": "MIT",
-    "stars": 5706,
-    "stars_per_day": 402,
+    "stars": 5810,
+    "stars_per_day": 401,
     "created": "2026-12-18T20:56:48Z",
-    "last_push": "2027-01-01T07:56:17Z"
+    "last_push": "2027-01-02T02:27:42Z"
   },
   {
     "name": "HKUDS/Game-Anything",
@@ -247,10 +247,10 @@
     "description": "Game-Anything: Play Games. Learn Anything",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 10300,
-    "stars_per_day": 384,
+    "stars": 10322,
+    "stars_per_day": 380,
     "created": "2026-12-06T05:12:35Z",
-    "last_push": "2027-01-01T18:51:33Z"
+    "last_push": "2027-01-02T05:14:04Z"
   },
   {
     "name": "future-agi/omega",
@@ -258,10 +258,10 @@
     "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "stars": 8627,
-    "stars_per_day": 379,
+    "stars": 8698,
+    "stars_per_day": 377,
     "created": "2026-12-10T07:24:56Z",
-    "last_push": "2027-01-01T20:44:33Z"
+    "last_push": "2027-01-02T08:22:49Z"
   },
   {
     "name": "LiteLoaderCC/LiteloaderCC",
@@ -269,8 +269,8 @@
     "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
     "language": "JavaScript",
     "license": "NOASSERTION",
-    "stars": 3641,
-    "stars_per_day": 368,
+    "stars": 3661,
+    "stars_per_day": 360,
     "created": "2026-12-23T04:35:10Z",
     "last_push": "2026-12-31T13:04:17Z"
   },
@@ -280,8 +280,8 @@
     "description": "Recreate the visual styles of 100+ viral YouTube 3D & animation channels (Vox, Kurzgesagt, Fern, 3Blue1Brown & more) in pure Three.js & Canvas code — $0 AI video cost. Skill for Claude Code, Codex, Antigravity & Cursor.",
     "language": "HTML",
     "license": "MIT",
-    "stars": 8587,
-    "stars_per_day": 323,
+    "stars": 8700,
+    "stars_per_day": 324,
     "created": "2026-12-06T11:32:02Z",
     "last_push": "2027-01-01T02:45:05Z"
   },
@@ -291,8 +291,8 @@
     "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
     "language": "Rust",
     "license": "Apache-2.0",
-    "stars": 7550,
-    "stars_per_day": 293,
+    "stars": 7577,
+    "stars_per_day": 291,
     "created": "2026-12-07T06:58:03Z",
     "last_push": "2026-12-28T21:30:58Z"
   },
@@ -302,8 +302,8 @@
     "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
     "language": "C++",
     "license": "NOASSERTION",
-    "stars": 4488,
-    "stars_per_day": 272,
+    "stars": 4493,
+    "stars_per_day": 268,
     "created": "2026-12-16T14:12:21Z",
     "last_push": "2026-12-31T18:36:11Z"
   },
@@ -313,8 +313,8 @@
     "description": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud.",
     "language": "Swift",
     "license": "MIT",
-    "stars": 3474,
-    "stars_per_day": 265,
+    "stars": 3478,
+    "stars_per_day": 259,
     "created": "2026-12-19T22:45:06Z",
     "last_push": "2027-01-01T10:49:00Z"
   },
@@ -325,7 +325,7 @@
     "language": "Python",
     "license": "Apache-2.0",
     "stars": 3631,
-    "stars_per_day": 251,
+    "stars_per_day": 247,
     "created": "2026-12-18T15:11:56Z",
     "last_push": "2026-12-25T16:03:26Z"
   },
@@ -335,8 +335,8 @@
     "description": "Curated list of awesome Claude trading resources.",
     "language": "Python",
     "license": "NOASSERTION",
-    "stars": 4897,
-    "stars_per_day": 199,
+    "stars": 4900,
+    "stars_per_day": 197,
     "created": "2026-12-08T10:52:45Z",
     "last_push": "2026-12-09T10:21:23Z"
   },
@@ -346,21 +346,10 @@
     "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
     "language": "Python",
     "license": "",
-    "stars": 3167,
-    "stars_per_day": 196,
+    "stars": 3181,
+    "stars_per_day": 193,
     "created": "2026-12-16T21:24:57Z",
     "last_push": "2026-12-23T22:51:04Z"
-  },
-  {
-    "name": "51bodila/quant-trading-math",
-    "url": "https://github.com/51bodila/quant-trading-math",
-    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-    "language": "Python",
-    "license": "MIT",
-    "stars": 4275,
-    "stars_per_day": 185,
-    "created": "2026-12-09T22:03:13Z",
-    "last_push": "2026-12-10T17:31:23Z"
   },
   {
     "name": "Misakago/langcore-live2d-studio",
@@ -368,10 +357,21 @@
     "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
     "language": "TypeScript",
     "license": "AGPL-3.0",
-    "stars": 4345,
-    "stars_per_day": 184,
+    "stars": 4356,
+    "stars_per_day": 183,
     "created": "2026-12-09T12:17:22Z",
     "last_push": "2027-01-01T08:28:39Z"
+  },
+  {
+    "name": "51bodila/quant-trading-math",
+    "url": "https://github.com/51bodila/quant-trading-math",
+    "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 4297,
+    "stars_per_day": 183,
+    "created": "2026-12-09T22:03:13Z",
+    "last_push": "2026-12-10T17:31:23Z"
   },
   {
     "name": "SirilLM/siri-llm",
@@ -379,8 +379,8 @@
     "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 2984,
-    "stars_per_day": 181,
+    "stars": 2992,
+    "stars_per_day": 178,
     "created": "2026-12-16T14:01:50Z",
     "last_push": "2026-12-20T03:08:52Z"
   },
@@ -390,8 +390,8 @@
     "description": "Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD",
     "language": "Python",
     "license": "Apache-2.0",
-    "stars": 4870,
-    "stars_per_day": 171,
+    "stars": 4942,
+    "stars_per_day": 172,
     "created": "2026-12-04T16:03:58Z",
     "last_push": "2026-12-30T15:52:33Z"
   },
@@ -401,8 +401,8 @@
     "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
     "language": "C++",
     "license": "MIT",
-    "stars": 3522,
-    "stars_per_day": 165,
+    "stars": 3539,
+    "stars_per_day": 163,
     "created": "2026-12-11T16:31:45Z",
     "last_push": "2026-12-20T09:30:06Z"
   },
@@ -412,10 +412,10 @@
     "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
     "language": "TypeScript",
     "license": "Apache-2.0",
-    "stars": 3017,
-    "stars_per_day": 164,
+    "stars": 3028,
+    "stars_per_day": 162,
     "created": "2026-12-14T16:35:31Z",
-    "last_push": "2027-01-02T00:59:32Z"
+    "last_push": "2027-01-02T07:49:00Z"
   },
   {
     "name": "QwenLM/Qwen-SVG",
@@ -424,9 +424,20 @@
     "language": "",
     "license": "",
     "stars": 3985,
-    "stars_per_day": 163,
+    "stars_per_day": 161,
     "created": "2026-12-08T14:10:15Z",
     "last_push": "2026-12-11T06:28:27Z"
+  },
+  {
+    "name": "recompdev/tequila",
+    "url": "https://github.com/recompdev/tequila",
+    "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+    "language": "HLSL",
+    "license": "GPL-3.0",
+    "stars": 3447,
+    "stars_per_day": 160,
+    "created": "2026-12-11T20:13:49Z",
+    "last_push": "2027-01-02T05:30:43Z"
   },
   {
     "name": "anshpay/simbox",
@@ -434,8 +445,8 @@
     "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
     "language": "Python",
     "license": "MIT",
-    "stars": 3877,
-    "stars_per_day": 158,
+    "stars": 3880,
+    "stars_per_day": 156,
     "created": "2026-12-08T11:49:20Z",
     "last_push": "2027-01-01T18:56:35Z"
   },
@@ -445,21 +456,10 @@
     "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
     "language": "Python",
     "license": "NOASSERTION",
-    "stars": 3534,
-    "stars_per_day": 158,
+    "stars": 3537,
+    "stars_per_day": 156,
     "created": "2026-12-10T15:21:20Z",
     "last_push": "2026-12-10T21:54:21Z"
-  },
-  {
-    "name": "recompdev/tequila",
-    "url": "https://github.com/recompdev/tequila",
-    "description": "Tequila  —  Visual-parity & stability launcher for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
-    "language": "HLSL",
-    "license": "GPL-3.0",
-    "stars": 3355,
-    "stars_per_day": 158,
-    "created": "2026-12-11T20:13:49Z",
-    "last_push": "2026-12-31T13:27:42Z"
   },
   {
     "name": "stencil-hq/tern",
@@ -467,10 +467,10 @@
     "description": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
     "language": "Rust",
     "license": "MIT",
-    "stars": 3703,
-    "stars_per_day": 154,
+    "stars": 3712,
+    "stars_per_day": 152,
     "created": "2026-12-08T23:15:03Z",
-    "last_push": "2027-01-02T01:16:24Z"
+    "last_push": "2027-01-02T08:24:14Z"
   },
   {
     "name": "xikhar/pixelcore",
@@ -478,8 +478,8 @@
     "description": "An Agent Skill for making pixel art games and animations",
     "language": "JavaScript",
     "license": "MIT",
-    "stars": 4121,
-    "stars_per_day": 142,
+    "stars": 4143,
+    "stars_per_day": 141,
     "created": "2026-12-04T00:52:37Z",
     "last_push": "2026-12-27T01:39:36Z"
   },
@@ -489,10 +489,10 @@
     "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11 and Windows 10, on x64 and ARM64: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
     "language": "Rust",
     "license": "MIT",
-    "stars": 3353,
+    "stars": 3397,
     "stars_per_day": 131,
     "created": "2026-12-07T09:36:26Z",
-    "last_push": "2027-01-01T21:14:20Z"
+    "last_push": "2027-01-02T07:24:12Z"
   },
   {
     "name": "MiniMax-AI/MFlashKV",
@@ -500,8 +500,8 @@
     "description": "",
     "language": "C++",
     "license": "MIT",
-    "stars": 3564,
-    "stars_per_day": 128,
+    "stars": 3565,
+    "stars_per_day": 127,
     "created": "2026-12-05T06:13:39Z",
     "last_push": "2027-01-01T16:48:43Z"
   },
@@ -511,8 +511,8 @@
     "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
     "language": "Rust",
     "license": "MIT",
-    "stars": 3069,
-    "stars_per_day": 125,
+    "stars": 3077,
+    "stars_per_day": 124,
     "created": "2026-12-08T11:07:44Z",
     "last_push": "2027-01-01T19:57:32Z"
   },
@@ -522,21 +522,10 @@
     "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
     "language": "Python",
     "license": "Apache-2.0",
-    "stars": 3417,
-    "stars_per_day": 124,
+    "stars": 3419,
+    "stars_per_day": 123,
     "created": "2026-12-05T14:06:06Z",
     "last_push": "2026-12-31T14:59:51Z"
-  },
-  {
-    "name": "QwinkleTee/fastsh",
-    "url": "https://github.com/QwinkleTee/fastsh",
-    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-    "language": "Rust",
-    "license": "MIT",
-    "stars": 2983,
-    "stars_per_day": 112,
-    "created": "2026-12-06T10:15:16Z",
-    "last_push": "2026-12-23T06:18:20Z"
   },
   {
     "name": "Aditya1404Sal/wasmdroid",
@@ -544,9 +533,20 @@
     "description": "📱 Android 15, 16 and 17 (LineageOS 22.2, 23.2 and 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: pick your Android, drop in an APK, and it runs.",
     "language": "Go",
     "license": "MIT",
-    "stars": 2989,
+    "stars": 2999,
     "stars_per_day": 111,
     "created": "2026-12-06T06:16:11Z",
     "last_push": "2026-12-31T19:42:43Z"
+  },
+  {
+    "name": "QwinkleTee/fastsh",
+    "url": "https://github.com/QwinkleTee/fastsh",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+    "language": "Rust",
+    "license": "MIT",
+    "stars": 2992,
+    "stars_per_day": 111,
+    "created": "2026-12-06T10:15:16Z",
+    "last_push": "2026-12-23T06:18:20Z"
   }
 ]

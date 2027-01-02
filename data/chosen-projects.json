@@ -1,5 +1,37 @@
 [
   {
+    "name": "constantterm/gln",
+    "url": "https://github.com/constantterm/gln",
+    "description": "",
+    "language": "Lean",
+    "license": "Apache-2.0",
+    "stars": 3165,
+    "stars_per_day": 772,
+    "created": "2026-12-29T06:10:22Z",
+    "last_push": "2026-12-29T06:49:31Z",
+    "what_it_does": "It explores Langlands reciprocity, Ramanujan, Selberg, and related mathematical challenges for GL_n over number fields using Lean. It also provides eclectic implementations such as cusp forms as covers and anabelian reciprocity.",
+    "stack": "Lean",
+    "why_interesting": "It demonstrates formal mathematics and advanced number theory verified inside a theorem prover.",
+    "how_to_try": "Clone the repository and inspect Challenge.lean to explore the formal proofs.",
+    "day": "2027-01-02"
+  },
+  {
+    "name": "anshpay/simbox",
+    "url": "https://github.com/anshpay/simbox",
+    "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+    "language": "Python",
+    "license": "MIT",
+    "stars": 3880,
+    "stars_per_day": 156,
+    "created": "2026-12-08T11:49:20Z",
+    "last_push": "2027-01-01T18:56:35Z",
+    "what_it_does": "It is an execution fabric for mobile and Apple development that allows users to run and test apps across Linux, Android, and macOS from a single CLI. It enables reproducing bugs, injecting HTTP faults, and diffing state.",
+    "stack": "Python",
+    "why_interesting": "It unifies cross-platform mobile testing and state management into a single developer tool.",
+    "how_to_try": "Install the package from PyPI using pip install simbox and follow the quick start guide.",
+    "day": "2027-01-02"
+  },
+  {
     "name": "DeadInternetStudios/wet-pixels",
     "url": "https://github.com/DeadInternetStudios/wet-pixels",
     "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",

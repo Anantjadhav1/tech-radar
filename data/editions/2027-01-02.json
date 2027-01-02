@@ -1,0 +1,1145 @@
+{
+  "date": "2027-01-02",
+  "built": "2027-01-02T08:34:23.584077+00:00",
+  "top": [
+    {
+      "id": "8d9224b80942",
+      "first_seen": "2027-01-01T20:32:59.246149+00:00",
+      "headline": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+      "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+      "date": "2027-01-01T15:28:42+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "NPCI extends UPI market share cap deadline to December 2027",
+        "what_happened": "The National Payments Corporation of India gave third-party UPI apps another year until December 31, 2027, to meet a 30% market share cap. This gives leading apps like PhonePe and Google Pay more time to comply. Meanwhile, UPI processed a record 2585 Cr transactions worth ₹32.4 Lakh Cr in December.",
+        "why_it_matters": "The extension prevents sudden disruptions for top apps that still handle over three-fourths of all UPI transactions. It allows more time for the market to spread out safely.",
+        "how_it_works": "A market share cap sets a limit on the maximum percentage of transactions a single application provider can handle on the network. This prevents a single point of failure and reduces concentration risk in a large financial system.",
+        "real_use": "This rule applies to digital payment apps operating on the UPI network in India.",
+        "industry_impact": "Payment apps have more time to reduce their transaction volume shares while new participants continue to join the network.",
+        "for_you": "As a computer engineering student, you can study how large-scale financial transaction systems manage load distribution and regulatory limits across multiple apps.",
+        "organisation": "NPCI",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "TPAP",
+            "meaning": "Third-party application provider refers to apps that let users make digital payments using the UPI network."
+          },
+          {
+            "term": "Market share cap",
+            "meaning": "A rule that limits the maximum percentage of total transactions a single company is allowed to handle."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "NPCI Extends UPI Market Share Cap Deadline, December Transactions Hit Record 2,585 Cr",
+          "url": "https://inc42.com/buzz/npci-extends-upi-market-share-cap-deadline-december-transactions-hit-record-2585-cr/",
+          "date": "2027-01-01T15:28:42+00:00",
+          "date_kind": "published",
+          "summary": "The National Payments Corporation of India (NPCI) has given existing third-party UPI apps another year, until December 31, 2027, to…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "6d971e87471a",
+      "first_seen": "2027-01-01T11:53:28.875153+00:00",
+      "headline": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+      "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+      "date": "2027-01-01T09:27:22+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "Adani Group invests in nuclear power and AI data centres",
+        "what_happened": "The Adani Group announced a major expansion into five strategic sectors including nuclear power and artificial intelligence infrastructure. Chairman Gautam Adani outlined plans to invest over Rs 2.5 lakh crore in nuclear energy and commit $100 billion to green-powered AI data centres.",
+        "why_it_matters": "This massive investment aims to position the conglomerate in industries critical to India's future economic and technological competitiveness. It also seeks to secure long-term energy supplies and strengthen the country's capabilities in artificial intelligence.",
+        "how_it_works": "Data centres use physical servers and storage hardware to process and store large amounts of digital information. By powering these centres with green energy and expanding into compute-as-a-service, companies can provide cloud computing resources and artificial intelligence models over the internet.",
+        "real_use": "The initiative plans to build 10 gigawatts of nuclear power capacity and develop 5 gigawatts of green-powered sovereign AI data centres by 2035.",
+        "industry_impact": "The group aims to move beyond physical infrastructure into higher-value artificial intelligence services like compute-as-a-service and model-as-a-service platforms.",
+        "for_you": "As a computer engineering student, you can watch for emerging job roles and skill requirements in artificial intelligence infrastructure, compute services, and hardware partnerships as these projects grow.",
+        "organisation": "Adani Group",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Compute-as-a-service",
+            "meaning": "A cloud computing model that provides users with remote access to processing power and hardware over the internet."
+          },
+          {
+            "term": "Model-as-a-service",
+            "meaning": "A service that lets developers use pre-trained artificial intelligence models via an application programming interface without hosting them locally."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "Adani bets Rs 2.5 lakh cr on nuclear power, commits $100B to AI data centres",
+          "url": "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
+          "date": "2027-01-01T09:27:22+00:00",
+          "date_kind": "published",
+          "summary": "The group plans to make five 'generational bets' to strengthen India's strategic capabilities, identifying energy, infrastructure and artificial intelligence as the new currency of national power.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "d6b3f33beb91",
+      "first_seen": "2027-01-01T20:32:59.246149+00:00",
+      "headline": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "date": "2027-01-01T13:31:39+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "security",
+      "importance": 6,
+      "relevance": 7,
+      "score": 6.4,
+      "explanation": {
+        "headline": "New d0wnp0ur exploit kit targets iPhones to steal session cookies",
+        "what_happened": "A new iOS exploit kit named d0wnp0ur was discovered on hacked websites. It targets vulnerable iPhones to steal session cookies and hijack online accounts.",
+        "why_it_matters": "Attackers can use stolen session cookies to log into online accounts without needing the victim's password or multi-factor authentication.",
+        "how_it_works": "The exploit kit uses malicious JavaScript loaded on hacked websites to run code on vulnerable devices. It targets a WebKit vulnerability, which is a flaw in the browser engine used to render web pages.",
+        "real_use": "The exploit kit was deployed on low-traffic websites, including Turkish-language streaming sites and an Arabic-language adult video website, to test and develop the malicious code.",
+        "industry_impact": "Security researchers believe the rapid development of the exploit kit indicates that the attackers are using AI tools to write and update their malicious code quickly.",
+        "for_you": "You can check if your iPhone or iPad is running a vulnerable software version by visiting d0wnp0ur.com, and you should update your device software to stay secure.",
+        "organisation": "Report URI",
+        "event_date": "2026-12-28",
+        "terms": [
+          {
+            "term": "exploit kit",
+            "meaning": "A software toolkit that attackers use to find and take advantage of security flaws in a device or browser."
+          },
+          {
+            "term": "session cookie",
+            "meaning": "A small piece of data stored by a browser that keeps a user logged into an online account."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+          "url": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+          "date": "2027-01-01T13:31:39+00:00",
+          "date_kind": "published",
+          "summary": "A new iOS 27 exploit kit named \"d0wnp0ur\" is being deployed on hacked websites, allowing attackers to target vulnerable iPhones in attempts to steal session cookies and hijack online accounts. [...]",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "162fa7713cde",
+      "first_seen": "2027-01-01T11:53:28.875153+00:00",
+      "headline": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+      "url": "https://orlp.net/blog/anchorsort/",
+      "date": "2026-12-31T19:20:25+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 106,
+      "section": "developer",
+      "importance": 4,
+      "relevance": 9,
+      "score": 6.0,
+      "explanation": {
+        "headline": "Anchorsort is a simple stable in-place sorting algorithm",
+        "what_happened": "A developer published a new sorting algorithm called anchorsort. It is stable, works in-place, and has a worst-case runtime of O(n log n).",
+        "why_it_matters": "Most previous algorithms that achieve this are very complicated and hard to understand, but anchorsort is designed to be direct and fits in under 100 lines of code.",
+        "how_it_works": "The algorithm uses mergesort as a base and splits the input into sorted blocks. It then rearranges these blocks so that smaller elements come before larger ones. Finally, it repeatedly merges the blocks from right to left into a growing output.",
+        "real_use": "It can be used in software applications where you need to sort data predictably without using extra memory.",
+        "industry_impact": "It offers a simpler way to understand and implement optimal sorting without complex fallback strategies.",
+        "for_you": "You can read the provided source code to study how an in-place stable merge sort is implemented in Rust.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "stable sorting algorithm",
+            "meaning": "An algorithm that keeps elements that are equal in the same order as they were in the input."
+          },
+          {
+            "term": "in-place",
+            "meaning": "Using little or no extra memory beyond what the input array takes."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Anchorsort: Simple Stable In-Place O(n log n) Sorting",
+          "url": "https://orlp.net/blog/anchorsort/",
+          "date": "2026-12-31T19:20:25+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 106
+        }
+      ]
+    },
+    {
+      "id": "1a9ffc20504f",
+      "first_seen": "2027-01-02T08:34:23.584077+00:00",
+      "headline": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "date": "2027-01-02T01:14:47+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 217,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 7,
+      "score": 5.8,
+      "explanation": {
+        "headline": "AI models evolve into software-building agents running tools in a loop",
+        "what_happened": "Artificial intelligence labs released advanced models that can run software tools in a loop to achieve goals. These models transformed software engineering as coding agents became reliable daily tools for developers.",
+        "why_it_matters": "The ability to run tools effectively over many rounds of conversation makes artificial intelligence models useful instead of error-prone. This capability has fundamentally changed how software is developed.",
+        "how_it_works": "An artificial intelligence agent takes a user goal and uses external software tools repeatedly in a loop. It checks its progress at each step until the task is complete. Advanced versions can even make creative decisions and break down large tasks on their own.",
+        "real_use": "Developers use these models to build complex software projects, like 3D geographic information systems models, from simple text prompts.",
+        "industry_impact": "Coding agents disrupted default programming workflows and changed the practice of software development almost beyond recognition.",
+        "for_you": "As a computer engineering student, you can study how agents use tools in a loop and explore agentic engineering to keep up with modern software development workflows.",
+        "organisation": "",
+        "event_date": "2027-01-01",
+        "terms": [
+          {
+            "term": "LLM",
+            "meaning": "A large language model is a type of artificial intelligence trained on vast amounts of text to understand and generate human-like language."
+          },
+          {
+            "term": "Agent",
+            "meaning": "An artificial intelligence system designed to act autonomously by using tools and taking steps in a loop to achieve a specific goal."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "2026 in LLMs: The year of tools in a loop",
+          "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+          "date": "2027-01-02T01:14:47+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 217
+        }
+      ]
+    },
+    {
+      "id": "909f5227281f",
+      "first_seen": "2027-01-01T20:32:59.246149+00:00",
+      "headline": "localhost has automatic subdomains",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "date": "2027-01-01T12:46:10+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 957,
+      "section": "developer",
+      "importance": 4,
+      "relevance": 8,
+      "score": 5.6,
+      "explanation": {
+        "headline": "Localhost has automatic subdomains that resolve to your device",
+        "what_happened": "Localhost has automatic subdomains that all resolve to 127.0.0.1. You can use any name before localhost, or even have many nested subdomains.",
+        "why_it_matters": "This saves time because you do not need to tinker with the hosts file. Browsers also treat these subdomains as secure even without HTTPS.",
+        "how_it_works": "A subdomain is a domain that is part of a larger domain. Localhost refers to your own local computer and is standard for testing software.",
+        "real_use": "This is handy for development of non-trivial web apps, sites, or services that involve a few different domains.",
+        "industry_impact": "Web developers can test multi-domain local environments more easily without manual host configurations.",
+        "for_you": "You can try this in your projects by using any subdomain before localhost in your browser during local web development.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "subdomain",
+            "meaning": "A domain that is part of a primary domain in the Domain Name System."
+          },
+          {
+            "term": "localhost",
+            "meaning": "A hostname that means this computer and lets tests run locally."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "localhost has automatic subdomains",
+          "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+          "date": "2027-01-01T12:46:10+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 957
+        }
+      ]
+    },
+    {
+      "id": "db649eb0a721",
+      "first_seen": "2027-01-01T11:53:28.875153+00:00",
+      "headline": "Keeping SSH keys off my laptop",
+      "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+      "date": "2027-01-01T01:13:03+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 221,
+      "section": "developer",
+      "importance": 4,
+      "relevance": 8,
+      "score": 5.6,
+      "explanation": {
+        "headline": "Pocket Signer app helps keep ssh keys safe on phones",
+        "what_happened": "A developer created Pocket Signer, an open-source app that acts as an SSH agent on an iPhone. It keeps private keys off laptops and uses Face ID to sign things securely.",
+        "why_it_matters": "Keeping private keys on a laptop exposes them to theft by malicious scripts or third-party packages. Hardware-isolated keys on a phone protect your credentials much better.",
+        "how_it_works": "An SSH agent manages cryptographic keys for user authentication. Instead of storing key files on disk where software can read them, the app keeps keys inside a secure hardware chip. The chip signs data internally and never shares the raw private key bytes with the operating system.",
+        "real_use": "This tool is used by developers to log into servers securely without storing vulnerable private key files on their local development machines.",
+        "industry_impact": "This highlights a growing need to move away from vulnerable local key files and prepare for future post-quantum security standards.",
+        "for_you": "You can check the open-source repository on GitHub to study how hardware-backed authentication works and try managing your own keys more securely.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "SSH agent",
+            "meaning": "A background program that holds private keys used for public key authentication."
+          },
+          {
+            "term": "Secure Enclave",
+            "meaning": "A dedicated hardware security chip inside Apple devices that isolates sensitive data and keys from the main operating system."
+          }
+        ],
+        "resources": [
+          "https://github.com/transpire-dev/pocket-signer",
+          "https://github.com/pq-code-package/mldsa-native"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Keeping SSH keys off my laptop",
+          "url": "https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/",
+          "date": "2027-01-01T01:13:03+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 221
+        }
+      ]
+    },
+    {
+      "id": "e004b87e8182",
+      "first_seen": "2027-01-02T01:43:23.724403+00:00",
+      "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "date": "2027-01-01T21:08:31+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "security",
+      "importance": 6,
+      "relevance": 5,
+      "score": 5.6,
+      "explanation": {
+        "headline": "Plaud reports a data breach affecting user recordings and AI transcripts",
+        "what_happened": "Plaud announced a cybersecurity incident where an unauthorized actor accessed certain customer recordings, transcriptions, and AI summaries. The company detected this incident on December 15th and stated that its AWS cloud storage has now been secured.",
+        "why_it_matters": "This breach exposes sensitive private conversations and voice data belonging to Plaud users, raising serious privacy concerns.",
+        "how_it_works": "An unauthorized actor gained access to data stored on Plaud's AWS cloud storage, which houses customer voice files and AI summaries. Cloud storage refers to remote servers hosted on the internet to store, manage, and process data instead of a local hard drive.",
+        "real_use": "This technology is used in standalone AI voice recorders and notetakers to automatically record and transcribe conversations.",
+        "industry_impact": "This incident highlights the growing security risks associated with storing large amounts of sensitive voice and AI summary data in the cloud.",
+        "for_you": "As a computer engineering student, you can study cloud security and encryption methods to help prevent similar unauthorized data access in future systems.",
+        "organisation": "Plaud",
+        "event_date": "2026-12-15",
+        "terms": [
+          {
+            "term": "Cloud storage",
+            "meaning": "Cloud storage is a model of computer data storage in which digital data is stored on pooled servers hosted by a third party over the internet."
+          },
+          {
+            "term": "Data breach",
+            "meaning": "A data breach is a security incident where information is accessed or taken from a system without authorization."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "the-verge",
+          "source_name": "The Verge",
+          "trust": "media",
+          "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "date": "2027-01-01T21:08:31+00:00",
+          "date_kind": "published",
+          "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "38a852207035",
+      "first_seen": "2027-01-01T20:32:59.246149+00:00",
+      "headline": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "date": "2027-01-01T17:06:58+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 784,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 6,
+      "score": 5.4,
+      "explanation": {
+        "headline": "TRELLIS.3 model lets agents and creators generate and edit 3D geometry",
+        "what_happened": "Microsoft released TRELLIS.3, which is a unified 3D generation model. It operates directly on explicit geometry and allows creators or agents to compose 3D workflows at inference time. The model can generate whole shapes, edit local regions, and refine details using the same weights.",
+        "why_it_matters": "This matters because it decouples model training from workflow design. It lets agents inspect a result and decide what region to change next.",
+        "how_it_works": "TRELLIS.3 divides a 3D grid into blocks of 16^3 voxels and generates geometry within a specified target domain. It uses an explicit surface displacement field instead of inside-outside labels. A sparse Transformer with 3.88 billion parameters processes noisy target blocks alongside geometric context.",
+        "real_use": "It can be used to draft whole shapes on a coarse grid and then refine specific blocks on a finer grid. It is also used to let agents fix errors like fused fingers on statues or design marketplaces.",
+        "industry_impact": "This approach allows AI agents to dynamically build and modify 3D assets in a step-by-step pipeline.",
+        "for_you": "You can check the official GitHub repository and research paper to study how sparse Transformers handle 3D flow matching.",
+        "organisation": "Microsoft",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Voxel",
+            "meaning": "A voxel is a graphic unit that represents a value in a three-dimensional space, similar to a 2D pixel."
+          },
+          {
+            "term": "Flow matching",
+            "meaning": "Flow matching is a generative modeling method that learns vector fields to map a simple distribution to complex data."
+          }
+        ],
+        "resources": [
+          "https://arxiv.org/abs/2612.49085",
+          "https://github.com/microsoft/TRELLIS.3"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "TRELLIS.3",
+          "url": "https://microsoft.github.io/TRELLIS.3/",
+          "date": "2027-01-01T17:06:58+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 784
+        }
+      ]
+    },
+    {
+      "id": "1a0caabf3dab",
+      "first_seen": "2027-01-01T20:32:59.246149+00:00",
+      "headline": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+      "date": "2027-01-01T12:00:59+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "inventions",
+      "importance": 5,
+      "relevance": 6,
+      "score": 5.4,
+      "explanation": {
+        "headline": "Physical AI systems and autonomous robots grew in 2026 despite limits",
+        "what_happened": "Robots and drones became common in 2026 through deployments in warehouses, war zones, and deliveries. These systems used AI models to sense and respond to real-world conditions.",
+        "why_it_matters": "Companies spent billions on physical AI, but current systems still struggle with real-world chaos and lack human-level general-purpose skills.",
+        "how_it_works": "Physical AI uses onboard computing and AI models to process sensor data so machines can navigate and perform tasks. Without reliable cloud services, these systems depend heavily on limited local power and scarce training data.",
+        "real_use": "Autonomous drones and wheeled robots are used for package delivery, warehouse sorting, and wartime missions.",
+        "industry_impact": "Large technology and manufacturing companies continue to scale up robotic deployments despite high costs, safety concerns, and hardware limitations.",
+        "for_you": "You can study robotics, computer vision, and embedded systems to build skills for engineering roles in automation.",
+        "organisation": "Amazon",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Physical AI",
+            "meaning": "Artificial intelligence systems embedded in physical machines like robots and drones that interact with the real world."
+          },
+          {
+            "term": "Humanoid robot",
+            "meaning": "A robot built with a physical form designed to emulate a human."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "ars-technica",
+          "source_name": "Ars Technica",
+          "trust": "media",
+          "title": "Physical AI’s big year came with warning signs of a possible slowdown",
+          "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+          "date": "2027-01-01T12:00:59+00:00",
+          "date_kind": "published",
+          "summary": "Physical AI trends to watch are remaking work, war, and robotics supply chains.",
+          "popularity": 0
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "constantterm/gln",
+      "url": "https://github.com/constantterm/gln",
+      "description": "",
+      "language": "Lean",
+      "license": "Apache-2.0",
+      "stars": 3165,
+      "stars_per_day": 772,
+      "created": "2026-12-29T06:10:22Z",
+      "last_push": "2026-12-29T06:49:31Z",
+      "what_it_does": "It explores Langlands reciprocity, Ramanujan, Selberg, and related mathematical challenges for GL_n over number fields using Lean. It also provides eclectic implementations such as cusp forms as covers and anabelian reciprocity.",
+      "stack": "Lean",
+      "why_interesting": "It demonstrates formal mathematics and advanced number theory verified inside a theorem prover.",
+      "how_to_try": "Clone the repository and inspect Challenge.lean to explore the formal proofs."
+    },
+    {
+      "name": "anshpay/simbox",
+      "url": "https://github.com/anshpay/simbox",
+      "description": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 3880,
+      "stars_per_day": 156,
+      "created": "2026-12-08T11:49:20Z",
+      "last_push": "2027-01-01T18:56:35Z",
+      "what_it_does": "It is an execution fabric for mobile and Apple development that allows users to run and test apps across Linux, Android, and macOS from a single CLI. It enables reproducing bugs, injecting HTTP faults, and diffing state.",
+      "stack": "Python",
+      "why_interesting": "It unifies cross-platform mobile testing and state management into a single developer tool.",
+      "how_to_try": "Install the package from PyPI using pip install simbox and follow the quick start guide."
+    }
+  ],
+  "window_start": "2027-01-01T03:18:25.346890+00:00",
+  "window_end": "2027-01-02T08:34:23.584077+00:00",
+  "sections": {
+    "ai": [
+      {
+        "id": "f886e2fa3436",
+        "first_seen": "2027-01-01T20:32:59.246149+00:00",
+        "headline": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+        "url": "https://arxiv.org/abs/2612.48539",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 36,
+        "section": "ai",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "ReconViaGen-Agent improves open-weight vision-language models for editable scene reconstruction",
+          "what_happened": "Researchers introduced ReconViaGen-Agent, a framework that improves the scene reconstruction skills of open-weight vision-language models. They also built a dataset called ReconSceneNet to train a dedicated object model on real-world indoor scenes. These updates help models like DeepSeek-V4.1-Flash and Mistral 5 Flash achieve better rendering quality and depth accuracy.",
+          "why_it_matters": "Open-weight models often lack geometric accuracy when trying to reconstruct full indoor scenes as code. This framework solves the problem by letting a dedicated 3D model handle complex objects while the vision-language model focuses on room structure and lighting.",
+          "how_it_works": "A vision-language model processes images and text to understand room layouts. A separate object model generates 3D meshes using RGB-D views, which capture both color and depth data. Geometric alignment then refines the object positions before a coding agent builds the rest of the scene.",
+          "real_use": "This framework is used to reconstruct indoor scenes into executable programs where every object, material, and light remains editable.",
+          "industry_impact": "It narrows the performance gap between open-weight and closed vision-language models in 3D scene understanding tasks.",
+          "for_you": "You can read the research paper to understand how to combine vision-language models with 3D object generation for computer vision projects.",
+          "organisation": "",
+          "event_date": "2026-12-30",
+          "terms": [
+            {
+              "term": "vision-language models",
+              "meaning": "Artificial intelligence models that can process and understand both images and text inputs."
+            },
+            {
+              "term": "RGB-D",
+              "meaning": "Data that includes standard color pixel information alongside distance values from a depth sensor."
+            }
+          ],
+          "resources": [
+            "https://arxiv.org/abs/2612.48539",
+            "https://arxiv.org/abs/2612.48539v1"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hf-papers",
+            "source_name": "Hugging Face Daily Papers",
+            "trust": "signal",
+            "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+            "url": "https://arxiv.org/abs/2612.48539",
+            "date": "2027-01-01T00:00:00+00:00",
+            "date_kind": "listed",
+            "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this…",
+            "popularity": 36
+          }
+        ]
+      },
+      {
+        "id": "a1e55b266e38",
+        "first_seen": "2027-01-01T20:32:59.246149+00:00",
+        "headline": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+        "url": "https://arxiv.org/abs/2612.51119",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 22,
+        "section": "ai",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "RoboITT method improves Robot success rates by learning from replayed Failures",
+          "what_happened": "Researchers introduced RoboITT, a post-training method for robots. It uses proactive and reactive takeovers to learn from failed trials. Tests show higher success rates on tasks.",
+          "why_it_matters": "A failed trial shows where a robot struggles but does not provide a better action. This method helps the robot learn how to prevent and recover from errors.",
+          "how_it_works": "The system replays a failed trial at two points. A proactive takeover teaches prevention before an error happens, and a reactive takeover teaches recovery when an error starts. It masks defective actions, trains on the remaining segments, and repeats the process with the updated policy.",
+          "real_use": "This method can be used in simulation environments and on physical hardware to improve robot task execution.",
+          "industry_impact": "It significantly raises task success rates for robots in both simulation and physical tests.",
+          "for_you": "You can read the paper to understand how post-training methods improve robot policies using failure replays.",
+          "organisation": "",
+          "event_date": "2026-12-31",
+          "terms": [
+            {
+              "term": "vision-language-action policy",
+              "meaning": "A model that connects visual input and language understanding to robot actions."
+            },
+            {
+              "term": "post-training",
+              "meaning": "Additional training given to a model after its initial training phase to improve its performance."
+            }
+          ],
+          "resources": [
+            "https://arxiv.org/abs/2612.51119",
+            "https://arxiv.org/abs/2612.51119v1"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hf-papers",
+            "source_name": "Hugging Face Daily Papers",
+            "trust": "signal",
+            "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+            "url": "https://arxiv.org/abs/2612.51119",
+            "date": "2027-01-01T00:00:00+00:00",
+            "date_kind": "listed",
+            "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and…",
+            "popularity": 22
+          }
+        ]
+      }
+    ],
+    "inventions": [],
+    "developer": [
+      {
+        "id": "b091b03af6fa",
+        "first_seen": "2027-01-01T11:53:28.875153+00:00",
+        "headline": "The Last Shelf – A Project to Decentralize Anna's Archive",
+        "url": "https://thelastshelf.org/",
+        "date": "2026-12-31T19:19:02+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 624,
+        "section": "developer",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "The Last Shelf app helps users share and store books together",
+          "what_happened": "A new project called The Last Shelf was released to decentralize Anna's Archive. The app lets users keep the books they care about and share them while other people store different books.",
+          "why_it_matters": "It prevents digital books from being lost when single websites go dark or get seized.",
+          "how_it_works": "The system uses peer-to-peer sharing through torrents to distribute large collections of files across many computers. Instead of one server holding everything, different users store and share small parts of the total data.",
+          "real_use": "It is used to preserve and share books and papers so that they survive even if servers go offline.",
+          "industry_impact": "This project offers a new way to build resilient digital archives without relying on central servers.",
+          "for_you": "You can try the app to help store and share books you care about.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Torrents",
+              "meaning": "Files that allow peer-to-peer file sharing where users download from and upload to each other."
+            },
+            {
+              "term": "Decentralize",
+              "meaning": "To move control and data storage away from a single central location to many different places."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+            "url": "https://thelastshelf.org/",
+            "date": "2026-12-31T19:19:02+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 624
+          }
+        ]
+      },
+      {
+        "id": "c4733010a8e5",
+        "first_seen": "2027-01-02T01:43:23.724403+00:00",
+        "headline": "Detecting speech without AI in just 18 KiB of C",
+        "url": "https://arxiv.org/abs/2612.49265",
+        "date": "2027-01-01T20:54:03+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 218,
+        "section": "developer",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "Code-VAD detects speech without neural networks in 18 KiB of C99",
+          "what_happened": "Researchers introduced code-vad, a voice activity detection library written in C99. It runs without neural networks, external runtimes, or dynamic memory allocation. The library achieves high accuracy while taking up a tiny fraction of the size of existing models.",
+          "why_it_matters": "Traditional voice detectors use heavy neural networks that are hard to audit and explain. This pure-code approach is fully inspectable, extremely small, and very fast, making it ideal for resource-constrained systems.",
+          "how_it_works": "The library uses classical signal processing and mathematical models instead of deep learning. It extracts acoustic features like pitch motion and harmonic phases, and processes them using statistical classifiers and a hidden Markov model. This allows it to detect speech frames efficiently on a single CPU core without relying on heavy tensor runtimes.",
+          "real_use": "This can be used in embedded systems, microcontrollers, and audio applications where memory and computing power are strictly limited.",
+          "industry_impact": "It proves that traditional statistical methods can match or beat neural networks in specific audio tasks while using significantly fewer resources.",
+          "for_you": "You can read the research paper to understand how to replace heavy machine learning models with efficient mathematical signal processing in your systems projects.",
+          "organisation": "",
+          "event_date": "2026-12-30",
+          "terms": [
+            {
+              "term": "Voice activity detection",
+              "meaning": "A technique used in speech processing to detect the presence or absence of human speech in audio signals."
+            },
+            {
+              "term": "C99",
+              "meaning": "An older and widely used standard version of the C programming language."
+            }
+          ],
+          "resources": [
+            "https://arxiv.org/abs/2612.49265",
+            "https://arxiv.org/abs/2612.49265v1"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Detecting speech without AI in just 18 KiB of C",
+            "url": "https://arxiv.org/abs/2612.49265",
+            "date": "2027-01-01T20:54:03+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 218
+          }
+        ]
+      }
+    ],
+    "security": [
+      {
+        "id": "c29700553d61",
+        "first_seen": "2027-01-01T20:32:59.246149+00:00",
+        "headline": "We exposed customer account details on December 30",
+        "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+        "date": "2027-01-01T15:11:12+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 111,
+        "section": "security",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "37signals leaks customer account details after exposing an internal key in code",
+          "what_happened": "An outside person used an internal key to read details of 75,868 customer accounts from a billing system. The company had mistakenly placed this key in public source code more than a year earlier. They fixed the issue by replacing the key and restricting network access.",
+          "why_it_matters": "Exposing internal keys in public code lets unauthorized users access private customer data and billing details. It shows why proper secrets management and code reviews are critical for software security.",
+          "how_it_works": "A software application often uses an API key to talk to a backend billing system. If developers hardcode this credential into source code and make the repository public, anyone can copy the key and send requests to the server. Without proper network restrictions or privilege limits, that key can grant access to sensitive databases from anywhere on the internet.",
+          "real_use": "This happens when software teams accidentally push environment secrets or internal authentication tokens to public repositories like GitHub.",
+          "industry_impact": "Companies must enforce strict automated scanning, network-level restrictions, and least-privilege access for all internal keys.",
+          "for_you": "As a student, you should always store sensitive credentials in environment variables and use tools to scan your repositories for accidental secret leaks.",
+          "organisation": "37signals",
+          "event_date": "2026-12-30",
+          "terms": [
+            {
+              "term": "API key",
+              "meaning": "A unique code used to identify and authenticate an application or user trying to access a system."
+            },
+            {
+              "term": "production",
+              "meaning": "The live environment where real users interact with software and where real data is processed."
+            }
+          ],
+          "resources": [
+            "https://github.com/basecamp/fizzy"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "We exposed customer account details on December 30",
+            "url": "https://37signals.com/notice/2026-12-30/post-mortem",
+            "date": "2027-01-01T15:11:12+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 111
+          }
+        ]
+      },
+      {
+        "id": "d755b65b7814",
+        "first_seen": "2027-01-01T11:53:28.875153+00:00",
+        "headline": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+        "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+        "date": "2027-01-01T08:53:46+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "Ashwini Vaishnaw warns AI threats require total redesign of IT systems",
+          "what_happened": "Electronics and Information Technology Minister Ashwini Vaishnaw stated that increasingly powerful artificial intelligence models create new cyber threats. These threats can expose weaknesses in security mechanisms built over several decades and force organisations to redesign their infrastructure.",
+          "why_it_matters": "Current digital security systems may fail against advanced AI, making it necessary to rethink how digital systems are built and secured.",
+          "how_it_works": "Artificial intelligence models can analyse patterns in large datasets to find flaws in existing algorithms and security mechanisms. This allows them to bypass traditional cybersecurity defences that were created over the past several decades.",
+          "real_use": "Organisations may need to take some digital systems offline and make massive new investments to rebuild their information technology infrastructure.",
+          "industry_impact": "Companies will face pressure to reassess security systems and invest in entirely new ways of protecting digital infrastructure.",
+          "for_you": "As a computer engineering student, you should focus on learning about how advanced AI models interact with and test security architectures.",
+          "organisation": "Ministry of Electronics and Information Technology",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "artificial intelligence",
+              "meaning": "Computer systems designed to perform tasks that typically require human intelligence."
+            },
+            {
+              "term": "cybersecurity",
+              "meaning": "The practice of protecting systems, networks, and programs from digital attacks."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "AI could upend cybersecurity; online world will never be the same again, says Ashwini Vaishnaw",
+            "url": "https://yourstory.com/2027/01/ai-could-upend-cybersecurity-ashwini-vaishnaw",
+            "date": "2027-01-01T08:53:46+00:00",
+            "date_kind": "published",
+            "summary": "Electronics and Information Technology Minister Vaishnaw said increasingly powerful AI models were creating a new category of cyber threats that could expose weaknesses in existing security mechanisms, making it necessary to rethink the architecture of digital systems.",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "02f0f6883be3",
+        "first_seen": "2027-01-01T20:32:59.246149+00:00",
+        "headline": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+        "url": "https://arxiv.org/abs/2612.51060",
+        "date": "2027-01-01T00:00:00+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 2,
+        "section": "security",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "ARM-FAT method defends Federated learning systems against adversarial attacks",
+          "what_happened": "Researchers proposed ARM-FAT, a new defense mechanism for federated learning. It protects models against adversarial attacks that exploit distributed system vulnerabilities.",
+          "why_it_matters": "Distributed machine learning systems often face security risks from malicious inputs. This method improves reliability and keeps user data private.",
+          "how_it_works": "Federated learning trains models across multiple decentralized devices without sharing raw data. ARM-FAT builds on the AVmixup algorithm by using a clean data loss, a robustness loss, and an adaptive coefficient based on cosine similarity. This scales the loss term dynamically to train robust models.",
+          "real_use": "It can be applied in real-world scenarios where machine learning models are trained across distributed datasets while maintaining privacy.",
+          "industry_impact": "This approach provides a scalable defense framework to make distributed learning systems more secure.",
+          "for_you": "You can check the official implementation to study how the training loop and loss functions are written.",
+          "organisation": "",
+          "event_date": "2026-12-31",
+          "terms": [
+            {
+              "term": "Federated Learning",
+              "meaning": "A machine learning setting where multiple clients collaboratively train a model under the coordination of a central server while keeping their training data decentralized."
+            },
+            {
+              "term": "Adversarial Attacks",
+              "meaning": "Inputs crafted with malicious intent to fool machine learning models into making incorrect predictions."
+            }
+          ],
+          "resources": [
+            "https://github.com/Skyress1/ARM-FAT.",
+            "https://github.com/Skyress1/ARM-FAT"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 1,
+        "articles": [
+          {
+            "source_id": "hf-papers",
+            "source_name": "Hugging Face Daily Papers",
+            "trust": "signal",
+            "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+            "url": "https://arxiv.org/abs/2612.51060",
+            "date": "2027-01-01T00:00:00+00:00",
+            "date_kind": "listed",
+            "summary": "The growing concerns regarding data privacy have propelled Federated Learning (FL) as a leading distributed machine learning paradigm, eliminating the need for centralized data pools. However, the distributed and heterogeneous nature of FL systems introduces critical security vulnerabilities, particularly rendering them highly susceptible to adversarial attacks. To address these threats, this study proposes a novel defense mechanism named Adaptive veRtex Mixup Federated Adversarial Training (ARM-FAT). Building upon the AVmixup algorithm, the proposed ARM-FAT method integrates a clean data…",
+            "popularity": 2
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "5ef954bd1171",
+        "first_seen": "2027-01-01T11:53:28.875153+00:00",
+        "headline": "Zepto raises Rs 444 Cr in pre-IPO placement, allots shares to 10 investors",
+        "url": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298",
+        "date": "2027-01-01T08:39:05+00:00",
+        "date_kind": "published",
+        "support": "multiple",
+        "popularity": 0,
+        "section": "business",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.7,
+        "explanation": {
+          "headline": "Zepto raises Rs 444 crore in pre-IPO placement by allotting shares",
+          "what_happened": "Quick commerce company Zepto has raised Rs 444.36 crore through a pre-IPO placement. It allotted shares to 10 investors, including Glade Brook Capital, Goodwater Capital and Avra Fund.",
+          "why_it_matters": "This funding round reduces the fresh issue component of Zepto's upcoming initial public offering. It shows how companies secure private funding before listing shares on public stock exchanges.",
+          "how_it_works": "",
+          "real_use": "The raised funds will be adjusted against the fresh issue component of the company's proposed initial public offering.",
+          "industry_impact": "This placement alters the proposed fresh issue size of the company's upcoming public offering.",
+          "for_you": "As a computer engineering student, you can study how financial structures like preference shares and initial public offerings work in technology startups.",
+          "organisation": "Zepto",
+          "event_date": "2026-12-31",
+          "terms": [
+            {
+              "term": "Pre-IPO placement",
+              "meaning": "A private sale of shares to selected investors before a company offers its shares to the general public."
+            },
+            {
+              "term": "Compulsorily convertible preference shares",
+              "meaning": "A type of share that must be converted into common equity shares after a set period of time."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "entrackr",
+            "source_name": "Entrackr",
+            "trust": "media",
+            "title": "Zepto raises Rs 444 Cr in pre-IPO placement, allots shares to 10 investors",
+            "url": "https://entrackr.com/news/zepto-raises-rs-444-cr-in-pre-ipo-placement-allots-shares-to-10-investors-12975298",
+            "date": "2027-01-01T08:39:05+00:00",
+            "date_kind": "published",
+            "summary": "Quick commerce company Zepto has raised Rs 444.36 crore through the first tranche of its pre-IPO placement, allotting compulsorily convertible preference shares (CCPS) to 10 investors, including existing backers Glade Brook Capital, Goodwater Capital and Avra Fund. According to a public announcement published on December 31, 2026, Zepto allotted 14,50,82,771 CCPS at an issue price of Rs 30.63 per share. The shares carry a face value of Rs 10 each. Glade Brook Private Investors XXIV LP emerged as the largest investor in the placement, subscribing to 7.80 crore CCPS worth Rs 238.90 crore.…",
+            "popularity": 0
+          },
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Zepto raises Rs 444 Cr in pre-IPO placement, to trim fresh issue",
+            "url": "https://yourstory.com/2027/01/zepto-raises-rs-444-cr-in-pre-ipo-placement-led-by-glade-brook",
+            "date": "2027-01-01T09:45:21+00:00",
+            "date_kind": "published",
+            "summary": "The company allotted 145 million compulsorily convertible preference shares of face value Rs 10 each at Rs 30.63 apiece on December 31, 2026.",
+            "popularity": 0
+          },
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Zepto Raises ₹444 Cr In Glade Brook-Led Pre-IPO Placement",
+            "url": "https://inc42.com/buzz/zepto-raises-%e2%82%b9444-cr-in-glade-brook-led-pre-ipo-placement/",
+            "date": "2027-01-01T15:36:39+00:00",
+            "date_kind": "published",
+            "summary": "Quick commerce major Zepto has raised ₹444.4 Cr (about $48 Mn) from 10 investors, including Glade Brook, Goodwater Capital, Avra…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "b94db08b6d3d",
+        "first_seen": "2027-01-02T08:34:23.584077+00:00",
+        "headline": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+        "url": "https://yourstory.com/2027/01/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security",
+        "date": "2027-01-02T06:57:30+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 4,
+        "relevance": 8,
+        "score": 5.6,
+        "explanation": {
+          "headline": "RBI starts hiring chiefs for AI, tech and information security",
+          "what_happened": "The Reserve Bank of India is hiring new leaders for artificial intelligence, technology and information security. The central bank posted an official notification for these roles. The positions will be based in Mumbai and filled on a lateral basis.",
+          "why_it_matters": "Financial infrastructure faces a growing scale and sophistication of cyber threats. Dedicated leadership helps balance financial innovation with consumer protection and stability.",
+          "how_it_works": "The Reserve Bank of India is bringing in industry talent on contract to manage digital transformation and security. The chief technology officer will guide internal technology transformation and advise the financial sector. The chief of AI will build common strategies and standards to scale artificial intelligence solutions safely across departments.",
+          "real_use": "These roles will be used inside the Reserve Bank of India in Mumbai to secure the financial infrastructure and payment systems.",
+          "industry_impact": "Financial institutions across the Indian banking, financial services and insurance sector face a sharp increase in cyber incidents.",
+          "for_you": "You can check the official notification and submit your application if you have the required core competencies and experience by February 6.",
+          "organisation": "Reserve Bank of India",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "CTO",
+              "meaning": "A chief technology officer provides techno-innovation and enterprise-wide strategic leadership for technology."
+            },
+            {
+              "term": "CISO",
+              "meaning": "A chief information security officer provides independent leadership of information security and cybersecurity."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 1,
+        "articles": [
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+            "url": "https://yourstory.com/2027/01/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security",
+            "date": "2027-01-02T06:57:30+00:00",
+            "date_kind": "published",
+            "summary": "Amid rising cyber threats, the Reserve Bank on Friday announced that it is hiring chiefs for artificial intelligence and information security. The central bank is also hiring a chief technology officer (CTO) and a chief fintech officer, as per an official notification. \"The growing scale and soph",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "ffbceaf36b72",
+        "first_seen": "2027-01-01T11:53:28.875153+00:00",
+        "headline": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+        "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+        "date": "2027-01-01T07:30:04+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 4,
+        "relevance": 8,
+        "score": 5.6,
+        "explanation": {
+          "headline": "Indian SaaS funding drops 60% year over year to $520 million in 2026",
+          "what_happened": "Indian SaaS startups raised $520 million in 2026, which is down 60% from the previous year. The number of funding deals also fell to 49 from 82.",
+          "why_it_matters": "This drop shows a major slowdown in investor interest for enterprise software compared to previous years. Part of this shift happened because a separate AI category was created in July 2025.",
+          "how_it_works": "",
+          "real_use": "Startups can focus on new opportunities in data protection compliance, vertical software for regulated industries, and cybersecurity tools.",
+          "industry_impact": "Investors currently favor deeptech over enterprise software, meaning founders must rely on customer renewals rather than easy funding.",
+          "for_you": "As a computer engineering student, you can look for skills in areas like data tracing, cybersecurity, and specialized software modules where startups still see demand.",
+          "organisation": "Inc42",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "SaaS",
+              "meaning": "Software as a Service is a method of software delivery where applications are hosted remotely and accessed via the internet."
+            },
+            {
+              "term": "YoY",
+              "meaning": "Year over year compares performance from one period to the same period in the previous year."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "SaaS Funding Slumps 60% YoY To $520 Mn In 2026",
+            "url": "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+            "date": "2027-01-01T07:30:04+00:00",
+            "date_kind": "published",
+            "summary": "It was a turbulent 2026 for Indian SaaS startups. According to Inc42’s Annual Indian Tech & Startup Trends Report, 2026,…",
+            "popularity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "links_only": [
+    {
+      "headline": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "source": "Hacker News"
+    },
+    {
+      "headline": "SpaceX takes ownership of all inputs to Grok",
+      "url": "https://twitter.com/Senerman/status/2138786177440219534",
+      "source": "Hacker News"
+    }
+  ]
+}

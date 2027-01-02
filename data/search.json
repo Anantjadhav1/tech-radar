@@ -1,5 +1,33 @@
 [
   {
+    "id": "4c91c48221dc",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "Indian startups raised 74.58 million dollars across 8 funding rounds",
+    "organisation": ""
+  },
+  {
+    "id": "b94db08b6d3d",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "RBI starts hiring chiefs for AI, tech and information security",
+    "organisation": "Reserve Bank of India"
+  },
+  {
+    "id": "b4ae440cff32",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "Indian edtech startup funding fell 39% to $91 Mn in 2026",
+    "organisation": ""
+  },
+  {
+    "id": "1a9ffc20504f",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "AI models evolve into software-building agents running tools in a loop",
+    "organisation": ""
+  },
+  {
     "id": "e004b87e8182",
     "day": "2027-01-02",
     "section": "security",
@@ -47,6 +75,13 @@
     "section": "security",
     "headline": "37signals leaks customer account details after exposing an internal key in code",
     "organisation": "37signals"
+  },
+  {
+    "id": "0d3d8532bee4",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "United States and China spend nearly equal amounts on R&D",
+    "organisation": "OECD"
   },
   {
     "id": "d6b3f33beb91",
@@ -154,6 +189,13 @@
     "organisation": ""
   },
   {
+    "id": "782ddf09d23a",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Federal Aviation Administration secures warrant for a stake in Air Space Intelligence",
+    "organisation": "Air Space Intelligence"
+  },
+  {
     "id": "f925f9c66432",
     "day": "2027-01-01",
     "section": "security",
@@ -166,6 +208,13 @@
     "section": "ai",
     "headline": "Grok 5 beta launches for engineering and knowledge work",
     "organisation": "xAI"
+  },
+  {
+    "id": "e383b51e9ebb",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "OpenAI agents use tensor geometry to crack the Riemann hypothesis",
+    "organisation": "OpenAI"
   },
   {
     "id": "162fa7713cde",
@@ -243,6 +292,13 @@
     "section": "ai",
     "headline": "Run local AI models on Mac using Splash and Qwen",
     "organisation": "Inco"
+  },
+  {
+    "id": "ee3db83bb406",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "A developer looks back at the complex design of 3-D Secure",
+    "organisation": ""
   },
   {
     "id": "ef535e59e9de",

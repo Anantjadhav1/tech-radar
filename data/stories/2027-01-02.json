@@ -1,5 +1,368 @@
 [
   {
+    "id": "4c91c48221dc",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "Funding and acquisitions in Indian startups this week [Dec 28- Jan 02]",
+    "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-28-jan-02-12979264",
+    "date": "2027-01-02T08:22:40+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 7,
+    "score": 4.6,
+    "explanation": {
+      "headline": "Indian startups raised 74.58 million dollars across 8 funding rounds",
+      "what_happened": "Eight Indian startups raised a total of $74.58 million through various funding rounds. The ecosystem also saw two mergers and acquisitions and one shutdown.",
+      "why_it_matters": "Funding data shows how money moves in the technology sector and which industries are growing or shrinking.",
+      "how_it_works": "Startups raise capital by selling company equity or issuing debt to investors during different stages of growth.",
+      "real_use": "This information helps analysts track the financial health of the Indian startup ecosystem.",
+      "industry_impact": "Overall weekly startup funding declined by 62.3% compared to the previous period.",
+      "for_you": "As a computer engineering student, you can track which sectors like AI infrastructure or defence tech are receiving early investments to understand future job opportunities.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Equity",
+          "meaning": "Equity represents ownership shares in a company issued to investors in exchange for capital."
+        },
+        {
+          "term": "Seed funding",
+          "meaning": "Seed funding is the initial financial investment used to help a startup launch its operations."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Funding and acquisitions in Indian startups this week [Dec 28- Jan 02]",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-28-jan-02-12979264",
+        "date": "2027-01-02T08:22:40+00:00",
+        "date_kind": "published",
+        "summary": "This week, 8 Indian startups raised a total of $74.58 million across 4 growth-stage and 4 early-stage funding rounds. The ecosystem also witnessed 2 mergers and acquisitions and one shutdown. In comparison, 19 startups raised $197.6 million in the previous week. [ Growth-stage deals ] Growth-stage startups raised $60.2 million across four deals this week led by Quick commerce startup Zepto has raised Rs 444.36 crore through the first tranche of its pre-IPO placement, allotting CCPS to 10 investors, including existing backers Glade Brook Capital, Goodwater Capital and Avra Fund. B2B…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b94db08b6d3d",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+    "url": "https://yourstory.com/2027/01/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security",
+    "date": "2027-01-02T06:57:30+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 8,
+    "score": 5.6,
+    "explanation": {
+      "headline": "RBI starts hiring chiefs for AI, tech and information security",
+      "what_happened": "The Reserve Bank of India is hiring new leaders for artificial intelligence, technology and information security. The central bank posted an official notification for these roles. The positions will be based in Mumbai and filled on a lateral basis.",
+      "why_it_matters": "Financial infrastructure faces a growing scale and sophistication of cyber threats. Dedicated leadership helps balance financial innovation with consumer protection and stability.",
+      "how_it_works": "The Reserve Bank of India is bringing in industry talent on contract to manage digital transformation and security. The chief technology officer will guide internal technology transformation and advise the financial sector. The chief of AI will build common strategies and standards to scale artificial intelligence solutions safely across departments.",
+      "real_use": "These roles will be used inside the Reserve Bank of India in Mumbai to secure the financial infrastructure and payment systems.",
+      "industry_impact": "Financial institutions across the Indian banking, financial services and insurance sector face a sharp increase in cyber incidents.",
+      "for_you": "You can check the official notification and submit your application if you have the required core competencies and experience by February 6.",
+      "organisation": "Reserve Bank of India",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "CTO",
+          "meaning": "A chief technology officer provides techno-innovation and enterprise-wide strategic leadership for technology."
+        },
+        {
+          "term": "CISO",
+          "meaning": "A chief information security officer provides independent leadership of information security and cybersecurity."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+        "url": "https://yourstory.com/2027/01/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security",
+        "date": "2027-01-02T06:57:30+00:00",
+        "date_kind": "published",
+        "summary": "Amid rising cyber threats, the Reserve Bank on Friday announced that it is hiring chiefs for artificial intelligence and information security. The central bank is also hiring a chief technology officer (CTO) and a chief fintech officer, as per an official notification. \"The growing scale and soph",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b4ae440cff32",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+    "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+    "date": "2027-01-02T05:00:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {
+      "headline": "Indian edtech startup funding fell 39% to $91 Mn in 2026",
+      "what_happened": "Indian edtech startups raised $91.1 Mn in 2026. This was a 39% drop from the previous year. The number of deals also fell from 20 to 16.",
+      "why_it_matters": "The drop shows that edtech investments have retreated while the wider Indian startup funding grew by 8%.",
+      "how_it_works": "",
+      "real_use": "Established companies expanded into new areas to lower customer acquisition costs and sell more courses to existing learners.",
+      "industry_impact": "Investors may favor AI and deeptech over edtech products that rivals can easily copy.",
+      "for_you": "The shift toward AI could change hiring needs, leading to lower demand for teaching assistants and higher demand for subject experts.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "unicorn",
+          "meaning": "A private startup company valued at over $1 Bn."
+        },
+        {
+          "term": "IPO",
+          "meaning": "Initial public offering, which is when a company sells shares to the public on a stock exchange for the first time."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Edtech’s Tumble Continues: Funding Falls 39% YoY In 2026 To $91 Mn",
+        "url": "https://inc42.com/buzz/edtechs-tumble-continues-funding-falls-39-yoy-in-2026-to-91-mn/",
+        "date": "2027-01-02T05:00:59+00:00",
+        "date_kind": "published",
+        "summary": "Indian edtech startups missed the broader funding recovery in 2026, raising $91.1 Mn, down 39% from $149.5 Mn in 2025.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2b9684abb3da",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "StarCraft Ghost Full Game Restored (Mostly)",
+    "url": "https://ghost.hack.build",
+    "date": "2027-01-02T04:13:42+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 139,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "StarCraft Ghost Full Game Restored (Mostly)",
+        "url": "https://ghost.hack.build",
+        "date": "2027-01-02T04:13:42+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 139
+      }
+    ]
+  },
+  {
+    "id": "4a27e4df2f1e",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
+    "url": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
+    "date": "2027-01-02T03:30:52+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 2,
+    "relevance": 6,
+    "score": 3.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "From UNMANND To Drivers4Me — Indian Startups Raised About $12.1 Mn This Week",
+        "url": "https://inc42.com/buzz/from-unmannd-to-drivers4me-indian-startups-raised-about-12-1-mn-this-week/",
+        "date": "2027-01-02T03:30:52+00:00",
+        "date_kind": "published",
+        "summary": "With the onset of the New Year and festive celebrations, the funding flow remained subdued in the Indian startup ecosystem.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "f3ff632c49aa",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "Stewart Brand has died",
+    "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+    "date": "2027-01-02T02:42:33+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 452,
+    "section": "other",
+    "importance": 2,
+    "relevance": 1,
+    "score": 1.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Stewart Brand has died",
+        "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+        "date": "2027-01-02T02:42:33+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 452
+      }
+    ]
+  },
+  {
+    "id": "4088e494c2dd",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "How KNMA’s art exhibitions plant new perspectives on the environment",
+    "url": "https://yourstory.com/2026/12/art-exhibition-kiran-nadar-museum-creativity-environment-photography",
+    "date": "2027-01-02T02:00:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "other",
+    "importance": 1,
+    "relevance": 1,
+    "score": 1.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "How KNMA’s art exhibitions plant new perspectives on the environment",
+        "url": "https://yourstory.com/2026/12/art-exhibition-kiran-nadar-museum-creativity-environment-photography",
+        "date": "2027-01-02T02:00:00+00:00",
+        "date_kind": "published",
+        "summary": "In this photo essay series, we feature highlights from two exhibitions at Kiran Nadar Museum of Art in New Delhi.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "79dbc14a7575",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+    "url": "https://www.petervijeh.com/projects/iran-strike",
+    "date": "2027-01-02T01:59:26+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 262,
+    "section": "security",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+        "url": "https://www.petervijeh.com/projects/iran-strike",
+        "date": "2027-01-02T01:59:26+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 262
+      }
+    ]
+  },
+  {
+    "id": "1a9ffc20504f",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "date": "2027-01-02T01:14:47+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 217,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "AI models evolve into software-building agents running tools in a loop",
+      "what_happened": "Artificial intelligence labs released advanced models that can run software tools in a loop to achieve goals. These models transformed software engineering as coding agents became reliable daily tools for developers.",
+      "why_it_matters": "The ability to run tools effectively over many rounds of conversation makes artificial intelligence models useful instead of error-prone. This capability has fundamentally changed how software is developed.",
+      "how_it_works": "An artificial intelligence agent takes a user goal and uses external software tools repeatedly in a loop. It checks its progress at each step until the task is complete. Advanced versions can even make creative decisions and break down large tasks on their own.",
+      "real_use": "Developers use these models to build complex software projects, like 3D geographic information systems models, from simple text prompts.",
+      "industry_impact": "Coding agents disrupted default programming workflows and changed the practice of software development almost beyond recognition.",
+      "for_you": "As a computer engineering student, you can study how agents use tools in a loop and explore agentic engineering to keep up with modern software development workflows.",
+      "organisation": "",
+      "event_date": "2027-01-01",
+      "terms": [
+        {
+          "term": "LLM",
+          "meaning": "A large language model is a type of artificial intelligence trained on vast amounts of text to understand and generate human-like language."
+        },
+        {
+          "term": "Agent",
+          "meaning": "An artificial intelligence system designed to act autonomously by using tools and taking steps in a loop to achieve a specific goal."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "date": "2027-01-02T01:14:47+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 217
+      }
+    ]
+  },
+  {
     "id": "e004b87e8182",
     "first_seen": "2027-01-02T01:43:23.724403+00:00",
     "headline": "Plaud says a hacker may have accessed your private recordings and conversations",
@@ -59,7 +422,7 @@
     "date": "2027-01-01T20:54:03+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 138,
+    "popularity": 218,
     "section": "developer",
     "importance": 4,
     "relevance": 7,
@@ -102,7 +465,7 @@
         "date": "2027-01-01T20:54:03+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 138
+        "popularity": 218
       }
     ]
   },
@@ -114,7 +477,7 @@
     "date": "2027-01-01T20:14:16+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 152,
+    "popularity": 217,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -133,7 +496,7 @@
         "date": "2027-01-01T20:14:16+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 152
+        "popularity": 217
       }
     ]
   },
@@ -176,7 +539,7 @@
     "date": "2027-01-01T18:32:25+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 193,
+    "popularity": 229,
     "section": "developer",
     "importance": 3,
     "relevance": 6,
@@ -195,7 +558,7 @@
         "date": "2027-01-01T18:32:25+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 193
+        "popularity": 229
       }
     ]
   },
@@ -269,13 +632,13 @@
     "date": "2027-01-01T17:37:41+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 269,
+    "popularity": 302,
     "section": "ai",
     "importance": 5,
     "relevance": 5,
     "score": 5.0,
     "explanation": {},
-    "basis": "",
+    "basis": "none",
     "checked_by": "",
     "corrections": 0,
     "articles": [
@@ -288,7 +651,7 @@
         "date": "2027-01-01T17:37:41+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 269
+        "popularity": 302
       }
     ]
   },
@@ -300,7 +663,7 @@
     "date": "2027-01-01T17:06:58+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 676,
+    "popularity": 784,
     "section": "ai",
     "importance": 5,
     "relevance": 6,
@@ -343,7 +706,7 @@
         "date": "2027-01-01T17:06:58+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 676
+        "popularity": 784
       }
     ]
   },
@@ -438,7 +801,7 @@
     "date": "2027-01-01T16:38:30+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 258,
+    "popularity": 299,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -457,7 +820,7 @@
         "date": "2027-01-01T16:38:30+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 258
+        "popularity": 299
       }
     ]
   },
@@ -469,7 +832,7 @@
     "date": "2027-01-01T16:32:13+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 204,
+    "popularity": 223,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -488,7 +851,38 @@
         "date": "2027-01-01T16:32:13+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 204
+        "popularity": 223
+      }
+    ]
+  },
+  {
+    "id": "5bb9fe50fcc5",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "6K Monitors",
+    "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+    "date": "2027-01-01T16:26:24+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "inventions",
+    "importance": 3,
+    "relevance": 4,
+    "score": 3.4,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "6K Monitors",
+        "url": "https://etbe.coker.com.au/2027/01/01/6k-monitors/",
+        "date": "2027-01-01T16:26:24+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
       }
     ]
   },
@@ -500,7 +894,7 @@
     "date": "2027-01-01T16:24:32+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 100,
+    "popularity": 109,
     "section": "other",
     "importance": 2,
     "relevance": 2,
@@ -519,7 +913,7 @@
         "date": "2027-01-01T16:24:32+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 100
+        "popularity": 109
       }
     ]
   },
@@ -555,6 +949,37 @@
     ]
   },
   {
+    "id": "728b18935d60",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "Functor, Applicative, Monad",
+    "url": "https://vitez.me/functor-applicative-monad",
+    "date": "2027-01-01T16:00:09+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "developer",
+    "importance": 3,
+    "relevance": 7,
+    "score": 4.6,
+    "explanation": {},
+    "basis": "",
+    "checked_by": "",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Functor, Applicative, Monad",
+        "url": "https://vitez.me/functor-applicative-monad",
+        "date": "2027-01-01T16:00:09+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
+      }
+    ]
+  },
+  {
     "id": "82278e72ecbe",
     "first_seen": "2027-01-01T20:32:59.246149+00:00",
     "headline": "What if the bottleneck is software demand, not supply?",
@@ -562,7 +987,7 @@
     "date": "2027-01-01T15:43:02+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 470,
+    "popularity": 581,
     "section": "business",
     "importance": 4,
     "relevance": 6,
@@ -598,7 +1023,7 @@
         "date": "2027-01-01T15:43:02+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 470
+        "popularity": 581
       }
     ]
   },
@@ -610,7 +1035,7 @@
     "date": "2027-01-01T15:42:20+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 290,
+    "popularity": 371,
     "section": "developer",
     "importance": 2,
     "relevance": 4,
@@ -629,7 +1054,7 @@
         "date": "2027-01-01T15:42:20+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 290
+        "popularity": 371
       }
     ]
   },
@@ -747,7 +1172,7 @@
     "date": "2027-01-01T15:09:29+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 173,
+    "popularity": 183,
     "section": "other",
     "importance": 1,
     "relevance": 1,
@@ -766,7 +1191,7 @@
         "date": "2027-01-01T15:09:29+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 173
+        "popularity": 183
       }
     ]
   },
@@ -797,6 +1222,58 @@
         "date": "2027-01-01T14:11:07+00:00",
         "date_kind": "published",
         "summary": "\"I had a vision. I saw gods, wars, and the dark side.\"",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0d3d8532bee4",
+    "first_seen": "2027-01-02T08:34:23.584077+00:00",
+    "headline": "The Trillion-Dollar Dead Heat in R&D Spending",
+    "url": "https://spectrum.ieee.org/rd-spending",
+    "date": "2027-01-01T14:00:02+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "United States and China spend nearly equal amounts on R&D",
+      "what_happened": "A multiyear analysis shows that the United States and China spent almost the same amount on research and development in 2024 when adjusted for purchasing power parity. China spent 859 billion US dollars, while the United States spent 848 billion US dollars. In actual 2024 dollars, both countries exceeded 1 trillion dollars.",
+      "why_it_matters": "Research and development expenditures strongly affect a country's economy, productivity, and gross domestic product. Tracking these funds helps understand global economic and technological growth.",
+      "how_it_works": "Purchasing power parity adjusts economic figures to account for differences in local prices and currency values between countries. This normalization allows for a fair comparison of how much actual goods and services money can buy in different nations.",
+      "real_use": "Governments and international organizations track research and development spending to plan economic policies and measure technological competitiveness.",
+      "industry_impact": "High investments in research and development help nations build strong semiconductor manufacturing sectors and improve overall productivity.",
+      "for_you": "As a computer engineering student, you can study how national technology investments influence job markets and engineering roles in different countries.",
+      "organisation": "OECD",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Purchasing power parity",
+          "meaning": "An economic calculation that compares different countries' currencies through a basket of goods to reflect true purchasing power."
+        },
+        {
+          "term": "Gross domestic product",
+          "meaning": "The total monetary value of all finished goods and services produced within a country during a specific period."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "ieee-spectrum",
+        "source_name": "IEEE Spectrum",
+        "trust": "media",
+        "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+        "url": "https://spectrum.ieee.org/rd-spending",
+        "date": "2027-01-01T14:00:02+00:00",
+        "date_kind": "published",
+        "summary": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingly, the U.S. and China are the two largest spenders on research and development. In fact, the two spent almost the exact same amount on R&D in 2024, if you correct for purchasing power parity (PPP). China spent US $859 billion while the U.S. anted up $848 billion, according to a multiyear analysis that normalized all figures to 2020 U.S. dollars. In actual 2024 dollars, both countries broke the $1 trillion mark that year: China spent $1.03 trillion and the…",
         "popularity": 0
       }
     ]
@@ -1006,7 +1483,7 @@
     "date": "2027-01-01T12:46:10+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 882,
+    "popularity": 957,
     "section": "developer",
     "importance": 4,
     "relevance": 8,
@@ -1046,7 +1523,7 @@
         "date": "2027-01-01T12:46:10+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 882
+        "popularity": 957
       }
     ]
   },
@@ -1110,7 +1587,7 @@
     "date": "2027-01-01T10:46:35+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 108,
+    "popularity": 114,
     "section": "developer",
     "importance": 3,
     "relevance": 5,
@@ -1129,7 +1606,7 @@
         "date": "2027-01-01T10:46:35+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 108
+        "popularity": 114
       }
     ]
   },
@@ -1141,7 +1618,7 @@
     "date": "2027-01-01T09:35:36+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 205,
+    "popularity": 234,
     "section": "other",
     "importance": 2,
     "relevance": 3,
@@ -1160,7 +1637,7 @@
         "date": "2027-01-01T09:35:36+00:00",
         "date_kind": "listed",
         "summary": "",
-        "popularity": 205
+        "popularity": 234
       }
     ]
   },
@@ -1265,7 +1742,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 1,
+    "popularity": 36,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1308,7 +1785,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents can reconstruct an indoor scene as an executable program, in which every object, material and light remains editable. However, open-weight vision-language models (VLMs) still trail closed models in geometric accuracy. Coding every object from scratch makes the task harder, because rigid free-form objects are difficult to express in code and take many render-and-compare edits to approximate. We argue that such objects should be generated by a dedicated 3D model, so that the VLM can focus on the room structure, objects with moving parts, materials and lighting. Based on this…",
-        "popularity": 1
+        "popularity": 36
       }
     ]
   },
@@ -1437,7 +1914,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 20,
+    "popularity": 22,
     "section": "ai",
     "importance": 4,
     "relevance": 7,
@@ -1480,7 +1957,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "A failed trial reveals where a vision-language-action (VLA) policy struggles but offers no example of a better action. We introduce RoboITT, a post-training method that replays a failed trial at two points. A proactive takeover teaches prevention before the first visible error. A reactive takeover teaches recovery at error onset. We reset and replay to the selected state. In simulation, the frozen policy or a program supplies new actions. On hardware, the policy or a human takes over. We mask replayed actions and local defects, train on the remaining segments alongside demonstrations and…",
-        "popularity": 20
+        "popularity": 22
       }
     ]
   },
@@ -1492,7 +1969,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 5,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1511,7 +1988,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Recent advances in diffusion large language models (dLLMs) enable efficient block-based generation in single-domain settings, where blocks have fixed sizes and tokens within each block are denoised jointly. However, directly extending fixed-size block decoding to multi-domain scenarios is challenging because different domains naturally favour different block size strategies and no single size performs best across all domains. Recent adaptive block-size methods attempt to address this by adding heuristic rules that extend block boundaries to certain predefined tokens or newline characters.…",
-        "popularity": 3
+        "popularity": 5
       }
     ]
   },
@@ -1616,7 +2093,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 0,
+    "popularity": 1,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -1635,7 +2112,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "When a fact changes within a text, a language model should give the latest value, but it often gives an old one. The more often the fact has changed, the worse this proactive interference becomes, and prompting barely helps. Human memory has a remedy: retrieving one memory suppresses the competing memories that it brings up. We turn this principle into retrieval-induced inhibition (RII), a change to the attention of a trained model that needs no further training and no labels. Some attention heads look back at what followed the current words when they last appeared. While the model reads, RII…",
-        "popularity": 0
+        "popularity": 1
       }
     ]
   },
@@ -1647,7 +2124,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 23,
+    "popularity": 28,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -1666,7 +2143,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Ablation studies test which components of a method are responsible for its results. Designing one requires two decisions: what to test, and how to test it with a controlled comparison that changes only the target factor. We formulate these decisions as two tasks, Ablation Objective Identification and Ablation Experiment Synthesis, and present ABForge, a post-training framework for both. ABForge reconstructs complete ablation specifications from papers, recovering the baselines and protocols that ablation sections leave out, and synthesizes reasoning traces with an audit loop: a generator that…",
-        "popularity": 23
+        "popularity": 28
       }
     ]
   },
@@ -1678,7 +2155,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 31,
+    "popularity": 47,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -1697,7 +2174,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a new optimization paradigm that adapts the interconnected ecosystem of human-oriented environments to the distinct capabilities and constraints of AI agents. As an initial step toward realizing this paradigm in existing human-oriented environments, we introduce MetaEnv, an experience-guided framework that uses shared…",
-        "popularity": 31
+        "popularity": 47
       }
     ]
   }

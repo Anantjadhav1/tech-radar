@@ -681,9 +681,30 @@
     "importance": 4,
     "relevance": 4,
     "score": 4.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "Federal Aviation Administration secures warrant for a stake in Air Space Intelligence",
+      "what_happened": "The Federal Aviation Administration secured a warrant for up to 10% of Air Space Intelligence, a company that makes air traffic management software. The deal cost nothing up front, and the agency is not required to use the warrant.",
+      "why_it_matters": "The agreement lets taxpayers share in the future value created by the technology company. It is part of a growing number of government positions in privately held companies.",
+      "how_it_works": "",
+      "real_use": "Air Space Intelligence software helps manage air traffic and anticipate problems to reduce delays.",
+      "industry_impact": "Investors hold mixed views on whether the government should take equity stakes in private startups.",
+      "for_you": "",
+      "organisation": "Air Space Intelligence",
+      "event_date": "2026-12-31",
+      "terms": [
+        {
+          "term": "Warrant",
+          "meaning": "A financial instrument that gives the holder the right to buy stock in a company at a set price within a certain time."
+        },
+        {
+          "term": "Series C",
+          "meaning": "A later stage of venture capital financing for a company that has already shown steady growth."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -707,7 +728,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 3,
+    "popularity": 4,
     "section": "ai",
     "importance": 3,
     "relevance": 4,
@@ -726,7 +747,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Dataset Distillation (DD) condenses large datasets into compact synthetic ones, promising comparable performance at a fraction of the training cost. This would make hyperparameter optimization and neural architecture search feasible even for increasingly large foundation models. Recent DD methods report impressive accuracy, but does dataset distillation truly deliver on its promises? We argue that accuracy alone is insufficient. Equally crucial is consistency, the extent to which distilled data rank hyperparameters or architectures as the full dataset does. To study this, we introduce the…",
-        "popularity": 3
+        "popularity": 4
       }
     ]
   },
@@ -862,7 +883,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 34,
+    "popularity": 38,
     "section": "ai",
     "importance": 4,
     "relevance": 5,
@@ -881,7 +902,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "We aim to unlock the full potential of world-action models (WAMs) in transferring their rich video knowledge of physical interactions and language grounding to robotic actions, particularly for generalization to unseen tasks. Our approach builds on two insights: (1) adapting WAMs to imagine successful video futures can also improve their action predictions, and (2) the correctness of imagined videos is easier to assess than that of actions, as it can be directly evaluated through multimodal understanding without physical execution. Building on these insights, we present DreamOne, a test-time…",
-        "popularity": 34
+        "popularity": 38
       }
     ]
   },
@@ -955,7 +976,7 @@
     "date": "2027-01-01T00:00:00+00:00",
     "date_kind": "listed",
     "support": "single",
-    "popularity": 22,
+    "popularity": 25,
     "section": "ai",
     "importance": 4,
     "relevance": 6,
@@ -974,7 +995,7 @@
         "date": "2027-01-01T00:00:00+00:00",
         "date_kind": "listed",
         "summary": "Coding agents have recently achieved substantial progress in fixing bugs and implementing features within existing repositories, yet building complete real-world applications from scratch remains an open challenge. Existing software-development benchmarks assess only partial aspects of this capability through requirement-driven generation and screenshot-based interface cloning. Their evaluations emphasize visual similarity, selected functional checks, or model-based judgments, leaving room for shortcut solutions that pass evaluation. To address these limitations, we introduce webProgramBench,…",
-        "popularity": 22
+        "popularity": 25
       }
     ]
   },
@@ -1312,9 +1333,30 @@
     "importance": 5,
     "relevance": 5,
     "score": 5.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "OpenAI agents use tensor geometry to crack the Riemann hypothesis",
+      "what_happened": "OpenAI used AI agents to find breakthroughs in math and computer science. The agents used a method called tensor geometry to crack the Riemann hypothesis. Top mathematicians say the new approach looks very strange and they do not fully understand it yet.",
+      "why_it_matters": "This shows that AI models are starting to build real theories and solve major unsolved problems. It highlights how fast AI capabilities are moving in technical fields.",
+      "how_it_works": "The AI agents use a technique called tensor geometry, which grew out of work on logic circuits inside computer chips. The system applies this mathematical approach across different domains like algebra and number theory to find proofs. These models remix older concepts in new ways to generate novel solutions.",
+      "real_use": "This can be used to solve complex problems in mathematics and computer science that humans find difficult to tackle.",
+      "industry_impact": "This event shows that AI systems are becoming capable of generating complex mathematical proofs that surprise human experts.",
+      "for_you": "As a computer engineering student, you can study how AI models are applied to logic circuits and advanced mathematics to understand future research directions.",
+      "organisation": "OpenAI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Riemann hypothesis",
+          "meaning": "A famous unsolved problem in mathematics involving prime numbers and zeros of the Riemann zeta function."
+        },
+        {
+          "term": "Tensor geometry",
+          "meaning": "A mathematical approach involving multi-dimensional arrays used by AI agents to find breakthroughs."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
@@ -2425,9 +2467,30 @@
     "importance": 4,
     "relevance": 4,
     "score": 4.0,
-    "explanation": {},
-    "basis": "",
-    "checked_by": "",
+    "explanation": {
+      "headline": "A developer looks back at the complex design of 3-D Secure",
+      "what_happened": "A software developer wrote about past work on 3-D Secure integration. The post discusses how the online payment protocol shifted financial liability and created confusing checkout flows.",
+      "why_it_matters": "Poorly designed security protocols create bad user experiences and shift the blame onto customers when things go wrong.",
+      "how_it_works": "3-D Secure is a protocol used for online card payments that requires extra verification like a password. It connects three domains: the merchant bank, the card issuer, and an interoperability domain. Different entities used various pop-ups, redirects, and backend response codes which made integration messy.",
+      "real_use": "It is used in online credit and debit card payments to authenticate users before completing a transaction.",
+      "industry_impact": "Design by committee often leads to inconsistent security flows that confuse both developers and users.",
+      "for_you": "You can study this system as an example of how complex multi-party enterprise integrations and protocols are built in the real world.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "3-D Secure",
+          "meaning": "A protocol that adds an extra verification step for online credit and debit card payments."
+        },
+        {
+          "term": "Chargeback",
+          "meaning": "A demand by a credit card provider for a merchant to make good on the loss on a disputed transaction."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
     "corrections": 0,
     "articles": [
       {
