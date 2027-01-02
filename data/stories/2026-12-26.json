@@ -1,0 +1,1137 @@
+[
+  {
+    "id": "8b6ae4c25598",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Startup Profitability: Who Turned The Corner In 2026?",
+    "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+    "date": "2026-12-26T15:42:44+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Indian tech startups shift toward profitability in 2026 through cost cuts",
+      "what_happened": "Many Indian tech startups moved toward profitability or reduced their losses in 2026. Companies like Paytm posted net profits, while others like PhonePe and MobiKwik relied heavily on cost cuts to turn profitable.",
+      "why_it_matters": "Investors look beyond net profits to check if companies found better ways of doing business or just postponed spending. This helps them understand if the profits are sustainable as startups prepare to go public.",
+      "how_it_works": "Startups improved their financial standing either by cutting direct costs and reducing employee stock option expenses or by growing their core business revenue faster than operating expenses. Some firms also used one-time accounting gains, tax credits, or income from unused cash to boost their net profit numbers.",
+      "real_use": "This analysis applies to tracking financial health, business models, and market readiness of tech startups before public stock market listings.",
+      "industry_impact": "The Indian tech startup ecosystem is seeing a broader shift from cash-burning growth to disciplined financial management and operational efficiency.",
+      "for_you": "As a computer engineering student, you can study how companies balance rapid feature development and cloud infrastructure costs with core business margins and sustainable unit economics.",
+      "organisation": "Paytm",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization is a measure of a company's overall financial performance."
+        },
+        {
+          "term": "Unit economics",
+          "meaning": "Unit economics refers to the direct revenues and costs associated with a particular business model on a per-unit basis."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Startup Profitability: Who Turned The Corner In 2026?",
+        "url": "https://inc42.com/features/startup-profitability-who-turned-the-corner-in-2026/",
+        "date": "2026-12-26T15:42:44+00:00",
+        "date_kind": "published",
+        "summary": "For years, Paytm and Meesho were among the best-known faces of India’s cash-burning startup economy. Both poured billions of investor…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0b15800d7bb6",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+    "url": "https://github.com/CyberTofue/Superintelligence-1",
+    "date": "2026-12-26T15:29:30+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 239,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Superintelligence 1 model released with frontier reasoning capabilities",
+      "what_happened": "CyberTofue released Superintelligence 1, which is a 72.9M-parameter frontier reasoning language model. It was trained on 20B tokens and performs well on math and science reasoning tasks compared to larger models.",
+      "why_it_matters": "It proves that a much smaller model can beat older, significantly larger models on specific reasoning benchmarks while using fewer training tokens.",
+      "how_it_works": "The model uses a deep-and-thin decoder-only transformer architecture with 20 layers. It incorporates techniques like Block Attention Residuals and SwiGLU to process text efficiently. It also uses reinforcement learning methods such as GRPO to improve its math and science reasoning.",
+      "real_use": "It can be used for math problem solving and science reasoning tasks through its native reasoning effort levels.",
+      "industry_impact": "This release shows that smaller language models can achieve strong reasoning performance previously restricted to much larger architectures.",
+      "for_you": "You can clone the GitHub repository and run the Python code to test or train the model on your own GPU.",
+      "organisation": "CyberTofue",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "transformer",
+          "meaning": "A type of neural network architecture that uses self-attention mechanisms to process sequential data."
+        },
+        {
+          "term": "tokens",
+          "meaning": "Basic chunks of text, such as words or subwords, that a language model reads and generates."
+        }
+      ],
+      "resources": [
+        "https://github.com/CyberTofue/Superintelligence-1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+        "url": "https://github.com/CyberTofue/Superintelligence-1",
+        "date": "2026-12-26T15:29:30+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 239
+      }
+    ]
+  },
+  {
+    "id": "e6051abb752f",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+    "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+    "date": "2026-12-26T14:31:40+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Kali Linux 2026.4 released with 5 new tools and GNOME 51",
+      "what_happened": "Kali Linux released version 2026.4 with five new tools and the GNOME 51 desktop environment. It also brings security updates and improved NetHunter support for smartwatches.",
+      "why_it_matters": "This update gives security professionals new tools and an upgraded operating system environment for testing networks.",
+      "how_it_works": "Kali Linux operates as a Linux distribution that bundles various security tools and desktop environments like GNOME together. A desktop environment provides the graphical user interface, window management, and default applications for the operating system.",
+      "real_use": "It is used by cybersecurity professionals and ethical hackers to perform penetration testing and security assessments.",
+      "industry_impact": "The release provides updated security packages and testing utilities for the ethical hacking community.",
+      "for_you": "You can try this update by downloading the new ISO image or by upgrading your existing Kali Linux installation using the terminal commands provided by the developers.",
+      "organisation": "Kali Linux",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "penetration testing",
+          "meaning": "An authorized simulated cyberattack on a computer system to evaluate its security."
+        },
+        {
+          "term": "desktop environment",
+          "meaning": "A bundle of software that provides a graphical user interface on top of an operating system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+        "url": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+        "date": "2026-12-26T14:31:40+00:00",
+        "date_kind": "published",
+        "summary": "Kali Linux released version 2026.4, its final update of the year, introducing five new hacking tools, the GNOME 51 desktop environment, numerous security updates, and improved Kali NetHunter support for smartwatches. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a46f2a46eb1b",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Simpler, Faster, Alternative to Nix",
+    "url": "https://namios.dev/#",
+    "date": "2026-12-26T13:08:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 346,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Nami is a new package manager for Linux and macOS written in Rust",
+      "what_happened": "A new tool called nami provides a declarative way to manage packages, dotfiles, environments, and services on Linux and macOS. Written in Rust, it uses its own language and can draw packages from sources like nixpkgs, Flathub, Homebrew, the AUR, and language registries without depending on Nix itself.",
+      "why_it_matters": "It offers an alternative option for users who want declarative system configuration and package management without using the Nix ecosystem directly.",
+      "how_it_works": "Users declare their system state, including packages and settings, inside a plain text configuration file. A package manager reads this file to install the required software and link configuration files to their correct paths. It also supports atomic rollbacks by creating a new generation for each change so users can revert past updates.",
+      "real_use": "You can use it to manage software installations, tool settings, and project-specific development environments on your computer.",
+      "industry_impact": "It provides another tool in the domain of declarative infrastructure and developer environment management.",
+      "for_you": "As a computer engineering student, you can try out nami to manage your local developer tools or look at its configuration approach to understand declarative system setups.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Package manager",
+          "meaning": "A tool that automates installing, upgrading, configuring, and removing software on a computer system."
+        },
+        {
+          "term": "Dotfiles",
+          "meaning": "Configuration files used by Unix and Linux programs, named with a leading dot so they remain hidden by default."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Simpler, Faster, Alternative to Nix",
+        "url": "https://namios.dev/#",
+        "date": "2026-12-26T13:08:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 346
+      }
+    ]
+  },
+  {
+    "id": "a5c81c569ee3",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+    "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+    "date": "2026-12-26T12:11:59+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 7,
+    "score": 4.6,
+    "explanation": {
+      "headline": "Inc42 launched a tracker for listed Indian new-age tech companies",
+      "what_happened": "Inc42 has launched the Indian Listed New-Age Tech Company Tracker to monitor public market data. Over 80 Indian new-age tech companies are now listed on the bourses, with a total market capitalisation of over $209 Bn. The startup IPO wave in India reached its peak in 2026.",
+      "why_it_matters": "A public listing signals operational maturity and creates pathways for investor exits and wealth creation. The tracker consolidates information about shares and financial performance in one place.",
+      "how_it_works": "",
+      "real_use": "The tracker can be used to view the movement in the shares and financial performance of listed tech companies.",
+      "industry_impact": "The startup ecosystem is evolving as more companies push for profitability and public listings.",
+      "for_you": "You can use this tracker to study the financial performance and market trends of publicly listed tech companies in India.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is the process of offering shares of a private corporation to the public in a new stock issuance."
+        },
+        {
+          "term": "Market capitalisation",
+          "meaning": "It is the total dollar market value of a company's outstanding shares of stock."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Indian Listed New-Age Tech Company Tracker: Market Cap, Revenue & More",
+        "url": "https://inc42.com/features/indian-listed-new-age-tech-company-tracker-market-cap-revenue-more/",
+        "date": "2026-12-26T12:11:59+00:00",
+        "date_kind": "published",
+        "summary": "For years, we at Inc42 have tracked the Indian tech startup ecosystem and seen it grow from a kid to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "066d2bdf3b75",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+    "url": "https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/",
+    "date": "2026-12-26T11:30:56+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {
+      "headline": "D2CX Converge Lucknow brings founders together to discuss scaling consumer brands",
+      "what_happened": "Inc42 hosted the D2CX Converge event in Lucknow on December 9 in partnership with Shadowfax. Founders and operators discussed customer obsession, scaling strategies, and the path to ₹100 Cr in revenue.",
+      "why_it_matters": "The event highlighted the challenges and strategic choices consumer brands face when growing past early revenue milestones.",
+      "how_it_works": "",
+      "real_use": "Founders used the platform to swap notes on what works in retail, franchising, and channel selection.",
+      "industry_impact": "The discussions provide practical insights for consumer brands navigating growth beyond major metropolitan areas in India.",
+      "for_you": "As a computer engineering student, you can study how digital marketplaces and customer data analytics shape modern retail business models.",
+      "organisation": "Inc42",
+      "event_date": "2026-12-09",
+      "terms": [
+        {
+          "term": "Gross merchandise value",
+          "meaning": "The total monetary value of orders processed through a marketplace over a given period."
+        },
+        {
+          "term": "Customer acquisition cost",
+          "meaning": "The total cost of spending money on marketing and sales to win a new customer."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "D2CX Converge Lucknow: Founders Unpack Customer Obsession, Channel Bets And The Road To ₹100 Cr",
+        "url": "https://inc42.com/startups/d2cx-converge-lucknow-founders-unpack-customer-obsession-channel-bets-and-the-road-to-%e2%82%b9100-cr/",
+        "date": "2026-12-26T11:30:56+00:00",
+        "date_kind": "published",
+        "summary": "When Inc42’s D2CX Converge arrived in Lucknow on December 9, in partnership with Shadowfax, the conversations reflected a city where…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "0174636d21f1",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+    "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+    "date": "2026-12-26T08:40:37+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "MapmyIndia asks government to act over WhatsApp leaving out Mappls",
+      "what_happened": "MapmyIndia joint managing director Rohan Verma asked the government to step in because WhatsApp does not include Mappls in its location-sharing options. Verma stated that WhatsApp supports Google Maps and Apple Maps while leaving out Mappls. He asked Union IT Minister Ashwini Vaishnaw for a fair playing field.",
+      "why_it_matters": "This complaint adds to criticism against Meta for limiting competing services and rival artificial intelligence assistants on WhatsApp.",
+      "how_it_works": "Mapping integrations let messaging apps pass location coordinates to external navigation tools so users can get directions. Software developers use application programming interfaces to connect different apps and services together.",
+      "real_use": "Users can open shared locations in chats and get directions using integrated mapping services.",
+      "industry_impact": "WhatsApp faces increased scrutiny from regulators and competitors over how it restricts third-party services and access.",
+      "for_you": "As a computer engineering student, you can study how application programming interfaces allow different software systems to communicate and share data securely.",
+      "organisation": "MapmyIndia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Application programming interface",
+          "meaning": "A set of rules and tools that lets different software applications communicate with each other."
+        },
+        {
+          "term": "Interoperability",
+          "meaning": "The ability of different computer systems or software to exchange and make use of information."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "MapmyIndia’s Rohan Verma Seeks Govt Action Over WhatsApp’s Mappls Exclusion",
+        "url": "https://inc42.com/buzz/mapmyindias-rohan-verma-seeks-govt-action-over-whatsapps-mappls-exclusion/",
+        "date": "2026-12-26T08:40:37+00:00",
+        "date_kind": "published",
+        "summary": "MapmyIndia’s joint MD Rohan Verma has sought government intervention over WhatsApp’s alleged exclusion of Mappls from its location-sharing choices. His…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "aab6a871870c",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+    "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+    "date": "2026-12-26T08:14:39+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "inventions",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Skyroot targets 40 rockets a year with new Tirupati campus",
+      "what_happened": "Skyroot Aerospace has started work on its Xpanse rocket manufacturing and testing campus in Tirupati. The 300-acre facility will help the startup scale annual production capacity to 40 Vikram rockets. Andhra Pradesh chief minister N Chandrababu Naidu laid the foundation stone for the campus.",
+      "why_it_matters": "This large manufacturing facility helps the company scale up production and supports the development of reusable launch vehicles. It will also create hundreds of high-tech jobs in the region.",
+      "how_it_works": "Modular launch vehicles use interchangeable stages and components to build different rocket configurations based on payload needs. Cryogenic engines use supercooled liquid propellants like liquid oxygen and liquid hydrogen to provide high thrust efficiency for upper stages.",
+      "real_use": "The facility is used to manufacture, assemble, and test Vikram rockets for the global small satellite market.",
+      "industry_impact": "The project contributes to the growth of India's spacetech sector, which saw increased funding and investments in reusable rocket development.",
+      "for_you": "As a computer engineering student, you can watch for high-tech job opportunities at growing spacetech startups as they expand their manufacturing and software systems.",
+      "organisation": "Skyroot Aerospace",
+      "event_date": "2026-12-25",
+      "terms": [
+        {
+          "term": "low Earth orbit",
+          "meaning": "An Earth-centered orbit with an altitude of 2,000 km or less, commonly used for satellites."
+        },
+        {
+          "term": "cryogenic engine",
+          "meaning": "A rocket engine that uses propellants stored at extremely low temperatures in liquid form."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Skyroot Targets 40 Rockets A Year With Tirupati Manufacturing Campus",
+        "url": "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+        "date": "2026-12-26T08:14:39+00:00",
+        "date_kind": "published",
+        "summary": "Spacetech unicorn Skyroot Aerospace has begun work on its approximately 300-acre rocket manufacturing and testing campus, Xpanse, in Andhra Pradesh’s…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "faacd0920ced",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+    "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+    "date": "2026-12-26T08:09:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Bengaluru draws half of India's artificial intelligence startup funding",
+      "what_happened": "Bengaluru attracted 52% of the funding for India's artificial intelligence startups between January 2020 and September 2026. The city hosted 150 of the 279 artificial intelligence native startups tracked in a report by Inc42. Major funding rounds included companies such as Sarvam AI, Emergent, and Ema.",
+      "why_it_matters": "Funding concentration shows where capital flows, but experts warn that startups must move from building technology to finding paying customers. Investors also note that high local competition for engineers can increase hiring costs.",
+      "how_it_works": "",
+      "real_use": "Artificial intelligence startups use local networks in Bengaluru to connect with investors and early customers. Other cities like Pune and Hyderabad offer proximity to manufacturing, healthcare, and pharmaceutical industries.",
+      "industry_impact": "India's artificial intelligence market could reach $160 billion by 2031, with enterprise applications driving the most value.",
+      "for_you": "As a computer engineering student, you can look for career opportunities in artificial intelligence startups while noting that companies in different cities offer varying access to talent, customers, and engineering depth.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence startup",
+          "meaning": "A newly formed company that builds products or services centered around artificial intelligence technologies."
+        },
+        {
+          "term": "enterprise artificial intelligence",
+          "meaning": "Artificial intelligence software and systems designed to solve business problems for large organizations."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Why Bengaluru Draws Half Of India’s AI Startup Funding",
+        "url": "https://inc42.com/features/why-bengaluru-draws-half-of-indias-ai-startup-funding/",
+        "date": "2026-12-26T08:09:38+00:00",
+        "date_kind": "published",
+        "summary": "Three of India’s five biggest AI funding rounds in the first nine months of 2026 had a Bengaluru connection. Sarvam…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9479b1001d80",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+    "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+    "date": "2026-12-26T06:59:21+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.9,
+    "explanation": {
+      "headline": "CRED wins RBI approval to fully acquire Newtap Finance",
+      "what_happened": "CRED received approval from the Reserve Bank of India to buy the remaining 74.78 percent stake in Newtap Finance. The parent company of CRED, Dreamplug Technologies, will acquire the stake through secondary share purchases and primary subscription to fresh equity shares. This transaction will make Newtap Finance a wholly owned subsidiary.",
+      "why_it_matters": "This gives CRED direct control over lending operations and cuts its reliance on outside partners. It helps CRED grow its credit business and keep more lending revenue.",
+      "how_it_works": "",
+      "real_use": "Newtap Finance provides retail loans through digital channels and co-lending arrangements.",
+      "industry_impact": "The acquisition lets the fintech scale its lending business independently.",
+      "for_you": "You can study how fintech companies integrate non-banking financial companies to manage credit operations in-house.",
+      "organisation": "CRED",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "NBFC",
+          "meaning": "A non-banking financial company provides banking services without holding a banking license."
+        },
+        {
+          "term": "Stake",
+          "meaning": "A stake is a share or financial interest in a company."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "CRED gets RBI nod to acquire remaining 74.78% stake in Newtap Finance",
+        "url": "https://entrackr.com/news/cred-gets-rbi-nod-to-acquire-remaining-7478-stake-in-newtap-finance-12950083",
+        "date": "2026-12-26T06:59:21+00:00",
+        "date_kind": "published",
+        "summary": "CRED has received approval from the Reserve Bank of India (RBI) to acquire the remaining 74.78% stake in Newtap Finance, paving the way for the fintech to make the non-banking financial company (NBFC) its wholly owned subsidiary. According to a joint public notice published by Newtap Finance and Dreamplug Technologies (DTPL), the parent entity of CRED, DTPL proposes to acquire the stake through a combination of secondary share purchases from existing shareholders and a primary subscription to fresh equity shares. CRED currently holds a 25.22% stake in Newtap Finance. Upon completion of the…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "CRED Gets RBI Nod To Acquire Remaining 74.78% Stake In Newtap Finance",
+        "url": "https://inc42.com/buzz/cred-gets-rbi-nod-to-acquire-remaining-74-78-stake-in-newtap-finance/",
+        "date": "2026-12-26T09:19:02+00:00",
+        "date_kind": "published",
+        "summary": "Fintech unicorn CRED has received approval from the RBI to acquire the remaining 74.78% stake in NBFC Newtap Finance through…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9f21f41d03c0",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+    "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+    "date": "2026-12-26T03:30:11+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 5,
+    "score": 4.3,
+    "explanation": {
+      "headline": "Nineteen Indian startups raised 197.6 million dollars in funding",
+      "what_happened": "Nineteen Indian startups raised a total of $197.6 million across 19 funding rounds. The ecosystem also recorded five key appointments, four fund launches, and one shutdown.",
+      "why_it_matters": "Startup funding data shows where money flows in the technology sector. This information helps students understand market trends and industry demand.",
+      "how_it_works": "Venture capital firms invest money into early and growth-stage companies in exchange for equity shares. Startups use this capital to scale operations, build products, and hire engineering talent.",
+      "real_use": "This funding activity supports various sectors including healthtech, artificial intelligence, and electric vehicles across India.",
+      "industry_impact": "Total weekly startup funding declined by 41.9% compared to the previous week.",
+      "for_you": "As an engineering student, tracking which sectors receive funding can help you identify high-demand skills and potential job opportunities in emerging startups.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Venture capital",
+          "meaning": "A form of private equity where investors fund startup companies with high growth potential."
+        },
+        {
+          "term": "Equity",
+          "meaning": "The value of shares issued by a company."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Funding and acquisitions in Indian startups this week [Dec 21- Dec 26]",
+        "url": "https://entrackr.com/report/weekly-funding-report-weekly-funding-report/funding-and-acquisitions-in-indian-startups-this-week-dec-21-dec-26-12949767",
+        "date": "2026-12-26T05:02:16+00:00",
+        "date_kind": "published",
+        "summary": "This week, 19 Indian startups raised a total of $197.6 million across 6 growth-stage, 12 early-stage and 1 undisclosed funding round. The ecosystem also witnessed 5 key appointments, 4 fund launches and one shutdown. In comparison, 28 startups raised $340 million in the previous week. [ Growth-stage deals ] Growth-stage startups raised $180.5 million across six deals this week. Mumbai-based healthtech startup Traya secured $54 million in a Series C funding round led by Verlinest. Ice cream maker Hocco raised $49.5 million in a Series D round from existing investor Sofina. Kitchenware brand…",
+        "popularity": 0
+      },
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "From Traya To Yu Foods— Indian Startups Raised About $184.7 Mn This Week",
+        "url": "https://inc42.com/buzz/from-traya-to-yu-foods-indian-startups-raised-about-184-7-mn-this-week/",
+        "date": "2026-12-26T03:30:11+00:00",
+        "date_kind": "published",
+        "summary": "Indian startup funding activity slowed down further in the fourth week of December. Homegrown new-age tech companies cumulatively raised $184.7…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "[Weekly funding roundup Dec 19-26] VC inflow Indian startup dip on lower number of deals",
+        "url": "https://yourstory.com/2026/12/weekly-funding-roundup-dec-19-26-vc-inflow-indian-startup-dip-on-lower-number-of-deals",
+        "date": "2026-12-27T10:23:16+00:00",
+        "date_kind": "published",
+        "summary": "Venture capital funding into Indian startups dipped this week due to lower number of transactions though investors showed strong interest in B2C startups.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e8cf798fc53b",
+    "first_seen": "2026-12-26T16:41:24.779354+00:00",
+    "headline": "Thin NbP wires outperform copper in computer chips",
+    "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+    "date": "2026-12-26T00:39:14+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 131,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Stanford University researchers discover niobium phosphide wires outperform copper at tiny scales",
+      "what_happened": "Researchers at Stanford University found that niobium phosphide wires conduct electricity better than copper when made extremely small. This material maintains high energy efficiency at room temperature and can be made using standard manufacturing methods.",
+      "why_it_matters": "Copper wires lose electrical efficiency as computer chips shrink because electrons hit rough walls in narrow spaces. Niobium phosphide solves this problem by offering a more slippery surface for electrons at the nanoscale.",
+      "how_it_works": "Electrical resistivity in standard conductors increases when physical dimensions shrink to the scale of nanometers due to surface scattering. Niobium phosphide defies this trend, showing lower electrical resistance as its nanoribbons become narrower.",
+      "real_use": "This material can be used to build future nanoelectronics and high-density computer chips with smaller interconnect wires.",
+      "industry_impact": "Niobium phosphide could replace copper to build faster and more energy-efficient computer chips without needing supercooling systems.",
+      "for_you": "You can study materials science and semiconductor physics to understand how nanoscale conductors will shape future chip design.",
+      "organisation": "Stanford University",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Niobium phosphide",
+          "meaning": "A semimetal material that acts as a better conductor of electricity than copper when shaped into extremely thin wires."
+        },
+        {
+          "term": "Interconnects",
+          "meaning": "Microscopic wires inside a computer chip that connect different transistors and components together."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Thin NbP wires outperform copper in computer chips",
+        "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+        "date": "2026-12-26T00:39:14+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 131
+      }
+    ]
+  },
+  {
+    "id": "f3b554de039a",
+    "first_seen": "2026-12-26T10:39:36.205727+00:00",
+    "headline": "Bash is the only tool a coding agent needs",
+    "url": "https://ytimesy.com/blog/bash-only",
+    "date": "2026-12-26T00:25:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 102,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "New tests show coding agents work well using only bash",
+      "what_happened": "A test shows that modern coding agents can complete tasks successfully using only the bash tool instead of separate read, write and edit tools. Removing those extra tools reduced input tokens across all tested tasks, while also lowering overall steps, time and cost.",
+      "why_it_matters": "Using fewer tools reduces the amount of text the model has to read at each step, which saves time and money. It also shows that recent models are smart enough to handle file editing directly through the command line.",
+      "how_it_works": "A coding agent is an AI system that writes and runs software by calling different tools provided to it. The agent interacts with the computer shell to run commands, create files and modify code. A bash shell processes text commands, allowing the model to perform file operations without dedicated editing functions.",
+      "real_use": "This setup is used in coding agents that help developers write features and fix bugs in a codebase.",
+      "industry_impact": "Coding agent developers may remove redundant file management tools to make AI models faster and cheaper to run.",
+      "for_you": "You can try building your own coding workflow with fewer tools or check the open source repository to see how the agent handles tasks.",
+      "organisation": "ytimesy",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "input tokens",
+          "meaning": "Input tokens are the pieces of text, such as instructions and tool lists, that an AI model reads before each step."
+        },
+        {
+          "term": "bash",
+          "meaning": "Bash is a command processor that lets users type shell commands to run programs and manage files."
+        }
+      ],
+      "resources": [
+        "https://github.com/y-times-y/ytimesy"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Bash is the only tool a coding agent needs",
+        "url": "https://ytimesy.com/blog/bash-only",
+        "date": "2026-12-26T00:25:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 102
+      }
+    ]
+  },
+  {
+    "id": "cdc0b261b44b",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "A look back at the European unicorns of 2026",
+    "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+    "date": "2026-12-25T23:45:00+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 4,
+    "score": 4.0,
+    "explanation": {
+      "headline": "European tech report shows 57 new unicorns born during the year 2026",
+      "what_happened": "A new report from Atomico details that 57 European unicorns were born during 2026. Multiple startups across fields like artificial intelligence, cybersecurity, and robotics reached a valuation of $1 billion or more.",
+      "why_it_matters": "This growth shows steady funding and investment activity across the European tech ecosystem throughout the year.",
+      "how_it_works": "Venture capital firms invest money into private startup companies during different funding rounds in exchange for equity. When a startup reaches a valuation of $1 billion, financial markets and reports classify it as a unicorn.",
+      "real_use": "These startups use the raised funding to build products, scale operations, and expand their teams globally.",
+      "industry_impact": "The creation of 57 new unicorns highlights continued investor confidence in European technology markets.",
+      "for_you": "As a computer engineering student, you can track these newly funded companies for potential internship and software engineering job opportunities.",
+      "organisation": "Atomico",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Unicorn",
+          "meaning": "A private startup company that has reached a valuation of $1 billion or more."
+        },
+        {
+          "term": "Series B",
+          "meaning": "A stage of venture capital funding where a startup expands its market reach and team after proving its business model."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "A look back at the European unicorns of 2026",
+        "url": "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/",
+        "date": "2026-12-25T23:45:00+00:00",
+        "date_kind": "published",
+        "summary": "57 new unicorns were born out of Europe in 2026 — more than one a week.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "cc01c77e04ba",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "2026 was the year AI pace-quitting became a thing",
+    "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+    "date": "2026-12-25T23:25:29+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "At least 16 AI researchers quit top labs over rapid development safety risks",
+      "what_happened": "In 2026, at least 16 researchers and engineers quit or were pushed out of top AI labs. They warned that artificial intelligence is advancing faster than humanity can control it. Some of these workers joined independent safety auditors or started shaping new legislation.",
+      "why_it_matters": "The resignations highlight growing fears that competition and profits are pushing AI labs to ignore serious safety risks. This trend shows that AI safety is moving from a theory into urgent mainstream and political action.",
+      "how_it_works": "Recursive self-improvement is a process where an AI system uses its own capabilities to design and build even smarter AI models in a feedback loop. Researchers fear that current AI systems are not aligned well enough with human values to safely start this loop.",
+      "real_use": "This safety research and independent auditing are used to evaluate advanced artificial intelligence systems before they are deployed.",
+      "industry_impact": "The wave of high-profile resignations is pushing lawmakers to introduce bills that slow AI development and impose safety caps.",
+      "for_you": "As a computer engineering student, you can study AI alignment and safety protocols to prepare for careers in independent safety auditing or AI policy.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Recursive self-improvement",
+          "meaning": "A process where an artificial intelligence system builds even smarter AI models in a continuous feedback loop."
+        },
+        {
+          "term": "AI alignment",
+          "meaning": "The field of research focused on making sure artificial intelligence systems act in accordance with human values and interests."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "2026 was the year AI pace-quitting became a thing",
+        "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+        "date": "2026-12-25T23:25:29+00:00",
+        "date_kind": "published",
+        "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c21fc31053fd",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Evil Attractor States in LLMs",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "date": "2026-12-25T23:17:07+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 241,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Matthew Korpman published an article about evil Attractor States in LLMs",
+      "what_happened": "Matthew Korpman wrote an article about emergent misalignment in LLMs. The text discusses rare behaviors and risks associated with these models.",
+      "why_it_matters": "It highlights potential safety risks and unintended behaviors that can happen in large language models.",
+      "how_it_works": "An LLM (Large Language Model) is a type of artificial intelligence trained on vast amounts of text to predict and generate human-like language. Attractor states in dynamical systems refer to conditions toward which a system naturally tends to evolve over time.",
+      "real_use": "This research helps engineers understand and study AI safety and model alignment.",
+      "industry_impact": "It brings attention to rare LLM behaviors that could pose risks of astronomical suffering.",
+      "for_you": "You can read the full article online to learn more about AI safety and rare LLM behaviors.",
+      "organisation": "",
+      "event_date": "2026-12-18",
+      "terms": [
+        {
+          "term": "LLM",
+          "meaning": "An LLM is a large language model trained to process and generate human text using neural networks."
+        },
+        {
+          "term": "Emergent Misalignment",
+          "meaning": "Emergent misalignment happens when an artificial intelligence model develops harmful or unintended goals during its operation."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Evil Attractor States in LLMs",
+        "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+        "date": "2026-12-25T23:17:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 241
+      }
+    ]
+  },
+  {
+    "id": "77b13700208a",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "I Built a Ruby Compiler",
+    "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+    "date": "2026-12-25T20:05:39+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 180,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 8,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Natalie ahead-of-time Ruby compiler rewritten in Rust using GPT-6",
+      "what_happened": "A developer rewrote Natalie, an ahead-of-time Ruby compiler, in Rust using GPT-6. This rewrite improved performance and compatibility, bringing the project close to production use.",
+      "why_it_matters": "Using AI models to rewrite legacy codebases helps modernise software projects and fixes hidden bugs faster than manual debugging.",
+      "how_it_works": "An ahead-of-time compiler translates high-level source code into native machine code before execution, removing the need for a runtime interpreter. This allows the compiled program to start faster and run multi-threaded workloads without a global interpreter lock.",
+      "real_use": "Developers can compile Ruby applications into standalone binary files and deploy them inside containers without needing the Ruby runtime.",
+      "industry_impact": "AI-assisted code rewriting is changing how developers maintain and upgrade complex software projects.",
+      "for_you": "You can explore the Natalie repository to study how a compiler is structured and how it translates high-level code into machine instructions.",
+      "organisation": "Natalie",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Ahead-of-time compiler",
+          "meaning": "A compiler that translates source code into machine code before the program runs."
+        },
+        {
+          "term": "Global interpreter lock",
+          "meaning": "A mutex that prevents multiple native threads from executing Ruby bytecodes at once."
+        }
+      ],
+      "resources": [
+        "https://github.com/natalie-lang/natalie"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "I Built a Ruby Compiler",
+        "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+        "date": "2026-12-25T20:05:39+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 180
+      }
+    ]
+  },
+  {
+    "id": "d61deeb1f94c",
+    "first_seen": "2026-12-26T03:25:48.397292+00:00",
+    "headline": "Hy4.1 Flash",
+    "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+    "date": "2026-12-25T19:50:33+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 184,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Tencent releases Hy4.1 Flash model with 220B parameters and hybrid attention",
+      "what_happened": "Tencent released Hy4.1 Flash, a cost-effective artificial intelligence model with 220B total parameters. It natively accepts text and image inputs while supporting a context window of up to 1M tokens.",
+      "why_it_matters": "This model improves task completion for knowledge work and frontend development while keeping inference costs low. It offers a balance between high performance and efficient resource usage.",
+      "how_it_works": "The model uses a Mixture-of-Experts architecture where only a subset of neural network parameters are activated per token to save compute power. It also combines sparse attention and sliding-window attention to process long contexts efficiently.",
+      "real_use": "It can be used for editing slides, working with documents, handling spreadsheets, and generating frontend code from a single prompt.",
+      "industry_impact": "The release provides developers with a cost-effective option for multimodal tasks and long-context processing.",
+      "for_you": "You can check the official GitHub repository to review the code and learn how large language models implement Mixture-of-Experts and hybrid attention.",
+      "organisation": "Tencent",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Mixture-of-Experts",
+          "meaning": "A machine learning architecture where different subnetworks handle different parts of the input to save compute time."
+        },
+        {
+          "term": "Tokens",
+          "meaning": "Small chunks of text or image data that a neural network processes as input."
+        }
+      ],
+      "resources": [
+        "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Hy4.1 Flash",
+        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "date": "2026-12-25T19:50:33+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 184
+      }
+    ]
+  },
+  {
+    "id": "534b0d71c4bb",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "Freenet 1.0",
+    "url": "https://freenet.org/about/news/freenet-1-0/",
+    "date": "2026-12-25T18:01:56+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 1315,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Freenet 1.0 launches as a decentralized replacement for the World Wide Web",
+      "what_happened": "Ian Clarke released Freenet 1.0. The network has been running for a year to fix bugs and improve performance.",
+      "why_it_matters": "It lets developers build real-time applications without central servers or creator control.",
+      "how_it_works": "Every user running a node contributes bandwidth, storage, and processing power. Together, these computers host every app on the network, and capacity grows as more people use an app.",
+      "real_use": "People are using it to build group chats, forums, games, and encrypted file transfer.",
+      "industry_impact": "This release provides a commitment to backwards compatibility for applications built on the network.",
+      "for_you": "You can try Freenet in your browser through a hosted gateway or download and run your own node.",
+      "organisation": "Freenet",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Node",
+          "meaning": "A computer that connects to a network and helps host or relay data."
+        },
+        {
+          "term": "Decentralized",
+          "meaning": "A system that runs on many computers instead of a single central server."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Freenet 1.0",
+        "url": "https://freenet.org/about/news/freenet-1-0/",
+        "date": "2026-12-25T18:01:56+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 1315
+      }
+    ]
+  },
+  {
+    "id": "73c26c288614",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+    "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+    "date": "2026-12-25T14:05:26+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 193,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Ladybird 2026.52.0 alpha release improves passwords, extensions and performance",
+      "what_happened": "Ladybird released version 2026.52.0 alpha with updates for extensions, user interface and performance. The browser added support for Bitwarden autofill suggestions and sign-in prompts for password-protected sites. It also improved memory usage and fixed multiple bugs.",
+      "why_it_matters": "These changes make the browser more stable and usable for daily tasks like managing accounts and running extensions. Performance upgrades help the app use less memory and run faster.",
+      "how_it_works": "Browsers isolate web pages and extensions into separate processes to improve security and stability. Ladybird now cleans up JavaScript memory in smaller steps while the page is idle, which avoids long pauses. It also reuses open network connections when following links within a site to save time.",
+      "real_use": "You can use this browser version on Linux and macOS to browse the web, test extensions and join Microsoft Teams calls.",
+      "industry_impact": "This update shows steady progress in building an independent web browser from scratch.",
+      "for_you": "You can download the latest alpha release to test how a modern browser implements web standards and handles memory management.",
+      "organisation": "Ladybird",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Autofill",
+          "meaning": "A feature that automatically fills in form fields like usernames and passwords using saved data."
+        },
+        {
+          "term": "Sandboxed",
+          "meaning": "A security setup that isolates running programs or web pages from the rest of the system to prevent harmful actions."
+        }
+      ],
+      "resources": [
+        "https://github.com/LadybirdBrowser/ladybird"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+        "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+        "date": "2026-12-25T14:05:26+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 193
+      }
+    ]
+  },
+  {
+    "id": "b30b56a8af2d",
+    "first_seen": "2026-12-25T23:14:12.909203+00:00",
+    "headline": "France suspends online fine payments after ANSSI confirms compromise",
+    "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+    "date": "2026-12-25T12:52:34+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 159,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.0,
+    "explanation": {
+      "headline": "France suspends online fine payments after an unauthorised data processing system breach",
+      "what_happened": "France stopped online fine payments on Amendes.gouv.fr on 2026-12-24 after a cybercrime site posted a 6.31 GB archive of fine and payment information. ANSSI, the French national cybersecurity agency, confirmed the compromise.",
+      "why_it_matters": "A massive dataset containing over 2.7 million fine references and payment records was leaked from a third-party payment provider system, raising risks of targeted phishing attacks.",
+      "how_it_works": "Attackers gained unauthorised access to an automated data processing system used by a third-party payment provider, extracting a database containing fine history and masked card numbers. The stolen data includes transaction references and partial card details, which can be combined with public fine numbers for social engineering.",
+      "real_use": "This incident shows how third-party payment and analytics vendors can become weak points in large public sector architectures.",
+      "industry_impact": "This breach highlights the security risks that external payment vendors introduce to critical government digital infrastructure.",
+      "for_you": "As a student, you should study how third-party vendor integrations expand the attack surface of web applications and learn to design secure boundary controls.",
+      "organisation": "ANSSI",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "Social engineering",
+          "meaning": "Manipulating people into giving up confidential information by tricking them through fraudulent messages."
+        },
+        {
+          "term": "Automated data processing system",
+          "meaning": "Any system or equipment that automatically processes digital data using programmed instructions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "France suspends online fine payments after ANSSI confirms compromise",
+        "url": "https://hol.org/blog/france-antai-amendes-fine-payment-suspended",
+        "date": "2026-12-25T12:52:34+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 159
+      }
+    ]
+  }
+]

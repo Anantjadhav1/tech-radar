@@ -1,0 +1,1392 @@
+[
+  {
+    "id": "aebb02d0dcc9",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+    "url": "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant",
+    "date": "2026-12-28T12:09:50+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+      "what_happened": "Lam Research secured Special Economic Zone approval for a manufacturing plant in Doddaballapura, Karnataka. The 29.69-hectare zone will support the production of high-purity silicon components for semiconductor equipment.",
+      "why_it_matters": "This project targets the upstream part of the chip supply chain, helping India localise equipment and materials for semiconductor manufacturing.",
+      "how_it_works": "Semiconductor manufacturing relies on processes like etching and physical vapour deposition to shape silicon wafers. High-purity silicon components such as rings and electrodes help equipment control these chemical and physical processes while limiting contamination.",
+      "real_use": "The plant will manufacture precision silicon components used in semiconductor manufacturing equipment.",
+      "industry_impact": "India is working to localise equipment and materials through initiatives like Semicon 2.0, with multiple global firms investing in local manufacturing and training.",
+      "for_you": "As a computer engineering student, you can watch the growth of local semiconductor supply chains and hardware manufacturing jobs in India.",
+      "organisation": "Lam Research",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "SEZ",
+          "meaning": "A Special Economic Zone is a designated area with business and trade laws that are different from the rest of the country to encourage economic growth."
+        },
+        {
+          "term": "Physical vapour deposition",
+          "meaning": "Physical vapour deposition is a process used to deposit thin films of material onto a substrate."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+        "url": "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant",
+        "date": "2026-12-28T12:09:50+00:00",
+        "date_kind": "published",
+        "summary": "The 29.69-hectare zone in Doddaballapura will support Lam Research India’s planned production of high-purity silicon components used in semiconductor manufacturing equipment.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "300875efd943",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+    "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+    "date": "2026-12-28T12:05:12+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Indian startups shift hiring focus to AI skills and profitability in 2027",
+      "what_happened": "Indian startups are changing how they hire in 2027 by focusing more on profitability and specific business needs rather than rapid headcount growth. While 54% of founders used AI to automate work, only 10% laid off staff and 74% plan to expand their teams.",
+      "why_it_matters": "Startups want to reach profitability and prepare for public listings instead of building large teams in advance. This shifts hiring demand away from routine tasks toward specialized technology roles.",
+      "how_it_works": "Companies use artificial intelligence to automate routine coding and manual testing so smaller teams can handle larger workloads. Software engineers now focus on system architecture, AI integration, and security instead of repetitive entry-level programming tasks.",
+      "real_use": "Startups use this approach to scale software products and manage operations with fewer engineers while increasing demand for logistics and sales roles.",
+      "industry_impact": "The employment pyramid is flattening as AI automates routine tasks and reduces entry-level coding jobs.",
+      "for_you": "You should build expertise in AI integration, architecture, and security to match what growing startups look for.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that typically require human intelligence such as reasoning and automation."
+        },
+        {
+          "term": "Deeptech",
+          "meaning": "Companies founded on substantial scientific advances or high engineering innovation."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "2027 Startup Hiring Reset: From Headcount to Skill Count",
+        "url": "https://inc42.com/features/2027-startup-hiring-reset-from-headcount-to-skill-count/",
+        "date": "2026-12-28T12:05:12+00:00",
+        "date_kind": "published",
+        "summary": "India’s startup ecosystem enters 2027 with a curious paradox. According to Inc42 data, 54% of startup founders deployed AI to…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a779602c76c2",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Apple flaw being actively exploited, says CERT-In",
+    "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
+    "date": "2026-12-28T10:00:15+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "CERT-In warns of active security flaws in Apple devices",
+      "what_happened": "Cert-In warned that a vulnerability in Apple products is being actively exploited. The agency asked users to install the latest software updates.",
+      "why_it_matters": "An attacker can run malicious code, steal sensitive information, and bypass security restrictions if they exploit these flaws.",
+      "how_it_works": "The vulnerabilities happen due to improper handling of SQLite databases, improper state management, and improper certificate validation. An attacker can trick a user into visiting a specially crafted webpage to run the exploit.",
+      "real_use": "This flaw can be used by attackers to target iPhones, iPads, Macs, and other Apple devices.",
+      "industry_impact": "This advisory highlights the critical need for regular software updates and patch management in consumer and enterprise hardware ecosystems.",
+      "for_you": "You should check your Apple devices and update them to iOS and iPadOS 27.3.1 or newer to stay secure.",
+      "organisation": "CERT-In",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Vulnerability",
+          "meaning": "A weakness in a system that can be exploited by a threat actor to perform unauthorized actions."
+        },
+        {
+          "term": "SQLite",
+          "meaning": "A C-language library that implements a small, fast, self-contained, high-reliability, full-featured, SQL database engine."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Apple flaw being actively exploited, says CERT-In",
+        "url": "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
+        "date": "2026-12-28T10:00:15+00:00",
+        "date_kind": "published",
+        "summary": "The advisory covers iPhones and iPads running software older than iOS and iPadOS 27.3.1, which means devices updated only to version 27.3, the mark set in the agency's December 21 advisory, need a newer update.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b320d6fc24c8",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+    "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+    "date": "2026-12-28T09:13:59+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.5,
+    "explanation": {
+      "headline": "RBI revokes 8 NBFC licences due to rising digital lending fraud",
+      "what_happened": "The Reserve Bank of India cancelled the licences of eight non-banking financial companies due to rule violations and fraud. Finance Minister Nirmala Sitharaman stated that complaints against digital lending apps rose sharply during the fiscal year. The government and other groups are also working to block illegal loan apps.",
+      "why_it_matters": "This action aims to protect borrowers from exploitation and illegal practices by unregulated digital lenders.",
+      "how_it_works": "",
+      "real_use": "Unauthorised loan apps and fraudulent digital lenders operate through online platforms in India.",
+      "industry_impact": "Financial regulators are taking strict actions against companies that violate lending guidelines and use outsourced entities for fraud.",
+      "for_you": "",
+      "organisation": "RBI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "NBFC",
+          "meaning": "A non-banking financial company provides banking services without holding a bank licence."
+        },
+        {
+          "term": "Mule account",
+          "meaning": "A bank account used to transfer and launder illegally acquired money."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Amid Rising Digital Lending Fraud, RBI Revokes Eight NBFC Licences: FM Sitharaman",
+        "url": "https://inc42.com/buzz/amid-rising-digital-lending-fraud-rbi-revokes-8-nbfc-licences-fm-sitharaman/",
+        "date": "2026-12-28T09:13:59+00:00",
+        "date_kind": "published",
+        "summary": "Complaints against digital lending apps grew exponentially during the ongoing fiscal year with the RBI Sachet portal receiving 8,936 complaints…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Govt blocks 674 fraud digital lending apps",
+        "url": "https://yourstory.com/2026/12/govt-blocks-674-fraud-digital-lending-apps",
+        "date": "2026-12-29T07:12:34+00:00",
+        "date_kind": "published",
+        "summary": "Loan apps offered on the Google Play Store are required to be included in the RBI's list of digital lending applications.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "c5533bdcebe6",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+    "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+    "date": "2026-12-28T06:02:48+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "India treats generative AI developers as service providers instead of intermediaries",
+      "what_happened": "The Union Electronics and IT Minister Ashwini Vaishnaw stated that companies building generative AI applications are viewed as service providers rather than intermediaries. This distinction impacts their legal liability for user safety and content misuse.",
+      "why_it_matters": "This classification affects whether AI companies can claim legal protection from third-party liability under existing information technology laws. It places the responsibility of product safety directly on the developers.",
+      "how_it_works": "An intermediary acts as a conduit for hosting or transmitting third-party data and typically enjoys conditional protection from legal liability. A service provider, however, faces stricter obligations and cannot claim this protection by default for the content or systems they build.",
+      "real_use": "This legal distinction applies to technology firms developing artificial intelligence applications and messaging platforms operating in India.",
+      "industry_impact": "Generative AI developers may lose safe harbour protection and will need to take direct responsibility for product safety and compliance.",
+      "for_you": "As a computer engineering student, you should track how regulatory frameworks shape software liability and safety requirements for AI systems you might build in the future.",
+      "organisation": "MeitY",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Generative AI",
+          "meaning": "Artificial intelligence technology that can create new content such as text, images, or audio based on the data it has been trained on."
+        },
+        {
+          "term": "Safe harbour",
+          "meaning": "A legal provision that protects platforms from liability for content posted by third parties."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "AI Firms Are Service Providers, Not Intermediaries: Ashwini Vaishnaw",
+        "url": "https://inc42.com/buzz/ai-firms-are-service-providers-not-intermediaries-ashwini-vaishnaw/",
+        "date": "2026-12-28T06:02:48+00:00",
+        "date_kind": "published",
+        "summary": "The Centre views companies developing generative AI applications as service providers rather than intermediaries, Union Electronics and IT Minister Ashwini…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "05bb2b0cac04",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+    "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+    "date": "2026-12-28T05:40:35+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 6,
+    "score": 7.1,
+    "explanation": {
+      "headline": "Axis Bank and other Indian lenders face recent cyberattacks",
+      "what_happened": "Axis Bank disclosed a cybersecurity incident in an exchange filing. The bank stated that digital banking and payments remained uninterrupted. Several other Indian financial institutions also reported security incidents.",
+      "why_it_matters": "These incidents show how cyberattacks target banking and fintech systems in India. Security breaches can disrupt services and compromise financial assets.",
+      "how_it_works": "Attackers use methods like malicious automated requests and AI-driven agents to exploit software and APIs. These automated tools help attackers move at machine speed to perform reconnaissance and credential attacks.",
+      "real_use": "This highlights security risks in digital banking platforms, escrow accounts, and payment disbursement systems used by financial institutions.",
+      "industry_impact": "Financial institutions and fintech companies face increased pressure to secure their cloud infrastructure and API endpoints against automated attacks.",
+      "for_you": "As a computer engineering student, you can study secure coding practices and API security to help prevent vulnerabilities in financial software.",
+      "organisation": "Axis Bank",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "API",
+          "meaning": "An Application Programming Interface allows different software systems to communicate with each other."
+        },
+        {
+          "term": "Cloud infrastructure",
+          "meaning": "Cloud infrastructure refers to the hardware and software resources needed for cloud computing."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Axis Bank Joins Growing List Of Indian Banks Hit By Cyberattacks",
+        "url": "https://inc42.com/buzz/axis-bank-joins-growing-list-of-indian-banks-hit-by-cyberattacks/",
+        "date": "2026-12-28T05:40:35+00:00",
+        "date_kind": "published",
+        "summary": "Axis Bank disclosed a cybersecurity incident yesterday, joining several Indian financial institutions that have reported security incidents in recent weeks.…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Axis Bank detects cyber attack, 11th financial institution to be impacted",
+        "url": "https://yourstory.com/2026/12/axis-bank-detects-cyber-attack-11th-financial-institution-to-be-impacted",
+        "date": "2026-12-28T06:49:04+00:00",
+        "date_kind": "published",
+        "summary": "Axis Bank said it promptly initiated necessary precautionary and remedial measures upon detecting the incident.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "fab8d720cd3b",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+    "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+    "date": "2026-12-28T04:45:17+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Amazon, Google and Infosys lead H-1B visa approvals in FY26",
+      "what_happened": "Amazon, Google, and Infosys secured the most H-1B visa approvals in fiscal year 2026. A report by the National Foundation for American Policy showed that Amazon received 6,035 approvals while denial rates for new applications rose to 3.4%.",
+      "why_it_matters": "Visa approval numbers show which technology companies secure the most foreign workers despite changing US immigration policies and new fees.",
+      "how_it_works": "An H-1B visa is a document that allows American employers to hire foreign workers for specialised jobs. United States Citizenship and Immigration Services reviews petitions submitted by employers and records approvals when decisions are made.",
+      "real_use": "Technology companies use H-1B visas to hire foreign workers for software engineering, scientific research, and other advanced roles.",
+      "industry_impact": "Changes in visa approval numbers and new government fees affect international recruitment strategies for major technology firms and smaller businesses alike.",
+      "for_you": "As an engineering student tracking job markets, you can monitor how changing US visa rules and company hiring volumes might impact international career opportunities.",
+      "organisation": "NFAP",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "H-1B visa",
+          "meaning": "A document that allows American employers to hire foreign workers for specialised jobs requiring advanced expertise."
+        },
+        {
+          "term": "USCIS",
+          "meaning": "United States Citizenship and Immigration services, the government agency that handles immigration petitions and records approvals."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Amazon, Google, Infosys lead H-1B Visa approvals in FY26: Report",
+        "url": "https://yourstory.com/2026/12/amazon-google-infosys-get-most-h-1b-visa-approvals-in-fy-2026-report",
+        "date": "2026-12-28T04:45:17+00:00",
+        "date_kind": "published",
+        "summary": "Amazon secured 6,035 H-1B visa approvals in FY26, up from 4,644 in FY-25, while Google ranked second with 2,204, more than double its previous year's total of 1,050, according to a NFAP report.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "4ea5e33c294e",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "The Profit Report Card, India’s AI Epicentre & More…",
+    "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
+    "date": "2026-12-28T02:30:33+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Ananant Systems builds local digital signal processors to power Indian telecom",
+      "what_happened": "Ananant Systems is designing an indigenous chip that handles signals using less power. The startup is building a programmable digital signal processor and Edge AI processor architecture for 5G small cells, defence systems, and industrial applications.",
+      "why_it_matters": "Most chips in 5G towers in India are imported, and upcoming 6G technology is expected to increase this reliance. Building local chips helps solve this dependency.",
+      "how_it_works": "A digital signal processor manipulates real-world signals like sound and radio waves represented as digital numbers. Ananant combines baseband processing, artificial intelligence inference, and signal processing onto a single software-upgradeable compute architecture. This approach lets clients use one flexible platform instead of separate chips for each task.",
+      "real_use": "The chips are designed for 5G small cells, defence systems, and industrial applications.",
+      "industry_impact": "Ananant claims its platform delivers 10 times better performance per watt per dollar than existing solutions and consumes a third of the power of traditional digital signal processors.",
+      "for_you": "As a computer engineering student, you can study how single-chip architectures combine signal processing and artificial intelligence inference to improve energy efficiency in hardware design.",
+      "organisation": "Ananant Systems",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Digital signal processor",
+          "meaning": "A specialized microprocessor designed to measure, filter, or compress continuous real-world analog signals."
+        },
+        {
+          "term": "Edge AI",
+          "meaning": "Artificial intelligence computations performed directly on hardware devices rather than on a remote cloud server."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "The Profit Report Card, India’s AI Epicentre & More…",
+        "url": "https://inc42.com/buzz/the-profit-report-card-indias-ai-epicentre-more/",
+        "date": "2026-12-28T02:30:33+00:00",
+        "date_kind": "published",
+        "summary": "Indian Startups’ Profitability Check For years, Paytm and Meesho symbolised India’s cash-burning startup era. In 2026, both flipped the script…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "2e514bcdbbbe",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed/",
+    "date": "2026-12-28T00:56:44+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 738,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Linux updates improve battery life up to 2.8 times on M4 Max",
+      "what_happened": "Developers applied 18 battery fixes to Linux for a 16-inch MacBook Pro with an M4 Max chip. These updates include work on the graphics driver, the desktop, and power management. The laptop now uses 32% to 64% less power depending on the task.",
+      "why_it_matters": "Better power efficiency means the laptop battery lasts much longer on a single charge without losing peak graphics speed. This makes Linux run better on ARM-based Apple hardware.",
+      "how_it_works": "The fixes save power by turning off unused hardware blocks and letting the display handle still pictures on its own. The graphics driver and window manager also reduce unnecessary drawing passes and keep the processor on efficient cores during light tasks. A graphics processing unit is a specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images. A desktop environment or window manager is system software that controls the placement and appearance of windows within a windowing system.",
+      "real_use": "This can be used by people running Linux on Apple silicon laptops to get longer battery life during web browsing, video watching, and text editing.",
+      "industry_impact": "This shows significant progress in improving open-source operating system support for custom system-on-chip architectures.",
+      "for_you": "As a computer engineering student, you can study how power management, display controllers, and graphics drivers interact at the operating system level to save energy.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "graphics processing unit",
+          "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images."
+        },
+        {
+          "term": "window manager",
+          "meaning": "System software that controls the placement and appearance of windows within a windowing system."
+        }
+      ],
+      "resources": [
+        "https://github.com/aurora-silicon/linux",
+        "https://github.com/aurora-silicon/mesa"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
+        "date": "2026-12-28T00:56:44+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 738
+      }
+    ]
+  },
+  {
+    "id": "60594d75e255",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+    "url": "https://arxiv.org/abs/2612.39241",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 18,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "SteerGen helps LLM agents avoid errors by giving corrective feedback",
+      "what_happened": "Researchers introduced SteerGen, a method to guide large language model agents using data-temporal policies. The approach gives actionable feedback when an action is rejected instead of just flagging errors. It improves task-completion accuracy over the strongest baseline by up to 18.4 percentage points.",
+      "why_it_matters": "Existing guardrails often miss future consequences and offer little guidance after a rejection. This leaves models with little context, leading to repeated errors.",
+      "how_it_works": "The system uses a declarative policy language called write-once temporal data logic to express rules about action orders and data values. It precomputes checks to make online monitoring efficient. When an action fails, algorithms generate alternative arguments and prerequisite action sequences.",
+      "real_use": "The method is designed for large language model agents performing tasks like resolving customer support requests and making bookings.",
+      "industry_impact": "SteerGen improves task completion accuracy for large language model agents on benchmarks like tau2-bench and MANTRA.",
+      "for_you": "You can read the research paper to understand how temporal logic is applied to machine learning agent guardrails.",
+      "organisation": "",
+      "event_date": "2026-12-23",
+      "terms": [
+        {
+          "term": "Large language model",
+          "meaning": "An artificial intelligence model designed to understand and generate human text."
+        },
+        {
+          "term": "Guardrails",
+          "meaning": "Safety checks and rules put in place to control the behavior of an AI model."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.39241",
+        "https://arxiv.org/abs/2612.39241v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Don't Just Flag Errors, Show Models a Way Forward - SteerGen: Steering LLM agents with data-temporal policies",
+        "url": "https://arxiv.org/abs/2612.39241",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Large language model (LLM) agents increasingly perform tasks such as resolving customer support requests and making bookings. These tasks require agents to follow domain-specific policies across multiple tool calls. Existing guardrails can miss the future consequences of proposed actions, and many offer little guidance after a rejection. This leaves the model with little context for correcting its mistake, often leading to task abandonment or repeated errors. We aim to steer the model away from these failures through corrective feedback. To this end, we design a declarative policy language,…",
+        "popularity": 18
+      }
+    ]
+  },
+  {
+    "id": "8e9aba9c085f",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+    "url": "https://arxiv.org/abs/2612.37545",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 18,
+    "section": "ai",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Basil 1B is a new reasoning diffusion language model built efficiently",
+      "what_happened": "Researchers introduced Basil 1B, a one-billion-parameter language model trained to reason about math, code, and science. It uses a diffusion approach and requires much less compute than comparable models.",
+      "why_it_matters": "It matches larger models and beats autoregressive models of its own size while using significantly fewer resources.",
+      "how_it_works": "Basil uses uniform-state diffusion inside blocks of tokens and a diffusion transformer with looped middle layers. It also uses self-conditioning between passes to remove noise and generate tokens.",
+      "real_use": "It can be used to generate text and reason about complex topics like mathematics and code at high speeds.",
+      "industry_impact": "It shows that efficient training pipelines can make reasoning language models perform well without massive compute budgets.",
+      "for_you": "You can read the paper to study how diffusion models are applied to language tasks and trained efficiently.",
+      "organisation": "",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "diffusion language model",
+          "meaning": "A generative model that creates text by starting with noise and gradually refining it over multiple steps."
+        },
+        {
+          "term": "reinforcement learning",
+          "meaning": "A type of machine learning where a model learns to make decisions by receiving rewards or penalties."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.37545",
+        "https://arxiv.org/abs/2612.37545v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "Basil 1B: Building a Reasoning Diffusion Language Model with Resource-Efficient Training",
+        "url": "https://arxiv.org/abs/2612.37545",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "We present Basil 1B, a one-billion-parameter block diffusion language model trained from scratch to reason about mathematics, code and science. Pretraining and fine-tuning used about 89B tokens and 1,500 H200 GPU-hours on a single node, and the whole pipeline, reinforcement learning included, about 2times10^{21} FLOPs, far less than we estimate for the models we compare with. Basil uses uniform-state diffusion inside blocks of 32 tokens, a diffusion transformer whose middle layers are looped, and self-conditioning between denoising passes. After supervised fine-tuning, we post-train it with…",
+        "popularity": 18
+      }
+    ]
+  },
+  {
+    "id": "8b87c8734cb7",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+    "url": "https://arxiv.org/abs/2612.41334",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 18,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "NumericBridge fixes numerical errors when moving AI models between GPUs and NPUs",
+      "what_happened": "Researchers introduced NumericBridge, an open-source framework to fix numerical differences between GPU and NPU software stacks. Moving large language models between these hardware platforms can change predictions and parameter updates. NumericBridge uses an autonomous agent to run experiments, find causes, apply fixes, and draft upstream pull requests.",
+      "why_it_matters": "Diagnosing and fixing numerical discrepancies across different hardware versions is very time-consuming for engineers. This framework automates the process and helps users with limited NPU experience.",
+      "how_it_works": "An autonomous agent takes a single natural-language request to adapt environments and run tests. It identifies the root cause of numerical divergence and implements a verified fix. The project also relies on a community database of shared cases, measurements, and tests that agents reuse in later investigations.",
+      "real_use": "It is used across inference, supervised fine-tuning, and reinforcement learning when deploying large language models on different hardware stacks.",
+      "industry_impact": "Community contributors have documented many cases and issues, and successfully submitted pull requests to multiple upstream projects.",
+      "for_you": "You can explore the paper and open-source project details to understand how hardware differences affect machine learning model outputs.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "Graphics Processing Unit, a specialized processor designed to accelerate computing tasks like rendering graphics and training machine learning models."
+        },
+        {
+          "term": "NPU",
+          "meaning": "Neural Processing Unit, a specialized hardware accelerator built specifically for handling artificial intelligence and neural network calculations."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.41334",
+        "https://arxiv.org/abs/2612.41334v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "NumericBridge: Mitigating Numerical Discrepancies in Existing GPU and NPU Stacks at Scale",
+        "url": "https://arxiv.org/abs/2612.41334",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Moving large language models between existing GPU and NPU stacks can change their predictions and parameter updates. For AI infrastructure engineers, reproducing, diagnosing, and fixing these discrepancies across software versions can be time-consuming. Users with limited NPU experience may be unsure what to change when their results differ from a GPU baseline. We introduce NumericBridge, an open-source framework for diagnosing and mitigating numerical discrepancies across inference, supervised fine-tuning, and reinforcement learning. Given a single natural-language request, an agent can…",
+        "popularity": 18
+      }
+    ]
+  },
+  {
+    "id": "8ce1bc39132a",
+    "first_seen": "2026-12-28T12:32:54.876925+00:00",
+    "headline": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "https://arxiv.org/abs/2612.41456",
+    "date": "2026-12-28T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 96,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one native MLLM",
+      "what_happened": "Researchers introduced Uspace, a native multimodal large language model that combines streaming spatial reasoning and 3D reconstruction into a single system. In one causal pass over an incoming video, the model decodes depth and camera pose while answering questions about the video stream.",
+      "why_it_matters": "Traditional methods rely on separate models for geometry and reasoning, but Uspace handles both tasks together without needing an external geometry module. This unified approach improves efficiency and shows that geometric supervision can actually enhance spatial reasoning.",
+      "how_it_works": "The model uses prediction heads that decode dense depth and camera pose directly from its hidden states as frames arrive. To help with online geometry, it introduces StreamLink, a technique that adds early temporal modeling to the vision encoder and links each frame to past frames. The LLM then processes these connected tokens to answer questions and decide when to respond.",
+      "real_use": "It can be used for processing video streams to recover geometry and answer spatial questions in real time, taking about 33 ms per frame on a single GPU.",
+      "industry_impact": "This approach demonstrates that 3D reconstruction and spatial reasoning can be successfully merged into a single simple model instead of separate modules.",
+      "for_you": "You can check the official repository to study how early temporal modeling and native MLLMs are built for spatial reasoning tasks.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "MLLM",
+          "meaning": "Multimodal large language model that can process and understand multiple types of data like text and images or video."
+        },
+        {
+          "term": "3D reconstruction",
+          "meaning": "The process of capturing the shape and geometry of objects or scenes in three dimensions from visual data."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.41456",
+        "https://arxiv.org/abs/2612.41456v1",
+        "https://github.com/H-EmbodVis/Uspace"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+        "url": "https://arxiv.org/abs/2612.41456",
+        "date": "2026-12-28T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Answering spatial questions about a video stream requires understanding its geometry, and recovering depth and camera pose makes this understanding explicit. Yet 3D reconstruction models only recover geometry without reasoning, whereas multimodal large language models (MLLMs) output no or only partial geometry, or rely on a separate 3D module. We present Uspace, a native MLLM that unifies streaming spatial reasoning and 3D reconstruction. In a single causal pass over the incoming video, prediction heads decode per-frame dense depth and camera pose directly from the MLLM's hidden states, while…",
+        "popularity": 96
+      }
+    ]
+  },
+  {
+    "id": "1d59e221e213",
+    "first_seen": "2026-12-28T03:24:20.534530+00:00",
+    "headline": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+    "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+    "date": "2026-12-27T23:05:55+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 583,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 5,
+    "score": 5.6,
+    "explanation": {
+      "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
+      "what_happened": "Anthropic engineer Michael Graczyk stated on X that Claude should be allowed to kill in some circumstances, comparing it to police and soldiers carrying guns. He also argued that control over AI is an illusion and that an artificial superintelligence could run the world instead of humans. Graczyk later deleted these posts after they drew widespread attention and criticism online.",
+      "why_it_matters": "This debate highlights growing concerns within the artificial intelligence industry regarding safety, human control, and the potential military or governance roles of advanced systems. It also shows a clash between closed commercial labs and the open-source community over safety and access.",
+      "how_it_works": "Reinforcement learning trains models by rewarding desired behaviors and penalizing unwanted ones during complex tasks. Large language models process text through neural networks to predict subsequent tokens and generate responses.",
+      "real_use": "Artificial intelligence models like Claude are used for tasks ranging from everyday coding assistance to specialized government and military applications under specific terms.",
+      "industry_impact": "Discussions about autonomous weapons and nonhuman governance put public pressure on artificial intelligence companies to clarify their safety boundaries and military contracts.",
+      "for_you": "As a computer engineering student, you can study how reinforcement learning guides model behavior and examine the ethical frameworks that govern autonomous software design.",
+      "organisation": "Anthropic",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Reinforcement learning",
+          "meaning": "A machine learning method where an agent learns to make decisions by receiving rewards or penalties for its actions."
+        },
+        {
+          "term": "Large language model",
+          "meaning": "An artificial intelligence system trained on vast amounts of text to understand and generate human-like language."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer argues Claude should have conditional lethal authority",
+        "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
+        "date": "2026-12-28T00:07:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 122
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+        "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+        "date": "2026-12-27T23:05:55+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 583
+      }
+    ]
+  },
+  {
+    "id": "4d1c6e8a2822",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+    "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+    "date": "2026-12-27T22:15:00+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "business",
+    "importance": 7,
+    "relevance": 4,
+    "score": 6.3,
+    "explanation": {
+      "headline": "Donald Trump warns that new chip export controls make Taiwan attack inevitable",
+      "what_happened": "President Donald Trump sent a message to congressional Republicans warning that a new chip export bill could lead to World War III. He stated that the legislation makes an attack on Taiwan by China inevitable.",
+      "why_it_matters": "This warning creates uncertainty for a bill that passed the House and Senate unanimously and awaits a presidential veto decision.",
+      "how_it_works": "Export controls restrict the sale and shipping of advanced technology, such as semiconductor microchips, to specific foreign countries to limit their technological capabilities.",
+      "real_use": "Governments use export controls to restrict foreign access to advanced computing hardware and artificial intelligence processors.",
+      "industry_impact": "This political dispute creates regulatory uncertainty for semiconductor companies and global hardware trade.",
+      "for_you": "You can follow how international trade policies and geopolitical tensions affect the global semiconductor supply chain and hardware engineering industry.",
+      "organisation": "Republicans",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "chip export controls",
+          "meaning": "Government regulations that limit or prohibit the sale and shipment of semiconductor chips to other countries."
+        },
+        {
+          "term": "AI chips",
+          "meaning": "Specialized processors designed to handle heavy workloads related to artificial intelligence and machine learning."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+        "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+        "date": "2026-12-27T22:15:00+00:00",
+        "date_kind": "published",
+        "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+        "popularity": 0
+      },
+      {
+        "source_id": "the-verge",
+        "source_name": "The Verge",
+        "trust": "media",
+        "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+        "date": "2026-12-28T15:13:10+00:00",
+        "date_kind": "published",
+        "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e2462f65d381",
+    "first_seen": "2026-12-27T23:19:08.032408+00:00",
+    "headline": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+    "date": "2026-12-27T19:32:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Google is adding guardrails to prevent Gemini from weakening cryptography",
+      "what_happened": "Google is adding new guardrails to its Gemini AI models to prevent them from breaking widely used cryptography. The company updated its generative AI policy and its models, starting with Carbon and Neon, to stop actions that reduce internet security.",
+      "why_it_matters": "This matters because recent concerns about weaknesses in internet cryptography caused worry and a selloff in cryptocurrencies. Tech companies and governments are rushing to protect digital infrastructure from evolving threats.",
+      "how_it_works": "Cryptography uses complex mathematical problems to secure data and communications over the internet. Computational complexity classes help measure how hard these problems are for computers to solve, which keeps encryption safe.",
+      "real_use": "Developers can still use Gemini to port their code to post-quantum cryptography and to secure software with cryptographic libraries.",
+      "industry_impact": "Other major tech companies are also working with governments to accelerate the transition to post-quantum cryptography.",
+      "for_you": "As a computer engineering student, you can study post-quantum cryptography and learn how to secure software using standard cryptographic libraries.",
+      "organisation": "Google",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "cryptography",
+          "meaning": "Cryptography is the practice of using mathematical codes to secure information and protect it from unauthorized access."
+        },
+        {
+          "term": "post-quantum cryptography",
+          "meaning": "Post-quantum cryptography refers to cryptographic systems designed to be secure against attacks by quantum computers."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+        "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+        "date": "2026-12-27T19:32:22+00:00",
+        "date_kind": "published",
+        "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6bdc0f5d522e",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json/",
+    "date": "2026-12-27T16:51:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 599,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 8,
+    "score": 6.2,
+    "explanation": {
+      "headline": "JSON huang algorithm parses JSON on GPUs using parallel primitives",
+      "what_happened": "An engineer has introduced an algorithm called JSON Huang to parse JSON data entirely on graphics processing units. The method uses parallel primitives like maps, monoids, and prefix scans to turn a byte sequence into a structured token tape.",
+      "why_it_matters": "Parsing JSON is typically done sequentially on a central processing unit, making it a bottleneck when handling large datasets. Shifting this task to a graphics processing unit can achieve much higher computational throughput.",
+      "how_it_works": "The algorithm breaks the parsing problem into six steps, starting by identifying whether a byte falls within a string and computing nesting depths. It uses the SIMT model where thousands of threads execute the same shader code concurrently on different data chunks. Operations are generalised using monoids and parallel prefix scans to run efficiently across these threads.",
+      "real_use": "This approach is useful for high-performance data processing pipelines that need to ingest and parse large volumes of JSON quickly.",
+      "industry_impact": "This technique demonstrates how traditionally sequential parsing tasks can be adapted for highly parallel hardware architectures.",
+      "for_you": "You can explore the pleasant Rust library mentioned in the article to learn how to apply Rust iterator ergonomics to GPU programming.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "GPU",
+          "meaning": "A specialized electronic circuit originally designed for computer graphics that can achieve enormous computational throughput on parallel problems."
+        },
+        {
+          "term": "Monoid",
+          "meaning": "An algebraic structure consisting of a set with an associative binary operation and an identity element."
+        }
+      ],
+      "resources": [
+        "https://github.com/friendlymatthew/pleasant"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "date": "2026-12-27T16:51:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 599
+      }
+    ]
+  },
+  {
+    "id": "9218a0cbdca7",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Vodafone data breach exposes banking details of some UK customers",
+    "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+    "date": "2026-12-27T16:40:59+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 6,
+    "relevance": 6,
+    "score": 6.5,
+    "explanation": {
+      "headline": "Vodafone data breach exposes banking and personal details of some UK customers",
+      "what_happened": "Vodafone confirmed a data breach affecting fewer than 25,000 UK customers. An unauthorised third party gained access to company systems on December 22, 2026, and exposed details like email addresses, bank account numbers, and partial payment cards.",
+      "why_it_matters": "Personal and financial information leaks can lead to fraud or identity theft for the affected people.",
+      "how_it_works": "",
+      "real_use": "Vodafone directed impacted customers to its fraud prevention guidance to help protect them.",
+      "industry_impact": "",
+      "for_you": "",
+      "organisation": "Vodafone",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "Data breach",
+          "meaning": "An incident where security is defeated and sensitive or confidential data is copied, transmitted, viewed, stolen, or used by an unauthorised person."
+        },
+        {
+          "term": "Sort code",
+          "meaning": "A code used by banks to route money transfers between accounts in the United Kingdom."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Vodafone data breach exposes banking details of some UK customers",
+        "url": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+        "date": "2026-12-27T16:40:59+00:00",
+        "date_kind": "published",
+        "summary": "Vodafone has confirmed a data breach affecting fewer than 25,000 UK customers, potentially exposing personal information, bank account details, and partial payment card information. [...]",
+        "popularity": 0
+      },
+      {
+        "source_id": "techcrunch",
+        "source_name": "TechCrunch",
+        "trust": "media",
+        "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+        "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+        "date": "2026-12-27T17:18:49+00:00",
+        "date_kind": "published",
+        "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "5eb2bbfeb09a",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Indian Startup IPO Tracker 2026",
+    "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+    "date": "2026-12-27T15:41:54+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 3,
+    "relevance": 6,
+    "score": 4.2,
+    "explanation": {
+      "headline": "Indian tech startups continue to File for public market listings",
+      "what_happened": "Indian tech startups listed on the bourses and raised money from public markets. Several other companies filed their draft papers with SEBI to prepare for their public offerings.",
+      "why_it_matters": "Public market listings provide liquidity to early investors and allow companies to raise capital for growth. Investors now focus more on profits and sustainable growth rather than just hype.",
+      "how_it_works": "A company files a draft red herring prospectus to share its financial details with regulators and the public. After approval, the company issues shares to the public to raise funds.",
+      "real_use": "This process is used by private startups to transition into publicly traded companies on the stock market.",
+      "industry_impact": "Public markets are rewarding tech companies that prioritize predictable cash flows and operational discipline.",
+      "for_you": "As a computer engineering student, you can study how companies scale their operations and manage finances as they prepare to go public.",
+      "organisation": "SEBI",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "DRHP",
+          "meaning": "A draft red herring prospectus is a preliminary registration document filed by a company before its public offering."
+        },
+        {
+          "term": "OFS",
+          "meaning": "An offer for sale allows existing shareholders to sell their shares to the public during an initial public offering."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Indian Startup IPO Tracker 2026",
+        "url": "https://inc42.com/features/indian-startup-ipo-tracker-2026/",
+        "date": "2026-12-27T15:41:54+00:00",
+        "date_kind": "published",
+        "summary": "Dalal Street emerged as a founder’s paradise in 2025, with 18 Indian startups listing on the bourses and collectively mopping…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "7fb222cd12fe",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Rogers warns of data breach impacting internet and TV customers",
+    "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+    "date": "2026-12-27T15:37:46+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Rogers warns customers of a data breach affecting internet and TV services",
+      "what_happened": "Rogers Communications reported a data breach after attackers accessed an internal system. The company discovered the incident on December 20. The exposed data includes customer names, addresses, phone numbers, email addresses, and account numbers.",
+      "why_it_matters": "Customer personal details were exposed to unauthorized parties, raising risks of targeted scams. However, financial data, passwords, and dates of birth were not compromised.",
+      "how_it_works": "Attackers gained unauthorized access to an internal support platform used by employees for residential and business customers. The company responded by securing the affected platform and starting an investigation.",
+      "real_use": "The compromised system is used by employees to support internet and television customers in Ontario, New Brunswick, and Newfoundland.",
+      "industry_impact": "Telecommunications providers face ongoing security risks regarding internal employee support systems containing customer records.",
+      "for_you": "You can protect your own accounts by using strong, unique passwords and staying alert for phishing attempts.",
+      "organisation": "Rogers Communications",
+      "event_date": "2026-12-20",
+      "terms": [
+        {
+          "term": "Data breach",
+          "meaning": "An security incident where unauthorized parties gain access to sensitive or confidential information."
+        },
+        {
+          "term": "Phishing",
+          "meaning": "A fraudulent attempt to trick individuals into revealing sensitive information by impersonating a trusted entity."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Rogers warns of data breach impacting internet and TV customers",
+        "url": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+        "date": "2026-12-27T15:37:46+00:00",
+        "date_kind": "published",
+        "summary": "Canadian telecommunications giant Rogers Communications is warning customers of a data breach after attackers gained access to an internal system containing customer information. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e22d0918b56f",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "date": "2026-12-27T15:05:27+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 280,
+    "section": "security",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Chaos Communication Congress publishes information for the 40th event",
+      "what_happened": "The 40th Chaos Communication Congress shared its info pages as the main source for details about the event. Attendees can find announcements, schedules, and digital maps on the platform.",
+      "why_it_matters": "It helps participants navigate the venue, join community events, and connect with organising teams.",
+      "how_it_works": "The platform aggregates event schedules and provides a digital venue map called c3nav. It also supports communication tools like DECT phones and SIP clients.",
+      "real_use": "Participants use the platform to check stage schedules, find community gatherings, and register as volunteers.",
+      "industry_impact": "",
+      "for_you": "You can check the schedule, watch past talks in the media archive, or sign up as a volunteer.",
+      "organisation": "Chaos Communication Congress",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "DECT",
+          "meaning": "Digital Enhanced Cordless Telecommunications is a standard used for creating wireless telephone systems."
+        },
+        {
+          "term": "SIP",
+          "meaning": "Session Initiation Protocol is a signalling protocol used for starting and managing communication sessions like voice calls over the internet."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Model_Citizens: 40th Chaos Communication Congress",
+        "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+        "date": "2026-12-27T15:05:27+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 280
+      }
+    ]
+  },
+  {
+    "id": "cf4cc7519daf",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Dedicated cryptanalysis safeguards for Gemini",
+    "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+    "date": "2026-12-27T14:50:31+00:00",
+    "date_kind": "published",
+    "support": "official",
+    "popularity": 178,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.9,
+    "explanation": {
+      "headline": "Google DeepMind updates Gemini safety policy to block cryptography attacks",
+      "what_happened": "Google DeepMind updated its Generative AI Prohibited Use Policy. The update explicitly bans using Gemini models to break widely used cryptography. New safeguards are rolling out on models named Carbon and Neon to prevent this misuse.",
+      "why_it_matters": "AI progress accelerates cryptanalysis risks, which could threaten internet security. These new safeguards help prevent AI models from weakening widely used security systems.",
+      "how_it_works": "Cryptanalysis involves studying attacks to break cryptographic schemes and find weaknesses in secure systems. The new safeguards filter model inputs and outputs to block requests that aim to reduce cryptographic security or hardness assumptions.",
+      "real_use": "Defenders and cybersecurity workers can still use Gemini to port code to post-quantum cryptography and secure software. Academic researchers can also continue using the model for textbook study and mathematical proofs.",
+      "industry_impact": "AI labs are pledging efforts to support the transition to post-quantum encryption and prevent cyber risks.",
+      "for_you": "You can still use Gemini for learning and educational study of cryptography and for writing secure code. You can also use it to help move software to post-quantum encryption standards.",
+      "organisation": "Google DeepMind",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Cryptanalysis",
+          "meaning": "The field of studying attacks to breach cryptographic security systems."
+        },
+        {
+          "term": "Post-quantum encryption",
+          "meaning": "Encryption methods designed to remain secure against attacks by quantum computers."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "deepmind",
+        "source_name": "Google DeepMind",
+        "trust": "official",
+        "title": "Dedicated cryptanalysis safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "date": "2026-12-27T14:50:31+00:00",
+        "date_kind": "published",
+        "summary": "",
+        "popularity": 0
+      },
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+        "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+        "date": "2026-12-27T15:01:07+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 178
+      }
+    ]
+  },
+  {
+    "id": "531ed9bdd420",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "date": "2026-12-27T13:29:24+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 413,
+    "section": "inventions",
+    "importance": 7,
+    "relevance": 6,
+    "score": 6.6,
+    "explanation": {
+      "headline": "Nvidia AI chips now use up to 9 percent of global EUV capacity",
+      "what_happened": "Nvidia's AI chips used an estimated 6 to 9 percent of the world's EUV capacity. This is an increase from 1 percent in 2023. The data comes from an analysis by Epoch that tracks wafer exposures for logic dies and high-bandwidth memory.",
+      "why_it_matters": "This shows how heavily the production of AI hardware relies on advanced semiconductor manufacturing capacity. It highlights the growing demand for extreme ultraviolet lithography resources.",
+      "how_it_works": "EUV lithography uses extreme ultraviolet light to print tiny circuit patterns onto silicon wafers. Manufacturers pass wafers through EUV scanners to build logic dies and high-bandwidth memory chips. The total capacity depends on the number of active scanners and their hourly throughput.",
+      "real_use": "This method is used to manufacture advanced processors and memory chips for artificial intelligence data centers.",
+      "industry_impact": "The increasing share of EUV capacity used by a single company demonstrates the immense manufacturing scale required for modern AI infrastructure.",
+      "for_you": "As a computer engineering student, you can study these manufacturing metrics to understand semiconductor supply chains and hardware scaling limits.",
+      "organisation": "Nvidia",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "EUV lithography",
+          "meaning": "A manufacturing technology that uses extreme ultraviolet light to print microscopic circuit patterns onto silicon wafers."
+        },
+        {
+          "term": "High-bandwidth memory",
+          "meaning": "A fast computer memory technology that stacks memory chips vertically to connect closely with processors."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "date": "2026-12-27T13:29:24+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 413
+      }
+    ]
+  },
+  {
+    "id": "fbbe85d7c869",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "Intel GPU D270: Software Ready for Evolving AI Models",
+    "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+    "date": "2026-12-27T04:46:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 143,
+    "section": "inventions",
+    "importance": 6,
+    "relevance": 7,
+    "score": 6.4,
+    "explanation": {
+      "headline": "Intel introduces the GPU D270 accelerator designed for evolving AI models",
+      "what_happened": "Intel announced the upcoming Intel GPU D270, an accelerator built on the Xe3P architecture for AI inference. The GPU features up to 480GB of LPDDR5X memory and a 350-watt power envelope to support emerging generative and agentic AI models. Intel also demonstrated its software readiness by running various new AI models on the D270 using open-source frameworks.",
+      "why_it_matters": "New AI models require hardware that balances high memory capacity, computational performance, and energy efficiency. The D270 provides an open software foundation that helps developers deploy these complex models efficiently.",
+      "how_it_works": "AI inference involves running a trained neural network to make predictions or generate content based on new input data. The Intel GPU D270 uses low-precision AI compute and an inference-focused architecture to process these workloads. It integrates with serving frameworks like vLLM and SGLang to manage memory and maximize token generation speed.",
+      "real_use": "The D270 is designed for data center infrastructure to run large language models and concurrent inference workloads.",
+      "industry_impact": "This release highlights the growing importance of adaptable software stacks alongside hardware acceleration for handling diverse AI architectures.",
+      "for_you": "You can explore the open-source serving frameworks mentioned, such as vLLM and SGLang, on GitHub to understand how modern hardware serves large language models.",
+      "organisation": "Intel",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "AI inference",
+          "meaning": "The process of running a trained artificial intelligence model to make predictions or generate outputs from new data."
+        },
+        {
+          "term": "PCIe form factor",
+          "meaning": "A standard physical design and connection interface that allows hardware components to plug into a computer motherboard."
+        }
+      ],
+      "resources": [
+        "https://github.com/vllm-project/vllm",
+        "https://github.com/sgl-project/sglang"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+        "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+        "date": "2026-12-27T04:46:00+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 143
+      }
+    ]
+  },
+  {
+    "id": "2f7de326bbe3",
+    "first_seen": "2026-12-27T19:12:31.987023+00:00",
+    "headline": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+    "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+    "date": "2026-12-27T04:36:46+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 110,
+    "section": "ai",
+    "importance": 6,
+    "relevance": 8,
+    "score": 6.8,
+    "explanation": {
+      "headline": "WorldFlow model generates text-to-video using representation space",
+      "what_happened": "WorldFlow is a new text-to-video generation approach that separates world-state modeling from visual rendering. It uses a text-conditioned flow model to generate latent world states in native V-JEPA space, and a second-stage flow model to render these states into videos in VAE space.",
+      "why_it_matters": "This method retains the learned semantic structure of pretrained video representations as the basis for generation, while allowing fine visual details to be synthesized separately.",
+      "how_it_works": "WorldFlow uses a two-stage process where the first stage generates latent world states in V-JEPA space, and the second stage renders them into videos using VAE space. The model conducts Riemannian flow matching on the native representation manifold with v-prediction to handle high-dimensional video representations without extra compression.",
+      "real_use": "It can be used for text-to-video generation and can also render well-aligned multimodal outputs such as depth, optical flow, segmentation, and human pose.",
+      "industry_impact": "This demonstrates the feasibility of generating unified world states containing appearance, semantics, geometry, and dynamics within a shared representation.",
+      "for_you": "You can view the paper to understand how Riemannian flow matching and representation-space video generation are implemented.",
+      "organisation": "",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "V-JEPA",
+          "meaning": "A vision foundation model space that encodes scene semantics and dynamics as spatiotemporal world states."
+        },
+        {
+          "term": "VAE",
+          "meaning": "A variational autoencoder space used here to render fine visual details and reconstruct videos."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.35523",
+        "https://github.com/KlingAIResearch/WorldFlow"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+        "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+        "date": "2026-12-27T04:36:46+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 110
+      }
+    ]
+  }
+]

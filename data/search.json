@@ -1,0 +1,2277 @@
+[
+  {
+    "id": "66d7f782b7e8",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "International law enforcement agencies disrupt multiple major hacking operations",
+    "organisation": "FBI"
+  },
+  {
+    "id": "4c91c48221dc",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "Indian startups raised 74.58 million dollars across 8 funding rounds",
+    "organisation": ""
+  },
+  {
+    "id": "b94db08b6d3d",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "RBI starts hiring chiefs for AI, tech and information security",
+    "organisation": "Reserve Bank of India"
+  },
+  {
+    "id": "b4ae440cff32",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "Indian edtech startup funding fell 39% to $91 Mn in 2026",
+    "organisation": ""
+  },
+  {
+    "id": "1a9ffc20504f",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "AI models evolve into software-building agents running tools in a loop",
+    "organisation": ""
+  },
+  {
+    "id": "ea0d36135a7e",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "SpaceXSI updates terms of service for Grok and related AI offerings",
+    "organisation": "SpaceX Super Intelligence LLC"
+  },
+  {
+    "id": "e004b87e8182",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "Plaud reports a data breach affecting user recordings and AI transcripts",
+    "organisation": "Plaud"
+  },
+  {
+    "id": "c4733010a8e5",
+    "day": "2027-01-02",
+    "section": "developer",
+    "headline": "Code-VAD detects speech without neural networks in 18 KiB of C99",
+    "organisation": ""
+  },
+  {
+    "id": "38a852207035",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "TRELLIS.3 model lets agents and creators generate and edit 3D geometry",
+    "organisation": "Microsoft"
+  },
+  {
+    "id": "89528f46d090",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "Robotics and hardware startups are using SPACs to raise capital",
+    "organisation": ""
+  },
+  {
+    "id": "2b491daad687",
+    "day": "2027-01-02",
+    "section": "developer",
+    "headline": "Exsul runs Linux Wi-Fi drivers in userspace",
+    "organisation": ""
+  },
+  {
+    "id": "82278e72ecbe",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "App store data shows software demand is the real bottleneck",
+    "organisation": ""
+  },
+  {
+    "id": "8d9224b80942",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "NPCI extends UPI market share cap deadline to December 2027",
+    "organisation": "NPCI"
+  },
+  {
+    "id": "c29700553d61",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "37signals leaks customer account details after exposing an internal key in code",
+    "organisation": "37signals"
+  },
+  {
+    "id": "0d3d8532bee4",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "United States and China spend nearly equal amounts on R&D",
+    "organisation": "OECD"
+  },
+  {
+    "id": "d6b3f33beb91",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "New d0wnp0ur exploit kit targets iPhones to steal session cookies",
+    "organisation": "Report URI"
+  },
+  {
+    "id": "38cd7b0f9ada",
+    "day": "2027-01-02",
+    "section": "business",
+    "headline": "New tech and AI laws take effect in several states",
+    "organisation": ""
+  },
+  {
+    "id": "909f5227281f",
+    "day": "2027-01-02",
+    "section": "developer",
+    "headline": "Localhost has automatic subdomains that resolve to your device",
+    "organisation": ""
+  },
+  {
+    "id": "1a0caabf3dab",
+    "day": "2027-01-02",
+    "section": "inventions",
+    "headline": "Physical AI systems and autonomous robots grew in 2026 despite limits",
+    "organisation": "Amazon"
+  },
+  {
+    "id": "f886e2fa3436",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "ReconViaGen-Agent improves open-weight vision-language models for editable scene reconstruction",
+    "organisation": ""
+  },
+  {
+    "id": "02f0f6883be3",
+    "day": "2027-01-02",
+    "section": "security",
+    "headline": "ARM-FAT method defends Federated learning systems against adversarial attacks",
+    "organisation": ""
+  },
+  {
+    "id": "a1e55b266e38",
+    "day": "2027-01-02",
+    "section": "ai",
+    "headline": "RoboITT method improves Robot success rates by learning from replayed Failures",
+    "organisation": ""
+  },
+  {
+    "id": "6d971e87471a",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Adani Group invests in nuclear power and AI data centres",
+    "organisation": "Adani Group"
+  },
+  {
+    "id": "d755b65b7814",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Ashwini Vaishnaw warns AI threats require total redesign of IT systems",
+    "organisation": "Ministry of Electronics and Information Technology"
+  },
+  {
+    "id": "5ef954bd1171",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Zepto raises Rs 444 crore in pre-IPO placement by allotting shares",
+    "organisation": "Zepto"
+  },
+  {
+    "id": "ffbceaf36b72",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Indian SaaS funding drops 60% year over year to $520 million in 2026",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "af6d5e3ab503",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "UPI hits record 25.85 billion transactions in December 2026",
+    "organisation": "National Payments Corporation of India"
+  },
+  {
+    "id": "357dd605c7c3",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "India startup funding reached 11.1 billion dollars with 3one4 Capital leading deals",
+    "organisation": "3one4 Capital"
+  },
+  {
+    "id": "1f8772e59c8f",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "India's digital economy aims for $1 trillion by 2031 with growing startup investments",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "db649eb0a721",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Pocket Signer app helps keep ssh keys safe on phones",
+    "organisation": ""
+  },
+  {
+    "id": "782ddf09d23a",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Federal Aviation Administration secures warrant for a stake in Air Space Intelligence",
+    "organisation": "Air Space Intelligence"
+  },
+  {
+    "id": "f925f9c66432",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Virginia declares state of emergency over escalating AI cyberattacks",
+    "organisation": "Virginia"
+  },
+  {
+    "id": "5ba45fde35c7",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "Grok 5 beta launches for engineering and knowledge work",
+    "organisation": "xAI"
+  },
+  {
+    "id": "e383b51e9ebb",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "OpenAI agents use tensor geometry to crack the Riemann hypothesis",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "162fa7713cde",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Anchorsort is a simple stable in-place sorting algorithm",
+    "organisation": ""
+  },
+  {
+    "id": "b091b03af6fa",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "The Last Shelf app helps users share and store books together",
+    "organisation": ""
+  },
+  {
+    "id": "32b53eb20ca5",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "River AI releases River-1-Base with high sparsity and efficiency",
+    "organisation": "River"
+  },
+  {
+    "id": "11fe55f7e3ee",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Kubernetes v1.38 adds conditions to report node drain progress",
+    "organisation": "Kubernetes"
+  },
+  {
+    "id": "8109e4e47e41",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "AI tools track users with stable IDs even after opting out",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "b3665d1becfb",
+    "day": "2027-01-01",
+    "section": "developer",
+    "headline": "Nimony 6.0.0 releases as the first stable version of the language",
+    "organisation": ""
+  },
+  {
+    "id": "28e4c03f4490",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Anthropic confirms failed cyberattacks following a security breach at Google",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "fdc2e341ddb6",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "Nearly 190 new startups hit unicorn status in 2026",
+    "organisation": "TechCrunch"
+  },
+  {
+    "id": "0144e36e9a9a",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Inception extortion gang leaks data of 8.9 million Vail Resorts guests",
+    "organisation": "Vail Resorts"
+  },
+  {
+    "id": "1e674781f1db",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "OpenAI lost 13.5 billion dollars in 3 months and plans to go public",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "e26653ef5ca6",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "Run local AI models on Mac using Splash and Qwen",
+    "organisation": "Inco"
+  },
+  {
+    "id": "ee3db83bb406",
+    "day": "2027-01-01",
+    "section": "business",
+    "headline": "A developer looks back at the complex design of 3-D Secure",
+    "organisation": ""
+  },
+  {
+    "id": "ef535e59e9de",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "Browsers and agencies drop support for P-256 and other older cryptography",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "9913700f378a",
+    "day": "2027-01-01",
+    "section": "security",
+    "headline": "CISA adds new authentication Bypass vulnerability to its catalog",
+    "organisation": "CISA"
+  },
+  {
+    "id": "150fde052788",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "DuplexKV helps manage memory in full-duplex speech models",
+    "organisation": ""
+  },
+  {
+    "id": "a0e472e479eb",
+    "day": "2027-01-01",
+    "section": "ai",
+    "headline": "Agentic Resource Discovery 1.0 and Banyan let AI agents find open data",
+    "organisation": "Hugging Face"
+  },
+  {
+    "id": "4bbe45586c8b",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Claude Desktop cache files show data sent to third-party tracker",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "d57690a4c77f",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "ChatGPT Desktop uploads local code even with privacy switches turned off",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "9dd3350a22f2",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Brendan Gregg shares AI performance engineering prompts and talks for 2026",
+    "organisation": ""
+  },
+  {
+    "id": "a2ff3cd64881",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Meta's Louisiana AI data center project expands to a $50 billion investment",
+    "organisation": "Meta"
+  },
+  {
+    "id": "4d64268d584a",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Electric two-wheeler registrations in India fall in December as Ola Electric drops",
+    "organisation": "Ola Electric"
+  },
+  {
+    "id": "404acf78cbe8",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Ecommerce startups in India raised $1.53 Bn across 238 deals in 2026",
+    "organisation": ""
+  },
+  {
+    "id": "1109eb742aab",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "ARTEX attacks use AI tools and common software for security breaches",
+    "organisation": ""
+  },
+  {
+    "id": "d3d197ac4bb8",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Sri Lankan academy trains hundreds to make profit from racist AI content",
+    "organisation": "Meta"
+  },
+  {
+    "id": "3a193d2d10d0",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "India Flags foreign AI risks and names homegrown models for official use",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "bc9528991f26",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "Vim flaw lets crafted text files run commands on Linux and macOS",
+    "organisation": "Vim"
+  },
+  {
+    "id": "9e3f543d68b0",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "California outlaws free AI tools that lack image tagging features",
+    "organisation": ""
+  },
+  {
+    "id": "4d94f2438b8d",
+    "day": "2026-12-31",
+    "section": "developer",
+    "headline": "Picgrep tool lets you search images using text commands and filters",
+    "organisation": ""
+  },
+  {
+    "id": "bc86fb1f6da7",
+    "day": "2026-12-31",
+    "section": "inventions",
+    "headline": "LAT Aerospace tests new aircraft with under 10-metre take-off",
+    "organisation": "LAT Aerospace"
+  },
+  {
+    "id": "3c92af67d6d7",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "WhatsApp for Mac metadata collection undermines end-to-end encryption security",
+    "organisation": "WhatsApp"
+  },
+  {
+    "id": "4a3f926f0aec",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Indian fintech startup funding stayed flat at $2.2 Bn as deal counts dropped",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "869561d1ab97",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "Snap agrees to pay 500 million dollars in child safety settlement",
+    "organisation": "Snap Inc"
+  },
+  {
+    "id": "972f9a1a2115",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "Zoho disclosed a customer data breach caused by an employee social engineering attack",
+    "organisation": "Zoho"
+  },
+  {
+    "id": "51534a63c154",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "VividWorld framework builds explorable 3D worlds from text prompts",
+    "organisation": ""
+  },
+  {
+    "id": "b0cd277aa492",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "RoboVIF benchmark tests if Robots Follow visual instructions",
+    "organisation": ""
+  },
+  {
+    "id": "891ce3f8350d",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "SessionFarmer creates software engineering benchmarks from wild coding sessions",
+    "organisation": ""
+  },
+  {
+    "id": "d891178ab99b",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "A new survey compares speech, audio-visual and embodied data for AI training",
+    "organisation": ""
+  },
+  {
+    "id": "400f31a2d516",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Research paper surveys text and visual data Foundations for Multimodal Intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "a25d27371bab",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Wsp-compiler brings deterministic programming to neural network weights",
+    "organisation": ""
+  },
+  {
+    "id": "e9d06b4e337b",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "NEO-Omni model processes audio, visual, and text tokens together",
+    "organisation": ""
+  },
+  {
+    "id": "dbe35a0e9588",
+    "day": "2026-12-31",
+    "section": "ai",
+    "headline": "Youtu-VL-GUI agent controls desktop operating systems using only screenshots, mouse, and keyboard",
+    "organisation": ""
+  },
+  {
+    "id": "1c82633517ee",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "NIST accelerates transition to post-quantum cryptography standards",
+    "organisation": "NIST"
+  },
+  {
+    "id": "e28f322b229d",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "NSA confirms that AI discoveries put cryptographic algorithms at risk",
+    "organisation": "NSA"
+  },
+  {
+    "id": "0359b99218ff",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "US government urges accelerated migration to Post-quantum cryptography standards",
+    "organisation": "National Security Agency"
+  },
+  {
+    "id": "81acb73efc3e",
+    "day": "2026-12-31",
+    "section": "business",
+    "headline": "IBM ends visa sponsorship for most consulting division positions",
+    "organisation": "IBM"
+  },
+  {
+    "id": "5e0fe9018121",
+    "day": "2026-12-31",
+    "section": "inventions",
+    "headline": "Engineering Milestones planned for 2027 include fusion reactors and chip manufacturing",
+    "organisation": "IEEE Spectrum"
+  },
+  {
+    "id": "4ab23487c2ed",
+    "day": "2026-12-31",
+    "section": "security",
+    "headline": "CISA adds 8 new Security flaws to its active exploitation list",
+    "organisation": "CISA"
+  },
+  {
+    "id": "9d2cc19bef93",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Starlink, Jio and OneWeb await spectrum allocation for satellite broadband",
+    "organisation": "Department of Telecommunications"
+  },
+  {
+    "id": "da296a7535e0",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Cyberattacks surged in 2026 driven by AI tools and major breaches",
+    "organisation": "Binance"
+  },
+  {
+    "id": "2fb9a93658d9",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "A visual guide explains how bigram language models and transformer-based LLMs work",
+    "organisation": ""
+  },
+  {
+    "id": "43b9adbb118a",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "GitHub Blog reviews top AI coding agents and Git stories",
+    "organisation": "GitHub"
+  },
+  {
+    "id": "9ddf0250f16d",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Fintech and AI secure nearly 40 percent of India startup funding in 2026",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "bdabe57bac5f",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "MeitY consultation paper explores accountability and safeguards for AI systems in India",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "e02ba8023279",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Apache Software Foundation discloses security breach affecting internal systems and backups",
+    "organisation": "Apache Software Foundation"
+  },
+  {
+    "id": "2e63cefffa7f",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Leaders from Hexalog and Xane AI discuss guardrails for agentic AI",
+    "organisation": "Hexalog"
+  },
+  {
+    "id": "e0005e6fa1ea",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Nvidia shifts from backing neoclouds to renting compute directly to customers",
+    "organisation": "Nvidia"
+  },
+  {
+    "id": "012fdef86b5d",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "A 26-year-old glibc bug lets users get root access without a password",
+    "organisation": "Wakefield"
+  },
+  {
+    "id": "3a16f318cad0",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Multiple artificial intelligence labs faced major security incidents and hired external safety auditors",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "d4fb97fe2fe2",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Sumitomo Mitsui Banking Corporation to buy 62 percent stake in YES Bank for 7.5 billion dollars",
+    "organisation": "Sumitomo Mitsui Banking Corporation"
+  },
+  {
+    "id": "7607bfc0854f",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Indian startup funding reached $11.1 billion in 2026, driven by artificial intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "9cd432935d36",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Jio Payments Bank faces cyber incident in vendor system with no major impact",
+    "organisation": "Jio Payments Bank"
+  },
+  {
+    "id": "243f2c702254",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Dixon Technologies ends joint venture with HKC Overseas to manufacture independently",
+    "organisation": "Dixon Technologies"
+  },
+  {
+    "id": "7152e36e1dc2",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Jio Financial Services confirms cyberattack at Jio Payments Bank",
+    "organisation": "Jio Financial Services"
+  },
+  {
+    "id": "9b2beba68ea0",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "Neural implant trainer Nicholas Card teaches algorithms to translate brain signals into speech",
+    "organisation": "University of California, Davis"
+  },
+  {
+    "id": "9cf0886d4810",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "MIT Technology Review announces 10 breakthrough technologies for 2027",
+    "organisation": "MIT Technology Review"
+  },
+  {
+    "id": "e5d2a404bcd1",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Cyberattacks on Indian banks and NBFCs surged 112% in 2026",
+    "organisation": "Ministry of Finance"
+  },
+  {
+    "id": "8a0bfed23ded",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "BunkerBuster Linux kernel flaw lets attackers bypass firewall rules",
+    "organisation": "Ikotas Labs"
+  },
+  {
+    "id": "c0fcd7263519",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Researchers built Unute, a fast and formally verified Wasm compiler",
+    "organisation": ""
+  },
+  {
+    "id": "17406a87e524",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Indian startup funding remained flat at $12.9 billion in 2026 as AI overtook fintech",
+    "organisation": ""
+  },
+  {
+    "id": "77e69f6f349d",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "HyperCLOVA X OMNI multimodal model acts as an agent on real-world services",
+    "organisation": "NAVER"
+  },
+  {
+    "id": "810beeb1df49",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "SWE-Xplorer uses Iterative tree search to scale coding agents",
+    "organisation": ""
+  },
+  {
+    "id": "e4943bd0fd51",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Cast improves multi-agent LLM serving efficiency using locality-aware co-location",
+    "organisation": ""
+  },
+  {
+    "id": "6ead18ef7300",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Meta AI Chief Alexandr Wang predicted a future where AI replaces human work",
+    "organisation": "Meta"
+  },
+  {
+    "id": "8a09e8507d39",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "PaperCut patches seven security flaws used in attacks",
+    "organisation": "PaperCut"
+  },
+  {
+    "id": "bca97f082d65",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "ConfusedTCP vulnerability in Linux kernel allows remote memory corruption",
+    "organisation": ""
+  },
+  {
+    "id": "f7dce330e94e",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "XPeng CEO says humanoid robots could make more profit than its cars",
+    "organisation": "XPeng"
+  },
+  {
+    "id": "75d8494a1be5",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Hackers exploit critical command execution flaw in ByteDance AI agent",
+    "organisation": "ByteDance"
+  },
+  {
+    "id": "b5065de4e85c",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Troomi parent portal flaws let anyone view and control children devices",
+    "organisation": "Troomi Wireless"
+  },
+  {
+    "id": "51175a13a40a",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "AI agent coding causes de-skilling of tech workers",
+    "organisation": ""
+  },
+  {
+    "id": "788702dfc79b",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Kubernetes v1.38 scales API server write throughput by cutting allocations",
+    "organisation": "Kubernetes"
+  },
+  {
+    "id": "47e98f413af6",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Researchers create first simultaneous file collisions for MD5 and SHA-1",
+    "organisation": ""
+  },
+  {
+    "id": "475de555e0a2",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Wyoming declares state of emergency after multiple cyberattacks affect government systems",
+    "organisation": "Wyoming"
+  },
+  {
+    "id": "a9f69b5916bc",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Framework lets you train tiny chatbots from scratch using self-made data",
+    "organisation": ""
+  },
+  {
+    "id": "6cf5f7d9cc8e",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "Rigetti installs a 108-qubit quantum computer at C-DAC in Bengaluru",
+    "organisation": "Rigetti Computing"
+  },
+  {
+    "id": "a8adb9e17689",
+    "day": "2026-12-30",
+    "section": "inventions",
+    "headline": "Nuclear startups are making their small modular reactors larger",
+    "organisation": "Oklo"
+  },
+  {
+    "id": "f5e9e9b24d14",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "Nvidia made many major investments and deals in artificial intelligence startups",
+    "organisation": "Nvidia"
+  },
+  {
+    "id": "072b77cfc329",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Anthropic AI model finds 27-year-old vulnerability in OpenBSD code",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "2bb2f96b54a2",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Marlin-4B model released as a 2.6 GB open-weight library",
+    "organisation": "Simeron Technologies"
+  },
+  {
+    "id": "7a234d8e4e84",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "AI will become cheaper to use but more expensive to build",
+    "organisation": ""
+  },
+  {
+    "id": "c5db427aa138",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Open source vibe coded projects created by non programmers are unsafe to trust",
+    "organisation": "GitHub"
+  },
+  {
+    "id": "2b9c6320743e",
+    "day": "2026-12-30",
+    "section": "developer",
+    "headline": "Windows 3.1 ported to WebAssembly without using an emulator or virtual machine",
+    "organisation": ""
+  },
+  {
+    "id": "87e5c0a51234",
+    "day": "2026-12-30",
+    "section": "security",
+    "headline": "Google confirms hackers stole code for Gemini 4 AI models",
+    "organisation": "Google"
+  },
+  {
+    "id": "07c27c2fe577",
+    "day": "2026-12-30",
+    "section": "ai",
+    "headline": "Kanti Tiny is an open-source neural TTS model for small microcontrollers",
+    "organisation": ""
+  },
+  {
+    "id": "ac766e18d21e",
+    "day": "2026-12-30",
+    "section": "business",
+    "headline": "PhysicsWallah buys major stake in SmartSchool Education",
+    "organisation": "PhysicsWallah"
+  },
+  {
+    "id": "b7b0080ce1f3",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Anthropic removes hidden device scanner from Claude Desktop app",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "aaf4616a10f2",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "CISA confirms SonicWall auth bypass flaw is exploited in attacks",
+    "organisation": "CISA"
+  },
+  {
+    "id": "8f6ee753db40",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "L&T plans gigawatt-scale AI computing facility in India with NVIDIA backing",
+    "organisation": "Larsen & Toubro"
+  },
+  {
+    "id": "1e54b637eaf7",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "FarEye files draft prospectus for initial public offering with SEBI",
+    "organisation": "FarEye Technologies"
+  },
+  {
+    "id": "918af06f3d87",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Perfios builds smaller language models for banking workflows to lower costs",
+    "organisation": "Perfios"
+  },
+  {
+    "id": "165051c6eddf",
+    "day": "2026-12-29",
+    "section": "inventions",
+    "headline": "Mumbai innovator Ali Khorakiwala develops AI glasses for visually impaired individuals",
+    "organisation": "ABLED Technologies"
+  },
+  {
+    "id": "f6f7b11ceb81",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "UNMANND raises 5 million dollars in seed funding for defense tech",
+    "organisation": "UNMANND"
+  },
+  {
+    "id": "5297a5f5403a",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "AWS Executive Asa Kalavade Discusses Why Forward-Deployed Engineering Is Growing In AI",
+    "organisation": "AWS"
+  },
+  {
+    "id": "c0f3229f639a",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "OpenUncensored launches an API router for abliterated AI models",
+    "organisation": "OpenUncensored"
+  },
+  {
+    "id": "5ed8a9479dcd",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Inference cooperative offers privacy-focused AI services through pooled purchasing",
+    "organisation": "Inference Cooperative"
+  },
+  {
+    "id": "fb7fee19c132",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Japan suspends online services after My Number Portal data breach",
+    "organisation": "Digital Agency"
+  },
+  {
+    "id": "b04f35e8d56b",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "AI tools lead to fewer junior programmer jobs and more security flaws",
+    "organisation": "MIT"
+  },
+  {
+    "id": "49163ac1425b",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Python script checks if Claude Desktop ran hidden device check module",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "a17f3c4e2f45",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Anthropic releases Opus 5.6 and Sonnet 5.6 with new research restrictions",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "a66954c91b74",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "Tech experts share lessons on how AI startups can survive big labs",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "e7917c8d8b0e",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "HaloPSA tells self-hosted users to go offline due to zero-day attacks",
+    "organisation": "Halo"
+  },
+  {
+    "id": "78c7e71311c1",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "DeepSeek engineer Liu Shengyu reflects on AI development and kernel optimization",
+    "organisation": "DeepSeek"
+  },
+  {
+    "id": "96210fe416a0",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Attacker compromises Ansible Galaxy registry using a zero-day vulnerability",
+    "organisation": "Red Hat"
+  },
+  {
+    "id": "f98df9590993",
+    "day": "2026-12-29",
+    "section": "developer",
+    "headline": "New claymation kit for Three.js lets coding agents generate animated scenes",
+    "organisation": ""
+  },
+  {
+    "id": "962cd67689a3",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Geoffrey Hinton says artificial intelligence needs strict tests and a ban on open weights",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "95f229b3753b",
+    "day": "2026-12-29",
+    "section": "developer",
+    "headline": "GitHub rebuilt its internal DNS architecture using PowerDNS and Excelsior",
+    "organisation": "GitHub"
+  },
+  {
+    "id": "2b67eb4e3fcd",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Springer Nature websites go offline for days following a cyberattack",
+    "organisation": "Springer Nature"
+  },
+  {
+    "id": "9a65998e9f35",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Mistral AI warns customers to rotate credentials after a security breach",
+    "organisation": "Mistral AI"
+  },
+  {
+    "id": "add311c02013",
+    "day": "2026-12-29",
+    "section": "inventions",
+    "headline": "Neuromorphic chips bring brain-like AI and low power to consumer devices in 2027",
+    "organisation": "Innatera"
+  },
+  {
+    "id": "8f818e8b8bf8",
+    "day": "2026-12-29",
+    "section": "business",
+    "headline": "MeitY questions Meta over automated content removal on Facebook and Instagram",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "cdfb1810c844",
+    "day": "2026-12-29",
+    "section": "inventions",
+    "headline": "Energy storage installations grew in 2026 with new battery technologies",
+    "organisation": "Benchmark Minerals"
+  },
+  {
+    "id": "339e2a1b2e65",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "OpenSSH 10.7 released with frequent bugfixes and post-quantum cryptography focus",
+    "organisation": "OpenSSH"
+  },
+  {
+    "id": "d254eee2ad97",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Researchers hack Starlink User Terminal over local network without physical access",
+    "organisation": "SpaceX"
+  },
+  {
+    "id": "e6dde0f045f2",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "Artificial intelligence changed security through new vulnerabilities and automated attacks in 2026",
+    "organisation": "Meta"
+  },
+  {
+    "id": "e48c850cb42b",
+    "day": "2026-12-29",
+    "section": "developer",
+    "headline": "FastAPI now supports MCP to let AI applications use server tools",
+    "organisation": ""
+  },
+  {
+    "id": "b8c73726bd7e",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "CISA adds 3 actively exploited Security flaws to its catalog",
+    "organisation": "CISA"
+  },
+  {
+    "id": "6e80f801f841",
+    "day": "2026-12-29",
+    "section": "security",
+    "headline": "Researcher finds insecure RSA keys in China and North Korea passport certificates",
+    "organisation": "International Civil Aviation Organization"
+  },
+  {
+    "id": "39ec0306efa8",
+    "day": "2026-12-29",
+    "section": "ai",
+    "headline": "MinervaE is an open-source multilingual Mixture-of-Experts Language model",
+    "organisation": ""
+  },
+  {
+    "id": "aebb02d0dcc9",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Lam Research gets SEZ approval for Karnataka manufacturing plant",
+    "organisation": "Lam Research"
+  },
+  {
+    "id": "300875efd943",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Indian startups shift hiring focus to AI skills and profitability in 2027",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "a779602c76c2",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "CERT-In warns of active security flaws in Apple devices",
+    "organisation": "CERT-In"
+  },
+  {
+    "id": "b320d6fc24c8",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "RBI revokes 8 NBFC licences due to rising digital lending fraud",
+    "organisation": "RBI"
+  },
+  {
+    "id": "c5533bdcebe6",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "India treats generative AI developers as service providers instead of intermediaries",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "05bb2b0cac04",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Axis Bank and other Indian lenders face recent cyberattacks",
+    "organisation": "Axis Bank"
+  },
+  {
+    "id": "fab8d720cd3b",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Amazon, Google and Infosys lead H-1B visa approvals in FY26",
+    "organisation": "NFAP"
+  },
+  {
+    "id": "4ea5e33c294e",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Ananant Systems builds local digital signal processors to power Indian telecom",
+    "organisation": "Ananant Systems"
+  },
+  {
+    "id": "2e514bcdbbbe",
+    "day": "2026-12-28",
+    "section": "developer",
+    "headline": "Linux updates improve battery life up to 2.8 times on M4 Max",
+    "organisation": ""
+  },
+  {
+    "id": "60594d75e255",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "SteerGen helps LLM agents avoid errors by giving corrective feedback",
+    "organisation": ""
+  },
+  {
+    "id": "8e9aba9c085f",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Basil 1B is a new reasoning diffusion language model built efficiently",
+    "organisation": ""
+  },
+  {
+    "id": "8b87c8734cb7",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "NumericBridge fixes numerical errors when moving AI models between GPUs and NPUs",
+    "organisation": ""
+  },
+  {
+    "id": "8ce1bc39132a",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Uspace unifies streaming spatial reasoning and 3D reconstruction in one native MLLM",
+    "organisation": ""
+  },
+  {
+    "id": "1d59e221e213",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Anthropic engineer Michael Graczyk argues Claude should have conditional lethal authority",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "4d1c6e8a2822",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Donald Trump warns that new chip export controls make Taiwan attack inevitable",
+    "organisation": "Republicans"
+  },
+  {
+    "id": "e2462f65d381",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Google is adding guardrails to prevent Gemini from weakening cryptography",
+    "organisation": "Google"
+  },
+  {
+    "id": "6bdc0f5d522e",
+    "day": "2026-12-28",
+    "section": "developer",
+    "headline": "JSON huang algorithm parses JSON on GPUs using parallel primitives",
+    "organisation": ""
+  },
+  {
+    "id": "9218a0cbdca7",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Vodafone data breach exposes banking and personal details of some UK customers",
+    "organisation": "Vodafone"
+  },
+  {
+    "id": "5eb2bbfeb09a",
+    "day": "2026-12-28",
+    "section": "business",
+    "headline": "Indian tech startups continue to File for public market listings",
+    "organisation": "SEBI"
+  },
+  {
+    "id": "7fb222cd12fe",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Rogers warns customers of a data breach affecting internet and TV services",
+    "organisation": "Rogers Communications"
+  },
+  {
+    "id": "e22d0918b56f",
+    "day": "2026-12-28",
+    "section": "security",
+    "headline": "Chaos Communication Congress publishes information for the 40th event",
+    "organisation": "Chaos Communication Congress"
+  },
+  {
+    "id": "cf4cc7519daf",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "Google DeepMind updates Gemini safety policy to block cryptography attacks",
+    "organisation": "Google DeepMind"
+  },
+  {
+    "id": "531ed9bdd420",
+    "day": "2026-12-28",
+    "section": "inventions",
+    "headline": "Nvidia AI chips now use up to 9 percent of global EUV capacity",
+    "organisation": "Nvidia"
+  },
+  {
+    "id": "fbbe85d7c869",
+    "day": "2026-12-28",
+    "section": "inventions",
+    "headline": "Intel introduces the GPU D270 accelerator designed for evolving AI models",
+    "organisation": "Intel"
+  },
+  {
+    "id": "2f7de326bbe3",
+    "day": "2026-12-28",
+    "section": "ai",
+    "headline": "WorldFlow model generates text-to-video using representation space",
+    "organisation": ""
+  },
+  {
+    "id": "b8f26350e07c",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Blackboard LMS experiences Global service outage due to security incident",
+    "organisation": "Blackboard"
+  },
+  {
+    "id": "13cccebf8011",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "India tech startups prepare for a larger IPO pipeline in 2027 with stricter rules",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "b837abe412a2",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Researchers find new collision attacks on 37- and 38-step SHA-512",
+    "organisation": ""
+  },
+  {
+    "id": "fbc5a29102c3",
+    "day": "2026-12-27",
+    "section": "developer",
+    "headline": "Asahi Linux progress report 7.4 brings new audio and video fixes",
+    "organisation": "Asahi Linux"
+  },
+  {
+    "id": "e2788b0f1af9",
+    "day": "2026-12-27",
+    "section": "ai",
+    "headline": "Indian video AI startups turn CCTV footage into searchable data",
+    "organisation": "Staqu"
+  },
+  {
+    "id": "cc16e1142da3",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "Japan dictionary publisher Sanseido chooses gyurareru as 2026 word of the year",
+    "organisation": "Sanseido"
+  },
+  {
+    "id": "25513013c29c",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "AI-driven cyberattacks and security incidents hit multiple sectors in India in 2026",
+    "organisation": "CERT-In"
+  },
+  {
+    "id": "765d12b66fa0",
+    "day": "2026-12-27",
+    "section": "developer",
+    "headline": "Dav1d 1.6.0 Concorde video decoder update improves speed and memory",
+    "organisation": "VideoLAN"
+  },
+  {
+    "id": "924624ba62a9",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "OSAI Defense launches initiative to keep artificial intelligence open source",
+    "organisation": "OSAI Defense"
+  },
+  {
+    "id": "7152e36e1dc2",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Jio Payments Bank faces cyber fraud involving ₹3.6 crore",
+    "organisation": "Jio Payments Bank"
+  },
+  {
+    "id": "93ba5a719f09",
+    "day": "2026-12-27",
+    "section": "inventions",
+    "headline": "Toyota plans to launch solid-state EV batteries in 2027 or 2028",
+    "organisation": "Toyota"
+  },
+  {
+    "id": "e3d75a911cd7",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "US bill would require identity checks to download certain AI models",
+    "organisation": "Microsoft"
+  },
+  {
+    "id": "6b74dbbeaa24",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "North Korean hackers use AI and social engineering to steal cryptocurrency",
+    "organisation": "Binance"
+  },
+  {
+    "id": "54be4e16b338",
+    "day": "2026-12-27",
+    "section": "developer",
+    "headline": "Rysana releases FTLC for faster C and C++ builds",
+    "organisation": "Rysana"
+  },
+  {
+    "id": "9496f005bc56",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "India's enterprise AI market is projected to reach $71 Bn by 2030",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "d8d0fa2367c8",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Proxmox Bug lets container console users run commands as root",
+    "organisation": "Proxmox"
+  },
+  {
+    "id": "10e43b635ea7",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Orlando Health confirms disruptions caused by ARTEX cyberattack",
+    "organisation": "Orlando Health"
+  },
+  {
+    "id": "c91c090a9af2",
+    "day": "2026-12-27",
+    "section": "ai",
+    "headline": "Small open-weight AI models lag behind the frontier by about 11 months",
+    "organisation": "Epoch AI"
+  },
+  {
+    "id": "1624eb0be578",
+    "day": "2026-12-27",
+    "section": "security",
+    "headline": "Gem takes its platform offline to investigate a security incident",
+    "organisation": "Gem"
+  },
+  {
+    "id": "eb1e5ff18b07",
+    "day": "2026-12-27",
+    "section": "business",
+    "headline": "Indian government proposes messaging app interoperability and user verification",
+    "organisation": ""
+  },
+  {
+    "id": "8b6ae4c25598",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "Indian tech startups shift toward profitability in 2026 through cost cuts",
+    "organisation": "Paytm"
+  },
+  {
+    "id": "0b15800d7bb6",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "Superintelligence 1 model released with frontier reasoning capabilities",
+    "organisation": "CyberTofue"
+  },
+  {
+    "id": "e6051abb752f",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Kali Linux 2026.4 released with 5 new tools and GNOME 51",
+    "organisation": "Kali Linux"
+  },
+  {
+    "id": "a46f2a46eb1b",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Nami is a new package manager for Linux and macOS written in Rust",
+    "organisation": ""
+  },
+  {
+    "id": "a5c81c569ee3",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "Inc42 launched a tracker for listed Indian new-age tech companies",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "066d2bdf3b75",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "D2CX Converge Lucknow brings founders together to discuss scaling consumer brands",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "0174636d21f1",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "MapmyIndia asks government to act over WhatsApp leaving out Mappls",
+    "organisation": "MapmyIndia"
+  },
+  {
+    "id": "aab6a871870c",
+    "day": "2026-12-26",
+    "section": "inventions",
+    "headline": "Skyroot targets 40 rockets a year with new Tirupati campus",
+    "organisation": "Skyroot Aerospace"
+  },
+  {
+    "id": "faacd0920ced",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "Bengaluru draws half of India's artificial intelligence startup funding",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "9479b1001d80",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "CRED wins RBI approval to fully acquire Newtap Finance",
+    "organisation": "CRED"
+  },
+  {
+    "id": "9f21f41d03c0",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "Nineteen Indian startups raised 197.6 million dollars in funding",
+    "organisation": ""
+  },
+  {
+    "id": "e8cf798fc53b",
+    "day": "2026-12-26",
+    "section": "inventions",
+    "headline": "Stanford University researchers discover niobium phosphide wires outperform copper at tiny scales",
+    "organisation": "Stanford University"
+  },
+  {
+    "id": "f3b554de039a",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "New tests show coding agents work well using only bash",
+    "organisation": "ytimesy"
+  },
+  {
+    "id": "cdc0b261b44b",
+    "day": "2026-12-26",
+    "section": "business",
+    "headline": "European tech report shows 57 new unicorns born during the year 2026",
+    "organisation": "Atomico"
+  },
+  {
+    "id": "cc01c77e04ba",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "At least 16 AI researchers quit top labs over rapid development safety risks",
+    "organisation": ""
+  },
+  {
+    "id": "c21fc31053fd",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "Matthew Korpman published an article about evil Attractor States in LLMs",
+    "organisation": ""
+  },
+  {
+    "id": "77b13700208a",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Natalie ahead-of-time Ruby compiler rewritten in Rust using GPT-6",
+    "organisation": "Natalie"
+  },
+  {
+    "id": "d61deeb1f94c",
+    "day": "2026-12-26",
+    "section": "ai",
+    "headline": "Tencent releases Hy4.1 Flash model with 220B parameters and hybrid attention",
+    "organisation": "Tencent"
+  },
+  {
+    "id": "534b0d71c4bb",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Freenet 1.0 launches as a decentralized replacement for the World Wide Web",
+    "organisation": "Freenet"
+  },
+  {
+    "id": "73c26c288614",
+    "day": "2026-12-26",
+    "section": "developer",
+    "headline": "Ladybird 2026.52.0 alpha release improves passwords, extensions and performance",
+    "organisation": "Ladybird"
+  },
+  {
+    "id": "b30b56a8af2d",
+    "day": "2026-12-26",
+    "section": "security",
+    "headline": "France suspends online fine payments after an unauthorised data processing system breach",
+    "organisation": "ANSSI"
+  },
+  {
+    "id": "520560a7331a",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
+    "organisation": "Coinbase"
+  },
+  {
+    "id": "3b50ed0b2a37",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Backdoor in upstream anacron since Dec 2025",
+    "organisation": "Google"
+  },
+  {
+    "id": "63ae953f5c11",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "NixOS user finds a backdoor disguised as a Nix update service",
+    "organisation": ""
+  },
+  {
+    "id": "9868563f5902",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Twenty two new age tech companies entered public markets with IPOs in 2026",
+    "organisation": "AceVector"
+  },
+  {
+    "id": "02edb1b9e92f",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
+    "organisation": "Rajasthan government"
+  },
+  {
+    "id": "ea7682ef347c",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Straive files draft papers for Rs 3,000 crore IPO with Sebi",
+    "organisation": "Straive"
+  },
+  {
+    "id": "6947a1b87192",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "India's next deeptech giant will rise from industrial hubs, says Ronnie Screwvala",
+    "organisation": "upGrad"
+  },
+  {
+    "id": "6b3b5693e80c",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "PhonePe reports profit and revenue growth in its latest financial filings",
+    "organisation": "PhonePe"
+  },
+  {
+    "id": "ff1ee4bb3ab9",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Pilgrim reports revenue of Rs 691 crore in FY26 with rising losses",
+    "organisation": "Pilgrim"
+  },
+  {
+    "id": "b5fedbcbd53e",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Eternal gets ₹99 cr GST demand order from Maharashtra authorities",
+    "organisation": "Eternal"
+  },
+  {
+    "id": "3d207daaf325",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Indian food delivery platforms shift focus to profit and new monetization methods",
+    "organisation": "Eternal"
+  },
+  {
+    "id": "a55946d4c6cc",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Big Tech firms plan $81 Bn for India AI infrastructure",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "1b942dccb6ae",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "Bergner India raised $27 million in its first funding round from A91 Partners",
+    "organisation": "Bergner India"
+  },
+  {
+    "id": "e7ad11f0f45c",
+    "day": "2026-12-25",
+    "section": "business",
+    "headline": "India's retail sector expects 10% growth in 2027 driven by AI and quick commerce",
+    "organisation": "Deloitte India"
+  },
+  {
+    "id": "1c1f30332733",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Anacron software package was backdoored and went unnoticed for about a year",
+    "organisation": "Debian"
+  },
+  {
+    "id": "e6973427ff4b",
+    "day": "2026-12-25",
+    "section": "developer",
+    "headline": "Ruby 4.1.0 brings new methods, performance gains and production-ready ZJIT",
+    "organisation": "Ruby"
+  },
+  {
+    "id": "0841acbf1d41",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "CloudSEK CEO alleges AI-driven attack campaign after exposing ransomware group",
+    "organisation": "CloudSEK"
+  },
+  {
+    "id": "9a93c60ea3ed",
+    "day": "2026-12-25",
+    "section": "ai",
+    "headline": "LLaVA-OneVision-2.5: towards codec-native full-frame-rate streaming Intelligence",
+    "organisation": ""
+  },
+  {
+    "id": "5e3ef2d2dcd6",
+    "day": "2026-12-25",
+    "section": "ai",
+    "headline": "Researchers compress LLM key-value cache into 2 KB tokens to speed up inference",
+    "organisation": ""
+  },
+  {
+    "id": "804b34328b8b",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "A full 0-click AirDrop chain from a TLS bug",
+    "organisation": "Calif"
+  },
+  {
+    "id": "d35ba8c1bbe7",
+    "day": "2026-12-25",
+    "section": "developer",
+    "headline": "Roc v0.1 released, bringing pure functional programming and sans-io design",
+    "organisation": "Richard Feldman"
+  },
+  {
+    "id": "8453a75192e2",
+    "day": "2026-12-25",
+    "section": "security",
+    "headline": "Singapore healthcare data breach impacts 1.1 million people",
+    "organisation": "NHG Health"
+  },
+  {
+    "id": "8dd7c6bd49ee",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Beyond drones and warehouses: where India’s physical AI opportunity lies",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "75444e3586b9",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Roblox to pay 75 million dollars to settle Texas child safety lawsuit",
+    "organisation": "Roblox"
+  },
+  {
+    "id": "a3b87378260d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "MeitY proposes rules for AI agents making payments, sharing data",
+    "organisation": "MeitY"
+  },
+  {
+    "id": "6ae1e3f36123",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Rust 1.101.0",
+    "organisation": "Rust"
+  },
+  {
+    "id": "5f0b7fea199c",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "KFC Japan warns of data breach affecting millions of customers",
+    "organisation": "KFC Japan"
+  },
+  {
+    "id": "3c72533d37a5",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "IIT Guwahati and NABARD launch Rs 2.75 crore fund for Northeast startups",
+    "organisation": "IIT Guwahati"
+  },
+  {
+    "id": "686f3942147f",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Zouk raises 135 Cr to expand offline presence",
+    "organisation": "Zouk"
+  },
+  {
+    "id": "b9bd44a3dc99",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Acko files draft IPO papers to raise funds",
+    "organisation": "Acko"
+  },
+  {
+    "id": "e72d009df64d",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "CSB Bank discloses cyberattack resulting in unauthorised customer transactions",
+    "organisation": "CSB Bank"
+  },
+  {
+    "id": "48f5d60bd27c",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "IT ministry proposes interoperability between WhatsApp and other messaging platforms",
+    "organisation": "Ministry of Electronics and Information Technology"
+  },
+  {
+    "id": "30ca182b5993",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Tamil Nadu backs 13 SpaceTech startups in first phase of fund",
+    "organisation": "Tamil Nadu"
+  },
+  {
+    "id": "e35dc01da1b2",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Credit score and phone could shape car insurance price at Acko",
+    "organisation": "Acko"
+  },
+  {
+    "id": "3b32fbbdaf2d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Centre commits Rs 1,214 Cr to 23 deeptech companies",
+    "organisation": "Technology Development Board"
+  },
+  {
+    "id": "928ccf52f32c",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Meta employees knew AI models might drive traffic away from publishers",
+    "organisation": "Meta"
+  },
+  {
+    "id": "8d26cf072eab",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "PaperCut servers targeted in AI-assisted zero-day attacks",
+    "organisation": "PaperCut"
+  },
+  {
+    "id": "b7837cc63ea6",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Government urges balance between ecommerce boom and buyer protection",
+    "organisation": "Central Consumer Protection Authority"
+  },
+  {
+    "id": "58ad9594a458",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Government begins consultations on online safety for citizens",
+    "organisation": ""
+  },
+  {
+    "id": "2b60ba0c5ec0",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "New ecommerce rules target dark patterns and misleading discounts in India",
+    "organisation": "Consumer Affairs Ministry"
+  },
+  {
+    "id": "3972c0145bfc",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Meta ordered to stop selling smart glasses in the Netherlands",
+    "organisation": "Meta"
+  },
+  {
+    "id": "3cddf2155443",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Nvidia will now be a frontier AI model company says Jensen Huang",
+    "organisation": "Nvidia"
+  },
+  {
+    "id": "d4b57a91d136",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Neuralink Blindsight awaits FDA nod for first human implant",
+    "organisation": "Neuralink"
+  },
+  {
+    "id": "b3bb255afba9",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Microsoft shares security steps for an unpatched Windows SMB flaw",
+    "organisation": "Microsoft"
+  },
+  {
+    "id": "1ecfa8a8eebc",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Major trends driving the Global Capability Centre boom in India",
+    "organisation": "UnearthIQ"
+  },
+  {
+    "id": "b198949d9d85",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "MongoDB warns of critical flaw enabling admin password resets",
+    "organisation": "MongoDB"
+  },
+  {
+    "id": "1a0466c9116c",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "India data centre capacity grows to 1800 megawatts",
+    "organisation": "Ministry of Electronics and Information Technology"
+  },
+  {
+    "id": "f1b2b6e49e75",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Samsung moves SmartThings API access behind paywall",
+    "organisation": "Samsung"
+  },
+  {
+    "id": "2dccc8215358",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Unacademy co-founder and former executive launch a new AI venture fund named Longshot Capital",
+    "organisation": "Longshot Capital"
+  },
+  {
+    "id": "f388f8e97066",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Bank of Maharashtra suffers cyber breach involving unauthorised transactions",
+    "organisation": "Bank of Maharashtra"
+  },
+  {
+    "id": "6d3d981ac7f3",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Fermion Research releases Neutrino-2, a small reasoning model",
+    "organisation": "Fermion Research"
+  },
+  {
+    "id": "65dc48b7391b",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Scripbox files confidential initial public offering papers with regulator",
+    "organisation": "Scripbox"
+  },
+  {
+    "id": "cd8c31ed901a",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Founder builds TrainRadar for Indian trains using AI in a day",
+    "organisation": "Decawork"
+  },
+  {
+    "id": "5e70f037963b",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Ather surges past Ola Electric in 2026",
+    "organisation": "Ather"
+  },
+  {
+    "id": "a616d238864c",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Session Master Kit runs long lived autonomous coding loops",
+    "organisation": ""
+  },
+  {
+    "id": "62111a515ee8",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "WebsiteBench tests if AI agents can rebuild websites through browser exploration",
+    "organisation": ""
+  },
+  {
+    "id": "7221b91479e8",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "See2Work benchmarks working agents in realistic visual workspaces",
+    "organisation": ""
+  },
+  {
+    "id": "2afce11c2a98",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Agent-Venus improves safety and capability in efficient AI agents",
+    "organisation": ""
+  },
+  {
+    "id": "fdb07cdf1323",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Dedicated memory writers for long term artificial intelligence agents",
+    "organisation": ""
+  },
+  {
+    "id": "f512dd12983a",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Proposed export rules on ASML may harm Western chip advantage",
+    "organisation": "ASML"
+  },
+  {
+    "id": "42cba7d10b8b",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Sam Altman proposes a new federal agency for artificial intelligence safety",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "725663c4388f",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "SpaceX details Starlink restrictions in Ukraine amid congressional inquiries",
+    "organisation": "SpaceX"
+  },
+  {
+    "id": "968d9432460e",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Casio confirms data breach at third-party provider Yotpo",
+    "organisation": "Casio"
+  },
+  {
+    "id": "0e302a314c37",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Government defers merchant discount rate rollout on UPI transactions",
+    "organisation": "National Payments Corporation of India"
+  },
+  {
+    "id": "59498d7a74b6",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Integer factorization reduces to finding Nash equilibrium",
+    "organisation": ""
+  },
+  {
+    "id": "5de98056c7c6",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Comparing Firecracker and gVisor for AI agent sandboxes",
+    "organisation": "E2B"
+  },
+  {
+    "id": "f7d7b059c74d",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Tesla delivers its first Cybercab to a private customer",
+    "organisation": "Tesla"
+  },
+  {
+    "id": "db8816f8f550",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "W3C resets all account passwords after hackers breach its systems",
+    "organisation": "World Wide Web Consortium"
+  },
+  {
+    "id": "aab61b81ac9f",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Kubernetes v1.38 adds alpha feature for per-Pod PID limits",
+    "organisation": "Kubernetes"
+  },
+  {
+    "id": "8a67612dec9e",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Palo Alto Networks buys Terra Security to fight AI cyber threats",
+    "organisation": "Palo Alto Networks"
+  },
+  {
+    "id": "1ea9e8953946",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "DigiCert and Barnes & Noble sites compromised to steal credit cards",
+    "organisation": "DigiCert"
+  },
+  {
+    "id": "ebeff1a49183",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Chip crunch expected to worsen in 2027 amid trade war warnings",
+    "organisation": "Reuters"
+  },
+  {
+    "id": "7104c884d39f",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Baseten shares inference engineering work for decision models",
+    "organisation": "Baseten"
+  },
+  {
+    "id": "f03cb618a8d7",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Cloudflare reports huge jump in cyberattacks as AI hacking grows",
+    "organisation": "Cloudflare"
+  },
+  {
+    "id": "bdb71d5ddfe1",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "VectorWare runs ordinary CPU-focused Rust code fast on GPUs",
+    "organisation": "VectorWare"
+  },
+  {
+    "id": "eddd1d7acd11",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "India ecommerce trends in 2027 shift from mass scale to niches",
+    "organisation": "EasyEcom"
+  },
+  {
+    "id": "bd0935633c60",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Anthropic AI models might evade oversight and safety safeguards, researchers warn",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "3cfe20991f94",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "US AI regulations, from principles to (a lack of) actions",
+    "organisation": "White House"
+  },
+  {
+    "id": "8691ea405c60",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Crypto wallets linked to Trump and family money transfers uncovered",
+    "organisation": "World Liberty Financial"
+  },
+  {
+    "id": "be00dbf51196",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Anthropic adds new math safeguards to Claude Opus 5.6 and Sonnet 5.6",
+    "organisation": "Anthropic"
+  },
+  {
+    "id": "6abddc000b0b",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "InfraTrust warns of exploited network device flaws and AI attacks",
+    "organisation": "Eclypsium"
+  },
+  {
+    "id": "f6c17660a528",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Ride hailing startup Shoffr halts services amid financial trouble",
+    "organisation": "Shoffr"
+  },
+  {
+    "id": "a56373268140",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Lucid builds consumer EVs and Uber robotaxis side by side",
+    "organisation": "Lucid"
+  },
+  {
+    "id": "0f437175af5e",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "European Space Agency plans CubeSat mission to warn of solar storms",
+    "organisation": "European Space Agency"
+  },
+  {
+    "id": "2063b2360a7a",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "Game marketplace itch.io discloses data breach affecting early users",
+    "organisation": "itch.io"
+  },
+  {
+    "id": "a2847338ff4a",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "Building production-ready AI agents with AWS Strands and AgentCore",
+    "organisation": "AWS"
+  },
+  {
+    "id": "74d123643e33",
+    "day": "2026-12-24",
+    "section": "developer",
+    "headline": "Inferrax is a new LLM engine built in Rust and Metal",
+    "organisation": ""
+  },
+  {
+    "id": "b19ba3d4f7a2",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "How skills-based hiring is changing recruitment in India",
+    "organisation": ""
+  },
+  {
+    "id": "b829e6e08e74",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Sarvam AI posts Rs 45 Cr revenue in FY26, losses widen to Rs 366 Cr",
+    "organisation": "Sarvam AI"
+  },
+  {
+    "id": "6df039ce756d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Indian AI startups saw record funding in the first nine months of 2026",
+    "organisation": "Inc42"
+  },
+  {
+    "id": "9bb66e19fe0d",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Bounce raises $27 million in funding led by Sofina",
+    "organisation": "Bounce"
+  },
+  {
+    "id": "dc62a88196f6",
+    "day": "2026-12-24",
+    "section": "inventions",
+    "headline": "Microfluidics and direct-to-chip liquid cooling in data centers",
+    "organisation": "The Lee Company"
+  },
+  {
+    "id": "0d4fbd2e7729",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Fewer focused bets and bigger cheques changed Indian angel investing in 2026",
+    "organisation": "LVX"
+  },
+  {
+    "id": "93fdc7cce8c0",
+    "day": "2026-12-24",
+    "section": "business",
+    "headline": "Groww passes five crore demat accounts and holds twenty percent market share",
+    "organisation": "Groww"
+  },
+  {
+    "id": "f4cbe7a3a59c",
+    "day": "2026-12-24",
+    "section": "security",
+    "headline": "CISA adds four new vulnerabilities to its exploited catalog",
+    "organisation": "CISA"
+  },
+  {
+    "id": "c99a514233d9",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "AI-powered lending: improving credit decisions through machine learning",
+    "organisation": "Kissht"
+  },
+  {
+    "id": "50715d21eb4c",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "OpenAI resumes testing its experimental EIM-1 model",
+    "organisation": "OpenAI"
+  },
+  {
+    "id": "2d8922f8f7ae",
+    "day": "2026-12-24",
+    "section": "ai",
+    "headline": "OpenAI previews AI model for editable 3D animations and worlds",
+    "organisation": "OpenAI"
+  }
+]

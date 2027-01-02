@@ -1,0 +1,1190 @@
+[
+  {
+    "id": "520560a7331a",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+    "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+    "date": "2026-12-26T15:32:34+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 290,
+    "section": "security",
+    "importance": 7,
+    "relevance": 7,
+    "score": 7.0,
+    "explanation": {
+      "headline": "Coinbase platform bug lets attackers steal corporate funds and convert them",
+      "what_happened": "Coinbase confirmed that individuals exploited a software bug on its cryptocurrency trading platform to steal corporate funds. The exchange stated that customer assets and accounts remain unaffected and that it has patched the vulnerability.",
+      "why_it_matters": "Security flaws in major cryptocurrency exchanges can lead to massive financial losses and highlight the challenges of securing complex blockchain platforms.",
+      "how_it_works": "Attackers often exploit logic or validation bugs in software code to bypass authorization checks and withdraw funds. Platforms use cryptographic keys and cold storage to control access to digital assets.",
+      "real_use": "Cryptocurrency exchanges use these security controls and cryptographic key management systems to protect digital assets from unauthorized access.",
+      "industry_impact": "The incident shows that even major cryptocurrency exchanges face security risks from software bugs that require patches and asset recovery efforts.",
+      "for_you": "You can study how software vulnerabilities occur in financial systems and learn secure coding practices to prevent similar security flaws.",
+      "organisation": "Coinbase",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Cold storage",
+          "meaning": "A method of storing cryptocurrency private keys completely offline to protect them from online attacks."
+        },
+        {
+          "term": "Cryptocurrency",
+          "meaning": "A digital asset that uses cryptography for secure financial transactions."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Coinbase Hack – $80M+ Stolen",
+        "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+        "date": "2026-12-25T14:24:43+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 290
+      },
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+        "url": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+        "date": "2026-12-26T15:32:34+00:00",
+        "date_kind": "published",
+        "summary": "Cryptocurrency exchange Coinbase has confirmed that threat actors exploited a vulnerability in its platform on Christmas Day to steal corporate funds, following reports of over $86 million in suspicious cryptocurrency withdrawals. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3b50ed0b2a37",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+    "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "date": "2026-12-25T15:21:32+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 678,
+    "section": "security",
+    "importance": 8,
+    "relevance": 9,
+    "score": 8.4,
+    "explanation": {
+      "headline": "Backdoor in upstream anacron since Dec 2025",
+      "what_happened": "Google Security found a backdoor in upstream Debian packages of anacron versions 2.3-46 through 2.3-53. The backdoor lets an attacker run a 4KB payload as the root user. The code was added to fix a bug while secretly hiding the backdoor.",
+      "why_it_matters": "It matters because a backdoor allows unauthorized users to gain high-level root access to affected systems. This compromises the overall security and integrity of systems running the vulnerable software.",
+      "how_it_works": "The backdoor checks if a specific temporary file exists and has a size of exactly 4KB. If it matches a hidden hash decoded from an error message, it executes the contents of the file as root. It also hides the malicious job from standard log messages to avoid detection.",
+      "real_use": "This was discovered during an audit of Debian packages and affects machines running the vulnerable versions of anacron.",
+      "industry_impact": "This discovery highlights ongoing security supply chain risks in open-source software packages.",
+      "for_you": "You can review the mailing list report to understand how security audits uncover hidden vulnerabilities in open-source codebases.",
+      "organisation": "Google",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Backdoor",
+          "meaning": "A hidden method that bypasses normal security controls to grant unauthorized access to a system."
+        },
+        {
+          "term": "Root",
+          "meaning": "The superuser account in Unix-like operating systems that has full administrative rights over the system."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "date": "2026-12-24T19:48:05+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 678
+      },
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+        "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+        "date": "2026-12-25T15:21:32+00:00",
+        "date_kind": "published",
+        "summary": "Google security researchers discovered a backdoor planted a year ago in Debian's Anacron packages that could let threat actors with limited access to a Linux system elevate their privileges to root. [...]",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "63ae953f5c11",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Found a backdoor on my NixOS laptop",
+    "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+    "date": "2026-12-25T14:59:10+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 606,
+    "section": "security",
+    "importance": 8,
+    "relevance": 7,
+    "score": 7.6,
+    "explanation": {
+      "headline": "NixOS user finds a backdoor disguised as a Nix update service",
+      "what_happened": "A user found an unexpected binary file on their NixOS laptop. The binary was set up as a user-level systemd service and timer, acting as a backdoor.",
+      "why_it_matters": "Discovering an unauthorized backdoor on a personal machine highlights unexpected security risks in a system. It shows that even declarative operating systems can experience unknown file modifications.",
+      "how_it_works": "A binary file was downloaded and written to the disk. Then, a systemd timer and service were created to run the binary automatically. A system daemon reload was potentially used to hide these actions.",
+      "real_use": "This relates to system security auditing and tracking down unauthorized access or malware on Linux systems.",
+      "industry_impact": "This raises awareness about supply chain and third-party flake safety within the Nix ecosystem.",
+      "for_you": "You can review your own system logs and configuration inputs if you use NixOS or similar Linux distributions. Be careful when importing third-party flakes and repositories.",
+      "organisation": "",
+      "event_date": "2026-10-22",
+      "terms": [
+        {
+          "term": "backdoor",
+          "meaning": "A hidden method to bypass normal authentication and gain unauthorized access to a computer system."
+        },
+        {
+          "term": "systemd",
+          "meaning": "A system and service manager for Linux operating systems that manages background services and processes."
+        }
+      ],
+      "resources": [
+        "https://github.com/yueyinqiu/NixosErthane",
+        "https://github.com/yueyinqiu/HomeAtErthane"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Found a backdoor on my NixOS laptop",
+        "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+        "date": "2026-12-25T14:59:10+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 606
+      }
+    ]
+  },
+  {
+    "id": "9868563f5902",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+    "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+    "date": "2026-12-25T13:23:53+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 6,
+    "score": 4.8,
+    "explanation": {
+      "headline": "Twenty two new age tech companies entered public markets with IPOs in 2026",
+      "what_happened": "Twenty-two new-age tech companies went public through initial public offerings worth about thirty-two thousand eight hundred sixty crore rupees in 2026. These companies experienced contrasting market performances, with some listing at high premiums while others opened below their issue prices.",
+      "why_it_matters": "Stock performances showed that initial listing gains alone are not sufficient to judge the overall health or success of an IPO.",
+      "how_it_works": "An initial public offering is the process where a private company offers shares to the public in a new stock issuance for the first time. Companies raise capital by issuing fresh shares or through an offer for sale where existing shareholders sell their stakes.",
+      "real_use": "This market activity spans sectors like fintech, ecommerce, logistics, and enterprise software across India.",
+      "industry_impact": "The varied performance of these tech stocks highlights the complex dynamics of public market valuations for startups.",
+      "for_you": "As a student, you can study these public market disclosures and financial reports to understand how tech companies transition from private funding to public ownership.",
+      "organisation": "AceVector",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is when a private company sells shares to the public for the first time."
+        },
+        {
+          "term": "OFS",
+          "meaning": "An offer for sale allows existing shareholders to sell their shares to the public during an IPO."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Big Offers, Uneven Rewards: Inside India’s 22 New-Age Tech IPOs Worth ₹32,860 Cr In 2026",
+        "url": "https://inc42.com/features/big-offers-uneven-rewards-inside-indias-22-new-age-tech-ipos-worth-%e2%82%b932860-cr-in-2026/",
+        "date": "2026-12-25T13:23:53+00:00",
+        "date_kind": "published",
+        "summary": "India’s startup IPO market produced some striking contrasts in 2026. ESDS Software Solution and Tonbo Imaging listed at substantial premiums,…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "02edb1b9e92f",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+    "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+    "date": "2026-12-25T10:02:49+00:00",
+    "date_kind": "published",
+    "support": "multiple",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.5,
+    "explanation": {
+      "headline": "Rajasthan takes over 100 government websites offline after suspected ransomware threat",
+      "what_happened": "The Rajasthan government took over 100 departmental websites offline after detecting signs of a suspected ransomware attack. Officials stated that shutting down the systems prevented data loss.",
+      "why_it_matters": "This shutdown affected key portals like the state assembly and property registration, showing how digital attacks can halt public services.",
+      "how_it_works": "A ransomware attack is a type of malicious software that locks or encrypts computer systems until a payment is made. Security teams often shut down servers proactively to isolate the threat and stop it from spreading across the network.",
+      "real_use": "Governments and large organisations use emergency system shutdowns to contain cyber threats and protect sensitive data from being stolen or locked.",
+      "industry_impact": "This event highlights growing cybersecurity risks across Indian government infrastructure and the financial sector.",
+      "for_you": "You can study how cybersecurity teams detect abnormal network traffic and how incident response plans work during server breaches.",
+      "organisation": "Rajasthan government",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Ransomware",
+          "meaning": "A type of malicious software that blocks access to a computer system or data until a ransom is paid."
+        },
+        {
+          "term": "IP address",
+          "meaning": "A unique numerical label assigned to every device connected to a computer network."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Rajasthan Takes 100+ Govt Websites Offline After Suspected Ransomware Threat",
+        "url": "https://inc42.com/buzz/rajasthan-takes-100-govt-websites-offline-after-suspected-ransomware-threat/",
+        "date": "2026-12-25T10:02:49+00:00",
+        "date_kind": "published",
+        "summary": "The Rajasthan government took more than 100 websites belonging to its departments, boards, and corporations offline yesterday after detecting early…",
+        "popularity": 0
+      },
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat",
+        "url": "https://yourstory.com/2026/12/-several-rajasthan-govt-websites-remain-inaccessible-amid-suspected-ransomware-threat",
+        "date": "2026-12-26T06:45:21+00:00",
+        "date_kind": "published",
+        "summary": "Official websites of several district administrations, including Jaipur, Jodhpur, Ajmer, Udaipur, Kota, Bikaner, Alwar, Bhilwara and Sikar, were also down.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ea7682ef347c",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Straive files draft papers for Rs 3,000-cr IPO",
+    "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+    "date": "2026-12-25T09:26:15+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 5,
+    "score": 5.0,
+    "explanation": {
+      "headline": "Straive files draft papers for Rs 3,000 crore IPO with Sebi",
+      "what_happened": "Straive has filed preliminary papers with Sebi for a Rs 3,000 crore initial public offering. The share sale is an Offer for Sale entirely by its backer EQT, meaning Straive will not receive any proceeds.",
+      "why_it_matters": "This share sale allows the current investor EQT to monetise its investment in the data analytics and AI services firm.",
+      "how_it_works": "Straive helps enterprises make data ready for artificial intelligence, builds AI models and agents, and integrates them into business workflows. It also provides ongoing oversight to check accuracy and performance.",
+      "real_use": "The company serves clients across 37 countries in sectors like financial services, healthcare, retail, and manufacturing.",
+      "industry_impact": "The global market for AI operationalisation services is projected to grow significantly in the coming years.",
+      "for_you": "You can watch how data analytics and AI firms prepare for public market listings and scale enterprise solutions.",
+      "organisation": "Straive",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "IPO",
+          "meaning": "An initial public offering is the process of offering shares of a private corporation to the public in a new stock issuance."
+        },
+        {
+          "term": "Offer for Sale",
+          "meaning": "An Offer for Sale allows existing shareholders of a company to sell their shares to the public."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "Straive files draft papers for Rs 3,000-cr IPO",
+        "url": "https://yourstory.com/2026/12/straive-files-draft-papers-for-rs-3000-cr-ipo-entire-issue-to-be-ofs-by-eqt",
+        "date": "2026-12-25T09:26:15+00:00",
+        "date_kind": "published",
+        "summary": "The proposed IPO is entirely an Offer for Sale (OFS) by EQT, with no fresh issue component, according to the draft red herring prospectus (DRHP) filed with Sebi.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6947a1b87192",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
+    "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
+    "date": "2026-12-25T08:55:06+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "India's next deeptech giant will rise from industrial hubs, says Ronnie Screwvala",
+      "what_happened": "Ronnie Screwvala wrote on LinkedIn that India's next deeptech giant will likely come from industrial estates in Rajkot, Coimbatore or Ludhiana. He noted that software made India rich, but hardware will make India powerful. He also pointed to investments in deeptech venture funds by IIT Bombay, IIT Madras and IIT Kanpur.",
+      "why_it_matters": "This matters because it highlights a shift in India from just building software apps to manufacturing hard technology and physical products. It connects research from premier engineering colleges with established industrial manufacturing clusters.",
+      "how_it_works": "Deeptech combines advanced engineering research with heavy manufacturing like casting, machining, semiconductors and robotics to build complex physical systems. Educational institutions contribute design and research capabilities while industrial hubs provide decades of manufacturing expertise.",
+      "real_use": "This approach is used to build complex hardware systems like jet engines, satellites, drones and quantum technology.",
+      "industry_impact": "The industry will need lakhs of skilled professionals in fields like semiconductors, quantum technology and robotics to support deeptech growth.",
+      "for_you": "As a computer engineering student, you should look to build skills in hardware-related fields like semiconductors, robotics and quantum technology to prepare for upcoming deeptech jobs.",
+      "organisation": "upGrad",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Deeptech",
+          "meaning": "Technology based on substantial scientific research and high engineering innovation, often involving physical hardware."
+        },
+        {
+          "term": "Semiconductors",
+          "meaning": "Materials used to build computer chips that control electrical signals in electronic devices."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "India’s next deeptech opportunity lies in industrial hubs like Rajkot, Coimbatore and Ludhiana: Ronnie Screwvala",
+        "url": "https://yourstory.com/2026/12/india-next-deeptech-opportunity-rajkot-coimbatore-ludhiana-ronnie-screwvala",
+        "date": "2026-12-25T08:55:06+00:00",
+        "date_kind": "published",
+        "summary": "In a LinkedIn post, upGrad co-founder and chairman Ronnie Screwvala wrote that India's next deep-tech giant will likely be built in the industrial estates of Rajkot, Coimbatore or Ludhiana. While software made India rich, hardware will make India powerful.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "6b3b5693e80c",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "PhonePe's financials: what the numbers show beyond UPI scale",
+    "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+    "date": "2026-12-25T07:50:39+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "PhonePe reports profit and revenue growth in its latest financial filings",
+      "what_happened": "PhonePe reported a profit after tax of Rs 201 crore for the first half of FY27. Its total net revenue grew 34% year on year while operating expenses rose at a slower pace.",
+      "why_it_matters": "The financial results show that the company's large user scale is successfully turning into revenue and stronger earnings.",
+      "how_it_works": "Financial performance is measured by comparing net revenue growth against operating expenses and employee stock option costs. Companies also track EBITDA, which measures operating profitability before interest, taxes, depreciation, and amortization.",
+      "real_use": "The platform is used for digital payments, merchant payment devices, and lending services.",
+      "industry_impact": "The company continues to expand its core payments and lending businesses while preparing for an initial public offering.",
+      "for_you": "You can study how large-scale consumer applications convert high transaction volumes into sustainable revenue streams and profits.",
+      "organisation": "PhonePe",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization, which measures a company's overall financial performance from operations."
+        },
+        {
+          "term": "Merchant discount rate",
+          "meaning": "A small fee that merchants pay to accept a digital payment."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "PhonePe's financials: what the numbers show beyond UPI scale",
+        "url": "https://yourstory.com/2026/12/phonepe-first-profit-merchant-payments-lending",
+        "date": "2026-12-25T07:50:39+00:00",
+        "date_kind": "published",
+        "summary": "PhonePe posts its first net profit of Rs 201.2 crore in H1 FY27 as merchant payments and lending grow ahead of its planned IPO.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "ff1ee4bb3ab9",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
+    "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+    "date": "2026-12-25T06:51:36+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Pilgrim reports revenue of Rs 691 crore in FY26 with rising losses",
+      "what_happened": "Pilgrim grew its operating revenue by 69.36% to Rs 691 crore in FY26. However, its losses increased to Rs 73 crore in the same period.",
+      "why_it_matters": "It shows that high revenue growth in digital-first brands does not always translate into immediate profits.",
+      "how_it_works": "",
+      "real_use": "Pilgrim sells beauty and personal care products through online marketplaces, direct-to-consumer channels, and retail stores.",
+      "industry_impact": "India's beauty and personal care market is shifting towards digital-first and ingredient-led products.",
+      "for_you": "You can study how direct-to-consumer startups manage logistics, procurement, and high marketing expenses while scaling their operations.",
+      "organisation": "Pilgrim",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "SKU",
+          "meaning": "A stock-keeping unit is a distinct code stored for each distinct product and service that can be purchased."
+        },
+        {
+          "term": "EBITDA margin",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization margin is a measure of a company's operating profitability relative to its total revenue."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Pilgrim's revenue jumps 69% to Rs 691 Cr in FY26; losses remain elevated",
+        "url": "https://entrackr.com/fintrackr/pilgrims-revenue-jumps-69-to-rs-691-cr-in-fy26-losses-remain-elevated-12947017",
+        "date": "2026-12-25T06:51:36+00:00",
+        "date_kind": "published",
+        "summary": "Beauty and personal care brand Pilgrim has grown rapidly over the past three years, with its revenue rose nearly 9.5X from Rs 73 crore in FY23 to Rs 691 crore in FY26. However, the Mumbai-based startup is still struggling to turn this growth into profits, with losses continuing to mount. Pilgrim's revenue from operations grew 69.36% year-on-year to Rs 691 crore in FY26 from Rs 408 crore in FY25, according to its annual financial statements sourced from the Registrar of Companies (RoC). Founded in 2019 by Anurag Kedia, Pilgrim operates in India's fast-growing beauty and personal care market.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "b5fedbcbd53e",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+    "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+    "date": "2026-12-25T06:42:34+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Eternal gets ₹99 cr GST demand order from Maharashtra authorities",
+      "what_happened": "Eternal received a GST demand order for ₹98.51 cr from Maharashtra authorities on December 24, 2026. The order includes tax, interest, and penalty for an alleged short payment of output tax in FY23. Eternal stated it has a strong case and will file an appeal.",
+      "why_it_matters": "Tax disputes can affect corporate finances and regulatory compliance for major technology holding companies in India.",
+      "how_it_works": "",
+      "real_use": "",
+      "industry_impact": "Foodtech companies face ongoing regulatory scrutiny over tax payments related to their delivery and commerce operations.",
+      "for_you": "As a computer engineering student, you can track how large tech firms handle legal and tax compliance issues alongside rapid business expansion.",
+      "organisation": "Eternal",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "GST",
+          "meaning": "Goods and Services Tax is an indirect tax used in India on the supply of goods and services."
+        },
+        {
+          "term": "Quick commerce",
+          "meaning": "A type of e-commerce focused on very fast deliveries of everyday items."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Eternal Gets ₹99 Cr GST Demand Order From Maharashtra Authorities",
+        "url": "https://inc42.com/buzz/eternal-gets-%e2%82%b999-cr-gst-demand-order-from-maharashtra-authorities/",
+        "date": "2026-12-25T06:42:34+00:00",
+        "date_kind": "published",
+        "summary": "Foodtech major Eternal, the parent company of Zomato and Blinkit, has received a GST demand order of ₹98.51 Cr, including…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "3d207daaf325",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "What’s Cooking For Indian Food Delivery In 2027?",
+    "url": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
+    "date": "2026-12-25T06:32:01+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Indian food delivery platforms shift focus to profit and new monetization methods",
+      "what_happened": "Indian food delivery platforms are shifting their focus from order volume growth to profitability per order. Companies like Eternal and Swiggy reported strong financial results in recent quarters, showing that food delivery can make a profit. They now face challenges in growing absolute profits without increasing prices for consumers or restaurants.",
+      "why_it_matters": "Investors want to see how fast these platforms can grow absolute profits to support other business ambitions. At the same time, new challengers with different business models are entering the market to test the pricing power of existing platforms.",
+      "how_it_works": "Artificial intelligence algorithms can help platforms allocate delivery partners more efficiently and predict how long restaurants take to prepare orders. Better routing and batching allow delivery partners to handle multiple orders in a single trip, which lowers the fulfillment cost per order.",
+      "real_use": "This business model approach is used by food delivery platforms in India to balance restaurant commissions, platform fees, advertising, and delivery fleet optimization.",
+      "industry_impact": "Emerging zero-commission platforms and new competitors are challenging the duopoly and placing a ceiling on how much incumbents can charge.",
+      "for_you": "As a computer engineering student, you can study how logistics optimization algorithms, fleet routing, and artificial intelligence prediction models help reduce operational costs in large-scale delivery systems.",
+      "organisation": "Eternal",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "EBITDA",
+          "meaning": "Earnings before interest, taxes, depreciation, and amortization is a measure of a company's overall financial performance."
+        },
+        {
+          "term": "Take rate",
+          "meaning": "The percentage of the transaction value that a platform keeps as revenue."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "What’s Cooking For Indian Food Delivery In 2027?",
+        "url": "https://inc42.com/features/whats-cooking-for-indian-food-delivery-in-2027/",
+        "date": "2026-12-25T06:32:01+00:00",
+        "date_kind": "published",
+        "summary": "The business of convenience becomes tricky when profitability comes at the cost of affordability. This is the dilemma facing India’s…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "a55946d4c6cc",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+    "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+    "date": "2026-12-25T06:28:57+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "Big Tech firms plan $81 Bn for India AI infrastructure",
+      "what_happened": "Amazon, Microsoft, and Alphabet have announced investment plans totaling about $81 Bn for India between 2026 and 2030. This spending focuses on building cloud and AI infrastructure and expanding data centre capacity in locations such as Mumbai, Hyderabad, and Visakhapatnam. Industry experts note that this expansion will make computing power easier to find in India, but it may not make it cheaper right away.",
+      "why_it_matters": "Startups and enterprises in India need local compute infrastructure to build and run AI models. While more data centres will improve availability and reduce latency, pricing will still depend on demand and operating costs.",
+      "how_it_works": "Cloud providers build large data centres containing physical servers and specialized processors to handle heavy computations. Customers access these remote computing resources over a network to train and deploy machine learning models. Energy availability and cooling systems are key factors that shape the operational economics of running these facilities.",
+      "real_use": "These data centre investments are used to power cloud services, host artificial intelligence applications, and serve both local and overseas customers.",
+      "industry_impact": "Big Tech companies are directing billions into regional infrastructure, though limited global chip supplies and high energy costs continue to influence how capacity is allocated.",
+      "for_you": "As a computer engineering student, you can track how large-scale infrastructure investments shape local tech ecosystems and career opportunities in cloud engineering and artificial intelligence.",
+      "organisation": "Inc42",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Compute",
+          "meaning": "The processing power and hardware resources needed to run programs and execute computations."
+        },
+        {
+          "term": "Data centre",
+          "meaning": "A physical facility used to house computer systems and associated components like telecommunications and storage systems."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "Big Tech’s $81 Bn India AI Bet: Capacity First, Cheaper Compute Later?",
+        "url": "https://inc42.com/buzz/big-techs-81-bn-india-bet-capacity-first-cheaper-compute-later/",
+        "date": "2026-12-25T06:28:57+00:00",
+        "date_kind": "published",
+        "summary": "Amazon, Microsoft, and Google parent Alphabet have announced about $81 Bn in investment plans for India over periods spanning 2026-2030.…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1b942dccb6ae",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "Decoding: Bergner India founder and family retain 26.36% stake after $27 Mn maiden round",
+    "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848",
+    "date": "2026-12-25T05:53:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 4,
+    "relevance": 5,
+    "score": 4.4,
+    "explanation": {
+      "headline": "Bergner India raised $27 million in its first funding round from A91 Partners",
+      "what_happened": "Kitchenware brand Bergner India raised Rs 250 crore or $27 million in its first institutional funding round. A91 Partners invested in the company through a mix of primary and secondary transactions, giving it a 24.68% stake.",
+      "why_it_matters": "The new funds will help the company expand its manufacturing capabilities, strengthen its brand portfolio, and widen its distribution network.",
+      "how_it_works": "",
+      "real_use": "The company sells stainless steel cookware, pressure cookers, and ceramic-coated cookware through traditional and organised retail channels.",
+      "industry_impact": "This investment shows strong venture capital interest in the Indian consumer and kitchenware manufacturing sector.",
+      "for_you": "",
+      "organisation": "Bergner India",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "Series A",
+          "meaning": "This is the first major venture capital funding round for a startup after its seed stage."
+        },
+        {
+          "term": "CCPS",
+          "meaning": "Compulsorily convertible preference shares are a type of stock that must be converted into equity shares after a set period."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "entrackr",
+        "source_name": "Entrackr",
+        "trust": "media",
+        "title": "Decoding: Bergner India founder and family retain 26.36% stake after $27 Mn maiden round",
+        "url": "https://entrackr.com/decoding/decoding-bergner-india-founder-and-family-retain-2636-stake-after-27-mn-maiden-round-12946848",
+        "date": "2026-12-25T05:53:45+00:00",
+        "date_kind": "published",
+        "summary": "Kitchenware brand Bergner India recently raised Rs 250 crore ($27 million) in its first institutional funding round (Series A) from A91 Partners through a mix of primary and secondary transactions. The deal values the company at approximately Rs 1,013 crore, with A91 Partners acquiring a 24.68% stake. Entrackr examined Bergner India’s latest regulatory filings to break down the investment, secondary transactions, valuation and updated shareholding structure. According to regulatory filings accessed by Entrackr , the company allotted 18,20,188 Series A compulsorily convertible preference…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "e7ad11f0f45c",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+    "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+    "date": "2026-12-25T05:25:22+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "business",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "India's retail sector expects 10% growth in 2027 driven by AI and quick commerce",
+      "what_happened": "India's retail sector is expected to grow by around 10% in 2027. This growth is driven by demand from smaller cities, digital commerce, and quick commerce. However, retailers still face challenges with high operating costs and maintaining profitability.",
+      "why_it_matters": "Retailers are adopting artificial intelligence to manage inventory, forecast demand, and optimise supply chains. This shift changes how companies operate and how consumers discover products.",
+      "how_it_works": "Artificial intelligence uses machine learning algorithms to analyse past sales data and predict future demand. This helps companies automate inventory management, personalise marketing, and optimise supply-chain routes.",
+      "real_use": "Retail companies use these technologies in inventory management, pricing systems, and supply-chain platforms to improve delivery speeds and customer experiences.",
+      "industry_impact": "The retail market is projected to reach $1.9 trillion by 2030, while online retail is expected to expand to $250 billion.",
+      "for_you": "You can study how machine learning models handle demand forecasting and supply-chain optimisation for your engineering coursework or software projects.",
+      "organisation": "Deloitte India",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "artificial intelligence",
+          "meaning": "Computer systems built to perform tasks that typically require human intelligence, such as learning and decision-making."
+        },
+        {
+          "term": "quick commerce",
+          "meaning": "A type of e-commerce focused on very fast deliveries of small quantities of goods."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "yourstory",
+        "source_name": "YourStory",
+        "trust": "media",
+        "title": "India's retail sector eyes 10% growth in 2027 as smaller cities, AI and quick commerce drive expansion",
+        "url": "https://yourstory.com/2026/12/indias-retail-sector-eyes-10-pc-growth-in-2027-as-smaller-cities-ai-and-quick-commerce-drive-expansion",
+        "date": "2026-12-25T05:25:22+00:00",
+        "date_kind": "published",
+        "summary": "India's retail sector is expected to accelerate to around 10% growth in 2027, supported by rising demand from smaller cities, the expansion of digital and quick commerce channels, and increased investment in retail infrastructure.",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "1c1f30332733",
+    "first_seen": "2026-12-25T17:57:35.230362+00:00",
+    "headline": "Anacron was backdoored, what now",
+    "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+    "date": "2026-12-25T03:05:17+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 250,
+    "section": "security",
+    "importance": 8,
+    "relevance": 7,
+    "score": 7.6,
+    "explanation": {
+      "headline": "Anacron software package was backdoored and went unnoticed for about a year",
+      "what_happened": "Anacron contained a hidden backdoor that went unnoticed for about a year. The malicious code landed in Debian and Ubuntu 26.10 before Google discovered it. It allowed for local privilege escalation instead of remote access.",
+      "why_it_matters": "This incident shows that bad code can slip past standard maintainer reviews and end up in major Linux distributions. It highlights ongoing security risks in free software supply chains.",
+      "how_it_works": "A backdoor is a hidden method that bypasses normal system security to gain unauthorized access. A local privilege escalation allows a standard user on a machine to gain higher administrator permissions.",
+      "real_use": "This issue affected Linux distributions like Debian and Ubuntu 26.10 that include the Anacron package.",
+      "industry_impact": "The event raises difficult questions about whether software projects should rely on large language models to catch hidden backdoors.",
+      "for_you": "You can read about how artificial intelligence models were able to flag the suspicious patch and binary code in this case.",
+      "organisation": "Debian",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "backdoor",
+          "meaning": "A hidden way to bypass normal security controls in a software system."
+        },
+        {
+          "term": "local privilege escalation",
+          "meaning": "A security exploit that lets a regular user gain higher administrative permissions on a machine."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Anacron was backdoored, what now",
+        "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+        "date": "2026-12-25T03:05:17+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 250
+      }
+    ]
+  },
+  {
+    "id": "e6973427ff4b",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "What's New in Ruby 4.1",
+    "url": "https://nithinbekal.com/posts/ruby-4-1/",
+    "date": "2026-12-25T02:58:54+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 271,
+    "section": "developer",
+    "importance": 5,
+    "relevance": 6,
+    "score": 5.4,
+    "explanation": {
+      "headline": "Ruby 4.1.0 brings new methods, performance gains and production-ready ZJIT",
+      "what_happened": "Ruby 4.1.0 is released with new standard library methods and performance wins. ZJIT is now production ready and surpasses YJIT on many benchmarks. The update also brings lazy loading of error gems, which speeds up boot time.",
+      "why_it_matters": "Performance improvements and new methods help you write cleaner code and run applications faster.",
+      "how_it_works": "A JIT compiler translates code into machine code during execution to speed up performance. Lazy loading delays loading libraries until they are actually needed, which reduces startup time.",
+      "real_use": "Ruby is used for web development, especially with the Rails framework.",
+      "industry_impact": "Ongoing compiler improvements help Ruby remain competitive for web applications.",
+      "for_you": "You can try out the new Ruby 4.1.0 features and test the ZJIT compiler with your own workloads.",
+      "organisation": "Ruby",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "JIT compiler",
+          "meaning": "A JIT compiler translates program code into native machine instructions at runtime to improve execution speed."
+        },
+        {
+          "term": "Garbage collection",
+          "meaning": "Garbage collection is automatic memory management that frees up memory occupied by objects that are no longer in use."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "date": "2026-12-25T02:58:54+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 271
+      }
+    ]
+  },
+  {
+    "id": "0841acbf1d41",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+    "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+    "date": "2026-12-25T01:17:38+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "CloudSEK CEO alleges AI-driven attack campaign after exposing ransomware group",
+      "what_happened": "Cybersecurity startup CloudSEK stated that a ransomware group named WhiteArmor launched an AI-driven cyberattack campaign against it. This happened after CloudSEK published a research report exposing the group's operations and private dashboard.",
+      "why_it_matters": "The attack highlights how ransomware groups can retaliate against security firms using automated cyberattacks to pressure them into deleting research.",
+      "how_it_works": "Ransomware groups use malicious software to encrypt files on target systems and demand payment for a decryption key. In some cases, flawed encryption or decryption routines can permanently destroy data instead of restoring it.",
+      "real_use": "This involves ransomware operations and cybersecurity investigations used to track digital extortion groups.",
+      "industry_impact": "Cybersecurity firms face increasing retaliation risks when they publish investigations into active ransomware affiliate groups.",
+      "for_you": "You can study how initial attack vectors and ransomware panels operate to understand modern threat intelligence.",
+      "organisation": "CloudSEK",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "ransomware",
+          "meaning": "A type of malicious software that locks or encrypts a victim's files until a ransom is paid."
+        },
+        {
+          "term": "dashboard",
+          "meaning": "An administrative interface used to monitor and manage system operations or data."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 1,
+    "articles": [
+      {
+        "source_id": "inc42",
+        "source_name": "Inc42",
+        "trust": "media",
+        "title": "CloudSEK CEO Alleges AI-Driven Attack Campaign After Exposing Ransomware Group",
+        "url": "https://inc42.com/buzz/cloudsek-ceo-alleges-ai-driven-attack-campaign-after-exposing-ransomware-group/",
+        "date": "2026-12-25T01:17:38+00:00",
+        "date_kind": "published",
+        "summary": "Cybersecurity platform CloudSEK has claimed that ransomware group WhiteArmor has launched an AI-driven cyberattack campaign against the startup. In a…",
+        "popularity": 0
+      }
+    ]
+  },
+  {
+    "id": "9a93c60ea3ed",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "url": "https://arxiv.org/abs/2612.38897",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 32,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "LLaVA-OneVision-2.5: towards codec-native full-frame-rate streaming Intelligence",
+      "what_happened": "Researchers introduced LLaVA-OneVision-2.5, a family of multimodal models that unify offline and streaming video understanding. These models support full-frame-rate streaming at up to 30 fps using codec-based tokenization. The authors released their code, data, and model weights for future research.",
+      "why_it_matters": "This model processes dense visual inputs efficiently and maintains continuous perception during response generation. It achieves high scores on video benchmarks while using far fewer visual tokens.",
+      "how_it_works": "Adaptive Peak-Canvas uses coding costs from the video bitstream to select active blocks at each spatial location. A fork-and-commit duplex inference architecture lets the parent stream process incoming frames while a forked decoder generates a response. This response is later committed to the parent stream's memory.",
+      "real_use": "This technology is useful for computer-use agents, embodied AI, and robotics tasks that require high-frame-rate visual perception.",
+      "industry_impact": "OV2.5-9B outperforms several existing models on multiple offline and streaming video benchmarks.",
+      "for_you": "You can check the released code, data, and model weights to study how these multimodal streaming models work.",
+      "organisation": "",
+      "event_date": "2026-12-23",
+      "terms": [
+        {
+          "term": "Multimodal model",
+          "meaning": "An artificial intelligence model that can process and understand multiple types of information, such as text and video."
+        },
+        {
+          "term": "Tokenization",
+          "meaning": "The process of converting raw data into smaller pieces called tokens that a machine learning model can process."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.38897",
+        "https://arxiv.org/abs/2612.38897v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+        "url": "https://arxiv.org/abs/2612.38897",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "High-frame-rate visual perception is important for computer-use agents and embodied AI. For example, GPT-6.3 Astra can perceive motion directly from video and revisit key moments at a higher frame rate. This requires efficient encoding of dense visual inputs and continuous perception during response generation. To this end, we present LLaVA-OneVision-2.5 (OV2.5), a family of 4B and 9B multimodal models that unify offline and streaming video understanding with shared weights and support full-frame-rate streaming at up to 30 fps through codec-based tokenization. Specifically, Adaptive…",
+        "popularity": 32
+      }
+    ]
+  },
+  {
+    "id": "5e3ef2d2dcd6",
+    "first_seen": "2026-12-25T11:09:39.029118+00:00",
+    "headline": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+    "url": "https://arxiv.org/abs/2612.40502",
+    "date": "2026-12-25T00:00:00+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 13,
+    "section": "ai",
+    "importance": 5,
+    "relevance": 7,
+    "score": 5.8,
+    "explanation": {
+      "headline": "Researchers compress LLM key-value cache into 2 KB tokens to speed up inference",
+      "what_happened": "Researchers introduced a new method to compress the keys and values of long context large language models. The system packs data from all layers of a token into a shared 2 KB code. This reduces memory use and speeds up decoding on standard graphics cards.",
+      "why_it_matters": "Running long texts in large language models uses too much memory and slows down the hardware. This method saves memory space so computers can process many long texts at the same time without losing accuracy.",
+      "how_it_works": "The model compresses keys and values into an int4 format using a small linear encoder. A custom Triton kernel reads slices of this code directly without converting the data back to its original high precision size. This avoids the heavy memory traffic usually caused by fetching large layers from the computer memory.",
+      "real_use": "This method is used in data centers and local servers to run large language models with long prompts and large batch sizes. It allows a single graphics card to handle many concurrent users asking long questions.",
+      "industry_impact": "This approach helps companies lower the hardware costs of serving large language models by making better use of standard graphics card memory.",
+      "for_you": "You can read the research paper to understand how custom kernels and tensor compression reduce hardware bottlenecks in deep learning.",
+      "organisation": "",
+      "event_date": "2026-12-24",
+      "terms": [
+        {
+          "term": "KV cache",
+          "meaning": "A memory store used by large language models to save previous keys and values so the model does not recalculate them for every new word."
+        },
+        {
+          "term": "Triton",
+          "meaning": "A programming language and compiler that lets developers write fast custom GPU code for deep learning operations."
+        }
+      ],
+      "resources": [
+        "https://arxiv.org/abs/2612.40502",
+        "https://arxiv.org/abs/2612.40502v1"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.5-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hf-papers",
+        "source_name": "Hugging Face Daily Papers",
+        "trust": "signal",
+        "title": "The 2KB Token: Attending Directly to a Shared Cross-Layer KV Cache",
+        "url": "https://arxiv.org/abs/2612.40502",
+        "date": "2026-12-25T00:00:00+00:00",
+        "date_kind": "listed",
+        "summary": "Long-context LLM inference is bottlenecked by the KV cache. On Qwen3-4B, storing one token's keys and values in bf16 takes 147 KB, so a 24 GB GPU runs out of memory at just four concurrent 32k-token sequences (and at two on Llama-3.1-8B). We compress all layers' keys and values of a token 64-72x into a single shared 2 KB int4 code and attend to it directly in a fused Triton kernel, never unpacking keys or values back to bf16. Each layer reads only a depth-local cyclic slice of the code, cutting per-layer memory traffic 2.67x below bf16 with zero approximation. Keeping all model weights…",
+        "popularity": 13
+      }
+    ]
+  },
+  {
+    "id": "804b34328b8b",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "A full 0-click AirDrop chain from a TLS bug",
+    "url": "https://calif.io/research/airdrop",
+    "date": "2026-12-24T21:42:31+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 414,
+    "section": "security",
+    "importance": 7,
+    "relevance": 8,
+    "score": 7.4,
+    "explanation": {
+      "headline": "A full 0-click AirDrop chain from a TLS bug",
+      "what_happened": "Researchers at Calif used a TLS bug fixed by Apple to build a full zero-click attack chain via AirDrop on iOS 27.3. The attack allows a laptop to pass as a phone's owner and send a malicious PDF that takes over the phone without any user interaction.",
+      "why_it_matters": "It shows how a network transport layer bug can be chained with other exploits to bypass security settings and compromise a device completely without user clicks.",
+      "how_it_works": "A TLS bug lets an attacker manipulate certificate parsing during a handshake. The first malformed certificate is dropped, and a valid certificate following it is read instead. This tricks the system into trusting the attacker.",
+      "real_use": "This research demonstrates potential security vulnerabilities in file sharing and network connections on mobile devices.",
+      "industry_impact": "It highlights the importance of rigorous security patching and vulnerability research in operating system firmware and cryptographic libraries.",
+      "for_you": "You can study how low-level certificate parsing errors lead to critical system compromises.",
+      "organisation": "Calif",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "TLS",
+          "meaning": "A security protocol used to encrypt data sent over the internet."
+        },
+        {
+          "term": "Kernel exploit",
+          "meaning": "Low-level code that takes advantage of an operating system kernel flaw to gain full control of a device."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "date": "2026-12-24T21:42:31+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 414
+      }
+    ]
+  },
+  {
+    "id": "d35ba8c1bbe7",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io/",
+    "date": "2026-12-24T20:40:16+00:00",
+    "date_kind": "listed",
+    "support": "single",
+    "popularity": 160,
+    "section": "developer",
+    "importance": 4,
+    "relevance": 7,
+    "score": 5.2,
+    "explanation": {
+      "headline": "Roc v0.1 released, bringing pure functional programming and sans-io design",
+      "what_happened": "The new programming language Roc recently reached v0.1 after years of design and syntax changes. Created by Richard Feldman, Roc is a fast, functional language that enforces code purity through its compiler.",
+      "why_it_matters": "Enforced code purity and the separation of platforms from the core logic help prevent hidden side effects and make testing easier.",
+      "how_it_works": "Roc is a pure language where any function that causes a side effect must end with an exclamation mark. Because Roc has no ambient input/output capabilities, a platform written in a systems language must supply those functions. This design allows all pure logic to remain inside Roc while input/output operations are handled separately.",
+      "real_use": "This architecture is useful for building applications where deterministic simulation testing and verification are important.",
+      "industry_impact": "Other languages like Zig are also introducing explicit input/output interfaces to help separate side effects from pure logic.",
+      "for_you": "You can try out Roc by visiting its community resources or following the tutorial to write your own pure modules and platforms.",
+      "organisation": "Richard Feldman",
+      "event_date": "",
+      "terms": [
+        {
+          "term": "side effects",
+          "meaning": "Changes to system state or interactions with the outside world, such as writing to a file or communicating over a network, that happen outside a function's local scope."
+        },
+        {
+          "term": "sans-io",
+          "meaning": "A programming model where pure functions and state machines handle core logic, while input and output operations are driven entirely at the topmost layers."
+        }
+      ],
+      "resources": [
+        "https://github.com/roc-lang/basic-cli"
+      ]
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "hacker-news",
+        "source_name": "Hacker News",
+        "trust": "signal",
+        "title": "Roc is sans-io",
+        "url": "https://arjunbajaj.com/roc-is-sans-io/",
+        "date": "2026-12-24T20:40:16+00:00",
+        "date_kind": "listed",
+        "summary": "",
+        "popularity": 160
+      }
+    ]
+  },
+  {
+    "id": "8453a75192e2",
+    "first_seen": "2026-12-25T03:11:10.217498+00:00",
+    "headline": "Singapore healthcare data breach impacts 1.1 million people",
+    "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "date": "2026-12-24T20:35:45+00:00",
+    "date_kind": "published",
+    "support": "single",
+    "popularity": 0,
+    "section": "security",
+    "importance": 7,
+    "relevance": 5,
+    "score": 6.2,
+    "explanation": {
+      "headline": "Singapore healthcare data breach impacts 1.1 million people",
+      "what_happened": "NHG Health in Singapore reported a data breach that affected 1.1 million people. Threat actors accessed the customer relationship management system three times in August and September 2026.",
+      "why_it_matters": "The attack exposed personal information like names and contact details, and officials indicate that threat actors may have used AI tools.",
+      "how_it_works": "Attackers gained access through a feedback survey application by exploiting an application weakness and misusing a session key. This misuse allowed the attackers to blend their activity in with legitimate system access.",
+      "real_use": "The affected customer relationship management system is used to manage interactions with patients and residents through feedback surveys.",
+      "industry_impact": "AI-powered cyberattacks are making healthcare and public service systems increasingly vulnerable worldwide.",
+      "for_you": "You can study how session keys and CRM applications work to understand the vulnerabilities exploited in this incident.",
+      "organisation": "NHG Health",
+      "event_date": "2026-12-22",
+      "terms": [
+        {
+          "term": "CRM system",
+          "meaning": "Customer relationship management system is software used to manage interactions with patients and residents."
+        },
+        {
+          "term": "session key",
+          "meaning": "A session key is a unique piece of security information used to validate a user session during a single connection."
+        }
+      ],
+      "resources": []
+    },
+    "basis": "article",
+    "checked_by": "gemini-3.6-flash",
+    "corrections": 0,
+    "articles": [
+      {
+        "source_id": "bleeping-computer",
+        "source_name": "BleepingComputer",
+        "trust": "media",
+        "title": "Singapore healthcare data breach impacts 1.1 million people",
+        "url": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+        "date": "2026-12-24T20:35:45+00:00",
+        "date_kind": "published",
+        "summary": "Singapore's NHG Health has disclosed a data breach affecting approximately 1.1 million people, with the country's health minister indicating that threat actors may have used AI tools in the attack. [...]",
+        "popularity": 0
+      }
+    ]
+  }
+]

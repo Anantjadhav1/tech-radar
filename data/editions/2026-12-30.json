@@ -1,0 +1,1452 @@
+{
+  "date": "2026-12-30",
+  "built": "2026-12-30T09:56:07.468753+00:00",
+  "top": [
+    {
+      "id": "012fdef86b5d",
+      "first_seen": "2026-12-29T21:37:15.664902+00:00",
+      "headline": "26-year-old Linux glibc flaw gives hackers root on most distros",
+      "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+      "date": "2026-12-30T12:51:52+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 1348,
+      "section": "security",
+      "importance": 8,
+      "relevance": 9,
+      "score": 8.4,
+      "explanation": {
+        "headline": "A 26-year-old glibc bug lets users get root access without a password",
+        "what_happened": "Researchers found a security vulnerability in glibc that has existed for 26 years. By setting specific environment variables and running a program with invalid arguments, an attacker could trigger an out-of-bounds read and format string vulnerability to gain root access on major Linux distributions.",
+        "why_it_matters": "This bug affects many standard Linux distributions and allows local users to bypass authentication completely. Most systems remained vulnerable until a patch was released.",
+        "how_it_works": "The glibc library handles translations and character encodings using environment variables like OUTPUT_CHARSET. A missing check allowed user-controlled input to pass into fprintf as a format string. Because the character converter did not properly handle null bytes, it resulted in an out-of-bounds read that let attackers control memory and run arbitrary code.",
+        "real_use": "This flaw affects standard Linux system utilities such as su that use glibc for localized error messages.",
+        "industry_impact": "This discovery highlights how critical vulnerabilities can remain hidden in core system libraries for decades.",
+        "for_you": "As a computer engineering student, you can study the official patch repository to understand secure coding practices and how environment variables should be sanitized in setuid programs.",
+        "organisation": "Wakefield",
+        "event_date": "2026-12-08",
+        "terms": [
+          {
+            "term": "glibc",
+            "meaning": "The GNU C Library, which is the core library used by Linux systems to provide system calls and basic functions."
+          },
+          {
+            "term": "format string vulnerability",
+            "meaning": "A software flaw that happens when untrusted user input is passed directly as a format argument to functions like printf or fprintf."
+          }
+        ],
+        "resources": [
+          "https://github.com/bminor/glibc"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "A 26-year-old glibc bug that gives you root without a password",
+          "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+          "date": "2026-12-29T20:01:30+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 1348
+        },
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "26-year-old Linux glibc flaw gives hackers root on most distros",
+          "url": "https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/",
+          "date": "2026-12-30T12:51:52+00:00",
+          "date_kind": "published",
+          "summary": "A 26-year-old local privilege escalation flaw in the GNU C Library (glibc) allows unprivileged local attackers to gain root on default installations of major Linux distributions. [...]",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "bca97f082d65",
+      "first_seen": "2026-12-30T02:17:27.815582+00:00",
+      "headline": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "date": "2026-12-29T20:17:47+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 276,
+      "section": "security",
+      "importance": 7,
+      "relevance": 8,
+      "score": 7.4,
+      "explanation": {
+        "headline": "ConfusedTCP vulnerability in Linux kernel allows remote memory corruption",
+        "what_happened": "A security flaw named ConfusedTCP was found in the Linux kernel IP and TCP stack. It allows a remote attacker without authentication to trigger memory corruption and cause a kernel panic.",
+        "why_it_matters": "Servers that support both IPv4 and IPv6 are vulnerable on default configurations, which exposes many systems to potential attacks.",
+        "how_it_works": "The bug happens because IPv4 ICMP error handling does not check if a socket uses IPv6. An attacker can send a forged error message to store an IPv4 route inside an IPv6 socket. When the socket sends a packet later, the kernel reads a pointer out of bounds and corrupts memory.",
+        "real_use": "This flaw affects production servers running vulnerable Linux kernels, where attackers can cause crashes or achieve remote code execution.",
+        "industry_impact": "This discovery forces administrators to apply patches or network rules quickly to secure Linux servers against remote attacks.",
+        "for_you": "You can study this flaw to understand network stack implementation errors and how type confusion bugs lead to memory corruption in operating systems.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Kernel panic",
+            "meaning": "A safety stop action that the operating system takes when it detects a fatal internal error."
+          },
+          {
+            "term": "Type confusion",
+            "meaning": "A software bug where a program allocates a resource as one type but accesses it as another type."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+          "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+          "date": "2026-12-29T20:17:47+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 276
+        }
+      ]
+    },
+    {
+      "id": "75d8494a1be5",
+      "first_seen": "2026-12-29T21:37:15.664902+00:00",
+      "headline": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "date": "2026-12-29T19:17:32+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "ai",
+      "importance": 7,
+      "relevance": 8,
+      "score": 7.4,
+      "explanation": {
+        "headline": "Hackers exploit critical command execution flaw in ByteDance AI agent",
+        "what_happened": "Hackers are exploiting a critical security flaw in UI-TARS, which is an open-source artificial intelligence agent project by ByteDance. The vulnerability lets attackers run commands without authentication.",
+        "why_it_matters": "The bug allows unauthorized people to read and write files or run shell commands with the privileges of the user running the server.",
+        "how_it_works": "The MCP servers inadvertently listen on all network interfaces when launched in HTTP mode instead of binding only to localhost. Because the servers lack authentication, anyone who reaches them can execute commands.",
+        "real_use": "This software is used to autonomously operate computers through graphical user interfaces.",
+        "industry_impact": "Threat intelligence platform VulnCheck added the vulnerability to its Known Exploited Vulnerabilities catalog after detecting exploitation attempts.",
+        "for_you": "You can switch the affected MCP servers to stdio mode, remove them, or isolate them to stay safe.",
+        "organisation": "ByteDance",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "RCE",
+            "meaning": "Remote code execution is a security flaw that lets an attacker run commands on a target machine over a network."
+          },
+          {
+            "term": "Authentication",
+            "meaning": "Authentication is the process of verifying the identity of a user or system before granting access."
+          }
+        ],
+        "resources": [
+          "https://github.com/bytedance/UI-TARS-desktop"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+          "date": "2026-12-29T19:17:32+00:00",
+          "date_kind": "published",
+          "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "788702dfc79b",
+      "first_seen": "2026-12-30T02:17:27.815582+00:00",
+      "headline": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+      "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+      "date": "2026-12-29T18:30:00+00:00",
+      "date_kind": "published",
+      "support": "official",
+      "popularity": 0,
+      "section": "developer",
+      "importance": 6,
+      "relevance": 8,
+      "score": 7.3,
+      "explanation": {
+        "headline": "Kubernetes v1.38 scales API server write throughput by cutting allocations",
+        "what_happened": "Kubernetes v1.38 reduces memory allocations on every request path to fix bottlenecks in the control plane. Contributors cut per-request bytes allocated by 30 percent, raising the healthy write limit of Pod objects significantly.",
+        "why_it_matters": "High memory allocations previously caused the Go garbage collector to overload during traffic bursts. This update prevents severe slowdowns and makes large clusters run much more reliably.",
+        "how_it_works": "Updating an object in Kubernetes normally requires decoding, merging, and encoding the whole object, which creates massive memory pressure. Version 1.38 fixes this by removing unnecessary copies, sharing strings in memory, and skipping live conversions. These changes lower the work rate inside the Go runtime during write operations.",
+        "real_use": "This is used in large production Kubernetes clusters that handle heavy traffic and thousands of nodes.",
+        "industry_impact": "This release helps large-scale cloud systems handle much larger resource footprints without upgrading server hardware.",
+        "for_you": "You can study how memory management and garbage collection affect large distributed systems in your software engineering courses.",
+        "organisation": "Kubernetes",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Garbage collection",
+            "meaning": "An automatic memory management feature that frees up space occupied by objects that are no longer needed by the program."
+          },
+          {
+            "term": "Throughput",
+            "meaning": "The amount of work or data a system can process in a given amount of time."
+          }
+        ],
+        "resources": [
+          "https://github.com/kubernetes/kubernetes"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "kubernetes",
+          "source_name": "Kubernetes Blog",
+          "trust": "official",
+          "title": "Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations",
+          "url": "https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/",
+          "date": "2026-12-29T18:30:00+00:00",
+          "date_kind": "published",
+          "summary": "Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "2bb2f96b54a2",
+      "first_seen": "2026-12-29T21:37:15.664902+00:00",
+      "headline": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin",
+      "date": "2026-12-29T15:45:09+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 528,
+      "section": "ai",
+      "importance": 6,
+      "relevance": 9,
+      "score": 7.2,
+      "explanation": {
+        "headline": "Marlin-4B model released as a 2.6 GB open-weight library",
+        "what_happened": "Simeron Technologies released Marlin, which is an open-weight model family and PyTorch library. The Marlin-4B model has a 2.6 GB size and achieves high performance on multiple benchmarks.",
+        "why_it_matters": "It gives high benchmark performance and fast decode speeds while using less memory than larger language models. This allows developers to run capable models locally on smaller hardware.",
+        "how_it_works": "The library uses recurrent KV memory for looped language models to process text efficiently. It projects intermediate loop states onto the input embedding table and injects virtual prefix memory slots.",
+        "real_use": "You can use Marlin models locally on your device via Ollama, llama.cpp, LM Studio, or PocketPal AI. They can also be tested online through Google Colab and Hugging Face.",
+        "industry_impact": "Small-scale open-weight models compete with larger systems while requiring fewer hardware resources.",
+        "for_you": "You can clone the GitHub repository, install the library using pip, and run unit tests or local CLI commands to experiment with the model.",
+        "organisation": "Simeron Technologies",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "PyTorch",
+            "meaning": "PyTorch is an open-source machine learning library used for deep learning applications."
+          },
+          {
+            "term": "Open-weight model",
+            "meaning": "An open-weight model provides the internal parameter weights publicly so anyone can download and run it."
+          }
+        ],
+        "resources": [
+          "https://github.com/simeronAI/marlin"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+          "url": "https://github.com/simeronAI/marlin",
+          "date": "2026-12-29T15:45:09+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 528
+        }
+      ]
+    },
+    {
+      "id": "c0f3229f639a",
+      "first_seen": "2026-12-29T14:00:25.118205+00:00",
+      "headline": "OpenRouter for Uncensored Models",
+      "url": "https://openuncensored.com",
+      "date": "2026-12-29T01:30:04+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 685,
+      "section": "ai",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "OpenUncensored launches an API router for abliterated AI models",
+        "what_happened": "OpenUncensored released an API router that provides access to multiple abliterated, or modified to remove safety restrictions, and uncensored artificial intelligence models through a single OpenAI-compatible interface. The platform routes requests based on speed, cost, and how models handle restricted prompts, while allowing users to pay with credits without creating a traditional account.",
+        "why_it_matters": "Developers often struggle to find reliable access to uncensored models that do not break during long automated coding tasks. This service gives students and developers a single endpoint to test different modified models with transparent pricing and no monthly subscriptions.",
+        "how_it_works": "An application programming interface, or API, is a set of rules that lets different software programs talk to each other. The router accepts requests using the standard OpenAI format and forwards them to various underlying model providers. It uses routing strategies, fallbacks, and circuit breakers to manage traffic, route requests, and handle provider failures.",
+        "real_use": "This platform can be used by developers and researchers to run automated coding agents and test AI models that do not refuse edgy or sensitive prompts.",
+        "industry_impact": "This tool simplifies access to modified open-weights models by combining multiple providers into a single pricing and routing layer.",
+        "for_you": "As a computer engineering student, you can try this service by buying credits, getting an API key, and changing the base URL in your standard OpenAI Python script to test uncensored models in your software projects.",
+        "organisation": "OpenUncensored",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "abliterated model",
+            "meaning": "An artificial intelligence model that has been modified to remove its built-in safety refusals and content filters."
+          },
+          {
+            "term": "API",
+            "meaning": "Application Programming Interface, which is a software intermediary that allows two applications to talk to each other."
+          }
+        ],
+        "resources": [
+          "https://github.com/p-e-w/heretic",
+          "https://github.com/ggml-org/llama.cpp",
+          "https://arxiv.org/abs/2607.17427"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "OpenRouter for Uncensored Models",
+          "url": "https://openuncensored.com",
+          "date": "2026-12-29T01:30:04+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 685
+        }
+      ]
+    },
+    {
+      "id": "6cf5f7d9cc8e",
+      "first_seen": "2026-12-29T21:37:15.664902+00:00",
+      "headline": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
+      "url": "https://yourstory.com/2026/12/rigettis-quantum-computing-platform-goes-live-atc-dacs-bengaluru-facility",
+      "date": "2026-12-29T16:19:48+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "inventions",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "Rigetti installs a 108-qubit quantum computer at C-DAC in Bengaluru",
+        "what_happened": "Rigetti Computing installed a 108-qubit quantum computer at the C-DAC facility in Bengaluru. This system is based on the Cepheus-class architecture and is the largest operational quantum computer in India so far. Rigetti completed customer acceptance of this system as part of its deployment milestones.",
+        "why_it_matters": "This installation helps India build domestic capabilities in advanced computing under the National Quantum Mission. It also validates Rigetti's ability to deliver large-scale quantum systems to world-leading research institutions outside its own facilities.",
+        "how_it_works": "The system uses superconducting qubits, which are quantum bits that act as the basic units of quantum information. These qubits rely on superconducting materials to achieve fast gate speeds of 50-70 nanoseconds. A quantum logic gate applies operations to these qubits to change their quantum state.",
+        "real_use": "Governments and national laboratories use quantum computing for advanced simulations, optimisation, cryptography, and materials research. Rigetti also offers access to its systems over the cloud to help enterprises and researchers conduct research and development.",
+        "industry_impact": "National laboratories and governments globally are adopting quantum computing to build infrastructure and train researchers for future application development.",
+        "for_you": "As a computer engineering student, you can study quantum mechanics and algorithms to prepare for emerging research roles in national quantum programs and industry.",
+        "organisation": "Rigetti Computing",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Qubit",
+            "meaning": "A qubit is the basic unit of quantum information that can exist in multiple states at the same time."
+          },
+          {
+            "term": "Quantum logic gate",
+            "meaning": "A quantum logic gate is a basic operation applied to one or more qubits to change their quantum state."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "Rigetti's largest operational quantum computer goes live at C-DAC’s Bengaluru facility",
+          "url": "https://yourstory.com/2026/12/rigettis-quantum-computing-platform-goes-live-atc-dacs-bengaluru-facility",
+          "date": "2026-12-29T16:19:48+00:00",
+          "date_kind": "published",
+          "summary": "The 108-qubit Cepheus-class system is at the Centre for Development of Advanced Computing (C-DAC) facility in Bengaluru.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "8f6ee753db40",
+      "first_seen": "2026-12-29T14:00:25.118205+00:00",
+      "headline": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
+      "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+      "date": "2026-12-29T06:54:14+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "L&T plans gigawatt-scale AI computing facility in India with NVIDIA backing",
+        "what_happened": "Larsen & Toubro plans to build a large AI computing facility in India through its subsidiary LTN Compute. NVIDIA will invest in LTN Compute for a 14.04% stake, and Vyoma.AI will hold the rest. The facility aims to serve both Indian and global customers for AI applications.",
+        "why_it_matters": "This project strengthens domestic AI infrastructure and supports the growth of large-scale AI model training and deployment in India.",
+        "how_it_works": "The facility will use hardware and software reference designs to build and operate AI data centres. It combines power infrastructure, cloud services, and managed services to maximize computing performance per watt.",
+        "real_use": "The infrastructure is used to deploy clusters of GPUs for training, fine-tuning, and running specialised AI models at commercial scale.",
+        "industry_impact": "This expansion places L&T alongside other major Indian groups in the push to build competitive AI computing infrastructure.",
+        "for_you": "As a computer engineering student, you can watch for job and internship opportunities in data centre management, cloud computing, and AI infrastructure development.",
+        "organisation": "Larsen & Toubro",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "GPU",
+            "meaning": "A graphics processing unit is a specialized processor designed to speed up the training and running of AI models."
+          },
+          {
+            "term": "Gigawatt-scale",
+            "meaning": "A measure of massive power capacity used by very large data centres and computing facilities."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "L&T Sets Sights On Gigawatt-Scale AI Facility With NVIDIA Backing",
+          "url": "https://inc42.com/buzz/lt-sets-sights-on-gigawatt-scale-ai-facility-with-nvidia-backing/",
+          "date": "2026-12-29T06:54:14+00:00",
+          "date_kind": "published",
+          "summary": "Larsen & Toubro (L&T) plans to establish a gigawatt-scale AI computing facility in India through its NVIDIA-backed subsidiary LTN Compute,…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "1e54b637eaf7",
+      "first_seen": "2026-12-29T14:00:25.118205+00:00",
+      "headline": "FarEye files DRHP for OFS-only IPO; Microsoft, Elevation and DHL among sellers",
+      "url": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467",
+      "date": "2026-12-29T06:48:38+00:00",
+      "date_kind": "published",
+      "support": "multiple",
+      "popularity": 0,
+      "section": "business",
+      "importance": 5,
+      "relevance": 8,
+      "score": 6.7,
+      "explanation": {
+        "headline": "FarEye files draft prospectus for initial public offering with SEBI",
+        "what_happened": "FarEye Technologies has filed its draft red herring prospectus with the Securities and Exchange Board of India for an initial public offering. The proposed share sale is entirely an offer for sale, meaning existing shareholders are selling their shares and no new shares will be issued.",
+        "why_it_matters": "This initial public offering allows early investors and founders to sell their stakes in a major Indian software company. It gives public market investors a chance to buy shares in a growing enterprise software provider.",
+        "how_it_works": "",
+        "real_use": "FarEye operates a cloud-based delivery management system that helps enterprises manage logistics, from order placement and route planning to final delivery.",
+        "industry_impact": "This public listing brings attention to the financial growth and market presence of Indian enterprise software-as-a-service companies.",
+        "for_you": "As a computer engineering student, you can study how large enterprise software systems handle logistics, routing, and real-time tracking at scale.",
+        "organisation": "FarEye Technologies",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Initial public offering",
+            "meaning": "The process of offering shares of a private corporation to the public in a new stock issuance."
+          },
+          {
+            "term": "Offer for sale",
+            "meaning": "A method where existing shareholders sell their shares to the public without the company issuing new shares."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "entrackr",
+          "source_name": "Entrackr",
+          "trust": "media",
+          "title": "FarEye files DRHP for OFS-only IPO; Microsoft, Elevation and DHL among sellers",
+          "url": "https://entrackr.com/news/fareye-files-drhp-for-ofs-only-ipo-microsoft-elevation-and-dhl-among-sellers-12959467",
+          "date": "2026-12-29T06:48:38+00:00",
+          "date_kind": "published",
+          "summary": "Noida-based delivery management software provider FarEye Technologies has filed its draft red herring prospectus (DRHP) with the Securities and Exchange Board of India (SEBI) for an initial public offering (IPO). The proposed issue is entirely an offer for sale (OFS), with existing shareholders looking to offload 4.82 crore equity shares. The company will not issue any fresh shares as part of the IPO. The IPO will comprise an OFS of 4,81,79,907 equity shares with a face value of Rs 1 each. Under the book-building process, up to 75% of the net offer will be reserved for qualified institutional…",
+          "popularity": 0
+        },
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "Microsoft-Backed FarEye Files DRHP For OFS-Only IPO",
+          "url": "https://inc42.com/buzz/microsoft-backed-fareye-files-drhp-for-ofs-only-ipo/",
+          "date": "2026-12-29T07:18:35+00:00",
+          "date_kind": "published",
+          "summary": "Noida-based logistics SaaS startup FarEye has filed its draft red herring prospectus (DRHP) with the SEBI for an IPO comprising…",
+          "popularity": 0
+        },
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "FarEye Technologies files IPO papers",
+          "url": "https://yourstory.com/2026/12/elevation-capital-microsoft-backed-fareye-technologies-files-ipo-papers",
+          "date": "2026-12-29T08:49:46+00:00",
+          "date_kind": "published",
+          "summary": "The IPO will be completely an offer for sale with promoters and investors tendering their shares in the company, which is backed by Elevation Capital, Microsoft, and DHL.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "a9f69b5916bc",
+      "first_seen": "2026-12-29T21:37:15.664902+00:00",
+      "headline": "Small, quirky, needy: building language models from scratch [video]",
+      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "date": "2026-12-29T16:30:26+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 270,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 9,
+      "score": 6.6,
+      "explanation": {
+        "headline": "Framework lets you train tiny chatbots from scratch using self-made data",
+        "what_happened": "A conference talk presented a framework for training tiny chatbots entirely from scratch. These chatbots use self-made data and turn out faulty, incomplete and personal.",
+        "why_it_matters": "It questions how language technology is usually built and offers an alternative to large corporate models that aggregate collective data.",
+        "how_it_works": "A language model is an artificial system that processes and generates human verbal behavior. Training from scratch means building and training the model using custom data without relying on pre-existing weights.",
+        "real_use": "Systems built with this framework were used for the philosophical series Maschinenraum der Zukunft at the Schauspielhaus Hamburg and the digital space display in Frankfurt.",
+        "industry_impact": "This approach offers a counter-perspective to monolithic corporate chatbots by building small systems that resemble human limitations.",
+        "for_you": "You can visit the provided project websites like botchen.org to see examples of these tiny chatbots in action.",
+        "organisation": "",
+        "event_date": "2026-12-28",
+        "terms": [
+          {
+            "term": "Language model",
+            "meaning": "An artificial intelligence system designed to understand and generate human language."
+          },
+          {
+            "term": "Chatbot",
+            "meaning": "A software application used to conduct an online chat conversation via text or text-to-speech."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Small, quirky, needy: building language models from scratch [video]",
+          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+          "date": "2026-12-29T16:30:26+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 270
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "zhinea/tinydroid",
+      "url": "https://github.com/zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "language": "C",
+      "license": "NOASSERTION",
+      "stars": 2962,
+      "stars_per_day": 1326,
+      "created": "2026-12-28T04:20:34Z",
+      "last_push": "2026-12-30T09:51:00Z",
+      "what_it_does": "Tinydroid runs Android apps without running a phone by acting as a compatibility layer rather than a full virtual machine. It can execute Android 11 apps in one process using very little RAM on Windows, Linux, and in the browser.",
+      "stack": "C",
+      "why_interesting": "It demonstrates how to run mobile applications natively inside a single process without traditional OS virtualization overhead.",
+      "how_to_try": "Download the ZIP for your platform from the Releases page, unpack it, run the executable, and drag an APK into the window."
+    },
+    {
+      "name": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "language": "Python",
+      "license": "Apache-2.0",
+      "stars": 3132,
+      "stars_per_day": 266,
+      "created": "2026-12-18T15:11:56Z",
+      "last_push": "2026-12-25T16:03:26Z",
+      "what_it_does": "ZDTaichu5.1-4B is a multimodal foundation model designed for physical world understanding and long-horizon embodied action. It includes real-robot deployment and task-execution harnesses supporting various robotic arms with driver guides.",
+      "stack": "Python, ROS 1/2",
+      "why_interesting": "It provides valuable end-to-end open-source tooling for bridging computer vision, language models, and physical robotics.",
+      "how_to_try": "Clone the repository and explore the harnesses under the harness/Real/ directory to review the ROS driver and calibration configurations."
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 4212,
+      "stars_per_day": 206,
+      "created": "2026-12-09T22:03:13Z",
+      "last_push": "2026-12-10T17:31:23Z",
+      "what_it_does": "It compiles the core math behind quant trading bots into 10 levels and 50 formulas accompanied by tested Python functions. It also functions as an MCP server to plug directly into AI assistants like Claude and Cursor.",
+      "stack": "Python, NumPy, SciPy",
+      "why_interesting": "It bridges abstract financial mathematics with rigorous unit-tested Python code and modern AI development workflows.",
+      "how_to_try": "Install the package using pip install git+https://github.com/51bodila/quant-trading-math and import qtmath in your Python script."
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "stars": 4272,
+      "stars_per_day": 204,
+      "created": "2026-12-09T12:17:22Z",
+      "last_push": "2026-12-30T08:56:03Z",
+      "what_it_does": "LangCore Live2D Studio is an open-source WebGL2 animation and local facial motion capture workbench. It allows users to use their webcam to track movements like head turns and blinking to animate Live2D models directly in the browser.",
+      "stack": "TypeScript, WebGL2",
+      "why_interesting": "It offers an accessible implementation of browser-based real-time computer vision tracking combined with interactive rendering.",
+      "how_to_try": "Open the live demo link provided in the README in a modern browser and grant camera permissions to see the character track your movements."
+    }
+  ],
+  "window_start": "2026-12-29T04:59:22.194538+00:00",
+  "window_end": "2026-12-30T09:56:07.468753+00:00",
+  "sections": {
+    "ai": [
+      {
+        "id": "07c27c2fe577",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "date": "2026-12-29T14:34:56+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 230,
+        "section": "ai",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Kanti Tiny is an open-source neural TTS model for small microcontrollers",
+          "what_happened": "Kanti Tiny is a 254KB open-source neural text-to-speech model that runs on a CPU. Tests evaluated how well the model fits and runs on various microcontrollers and processor boards, showing that some boards like ESP32-S3 can keep up with speech generation while others need more memory.",
+          "why_it_matters": "Running speech generation models directly on small microcontroller units helps embedded systems output voice without needing a heavy desktop computer or cloud connection.",
+          "how_it_works": "The neural model processes text inputs and computes audio samples using CPU cores. Different microcontroller boards run the code with varying speeds depending on core count, vector units, and available memory like PSRAM. Some boards need a short buffer or wait for a pause before each line because the processing time exceeds the speech duration.",
+          "real_use": "This can be used on small hardware boards like ESP32-S3 or ESP32-P4 to generate spoken audio locally.",
+          "industry_impact": "This shows that very small neural speech models can run on low-power microcontrollers with limited RAM.",
+          "for_you": "You can check the repository to see how memory limits and CPU cores affect deep learning inference on embedded hardware.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Neural TTS model",
+              "meaning": "A machine learning model that uses artificial neural networks to convert written text into spoken audio."
+            },
+            {
+              "term": "Microcontroller",
+              "meaning": "A compact integrated circuit designed to govern a specific operation in an embedded system."
+            }
+          ],
+          "resources": [
+            "https://github.com/kantiai/kanti-tts"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 1,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+            "url": "https://kantiai.com/",
+            "date": "2026-12-29T14:34:56+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 230
+          }
+        ]
+      },
+      {
+        "id": "918af06f3d87",
+        "first_seen": "2026-12-29T14:00:25.118205+00:00",
+        "headline": "Perfios Aims Big AI Win With Small Models",
+        "url": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+        "date": "2026-12-29T05:30:30+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "ai",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Perfios builds smaller language models for banking workflows to lower costs",
+          "what_happened": "Perfios is deploying artificial intelligence across underwriting, fraud detection, document processing, and voice-based collections. The fintech company is developing its own smaller language models to lower deployment costs and keep ownership of its technology.",
+          "why_it_matters": "Running large language models across high-volume financial workflows is expensive and can expose sensitive data to external platforms. Using smaller, domain-specific models helps financial institutions reduce costs while retaining control over critical processes.",
+          "how_it_works": "Perfios combines traditional machine learning models with newer generative artificial intelligence systems and retrieval-augmented generation. It uses smaller language models fine-tuned for specific tasks and runs them in constrained graphics processing unit environments.",
+          "real_use": "This technology is used in banking and financial services for credit underwriting, identifying deepfakes, processing health insurance claims, and digitising scanned documents and PDFs.",
+          "industry_impact": "Fintech companies are increasingly exploring smaller, specialised artificial intelligence models to balance faster development with control over intellectual property and operating costs.",
+          "for_you": "You can study how smaller language models and retrieval-augmented generation are applied to domain-specific enterprise problems instead of relying solely on massive frontier models.",
+          "organisation": "Perfios",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "retrieval-augmented generation",
+              "meaning": "A technique that improves artificial intelligence responses by fetching relevant data from external knowledge sources before generating text."
+            },
+            {
+              "term": "graphics processing unit",
+              "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device, and widely used for training and running artificial intelligence models."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Perfios Aims Big AI Win With Small Models",
+            "url": "https://inc42.com/features/perfios-aims-big-ai-win-with-small-models/",
+            "date": "2026-12-29T05:30:30+00:00",
+            "date_kind": "published",
+            "summary": "Indian banking is fast gearing up for an AI-driven future. They are increasingly deploying AI to assess creditworthiness, process loan…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "5ed8a9479dcd",
+        "first_seen": "2026-12-29T14:00:25.118205+00:00",
+        "headline": "Inference Cooperative",
+        "url": "https://inference.coop/",
+        "date": "2026-12-29T00:18:46+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 124,
+        "section": "ai",
+        "importance": 5,
+        "relevance": 7,
+        "score": 5.8,
+        "explanation": {
+          "headline": "Inference cooperative offers privacy-focused AI services through pooled purchasing",
+          "what_happened": "Inference Cooperative launched a cooperative model that pools member purchasing power to support AI services. Members pay dues on a sliding scale starting at 5 dollars a month and receive a 15 dollar monthly credit.",
+          "why_it_matters": "It allows users to access artificial intelligence services while choosing models based on values like privacy and renewable energy instead of relying on a single provider.",
+          "how_it_works": "Models run in encrypted enclaves to protect user data from being read by the service providers. Members also use a standard developer API with a sliding scale pricing structure.",
+          "real_use": "Users can access chat interfaces with web search and file upload capabilities or use developer application programming interfaces.",
+          "industry_impact": "This model introduces a cooperative ownership structure to artificial intelligence service delivery.",
+          "for_you": "You can join the cooperative to access chat tools and application programming interfaces while participating in governance decisions.",
+          "organisation": "Inference Cooperative",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "encrypted enclave",
+              "meaning": "A secure, isolated hardware-protected area in memory that keeps data safe from unauthorized access."
+            },
+            {
+              "term": "open-weights models",
+              "meaning": "Artificial intelligence models where the learned parameters are publicly available for use and study."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Inference Cooperative",
+            "url": "https://inference.coop/",
+            "date": "2026-12-29T00:18:46+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 124
+          }
+        ]
+      }
+    ],
+    "inventions": [
+      {
+        "id": "165051c6eddf",
+        "first_seen": "2026-12-29T14:00:25.118205+00:00",
+        "headline": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired",
+        "url": "https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired",
+        "date": "2026-12-29T05:30:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "inventions",
+        "importance": 5,
+        "relevance": 7,
+        "score": 5.8,
+        "explanation": {
+          "headline": "Mumbai innovator Ali Khorakiwala develops AI glasses for visually impaired individuals",
+          "what_happened": "Ali Khorakiwala, a 17-year-old developer from Mumbai, has created AI-powered smart glasses to help visually impaired individuals. His venture, ABLED Technologies, is deploying 100 of these devices for real-world use.",
+          "why_it_matters": "The project addresses the high cost and limited availability of assistive technology, particularly for millions of people in India. It aims to provide affordable and practical tools that improve everyday independence.",
+          "how_it_works": "The wearable device uses artificial intelligence to process visual information from the wearer's surroundings. It performs three core functions: reading printed material, identifying objects, and describing scenes, communicating details through private earphones.",
+          "real_use": "Visually impaired individuals can use the glasses to read text, identify currency notes, and navigate everyday environments independently.",
+          "industry_impact": "This initiative highlights how affordable assistive hardware and direct user feedback can shape accessible technology development.",
+          "for_you": "As a computer engineering student, you can study how hardware and artificial intelligence are combined to solve real accessibility problems.",
+          "organisation": "ABLED Technologies",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Assistive technology",
+              "meaning": "Hardware or software designed to maintain or improve the functional capabilities of individuals with disabilities."
+            },
+            {
+              "term": "Artificial intelligence",
+              "meaning": "The simulation of human intelligence processes by computer systems, enabling them to perform tasks like perception and object identification."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired",
+            "url": "https://yourstory.com/2026/10/this-17-year-old-from-mumbai-has-developed-ai-glasses-that-read-describe-and-identify-for-the-visually-impaired",
+            "date": "2026-12-29T05:30:00+00:00",
+            "date_kind": "published",
+            "summary": "This 17-year-old from Mumbai has developed AI glasses that read, describe, and identify for the visually impaired Seventeen-year-old Mumbai-based innovator Ali Khorakiwala has developed AI-powered smart glasses designed to help visually impaired individuals perform everyday activities with gr",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "f7dce330e94e",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "XPeng CEO says humanoid robots could become more profitable than its cars",
+        "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+        "date": "2026-12-29T20:15:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "inventions",
+        "importance": 6,
+        "relevance": 5,
+        "score": 5.6,
+        "explanation": {
+          "headline": "XPeng CEO says humanoid robots could make more profit than its cars",
+          "what_happened": "XPeng founder and CEO He Xiaopeng said the company expects its humanoid robotics business to generate more profit than its car business within three to four years. The electric vehicle maker plans to start mass production of its IRON humanoid robot in January 2027.",
+          "why_it_matters": "This shows how car manufacturers are using their vehicle software and hardware research to build general-purpose robots for commercial settings.",
+          "how_it_works": "XPeng shares core technologies between its vehicles and robots, including autonomous driving, computing infrastructure, and vision-language-action systems. About 75 percent of auto technologies, such as navigation and obstacle avoidance, are reused in the humanoid robots.",
+          "real_use": "The robots are targeted at business customers for tasks like greeting visitors, assisting shoppers, and providing information in stores and museums.",
+          "industry_impact": "Traditional automotive companies are expanding into the humanoid robotics market by using shared physical artificial intelligence architectures.",
+          "for_you": "As a computer engineering student, you can study how autonomous driving software and artificial intelligence chips are adapted for multi-purpose physical hardware.",
+          "organisation": "XPeng",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "vision-language-action system",
+              "meaning": "An artificial intelligence framework that processes visual inputs and textual commands to directly control physical actions."
+            },
+            {
+              "term": "autonomous driving",
+              "meaning": "Technology that allows a vehicle or machine to navigate and operate without direct human control."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch",
+            "trust": "media",
+            "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+            "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+            "date": "2026-12-29T20:15:00+00:00",
+            "date_kind": "published",
+            "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "a8adb9e17689",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "Why nuclear startups are supersizing their small modular reactors",
+        "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+        "date": "2026-12-29T16:17:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "inventions",
+        "importance": 6,
+        "relevance": 5,
+        "score": 5.6,
+        "explanation": {
+          "headline": "Nuclear startups are making their small modular reactors larger",
+          "what_happened": "Nuclear startups are increasing the size and generating capacity of their small modular reactors. Companies like Oklo, Holtec, NuScale, and X-energy have all scaled up their reactor designs since they were first announced. This shift is driven by demand from large energy users and the physics of nuclear power generation.",
+          "why_it_matters": "Larger reactors help improve economics by reducing the amount of materials like concrete, steel, and piping required per megawatt. Sharing infrastructure across larger units helps lower equipment and staffing costs.",
+          "how_it_works": "Nuclear power generation physics favors larger reactors because economies of scale mean larger reactors need less steel and concrete per megawatt-hour. Larger steam turbines also tend to be more efficient. Developers are building power plants with multiple reactors grouped together to capture these benefits while still hoping to use mass manufacturing to keep costs down.",
+          "real_use": "These reactor designs are being used to meet demand from large energy users, particularly data centers.",
+          "industry_impact": "Nuclear startups are trying to combine the economies of scale of large power plants with the cost advantages of factory-built reactors.",
+          "for_you": "As a computer engineering student, you can follow how the massive energy demands of data centers and modern computing workloads are directly influencing energy hardware design.",
+          "organisation": "Oklo",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "small modular reactor",
+              "meaning": "A smaller type of nuclear reactor designed to be built in a factory."
+            },
+            {
+              "term": "megawatt",
+              "meaning": "A unit of power equal to one million watts."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch",
+            "trust": "media",
+            "title": "Why nuclear startups are supersizing their small modular reactors",
+            "url": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
+            "date": "2026-12-29T16:17:00+00:00",
+            "date_kind": "published",
+            "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants.",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "developer": [
+      {
+        "id": "c5db427aa138",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "Be careful, you cannot trust vibe coded projects even if they are open source",
+        "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+        "date": "2026-12-29T15:20:13+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 233,
+        "section": "developer",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Open source vibe coded projects created by non programmers are unsafe to trust",
+          "what_happened": "People who cannot program are generating many new software projects using AI tools. These projects are often published as open source on GitHub.",
+          "why_it_matters": "AI tools can make serious mistakes and even create malicious code. Assuming open source software is safe because many people review it is a big mistake.",
+          "how_it_works": "AI systems generate source code based on user prompts without understanding the underlying logic. Since the creators cannot program, they cannot inspect or verify if the output code contains security flaws or malicious intent.",
+          "real_use": "This code appears in online tools, scripts, and GUI applications hosted on GitHub.",
+          "industry_impact": "The rise of code generated by non programmers introduces severe security risks into the software ecosystem.",
+          "for_you": "As a computer engineering student, you should carefully read and review any open source code before running or using it.",
+          "organisation": "GitHub",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Open Source",
+              "meaning": "Software whose source code is made freely available for anyone to inspect, modify, and distribute."
+            },
+            {
+              "term": "GUI",
+              "meaning": "A graphical user interface that allows users to interact with electronic devices through graphical icons."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Be careful, you cannot trust vibe coded projects even if they are open source",
+            "url": "https://unixdigest.com/articles/be-careful-you-cannot-trust-vibe-coded-projects-even-if-they-are-open-source.html",
+            "date": "2026-12-29T15:20:13+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 233
+          }
+        ]
+      },
+      {
+        "id": "51175a13a40a",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "The great de-skilling of tech workers",
+        "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+        "date": "2026-12-29T18:35:58+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 184,
+        "section": "developer",
+        "importance": 5,
+        "relevance": 7,
+        "score": 5.8,
+        "explanation": {
+          "headline": "AI agent coding causes de-skilling of tech workers",
+          "what_happened": "In 2026, the tech industry saw the rise of ubiquitous AI agent coding. Tools like Claude Code and Codex let programmers build applications using simple prompts without understanding the underlying code components.",
+          "why_it_matters": "This trend causes tech workers to lose their foundational programming skills. Software quality drops as more broken and bug-ridden digital services are shipped.",
+          "how_it_works": "An AI agent is an artificial intelligence program that can perceive its environment and take autonomous actions to complete tasks. These coding agents take user prompts and generate complete software programs by predicting text based on trained datasets.",
+          "real_use": "This technology is used to rapidly build games, SaaS services, desktop apps, and programming languages through prompt-based generation.",
+          "industry_impact": "The industry faces a drying junior talent pipeline, rising security incidents, and worsening software outages.",
+          "for_you": "As a student, you should practice writing code by hand and building projects from scratch to maintain your technical understanding and skills.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "AI agent",
+              "meaning": "An artificial intelligence system that can perform tasks and write code automatically based on human prompts."
+            },
+            {
+              "term": "De-skilling",
+              "meaning": "The loss of practical skills and deep technical knowledge due to over-reliance on automated tools."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "The great de-skilling of tech workers",
+            "url": "https://johncodes.com/archive/2026/12-29-im-angry/",
+            "date": "2026-12-29T18:35:58+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 184
+          }
+        ]
+      },
+      {
+        "id": "2b9c6320743e",
+        "first_seen": "2026-12-30T09:56:07.468753+00:00",
+        "headline": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+        "url": "https://john-leitch.github.io/win31.html",
+        "date": "2026-12-29T15:16:26+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 187,
+        "section": "developer",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "Windows 3.1 ported to WebAssembly without using an emulator or virtual machine",
+          "what_happened": "A developer ported Windows 3.1 to WebAssembly. The port runs without an emulator or a virtual machine.",
+          "why_it_matters": "It lets old operating systems run directly inside web browsers.",
+          "how_it_works": "WebAssembly is a binary instruction format that runs at near-native speed in web browsers. The Windows 3.1 code compiles into this format so the browser can execute it directly.",
+          "real_use": "Users can run the ported operating system inside a web browser and manage files on a drive C.",
+          "industry_impact": "This shows how old software can run on modern web platforms without traditional virtualization layers.",
+          "for_you": "You can explore WebAssembly to understand how to run low-level code inside modern web browsers.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "WebAssembly",
+              "meaning": "WebAssembly is a binary code format that lets you run high-performance applications in web browsers."
+            },
+            {
+              "term": "Virtual machine",
+              "meaning": "A virtual machine is a software emulation of a computer system that runs programs like a physical computer."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+            "url": "https://john-leitch.github.io/win31.html",
+            "date": "2026-12-29T15:16:26+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 187
+          }
+        ]
+      }
+    ],
+    "security": [
+      {
+        "id": "87e5c0a51234",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "Google confirms hackers stole Gemini 4 AI model code in breach",
+        "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+        "date": "2026-12-29T15:00:16+00:00",
+        "date_kind": "published",
+        "support": "multiple",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 8,
+        "score": 7.9,
+        "explanation": {
+          "headline": "Google confirms hackers stole code for Gemini 4 AI models",
+          "what_happened": "Hackers breached a cloud testing environment at Google and stole code from two artificial intelligence models. The cyberattack happened on December 24 and 25 using an employee credential.",
+          "why_it_matters": "This incident shows that major technology companies face serious risks of intellectual property theft targeting their core artificial intelligence assets.",
+          "how_it_works": "A threat actor exploits a security flaw in user login details to enter an isolated cloud testing network. Once inside, the attacker copies source files related to specific software builds without altering the original systems.",
+          "real_use": "This code theft relates to publicly available artificial intelligence models named Gemini 4 Hydrogen and Gemini 4 Carbon.",
+          "industry_impact": "The breach highlights a growing trend of cyberattacks aiming to steal or replicate artificial intelligence models across the technology sector.",
+          "for_you": "You can read security frameworks like Google's Secure AI Framework to understand how companies protect their systems.",
+          "organisation": "Google",
+          "event_date": "2026-12-25",
+          "terms": [
+            {
+              "term": "artificial intelligence",
+              "meaning": "Computer systems designed to perform tasks that typically require human intelligence."
+            },
+            {
+              "term": "vulnerability",
+              "meaning": "A security flaw in a system that an attacker can exploit to gain unauthorized access."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "Google confirms hackers stole Gemini 4 AI model code in breach",
+            "url": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+            "date": "2026-12-29T15:00:16+00:00",
+            "date_kind": "published",
+            "summary": "Google has disclosed a cybersecurity incident where a threat actor breached a cloud testing environment and stole code from two of its Gemini artificial intelligence models. [...]",
+            "popularity": 0
+          },
+          {
+            "source_id": "the-verge",
+            "source_name": "The Verge",
+            "trust": "media",
+            "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+            "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+            "date": "2026-12-30T14:28:47+00:00",
+            "date_kind": "published",
+            "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent of what was stolen from the Gemini 4 […]",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "8a09e8507d39",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "PaperCut patches seven flaws exploited in zero-day attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+        "date": "2026-12-29T20:36:45+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 8,
+        "score": 7.4,
+        "explanation": {
+          "headline": "PaperCut patches seven security flaws used in attacks",
+          "what_happened": "PaperCut released emergency updates for its NG and MF software. The updates fix seven security flaws that attackers used in attacks on internet-exposed servers. Some flaws were used in zero-day, artificial intelligence-assisted attacks.",
+          "why_it_matters": "Attackers chained up to four flaws together to run unauthorized code on target systems. Prompt patching prevents servers from being compromised.",
+          "how_it_works": "Attackers chain multiple vulnerabilities together in steps to bypass security defenses. One critical flaw involves Java deserialization, where untrusted data is processed and executed by the system. Another flaw allows privilege escalation through improper Unicode handling.",
+          "real_use": "This software is used for print management on Windows, Linux, and macOS servers. The patches are applied to secure these enterprise printing systems.",
+          "industry_impact": "The company had to release urgent upgrades despite the holiday timing because attackers were actively exploiting the flaws.",
+          "for_you": "As a computer engineering student, you should review how input validation and safe data deserialization prevent remote code execution vulnerabilities. You can also read the vulnerability bulletins to understand how attackers chain multiple software bugs together.",
+          "organisation": "PaperCut",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Zero-day",
+              "meaning": "A vulnerability that is exploited by attackers before the software vendor knows about it or has released a fix."
+            },
+            {
+              "term": "Remote code execution",
+              "meaning": "An attack that lets a malicious actor run commands or code on a target computer over a network."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "PaperCut patches seven flaws exploited in zero-day attacks",
+            "url": "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+            "date": "2026-12-29T20:36:45+00:00",
+            "date_kind": "published",
+            "summary": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "aaf4616a10f2",
+        "first_seen": "2026-12-29T14:00:25.118205+00:00",
+        "headline": "CISA confirms SonicWall auth bypass now exploited in attacks",
+        "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+        "date": "2026-12-29T09:16:32+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 7,
+        "score": 7.0,
+        "explanation": {
+          "headline": "CISA confirms SonicWall auth bypass flaw is exploited in attacks",
+          "what_happened": "Cisa confirmed that a SonicWall authentication bypass flaw is now being used in attacks. The agency ordered federal agencies in the US to secure their systems.",
+          "why_it_matters": "Attackers can use this security issue to hijack the underlying operating system and gain unauthorized access.",
+          "how_it_works": "Tracked as CVE-2026-152654, the vulnerability affects the management console REST API of specific SonicWall appliances. It allows remote attackers without privileges to hijack the underlying OS if the SSH service is reachable.",
+          "real_use": "Organizations use SonicWall SMA1000 gateways to provide virtual private network access to corporate networks and internal applications.",
+          "industry_impact": "Security agencies are urging private-sector teams to patch their appliances as soon as possible to prevent ongoing attacks.",
+          "for_you": "As a computer engineering student, you should study how authentication bypass flaws work and learn the importance of prompt software patching.",
+          "organisation": "CISA",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Authentication bypass",
+              "meaning": "A security flaw that lets users skip the login or verification steps and gain access to a system."
+            },
+            {
+              "term": "REST API",
+              "meaning": "An application programming interface that allows different software systems to communicate over the web."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+            "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+            "date": "2026-12-29T09:16:32+00:00",
+            "date_kind": "published",
+            "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that a recently patched SonicWall authentication bypass flaw is now being exploited in attacks and ordered federal agencies to secure their systems by Thursday. [...]",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "f5e9e9b24d14",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+        "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+        "date": "2026-12-29T16:05:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 6,
+        "relevance": 7,
+        "score": 6.4,
+        "explanation": {
+          "headline": "Nvidia made many major investments and deals in artificial intelligence startups",
+          "what_happened": "Nvidia participated in numerous venture capital deals and corporate investments in artificial intelligence startups from 2023 through 2026. The company backed major artificial intelligence labs and developers like OpenAI, Anthropic, Mistral AI, and others with large funding rounds.",
+          "why_it_matters": "These investments show how Nvidia spreads its financial influence and expands the artificial intelligence ecosystem beyond selling hardware.",
+          "how_it_works": "Nvidia supplies high-performance graphics processing units that power artificial intelligence systems and heavily invests in companies building applications and large language models. These strategic partnerships help fund massive computing infrastructure required to train and run complex machine learning models.",
+          "real_use": "The funded companies build generative artificial intelligence tools, large language models, and AI-powered code assistants used across the technology industry.",
+          "industry_impact": "Nvidia became one of the busiest and most influential investors in the artificial intelligence industry, backing many of its top firms.",
+          "for_you": "As a computer engineering student, you can track how major hardware vendors fund artificial intelligence application developers and study the underlying technologies like large language models.",
+          "organisation": "Nvidia",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "GPU",
+              "meaning": "A specialized electronic circuit designed to rapidly manipulate and alter memory to accelerate the creation of images in a frame buffer intended for output to a display device, or to accelerate machine learning workloads."
+            },
+            {
+              "term": "Large language model",
+              "meaning": "A type of artificial intelligence model trained on vast amounts of text data to understand, summarize, generate, and predict new content."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch",
+            "trust": "media",
+            "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+            "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+            "date": "2026-12-29T16:05:00+00:00",
+            "date_kind": "published",
+            "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "7a234d8e4e84",
+        "first_seen": "2026-12-29T21:37:15.664902+00:00",
+        "headline": "AI will get cheaper to use, and pricier to build, in 2027",
+        "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+        "date": "2026-12-29T15:45:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 6,
+        "relevance": 7,
+        "score": 6.4,
+        "explanation": {
+          "headline": "AI will become cheaper to use but more expensive to build",
+          "what_happened": "Artificial intelligence usage is growing fast, but spending on tokens is staying flat due to greater efficiencies. At the same time, building AI infrastructure is getting more costly because of high graphics processing unit prices and supply shortages. Investors predict these trends will cause changes in the market during 2027.",
+          "why_it_matters": "Businesses are starting to question if expensive closed-source models are worth the cost when cheaper open-weight alternatives exist. This shift creates financial pressure for cloud providers and AI companies.",
+          "how_it_works": "Open-weight models are machine learning models whose weights are released for public use, allowing firms to run them locally. Inference is the phase where a trained model runs on new data to make predictions. These efficient methods reduce the cost of running AI tasks for end users.",
+          "real_use": "Enterprises can use cheaper open-weight models instead of expensive proprietary services to lower their operating costs.",
+          "industry_impact": "The AI industry may see consolidation among smaller cloud providers and a shift in focus toward system-level hardware optimization.",
+          "for_you": "You can explore open-weight models for your academic projects to understand how they compare to closed-source options without incurring high cloud costs.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Open-weight model",
+              "meaning": "An artificial intelligence model whose underlying parameter weights are made publicly available for anyone to use and modify."
+            },
+            {
+              "term": "Inference",
+              "meaning": "The computational process of using a trained machine learning model to generate outputs from new input data."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch",
+            "trust": "media",
+            "title": "AI will get cheaper to use, and pricier to build, in 2027",
+            "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+            "date": "2026-12-29T15:45:00+00:00",
+            "date_kind": "published",
+            "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "e5d2a404bcd1",
+        "first_seen": "2026-12-30T09:56:07.468753+00:00",
+        "headline": "Cyberattacks On Banks, NFBCs Surge 112% YoY In 2026",
+        "url": "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+        "date": "2026-12-30T09:42:07+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Cyberattacks on Indian banks and NBFCs surged 112% in 2026",
+          "what_happened": "Cybersecurity incidents involving entities regulated by the Reserve Bank of India rose by 112% to 384 as of December 21, 2026. These attacks caused financial losses of ₹419.23 Cr to the banking ecosystem.",
+          "why_it_matters": "The growing adoption of digital technologies and online financial services has exposed the financial sector to evolving cyber threats, including AI-enabled attacks.",
+          "how_it_works": "Financial institutions deploy software to monitor transactions in real time and use machine learning tools to identify suspicious patterns and mule networks.",
+          "real_use": "The Indian Digital Payment Intelligence Corporation uses big data analytics to detect and prevent fraudulent digital payment transactions.",
+          "industry_impact": "The government incorporated a new not-for-profit company to serve as a central digital payment fraud intelligence platform.",
+          "for_you": "As a computer engineering student, you can study how artificial intelligence and machine learning models are applied to detect fraud patterns in real-time data streams.",
+          "organisation": "Ministry of Finance",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "NBFC",
+              "meaning": "A non-banking financial company that provides banking services without holding a banking license."
+            },
+            {
+              "term": "Mule account",
+              "meaning": "A bank account used by fraudsters to receive and transfer proceeds from illegal activities."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Cyberattacks On Banks, NFBCs Surge 112% YoY In 2026",
+            "url": "https://inc42.com/buzz/cyberattacks-on-banks-nfbcs-surge-112-yoy-in-2026/",
+            "date": "2026-12-30T09:42:07+00:00",
+            "date_kind": "published",
+            "summary": "India’s banking and financial services sector reported a sharp rise in cyberattacks in 2026, with cybersecurity incidents involving RBI-regulated entities…",
+            "popularity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "links_only": [
+    {
+      "headline": "TSMC is looking to raise prices by 5% to 10% next year",
+      "url": "https://www.neowin.net/news/tsmcs-reported-2027-price-hike-could-make-your-next-pc-or-phone-cost-more/",
+      "source": "Hacker News"
+    },
+    {
+      "headline": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "source": "Hacker News"
+    }
+  ]
+}

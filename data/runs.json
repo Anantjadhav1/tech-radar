@@ -1,0 +1,791 @@
+[
+  {
+    "started": "2027-01-02T15:54:19.003501+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 11,
+    "ranked": 11,
+    "explained": 3,
+    "checked": 3,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 16,
+      "gemini-3.6-flash": 2
+    },
+    "seconds": 74,
+    "ok": true
+  },
+  {
+    "started": "2027-01-02T08:34:23.584077+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 12,
+    "ranked": 12,
+    "explained": 8,
+    "checked": 8,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 11,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 163,
+    "ok": true
+  },
+  {
+    "started": "2027-01-02T01:43:23.724403+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 11,
+    "ranked": 11,
+    "explained": 12,
+    "checked": 12,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 41,
+      "gemini-3.6-flash": 3
+    },
+    "seconds": 94,
+    "ok": true
+  },
+  {
+    "started": "2027-01-01T20:32:59.246149+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 35,
+    "ranked": 35,
+    "explained": 12,
+    "checked": 12,
+    "joined": 1,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 27,
+      "gemini-3.6-flash": 2
+    },
+    "seconds": 128,
+    "ok": true
+  },
+  {
+    "started": "2027-01-01T11:53:28.875153+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 31,
+    "ranked": 31,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 13,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 94,
+    "ok": true
+  },
+  {
+    "started": "2027-01-01T03:18:25.346890+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 14,
+    "ranked": 14,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 41,
+      "gemini-3.5-flash": 2,
+      "gemini-3.8-flash": 1
+    },
+    "seconds": 184,
+    "ok": true
+  },
+  {
+    "started": "2026-12-31T22:17:28.345566+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 30,
+    "ranked": 30,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 5,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 27,
+      "gemini-3.5-flash": 1,
+      "gemini-3.8-flash": 1
+    },
+    "seconds": 250,
+    "ok": true
+  },
+  {
+    "started": "2026-12-31T15:47:31.933371+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 50,
+    "ranked": 50,
+    "explained": 11,
+    "checked": 12,
+    "joined": 0,
+    "corrections": 2,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 14,
+      "gemini-3.5-flash": 1
+    },
+    "seconds": 277,
+    "ok": true
+  },
+  {
+    "started": "2026-12-31T07:27:36.266704+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 54,
+    "ranked": 54,
+    "explained": 12,
+    "checked": 12,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 52,
+      "gemini-3.5-flash": 2,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 212,
+    "ok": true
+  },
+  {
+    "started": "2026-12-31T00:08:31.953556+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 21,
+    "ranked": 21,
+    "explained": 6,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 36,
+      "gemini-3.5-flash": 1,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 84,
+    "ok": true
+  },
+  {
+    "started": "2026-12-30T18:07:55.510288+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 49,
+    "ranked": 49,
+    "explained": 10,
+    "checked": 12,
+    "joined": 1,
+    "corrections": 3,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 28,
+      "gemini-3.5-flash": 1
+    },
+    "seconds": 315,
+    "ok": true
+  },
+  {
+    "started": "2026-12-30T09:56:07.468753+00:00",
+    "problems": [
+      "checking: gemini-3.6-flash: no answer in time; gemini-3.5-flash: busy (503); gemini-3.8-flash: no answer in time"
+    ],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 52,
+    "ranked": 52,
+    "explained": 11,
+    "checked": 0,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 15
+    },
+    "seconds": 426,
+    "ok": true
+  },
+  {
+    "started": "2026-12-30T02:17:27.815582+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 17,
+    "ranked": 17,
+    "explained": 12,
+    "checked": 12,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 30,
+      "gemini-3.8-flash": 1,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 117,
+    "ok": true
+  },
+  {
+    "started": "2026-12-29T21:37:15.664902+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 59,
+    "ranked": 59,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 2,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 16,
+      "gemini-3.8-flash": 1
+    },
+    "seconds": 381,
+    "ok": true
+  },
+  {
+    "started": "2026-12-29T14:00:25.118205+00:00",
+    "problems": [
+      "explaining CISA confirms SonicWall auth bypass now exploited in attacks: gemini-3.5-flash-lite: busy (503)"
+    ],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 56,
+    "ranked": 56,
+    "explained": 0,
+    "checked": 0,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 2
+    },
+    "seconds": 101,
+    "ok": true
+  },
+  {
+    "started": "2026-12-29T04:59:22.194538+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 16,
+    "ranked": 16,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 41,
+      "gemini-3.6-flash": 3
+    },
+    "seconds": 203,
+    "ok": true
+  },
+  {
+    "started": "2026-12-28T23:02:21.751845+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 58,
+    "ranked": 58,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 27,
+      "gemini-3.6-flash": 2
+    },
+    "seconds": 175,
+    "ok": true
+  },
+  {
+    "started": "2026-12-28T12:32:54.876925+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 52,
+    "ranked": 52,
+    "explained": 10,
+    "checked": 10,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 13,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 148,
+    "ok": true
+  },
+  {
+    "started": "2026-12-28T03:24:20.534530+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 9,
+    "ranked": 9,
+    "explained": 4,
+    "checked": 4,
+    "joined": 0,
+    "corrections": 2,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 33,
+      "gemini-3.5-flash": 1,
+      "gemini-3.6-flash": 3
+    },
+    "seconds": 80,
+    "ok": true
+  },
+  {
+    "started": "2026-12-27T23:19:08.032408+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 8,
+    "ranked": 8,
+    "explained": 2,
+    "checked": 3,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 26,
+      "gemini-3.5-flash": 1,
+      "gemini-3.6-flash": 2
+    },
+    "seconds": 67,
+    "ok": true
+  },
+  {
+    "started": "2026-12-27T19:12:31.987023+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 16,
+    "ranked": 16,
+    "explained": 10,
+    "checked": 12,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 22,
+      "gemini-3.5-flash": 1,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 113,
+    "ok": true
+  },
+  {
+    "started": "2026-12-27T14:02:05.552087+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 16,
+    "ranked": 16,
+    "explained": 8,
+    "checked": 12,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 10,
+      "gemini-3.5-flash": 1
+    },
+    "seconds": 212,
+    "ok": true
+  },
+  {
+    "started": "2026-12-27T06:39:10.579986+00:00",
+    "problems": [
+      "checking: gemini-3.6-flash: busy (503); gemini-3.5-flash: busy (503); gemini-3.8-flash: no answer in time"
+    ],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 6,
+    "ranked": 6,
+    "explained": 3,
+    "checked": 0,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 35,
+      "gemini-3.6-flash": 3
+    },
+    "seconds": 448,
+    "ok": true
+  },
+  {
+    "started": "2026-12-27T00:09:20.644248+00:00",
+    "problems": [
+      "checking: gemini-3.6-flash: busy (503); gemini-3.5-flash: no answer in time; gemini-3.8-flash: no answer in time"
+    ],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 9,
+    "ranked": 9,
+    "explained": 4,
+    "checked": 0,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 29,
+      "gemini-3.6-flash": 3
+    },
+    "seconds": 307,
+    "ok": true
+  },
+  {
+    "started": "2026-12-26T20:30:51.377781+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 9,
+    "ranked": 9,
+    "explained": 4,
+    "checked": 4,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 23,
+      "gemini-3.6-flash": 3
+    },
+    "seconds": 89,
+    "ok": true
+  },
+  {
+    "started": "2026-12-26T16:41:24.779354+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 18,
+    "ranked": 18,
+    "explained": 7,
+    "checked": 7,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 17,
+      "gemini-3.6-flash": 2
+    },
+    "seconds": 94,
+    "ok": true
+  },
+  {
+    "started": "2026-12-26T10:39:36.205727+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 14,
+    "ranked": 14,
+    "explained": 6,
+    "checked": 6,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 8,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 84,
+    "ok": true
+  },
+  {
+    "started": "2026-12-26T03:25:48.397292+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 14,
+    "ranked": 14,
+    "explained": 5,
+    "checked": 5,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 34,
+      "gemini-3.5-flash": 2,
+      "gemini-3.6-flash": 2
+    },
+    "seconds": 61,
+    "ok": true
+  },
+  {
+    "started": "2026-12-25T23:14:12.909203+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 6,
+    "ranked": 6,
+    "explained": 3,
+    "checked": 3,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 26,
+      "gemini-3.5-flash": 2,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 147,
+    "ok": true
+  },
+  {
+    "started": "2026-12-25T17:57:35.230362+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 17,
+    "ranked": 17,
+    "explained": 6,
+    "checked": 6,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 21,
+      "gemini-3.5-flash": 1,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 79,
+    "ok": true
+  },
+  {
+    "started": "2026-12-25T11:09:39.029118+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 48,
+    "ranked": 48,
+    "explained": 10,
+    "checked": 10,
+    "joined": 0,
+    "corrections": 2,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 13,
+      "gemini-3.5-flash": 1
+    },
+    "seconds": 303,
+    "ok": true
+  },
+  {
+    "started": "2026-12-25T03:14:29.990221+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 0,
+    "ranked": 0,
+    "explained": 0,
+    "checked": 0,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 107,
+      "gemini-3.6-flash": 9
+    },
+    "seconds": 7,
+    "ok": true
+  },
+  {
+    "started": "2026-12-25T03:11:10.217498+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 19,
+    "ranked": 19,
+    "explained": 6,
+    "checked": 6,
+    "joined": 0,
+    "corrections": 2,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 107,
+      "gemini-3.6-flash": 9
+    },
+    "seconds": 71,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T20:19:18.872080+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 5,
+    "ranked": 5,
+    "explained": 0,
+    "checked": 0,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 98,
+      "gemini-3.6-flash": 8
+    },
+    "seconds": 6,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T17:24:13.420085+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 0,
+    "ranked": 0,
+    "explained": 0,
+    "checked": 0,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 97,
+      "gemini-3.6-flash": 8
+    },
+    "seconds": 5,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T17:22:29.462238+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 16,
+    "ranked": 16,
+    "explained": 4,
+    "checked": 4,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 97,
+      "gemini-3.6-flash": 8
+    },
+    "seconds": 66,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T14:51:28.168209+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 1,
+    "ranked": 1,
+    "explained": 6,
+    "checked": 6,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 91,
+      "gemini-3.6-flash": 7
+    },
+    "seconds": 68,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T14:46:16.516416+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 31,
+    "ranked": 31,
+    "explained": 12,
+    "checked": 12,
+    "joined": 0,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 83,
+      "gemini-3.6-flash": 6
+    },
+    "seconds": 134,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T12:01:45.946357+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 2,
+    "ranked": 2,
+    "explained": 12,
+    "checked": 12,
+    "joined": 1,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 69,
+      "gemini-3.6-flash": 5
+    },
+    "seconds": 180,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T11:41:55.569836+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 0,
+    "ranked": 0,
+    "explained": 11,
+    "checked": 11,
+    "joined": 0,
+    "corrections": 0,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 55,
+      "gemini-3.6-flash": 4
+    },
+    "seconds": 176,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T11:38:56.129422+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 0,
+    "ranked": 0,
+    "explained": 11,
+    "checked": 11,
+    "joined": 3,
+    "corrections": 2,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 43,
+      "gemini-3.6-flash": 3
+    },
+    "seconds": 139,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T11:35:36.377509+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 1,
+    "ranked": 1,
+    "explained": 12,
+    "checked": 12,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 31,
+      "gemini-3.6-flash": 2
+    },
+    "seconds": 115,
+    "ok": true
+  },
+  {
+    "started": "2026-12-24T11:29:38.397881+00:00",
+    "problems": [],
+    "sources_ok": 22,
+    "sources_total": 22,
+    "new_stories": 158,
+    "ranked": 158,
+    "explained": 12,
+    "checked": 12,
+    "corrections": 1,
+    "ai_requests_today": {
+      "gemini-3.5-flash-lite": 18,
+      "gemini-3.6-flash": 1
+    },
+    "seconds": 236,
+    "ok": true
+  }
+]

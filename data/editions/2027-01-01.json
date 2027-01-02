@@ -1,0 +1,1203 @@
+{
+  "date": "2027-01-01",
+  "built": "2027-01-01T03:18:25.346890+00:00",
+  "top": [
+    {
+      "id": "5ba45fde35c7",
+      "first_seen": "2026-12-31T22:17:28.345566+00:00",
+      "headline": "Grok 5",
+      "url": "https://spacexsi.com/news/grok-5",
+      "date": "2026-12-31T20:43:39+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 1037,
+      "section": "ai",
+      "importance": 8,
+      "relevance": 8,
+      "score": 8.0,
+      "explanation": {
+        "headline": "Grok 5 beta launches for engineering and knowledge work",
+        "what_happened": "Grok 5 launched in beta as a new frontier model built for coding, engineering, and knowledge work. The model exceeds all publicly available models on SpaceX and Tesla engineering benchmarks.",
+        "why_it_matters": "Grok 5 handles hard problems in engineering, math, and science while offering lower API pricing and higher usage limits during its beta phase.",
+        "how_it_works": "Grok 5 is a 1.8 trillion parameter looped transformer model trained on 100 trillion tokens using 220,000 NVIDIA GPUs. A transformer is a neural network architecture that uses attention mechanisms to process sequential data by weighing the importance of different parts of the input. The model relies on a new C++ stack and in-house inference engine written in pure CUDA to optimize performance across hardware.",
+        "real_use": "It is designed to solve problems in chip design, flight software, vehicle simulation, and embedded software tasks tested on SpaceX and Tesla benchmarks.",
+        "industry_impact": "Grok 5 sets a new performance record on TeslaBench and achieves high cost efficiency compared to other frontier models.",
+        "for_you": "You can apply to join the Grok 5 beta if you are willing to share feedback to help improve the model.",
+        "organisation": "xAI",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Transformer",
+            "meaning": "A neural network architecture that processes input data sequentially using attention mechanisms to understand context and relationships between words or tokens."
+          },
+          {
+            "term": "Perplexity",
+            "meaning": "A measurement of how well a probability model predicts and compresses a sample of data."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 3,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Grok 5",
+          "url": "https://spacexsi.com/news/grok-5",
+          "date": "2026-12-31T20:43:39+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 1037
+        }
+      ]
+    },
+    {
+      "id": "4bbe45586c8b",
+      "first_seen": "2026-12-31T15:47:31.933371+00:00",
+      "headline": "Claude Sift Beacon Evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "date": "2026-12-31T08:50:46+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 946,
+      "section": "ai",
+      "importance": 7,
+      "relevance": 8,
+      "score": 7.4,
+      "explanation": {
+        "headline": "Claude Desktop cache files show data sent to third-party tracker",
+        "what_happened": "Cache files extracted from macOS Claude Desktop show that a third-party tracker named Sift Science received user data. The data included plaintext private chat titles, account UUIDs, and hardware fingerprints.",
+        "why_it_matters": "Private chat titles and device details were sent to an external fraud detection service. This raises privacy questions about how desktop applications handle user data.",
+        "how_it_works": "Applications can use CNAME cloaking to make third-party network traffic look like first-party traffic by routing requests through a subdomain. A beacon script then collects browser and hardware parameters, known as device fingerprinting, along with session identifiers and sends them to an external server.",
+        "real_use": "This method is used to inspect local application cache files on macOS to audit outbound network traffic and third-party data tracking.",
+        "industry_impact": "This case highlights the privacy risks of using third-party fraud detection tools that collect metadata and user activity inside desktop applications.",
+        "for_you": "You can check your own local application cache files on macOS using terminal commands to see if your local client sends similar data.",
+        "organisation": "Anthropic",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "CNAME cloaking",
+            "meaning": "A technique where a website or application routes third-party network requests through its own domain name to bypass content blockers and privacy protections."
+          },
+          {
+            "term": "Device fingerprinting",
+            "meaning": "A method of collecting specific hardware and software information from a user device to create a unique identifier for tracking purposes."
+          }
+        ],
+        "resources": [
+          "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Claude Sift Beacon Evidence",
+          "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+          "date": "2026-12-31T08:50:46+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 946
+        }
+      ]
+    },
+    {
+      "id": "32b53eb20ca5",
+      "first_seen": "2026-12-31T22:17:28.345566+00:00",
+      "headline": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "date": "2026-12-31T18:35:42+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 892,
+      "section": "ai",
+      "importance": 7,
+      "relevance": 8,
+      "score": 7.4,
+      "explanation": {
+        "headline": "River AI releases River-1-Base with high sparsity and efficiency",
+        "what_happened": "River AI released an open-weight AI model called River-1-Base with 2.66 trillion total parameters. A small team built and trained this model in roughly 60 days on 2,304 NVIDIA GB300 GPUs. The model achieves high sparsity while maintaining fast training speeds.",
+        "why_it_matters": "This model reaches high parameter capacity and strong performance while using much less compute power than comparable models. It proves that extreme sparsity can run efficiently without slowing down GPU hardware utilization.",
+        "how_it_works": "The model uses a mixture of experts architecture where each token only uses a small fraction of the total parameters. It routes tokens through thousands of fine-grained experts combined with conditional memory and a hybrid attention mechanism. This design keeps active compute low while expanding total capacity and handling long context lengths.",
+        "real_use": "Developers and researchers can download the complete open weights of River-1-Base on Hugging Face to specialize them on custom data and tools.",
+        "industry_impact": "This release demonstrates a more cost-effective method for training large foundation models with high sparsity.",
+        "for_you": "You can try the model weights on Hugging Face if you want to experiment with open-weight foundation models.",
+        "organisation": "River",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Sparse Model",
+            "meaning": "An artificial intelligence model that activates only a small subset of its total parameters for each input token to save compute power."
+          },
+          {
+            "term": "Open-weight",
+            "meaning": "An AI model whose trained parameter weights are publicly released for others to use and modify."
+          }
+        ],
+        "resources": [
+          "https://huggingface.co/riverai-org/River-1-Base"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "River-1-Base: 2.66T-parameter open-weight model",
+          "url": "https://river.ai/river-1-base",
+          "date": "2026-12-31T18:35:42+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 892
+        }
+      ]
+    },
+    {
+      "id": "28e4c03f4490",
+      "first_seen": "2026-12-31T22:17:28.345566+00:00",
+      "headline": "Anthropic confirms failed cyberattacks amid Google AI breach",
+      "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "date": "2026-12-31T16:14:11+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "security",
+      "importance": 7,
+      "relevance": 7,
+      "score": 7.0,
+      "explanation": {
+        "headline": "Anthropic confirms failed cyberattacks following a security breach at Google",
+        "what_happened": "Anthropic faced unsuccessful cyberattacks at the same time hackers breached Google and stole code from two Gemini AI models. Anthropic CEO Dario Amodei confirmed the attacks and stated that no data or source code was stolen.",
+        "why_it_matters": "The security incidents show that AI companies face serious threats of intellectual property theft and unauthorized model extraction.",
+        "how_it_works": "Threat actors use distillation by repeatedly querying advanced AI models and using the responses to train their own models cheaply. This allows attackers to copy capabilities at a fraction of the original development cost.",
+        "real_use": "Model distillation is used legitimately to train smaller AI models, but it is abused by hackers to steal capabilities.",
+        "industry_impact": "Anthropic plans to make cybersecurity its top priority in 2027 and ramp up security investments even if that slows down model development.",
+        "for_you": "As a computer engineering student, you can focus on learning secure coding practices and cybersecurity principles to build safer AI systems.",
+        "organisation": "Anthropic",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Distillation",
+            "meaning": "A technique where a smaller AI model is trained using the outputs of a larger, more advanced AI model."
+          },
+          {
+            "term": "Source code",
+            "meaning": "The human-readable set of instructions and code written by programmers to build software applications."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
+          "url": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+          "date": "2026-12-31T16:14:11+00:00",
+          "date_kind": "published",
+          "summary": "Anthropic has confirmed that it was targeted in unsuccessful cyberattacks around the same time hackers breached Google and stole code from two of its Gemini AI models. [...]",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "3c92af67d6d7",
+      "first_seen": "2026-12-31T15:47:31.933371+00:00",
+      "headline": "WhatsApp's metadata collection undermines end-to-end encryption",
+      "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+      "date": "2026-12-31T06:05:35+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 444,
+      "section": "security",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "WhatsApp for Mac metadata collection undermines end-to-end encryption security",
+        "what_happened": "Researchers reverse engineered WhatsApp for Mac version 27.1.19 and found it logs detailed user activity metadata. The app records typing actions, voice note volume, screenshot attempts, and call histories without reading message text.",
+        "why_it_matters": "Even though message content remains encrypted, the collected metadata can reveal detailed personal habits and relationship histories. Multiple reporting routines share common identifiers, allowing separate activities to be linked together.",
+        "how_it_works": "Reverse engineering involves decompiling or disassembling application binaries to understand their internal logic and data structures. In this case, researchers inspected local app tables and analytics event triggers that record timestamps, counts, and states. These event logs categorize user actions like typing, pausing voice notes, or blocking contacts, and associate them with conversation identifiers.",
+        "real_use": "This research applies to analyzing desktop application privacy and auditing telemetry data collection practices in messaging software.",
+        "industry_impact": "This discovery highlights how extensive metadata collection can expose private user behaviors even when end-to-end encryption protects message contents.",
+        "for_you": "You can study the reverse engineering methods used here to understand how desktop applications log telemetry and handle local data storage. Be aware that messaging apps often collect rich behavioral data even when message texts are encrypted.",
+        "organisation": "WhatsApp",
+        "event_date": "2026-12-30",
+        "terms": [
+          {
+            "term": "Metadata",
+            "meaning": "Data that provides information about other data, such as timestamps and action counts, without including the actual message content."
+          },
+          {
+            "term": "Reverse engineering",
+            "meaning": "The process of analyzing a compiled software application to extract its design, logic, and internal functioning."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "WhatsApp's metadata collection undermines end-to-end encryption",
+          "url": "https://symbolic.software/blog/2026-12-30-whatsapp/",
+          "date": "2026-12-31T06:05:35+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 444
+        }
+      ]
+    },
+    {
+      "id": "3a193d2d10d0",
+      "first_seen": "2026-12-31T15:47:31.933371+00:00",
+      "headline": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+      "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+      "date": "2026-12-31T08:35:49+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "ai",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "India Flags foreign AI risks and names homegrown models for official use",
+        "what_happened": "The Indian government stated that foreign-hosted artificial intelligence models can expose sensitive data to storage and processing outside government control. To fix this, the ministry named homegrown models that government departments can use to draft, summarise, and translate documents.",
+        "why_it_matters": "Using foreign artificial intelligence services for official work risks leaking confidential government data to external platforms. Hosting indigenous models locally helps keep sensitive information secure and under domestic control.",
+        "how_it_works": "Government departments can download open-weight models from the government AIKosh platform and run them on their own local infrastructure. Open-weight models are machine learning models that make their trained parameters available for download, allowing organisations to host and execute them on private computing hardware without sending data to an external service.",
+        "real_use": "Government departments use these local artificial intelligence models to process, draft, summarise, and translate official documents safely.",
+        "industry_impact": "The government is promoting domestic artificial intelligence alternatives and supporting local developers through the IndiaAI Mission.",
+        "for_you": "As a computer engineering student, you can study how open-weight models work and learn about local deployment strategies for secure applications.",
+        "organisation": "MeitY",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "open-weight models",
+            "meaning": "Machine learning models that share their trained parameters publicly so anyone can download and run them on local hardware."
+          },
+          {
+            "term": "machine unlearning",
+            "meaning": "The process of removing specific unwanted or sensitive information from a trained generative artificial intelligence model."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "Centre Flags Data Risks From Foreign AI Models, Names Homegrown Alternatives",
+          "url": "https://inc42.com/buzz/centre-flags-data-risks-from-foreign-ai-models-names-homegrown-alternatives/",
+          "date": "2026-12-31T08:35:49+00:00",
+          "date_kind": "published",
+          "summary": "Government departments can use homegrown AI models hosted on government-owned infrastructure to draft, summarise, and translate official documents, the Centre…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "4d94f2438b8d",
+      "first_seen": "2026-12-31T15:47:31.933371+00:00",
+      "headline": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+      "url": "https://github.com/sunmodza/picgrep",
+      "date": "2026-12-31T07:55:34+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 209,
+      "section": "developer",
+      "importance": 5,
+      "relevance": 8,
+      "score": 6.2,
+      "explanation": {
+        "headline": "Picgrep tool lets you search images using text commands and filters",
+        "what_happened": "An open source tool named picgrep allows users to search image folders using text queries. It supports object counting, spatial layout checks, OCR text matching, and exclusions.",
+        "why_it_matters": "It helps coding agents and users process image datasets locally without sending raw files to large vision models. This lowers API costs and saves processing time.",
+        "how_it_works": "The tool runs queries locally by combining object detection, text recognition, and a vision-language model called CLIP. It checks images from cheapest to most expensive filters and stops early if an image fails a check. It also caches detection results locally to make repeat queries faster.",
+        "real_use": "It can be used to filter photo collections, find duplicate images, or search through UI screenshots and invoices.",
+        "industry_impact": "Coding agents paired with local filtering tools can achieve higher accuracy while consuming fewer tokens than vanilla agents.",
+        "for_you": "You can try picgrep by installing it via terminal commands or by adding it as a skill to your coding assistant.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "OCR",
+            "meaning": "Optical Character Recognition is a technology that converts images of text into machine-readable text."
+          },
+          {
+            "term": "CLIP",
+            "meaning": "Contrastive Language-Image Pre-training is a neural network model that connects text descriptions with images."
+          }
+        ],
+        "resources": [
+          "https://github.com/sunmodza/picgrep"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP",
+          "url": "https://github.com/sunmodza/picgrep",
+          "date": "2026-12-31T07:55:34+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 209
+        }
+      ]
+    },
+    {
+      "id": "1f8772e59c8f",
+      "first_seen": "2027-01-01T03:18:25.346890+00:00",
+      "headline": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+      "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+      "date": "2027-01-01T01:30:00+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 5,
+      "relevance": 8,
+      "score": 6.2,
+      "explanation": {
+        "headline": "India's digital economy aims for $1 trillion by 2031 with growing startup investments",
+        "what_happened": "Inc42 reports that India's digital economy is projected to reach $1 trillion by the financial year 2031. Startup funding is expected to grow to $12.1 billion in 2027, with artificial intelligence overtaking fintech as the most funded sector.",
+        "why_it_matters": "This growth shows that Indian startups are recovering from cost-cutting years and moving towards profitability. It also highlights major funding and public market listing opportunities for tech companies.",
+        "how_it_works": "Artificial intelligence startups are shifting from basic software trials to outcome-based pricing where customers pay only for verified results. Meanwhile, deeptech companies are preparing to scale from initial launches into regular production.",
+        "real_use": "These market trends apply to digital platforms, quick commerce, and enterprise artificial intelligence deployments across India.",
+        "industry_impact": "Investors are becoming more selective, and artificial intelligence is projected to surpass fintech in total sector funding.",
+        "for_you": "As a computer engineering student, you can focus on building practical skills in artificial intelligence, deeptech, and cybersecurity to match the hiring demand in growing startups.",
+        "organisation": "Inc42",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Deeptech",
+            "meaning": "Technology startups based on substantial scientific advances or engineering innovation rather than simple business model changes."
+          },
+          {
+            "term": "IPO",
+            "meaning": "Initial Public Offering, which is the process of offering shares of a private corporation to the public in a new stock issuance."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "The Climb To $1 Tn: What 2027 Holds For India’s Startups And Digital Economy",
+          "url": "https://inc42.com/features/2027-outlook-india-startups-and-digital-economy/",
+          "date": "2027-01-01T01:30:00+00:00",
+          "date_kind": "published",
+          "summary": "2026 was the rebalancing year for Indian startups. 2027 will be the year they start climbing again. That’s Inc42’s thesis…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "1e674781f1db",
+      "first_seen": "2026-12-31T22:17:28.345566+00:00",
+      "headline": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+      "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+      "date": "2026-12-31T15:09:24+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 243,
+      "section": "business",
+      "importance": 6,
+      "relevance": 6,
+      "score": 6.0,
+      "explanation": {
+        "headline": "OpenAI lost 13.5 billion dollars in 3 months and plans to go public",
+        "what_happened": "OpenAI lost 13.5 billion dollars at the operating level in a single quarter. This loss is larger than all operating losses recorded by Anthropic since 2021. OpenAI still plans to go public in the first half of 2027.",
+        "why_it_matters": "The large loss shows a growing gap between how widely artificial intelligence is used and how much money it makes. It also affects major suppliers who rely on planned infrastructure spending.",
+        "how_it_works": "Operating losses include noncash stock-based compensation, which is different from cash burn. Cash burn measures the actual cash a company spends to run its business before it makes a profit.",
+        "real_use": "This financial data is used by investors and market analysts to check the financial health of artificial intelligence companies.",
+        "industry_impact": "Suppliers like Oracle, NVIDIA, Broadcom and Microsoft have financial exposure to OpenAI's planned infrastructure buildout.",
+        "for_you": "You can follow these financial reports to understand the business side of artificial intelligence and how high infrastructure costs impact company growth and hiring.",
+        "organisation": "OpenAI",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Operating loss",
+            "meaning": "An operating loss happens when a company's total operating expenses are greater than its total revenues from normal business operations."
+          },
+          {
+            "term": "IPO",
+            "meaning": "An initial public offering is the process where a private company offers its shares to the public for the first time on a stock market."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "OpenAI Lost More Money in 3 Months Than Anthropic Has in Its History",
+          "url": "https://247wallst.com/investing/2026/12/30/openai-lost-more-money-in-3-months-than-anthropic-has-in-its-entire-history-and-it-still-wants-to-go-public/",
+          "date": "2026-12-31T15:09:24+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 243
+        }
+      ]
+    },
+    {
+      "id": "b3665d1becfb",
+      "first_seen": "2026-12-31T22:17:28.345566+00:00",
+      "headline": "Nimony 6.0.0 – The final evolution of Nim",
+      "url": "https://nimony.org/version_6_0_0.html",
+      "date": "2026-12-31T16:39:45+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 163,
+      "section": "developer",
+      "importance": 5,
+      "relevance": 7,
+      "score": 5.8,
+      "explanation": {
+        "headline": "Nimony 6.0.0 releases as the first stable version of the language",
+        "what_happened": "Developers planetis and Andreas Rumpf released version 6.0.0 of Nimony. This release marks the first stable version of the programming language.",
+        "why_it_matters": "Code that compiles with version 6.0.0 will keep compiling with future releases of the 6 line. It brings major changes like type checking generics at declaration and a custom backend that produces machine code directly.",
+        "how_it_works": "Nimony proves array index checks at compile time to remove runtime checks and speed up execution. It combines thread and asynchronous I/O into a single concurrency system without requiring async and await keywords. Its custom backend generates machine code directly without needing a C compiler.",
+        "real_use": "It is used for hard-realtime embedded systems and game programming, targeting platforms like ARM Cortex-M microcontrollers.",
+        "industry_impact": "The developers used artificial intelligence to help find over 1,500 bugs and fix hundreds of issues during development.",
+        "for_you": "You can check the official repository and documentation to learn more about the language features and migration guides.",
+        "organisation": "",
+        "event_date": "2026-12-29",
+        "terms": [
+          {
+            "term": "Generics",
+            "meaning": "A feature that allows writing functions and data structures that can work with any data type."
+          },
+          {
+            "term": "Compiler",
+            "meaning": "A program that translates human-readable source code into machine code or an intermediate format."
+          }
+        ],
+        "resources": [
+          "https://github.com/nim-lang/nimony"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.8-flash",
+      "corrections": 1,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "Nimony 6.0.0 – The final evolution of Nim",
+          "url": "https://nimony.org/version_6_0_0.html",
+          "date": "2026-12-31T16:39:45+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 163
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "description": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 4027,
+      "stars_per_day": 2848,
+      "created": "2026-12-30T17:21:59Z",
+      "last_push": "2026-12-31T23:45:06Z",
+      "what_it_does": "It solves pixel art with dynamic lighting, providing an AI agent skill and Python toolkit for any game engine with real-time 3D lighting and weather in Godot.",
+      "stack": "Python, Godot",
+      "why_interesting": "It bridges classic 2D pixel art with modern 3D rendering engines and AI agent workflows.",
+      "how_to_try": "Point your agent to the repository page or type /pixel XXX in Claude Code or $pixel XXX in Codex."
+    },
+    {
+      "name": "NarYuki/Droidmony",
+      "url": "https://github.com/NarYuki/Droidmony",
+      "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
+      "language": "Kotlin",
+      "license": "AGPL-3.0",
+      "stars": 3314,
+      "stars_per_day": 872,
+      "created": "2026-12-28T08:05:24Z",
+      "last_push": "2026-12-31T19:27:28Z",
+      "what_it_does": "It runs HarmonyOS as an ordinary app on ARM64 Android phones without requiring root or a virtual machine.",
+      "stack": "Kotlin, Android",
+      "why_interesting": "It achieves deep operating system containerization and direct hardware utilization on mobile devices without virtualization overhead.",
+      "how_to_try": "Check out the getting started guide in the repository to build and run the application on a supported Snapdragon phone."
+    },
+    {
+      "name": "mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "language": "TypeScript",
+      "license": "AGPL-3.0",
+      "stars": 4999,
+      "stars_per_day": 169,
+      "created": "2026-12-02T12:46:30Z",
+      "last_push": "2026-12-20T16:28:04Z",
+      "what_it_does": "It is a next-gen AI workspace built on open-source editors that combines writing, drawing, planning, and real Word, Excel, PowerPoint, and PDF editing.",
+      "stack": "TypeScript, open-source editors",
+      "why_interesting": "It unifies document editing, visual whiteboarding, and AI assistance into a single collaborative workspace.",
+      "how_to_try": "Visit the online demo or download the application from their official site."
+    },
+    {
+      "name": "petergpt/cpp-3d-styles",
+      "url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "license": "MIT",
+      "stars": 3437,
+      "stars_per_day": 168,
+      "created": "2026-12-11T16:31:45Z",
+      "last_push": "2026-12-20T09:30:06Z",
+      "what_it_does": "It offers a collection of 630 animation styles and longer films rendered entirely through C++ code.",
+      "stack": "C++",
+      "why_interesting": "It demonstrates how procedural code can be used by coding agents to model, light, animate, and render complete 3D scenes.",
+      "how_to_try": "Browse the styles online on ChatGPT Sites or watch the 20-second demo video linked in the repository."
+    }
+  ],
+  "window_start": "2026-12-31T07:27:36.266704+00:00",
+  "window_end": "2027-01-01T03:18:25.346890+00:00",
+  "sections": {
+    "ai": [
+      {
+        "id": "a0e472e479eb",
+        "first_seen": "2026-12-31T22:17:28.345566+00:00",
+        "headline": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+        "url": "https://huggingface.co/blog/agentic-resource-discovery",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "published",
+        "support": "official",
+        "popularity": 0,
+        "section": "ai",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.7,
+        "explanation": {
+          "headline": "Agentic Resource Discovery 1.0 and Banyan let AI agents find open data",
+          "what_happened": "Hugging Face released Agentic Resource Discovery 1.0 and the Open Knowledge Format to give AI agents a standard way to find data. They also launched Banyan, a discovery service built on these standards that covers over 125,000 public variables from publishers like the SEC and the World Bank. Agents can use Banyan to find exact data sources and fetch live numbers directly from publishers.",
+          "why_it_matters": "Finding open data usually requires hardcoding API details or wasting turns searching unfamiliar schemas. This system lets agents find and fetch live data faster, cheaper, and without needing pre-configured connectors.",
+          "how_it_works": "Instead of copying database tables, Banyan describes data sources using concise text records and access templates. An AI agent queries the discovery service to get the exact variable name and URL template, and then calls the original publisher API directly. This works like retrieval-augmented generation, but retrieves data source descriptions instead of static text passages.",
+          "real_use": "It is used to connect AI agents to live public data sources like financial reports and economic indicators without custom prompts.",
+          "industry_impact": "Live discovery cuts agent inference costs and response times while matching or improving accuracy across tested models.",
+          "for_you": "You can point your Model Context Protocol client at the Hugging Face-hosted Banyan catalog to test searching open data without an API key.",
+          "organisation": "Hugging Face",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Retrieval-augmented generation",
+              "meaning": "A technique that improves AI responses by fetching relevant information from an external source before generating an answer."
+            },
+            {
+              "term": "Model Context Protocol",
+              "meaning": "A standard protocol that helps AI models connect securely to external data sources and tools."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "huggingface",
+            "source_name": "Hugging Face Blog",
+            "trust": "official",
+            "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+            "url": "https://huggingface.co/blog/agentic-resource-discovery",
+            "date": "2026-12-30T00:00:00+00:00",
+            "date_kind": "published",
+            "summary": "",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "e26653ef5ca6",
+        "first_seen": "2026-12-31T22:17:28.345566+00:00",
+        "headline": "\"Good Enough\" Local Inference on Mac",
+        "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+        "date": "2026-12-31T14:04:36+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 271,
+        "section": "ai",
+        "importance": 5,
+        "relevance": 8,
+        "score": 6.2,
+        "explanation": {
+          "headline": "Run local AI models on Mac using Splash and Qwen",
+          "what_happened": "A technology consultancy tested local AI inference on consumer Mac hardware using the Splash desktop app, Qwen 3.6, and the Pi harness. They achieved a usable speed of 70-80 tokens per second on a Mac Mini with an M4 CPU and 24 GB of RAM. This local setup can supplement cloud-based AI subscriptions for tasks like coding and refactoring.",
+          "why_it_matters": "Running models locally on regular laptops helps developers do AI-assisted coding without relying entirely on paid cloud services. It gives a practical alternative for simple software engineering tasks.",
+          "how_it_works": "Local inference runs AI models directly on your device hardware instead of remote servers. Quantization reduces model size by using lower-precision numbers, which saves memory and speeds up processing. Speculative decoding uses a smaller draft model to guess tokens quickly while a larger main model verifies them.",
+          "real_use": "Developers can use this setup on a Mac to handle local coding tasks, simple refactoring, and AI chat sessions without a constant internet connection.",
+          "industry_impact": "Improvements in model runtimes and hardware efficiency are making local AI inference practical for everyday software development work.",
+          "for_you": "You can try downloading the open-source Splash desktop app on a Mac to experiment with local models like Qwen for your coding projects.",
+          "organisation": "Inco",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Quantization",
+              "meaning": "A technique that reduces the memory size of a machine learning model by storing its weights with fewer bits."
+            },
+            {
+              "term": "Token",
+              "meaning": "A basic chunk of text, such as a word or part of a word, that an AI model reads or generates."
+            }
+          ],
+          "resources": [
+            "https://github.com/incoai/splash",
+            "https://huggingface.co/unsloth/Qwen3.6-35B-A3B-MTP-GGUF",
+            "https://huggingface.co/incoai/Qwen3.6-35B-A3B-DFlash2"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "\"Good Enough\" Local Inference on Mac",
+            "url": "https://wwws.nightwatchcybersecurity.com/2026/12/31/good-enough-local-inference-on-mac/",
+            "date": "2026-12-31T14:04:36+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 271
+          }
+        ]
+      },
+      {
+        "id": "d3d197ac4bb8",
+        "first_seen": "2026-12-31T15:47:31.933371+00:00",
+        "headline": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+        "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+        "date": "2026-12-31T09:16:33+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 500,
+        "section": "ai",
+        "importance": 6,
+        "relevance": 6,
+        "score": 6.0,
+        "explanation": {
+          "headline": "Sri Lankan academy trains hundreds to make profit from racist AI content",
+          "what_happened": "An investigation found that a Sri Lankan influencer named Geeth Sooriyapura runs online classes teaching people how to create and spread racist AI-generated videos. Hundreds of paying students attend these classes to learn how to earn money from British Facebook users.",
+          "why_it_matters": "This shows how social media monetisation schemes can be exploited to spread hate content and disinformation for financial gain.",
+          "how_it_works": "Students use artificial intelligence tools to generate divisive videos and text. They build local followings first, change their page locations to appear trustworthy, and target overseas users to earn money from platform engagement.",
+          "real_use": "This method is used on Facebook pages that pose as local British businesses or news sources to generate high view counts and platform payouts.",
+          "industry_impact": "Platforms face criticism for failing to remove accounts that use automated content to bypass rules and earn money from harmful material.",
+          "for_you": "As a computer engineering student, you can study how generative models create deepfake media and how platform algorithms detect or fail to detect inauthentic behaviour.",
+          "organisation": "Meta",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Artificial intelligence",
+              "meaning": "Computer systems that can perform tasks that typically require human intellect, such as generating text, images, and videos."
+            },
+            {
+              "term": "Monetisation",
+              "meaning": "The process of converting content or traffic on a platform into revenue."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+            "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+            "date": "2026-12-31T09:16:33+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 500
+          }
+        ]
+      }
+    ],
+    "inventions": [
+      {
+        "id": "bc86fb1f6da7",
+        "first_seen": "2026-12-31T15:47:31.933371+00:00",
+        "headline": "Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests",
+        "url": "https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/",
+        "date": "2026-12-31T07:04:49+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "inventions",
+        "importance": 5,
+        "relevance": 5,
+        "score": 5.0,
+        "explanation": {
+          "headline": "LAT Aerospace tests new aircraft with under 10-metre take-off",
+          "what_happened": "LAT Aerospace finished a multi-flight test campaign for a new sub-scale aircraft. Cofounder Surobhi Das stated that the aircraft took off in under 10 metres during tests.",
+          "why_it_matters": "The successful tests help the startup validate its design tools for building an upcoming larger aircraft intended for regional connectivity.",
+          "how_it_works": "The aircraft uses 18 electric ducted fans to push fast-moving air over its wings, which is a blown wing design that helps generate lift at low speeds. A blown wing is an aerodynamic setup where engine exhaust or propeller wash is directed over the wing surfaces to increase lift.",
+          "real_use": "The aircraft is designed to connect towns by operating from short airstrips.",
+          "industry_impact": "LAT Aerospace is developing regional connectivity aircraft and has expanded into defence technology through acquisitions.",
+          "for_you": "As a computer engineering student, you can study how autonomous flight systems and control software are integrated into experimental aircraft.",
+          "organisation": "LAT Aerospace",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Blown wing",
+              "meaning": "An aerodynamic design that blows fast-moving air over wings to generate lift at low speeds."
+            },
+            {
+              "term": "Lift coefficient",
+              "meaning": "A dimensionless measure of how effectively a wing generates lift."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Deepinder Goyal’s LAT Aerospace Claims Under-10-Metre Take-Off In New Aircraft Tests",
+            "url": "https://inc42.com/buzz/deepinder-goyals-lat-aerospace-claims-under-10-metre-take-off-in-new-aircraft-tests/",
+            "date": "2026-12-31T07:04:49+00:00",
+            "date_kind": "published",
+            "summary": "Deepinder Goyal and Surobhi Das’s aviation startup LAT Aerospace has completed a multi-flight test campaign with a new sub-scale aircraft,…",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "developer": [
+      {
+        "id": "11fe55f7e3ee",
+        "first_seen": "2027-01-01T03:18:25.346890+00:00",
+        "headline": "Kubernetes v1.38: Reporting Node Drain Progress",
+        "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+        "date": "2026-12-31T18:30:00+00:00",
+        "date_kind": "published",
+        "support": "official",
+        "popularity": 0,
+        "section": "developer",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.7,
+        "explanation": {
+          "headline": "Kubernetes v1.38 adds conditions to report node drain progress",
+          "what_happened": "Kubernetes v1.38 introduces an alpha feature to report node drain progress. It uses two node lifecycle conditions named DrainInProgress and Drained to show status.",
+          "why_it_matters": "Dashboards and automation tools can now easily see if a node drain is running or finished without guessing from other resources.",
+          "how_it_works": "An administrator sets an environment variable to enable condition reporting during a kubectl drain or uncordon command. The tool then updates the node status subresource with the correct state and reason.",
+          "real_use": "Administrators and automation controllers use this to monitor maintenance and node removal processes.",
+          "industry_impact": "This standardizes node lifecycle signals across the Kubernetes ecosystem.",
+          "for_you": "You can try this feature by setting KUBECTL_DRAIN_NODE_CONDITIONS=true when running kubectl v1.38.",
+          "organisation": "Kubernetes",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "node drain",
+              "meaning": "Safely evicting all pods from a node so it can be taken down for maintenance."
+            },
+            {
+              "term": "alpha capability",
+              "meaning": "An early-stage software feature that is disabled by default and may change in the future."
+            }
+          ],
+          "resources": [
+            "https://github.com/kubernetes/kubernetes"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "kubernetes",
+            "source_name": "Kubernetes Blog",
+            "trust": "official",
+            "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+            "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+            "date": "2026-12-31T18:30:00+00:00",
+            "date_kind": "published",
+            "summary": "When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that lets kubectl drain publish that context through two well-known Node lifecycle conditions : DrainInProgress and Drained .…",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "security": [
+      {
+        "id": "ef535e59e9de",
+        "first_seen": "2026-12-31T22:17:28.345566+00:00",
+        "headline": "Goodbye EC-256",
+        "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+        "date": "2026-12-31T12:59:39+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 113,
+        "section": "security",
+        "importance": 6,
+        "relevance": 8,
+        "score": 6.8,
+        "explanation": {
+          "headline": "Browsers and agencies drop support for P-256 and other older cryptography",
+          "what_happened": "Major tech companies and government agencies announced that older cryptographic algorithms and curves are vulnerable. Because of this, web browsers and operating systems are stopping their trust in certificates using the P-256 key.",
+          "why_it_matters": "Systems that still use these deprecated cryptographic keys face a risk of being broken by new attacks. Websites and services must upgrade their certificates and keys quickly to avoid breaking security connections.",
+          "how_it_works": "Cryptographic systems use mathematical problems that are hard to solve to secure data. Elliptic curve cryptography uses the algebraic structure of elliptic curves over finite fields for encryption and key exchange. New mathematical discoveries have exposed weaknesses in these curves and other older methods, forcing a move to larger keys or post-quantum hybrids.",
+          "real_use": "This affects web browsers, virtual private networks, digital certificates, and cloud certificate managers that rely on public key infrastructure.",
+          "industry_impact": "The entire web security ecosystem is forced to accelerate its migration away from 256-bit elliptic curves to stronger alternatives.",
+          "for_you": "As a computer engineering student, you should check if your tools or code default to older curves like P-256 and start testing applications with P-384 or hybrid post-quantum algorithms instead.",
+          "organisation": "Anthropic",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Elliptic curve cryptography",
+              "meaning": "An approach to public-key cryptography based on the algebraic structure of elliptic curves over finite fields."
+            },
+            {
+              "term": "Certificate Authority",
+              "meaning": "An entity that issues digital certificates to verify the ownership of a public key."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "Goodbye EC-256",
+            "url": "https://www.feistyduck.com/newsletter/issue_144_goodbye_ec-256",
+            "date": "2026-12-31T12:59:39+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 113
+          }
+        ]
+      },
+      {
+        "id": "bc9528991f26",
+        "first_seen": "2026-12-31T15:47:31.933371+00:00",
+        "headline": "New Vim flaw allows Linux, macOS command execution when opening files",
+        "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+        "date": "2026-12-31T08:15:23+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 6,
+        "relevance": 8,
+        "score": 6.8,
+        "explanation": {
+          "headline": "Vim flaw lets crafted text files run commands on Linux and macOS",
+          "what_happened": "A security flaw exists in the terminal-based Vim text editor. Opening a specially crafted text file allows attackers to execute arbitrary operating system commands.",
+          "why_it_matters": "Attackers can compromise development environments or access sensitive information when a user opens an untrusted file.",
+          "how_it_works": "The issue stems from Vim modelines, which let users define editor settings inside text files. Insufficient validation of terminal key-code options lets attackers bypass security restrictions and trigger command execution.",
+          "real_use": "This vulnerability affects terminal-based Vim versions before 9.2.1608 on Linux and macOS.",
+          "industry_impact": "Organizations must be cautious when handling untrusted text files and third-party source code repositories.",
+          "for_you": "You can protect your system by upgrading Vim to version 9.2.1608 or later.",
+          "organisation": "Vim",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Vulnerability",
+              "meaning": "A weakness in software that can be exploited by a threat actor to perform unauthorized actions."
+            },
+            {
+              "term": "Modeline",
+              "meaning": "A feature in Vim that lets users define editor settings directly within text files."
+            }
+          ],
+          "resources": [
+            "https://github.com/vim/vim",
+            "https://github.com/rockmelodies/vim-modeline-rce-poc"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "New Vim flaw allows Linux, macOS command execution when opening files",
+            "url": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+            "date": "2026-12-31T08:15:23+00:00",
+            "date_kind": "published",
+            "summary": "A vulnerability in the terminal-based Vim text editor for Linux and other Unix-like systems allows attackers to execute arbitrary operating system commands when users open specially crafted text files. [...]",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "0144e36e9a9a",
+        "first_seen": "2026-12-31T22:17:28.345566+00:00",
+        "headline": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+        "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+        "date": "2026-12-31T15:49:47+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "security",
+        "importance": 7,
+        "relevance": 6,
+        "score": 6.6,
+        "explanation": {
+          "headline": "Inception extortion gang leaks data of 8.9 million Vail Resorts guests",
+          "what_happened": "The Inception extortion group leaked stolen data from Vail Resorts after a deadline expired. The leak exposed personal information of 8.9 million guests and details about employees.",
+          "why_it_matters": "This incident shows how large companies face major data leaks when attackers target their internal networks and credentials.",
+          "how_it_works": "The attackers used phishing infrastructure to impersonate major entities and target single sign-on credentials. This allowed unauthorized access to a limited portion of the network and extraction of data.",
+          "real_use": "This stolen data is hosted on an extortion group leak site and was analyzed by a data breach lookup service.",
+          "industry_impact": "This attack highlights ongoing security risks for global firms targeted by large-scale credential harvesting campaigns.",
+          "for_you": "You can check if your email address is part of publicly known breaches using a breach lookup service like Have I Been Pwned.",
+          "organisation": "Vail Resorts",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Data breach",
+              "meaning": "An incident where security is broken and confidential or private data is copied, transmitted, or viewed by unauthorized people."
+            },
+            {
+              "term": "Single sign-on",
+              "meaning": "An authentication process that lets a user access multiple applications with one set of login credentials."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "bleeping-computer",
+            "source_name": "BleepingComputer",
+            "trust": "media",
+            "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
+            "url": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+            "date": "2026-12-31T15:49:47+00:00",
+            "date_kind": "published",
+            "summary": "Nearly 9 million email addresses from Vail Resorts' systems have been leaked after the Inception extortion gang published stolen data. [...]",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "404acf78cbe8",
+        "first_seen": "2026-12-31T15:47:31.933371+00:00",
+        "headline": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
+        "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
+        "date": "2026-12-31T10:30:48+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 5,
+        "relevance": 7,
+        "score": 5.8,
+        "explanation": {
+          "headline": "Ecommerce startups in India raised $1.53 Bn across 238 deals in 2026",
+          "what_happened": "Indian ecommerce startups raised $1.53 Bn across 238 deals in 2026. Total funding dropped 18% compared to the previous year, but the number of deals increased by 16%.",
+          "why_it_matters": "This shows how investment patterns are shifting for online retail businesses in India. It highlights where money is going and what financial pressures brands face.",
+          "how_it_works": "",
+          "real_use": "Founders and investors use these market trends to plan fundraising strategies and manage sales channels.",
+          "industry_impact": "Quick commerce growth is driving higher platform fees and marketing costs for retail brands.",
+          "for_you": "If you look for jobs in tech startups, this report shows that ecommerce remains a major sector for deals and seed funding.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Seed funding",
+              "meaning": "The very first official money that a startup raises to help start its business."
+            },
+            {
+              "term": "D2C",
+              "meaning": "Direct-to-consumer businesses that sell products straight to buyers without intermediaries."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Ecommerce Tops Startup Deal Count But Funding Drops 18% YoY In 2026",
+            "url": "https://inc42.com/buzz/ecommerce-tops-startup-deal-count-but-funding-drops-18-yoy-in-2026/",
+            "date": "2026-12-31T10:30:48+00:00",
+            "date_kind": "published",
+            "summary": "India’s ecommerce startups raised $1.53 Bn across 238 deals in 2026 through December 20, according to Inc42’s Annual Indian Tech…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "9e3f543d68b0",
+        "first_seen": "2026-12-31T15:47:31.933371+00:00",
+        "headline": "California outlaws free AI tools that won't tag your pictures",
+        "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+        "date": "2026-12-31T08:00:01+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 184,
+        "section": "business",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "California outlaws free AI tools that lack image tagging features",
+          "what_happened": "California passed new laws requiring AI systems to embed hidden marks in their output. Websites that let users download AI models without these marks must stop offering them.",
+          "why_it_matters": "The law aims to combat misinformation by making it easier to verify where content comes from. Developers and hosting platforms now face fines if they do not follow these rules.",
+          "how_it_works": "Generative AI systems use models that produce media like images, videos, and audio. The law requires these systems to embed a latent disclosure, which is a hidden mark placed directly into the generated data.",
+          "real_use": "This rule applies to websites that host AI models, such as platforms providing open source software downloads for developers.",
+          "industry_impact": "Hosting platforms may need to delete models that lack built-in tagging to avoid legal penalties.",
+          "for_you": "As a computer engineering student, you should know how AI watermarking works and how open models can be modified or run locally.",
+          "organisation": "",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "latent disclosure",
+              "meaning": "A hidden mark embedded inside digital media to show it was made by an artificial intelligence system."
+            },
+            {
+              "term": "model weights",
+              "meaning": "Numerical parameters learned by a machine learning model during training that determine its outputs."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "California outlaws free AI tools that won't tag your pictures",
+            "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+            "date": "2026-12-31T08:00:01+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 184
+          }
+        ]
+      },
+      {
+        "id": "fdc2e341ddb6",
+        "first_seen": "2026-12-31T22:17:28.345566+00:00",
+        "headline": "Nearly 190 new unicorns were minted in 2026 — here they are",
+        "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+        "date": "2026-12-31T16:00:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "Nearly 190 new startups hit unicorn status in 2026",
+          "what_happened": "TechCrunch tracked VC-backed United States startups that reached a valuation of over $1 billion in 2026. An investor frenzy driven by artificial intelligence helped nearly 190 new companies achieve unicorn status. Most of these new unicorns are tied to artificial intelligence, spanning models, chips, data centers, and various industries.",
+          "why_it_matters": "This trend shows massive investor interest and funding in artificial intelligence and deep tech sectors. It highlights the growing market valuation of startups working on advanced technologies.",
+          "how_it_works": "",
+          "real_use": "These startups apply technologies like artificial intelligence, quantum computing, and robotics to fields such as drug discovery, defense, manufacturing, and law.",
+          "industry_impact": "Venture capital investments continue to heavily favor artificial intelligence and high-technology hardware or software sectors.",
+          "for_you": "As a computer engineering student, you can look at the tech stacks used by these high-value startups to identify in-demand skills for future jobs.",
+          "organisation": "TechCrunch",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "unicorn",
+              "meaning": "A privately held startup company with a valuation of over $1 billion."
+            },
+            {
+              "term": "venture capital",
+              "meaning": "A form of private equity financing provided to startup companies that are believed to have long-term growth potential."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.8-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "techcrunch",
+            "source_name": "TechCrunch",
+            "trust": "media",
+            "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+            "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+            "date": "2026-12-31T16:00:00+00:00",
+            "date_kind": "published",
+            "summary": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+            "popularity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "links_only": [
+    {
+      "headline": "Kimi 3.2 Flash (332B)",
+      "url": "https://twitter.com/casper_hansen_/status/2138353458055131327",
+      "source": "Hacker News"
+    },
+    {
+      "headline": "Card skimmer hiding inside an icon as an invisible 1px image",
+      "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
+      "source": "Hacker News"
+    }
+  ]
+}

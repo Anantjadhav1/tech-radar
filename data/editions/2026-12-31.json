@@ -1,0 +1,1041 @@
+{
+  "date": "2026-12-31",
+  "built": "2026-12-31T07:27:36.266704+00:00",
+  "top": [
+    {
+      "id": "d4fb97fe2fe2",
+      "first_seen": "2026-12-30T18:07:55.510288+00:00",
+      "headline": "Japan’s SMBC to take control of YES Bank in $7.5B deal",
+      "url": "https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr",
+      "date": "2026-12-30T11:30:06+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 8,
+      "relevance": 8,
+      "score": 8.0,
+      "explanation": {
+        "headline": "Sumitomo Mitsui Banking Corporation to buy 62 percent stake in YES Bank for 7.5 billion dollars",
+        "what_happened": "Japan's Sumitomo Mitsui Banking Corporation is taking control of YES Bank in a deal worth up to 7.5 billion dollars. The Japanese bank will put in up to Rs 53,180 crore in fresh equity and merge its 4 Indian branches with YES Bank.",
+        "why_it_matters": "This deal will increase YES Bank's net worth and make it the fifth-largest private sector bank in India by assets.",
+        "how_it_works": "",
+        "real_use": "The combined entity will support the international expansion of Indian companies and improve financing for small and medium enterprises and manufacturing businesses.",
+        "industry_impact": "This acquisition represents India's largest-ever primary equity investment in a financial institution.",
+        "for_you": "",
+        "organisation": "Sumitomo Mitsui Banking Corporation",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "equity",
+            "meaning": "Equity represents ownership shares in a company."
+          },
+          {
+            "term": "promoter",
+            "meaning": "A promoter is a person or entity that takes a controlling stake in a company and helps direct its operations."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "Japan’s SMBC to take control of YES Bank in $7.5B deal",
+          "url": "https://yourstory.com/2026/12/japans-smbc-to-become-yes-bank-promoter-by-acquiring-62-pc-stake-to-infuse-rs-53180-cr",
+          "date": "2026-12-30T11:30:06+00:00",
+          "date_kind": "published",
+          "summary": "The deal expected to strengthen ties between India and Japan This transaction is expected to increase the pro forma net worth of Yes Bank to Rs 1.2 lakh crore from Rs 53.268 crore and positions it as fifth largest private sector bank In the biggest-ever banking deal, Japanese financial firm Sumi",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "4ab23487c2ed",
+      "first_seen": "2026-12-31T00:08:31.953556+00:00",
+      "headline": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "date": "2026-12-30T12:00:00+00:00",
+      "date_kind": "published",
+      "support": "official",
+      "popularity": 0,
+      "section": "security",
+      "importance": 7,
+      "relevance": 7,
+      "score": 7.5,
+      "explanation": {
+        "headline": "CISA adds 8 new Security flaws to its active exploitation list",
+        "what_happened": "CISA has added 8 new security flaws to its Known Exploited Vulnerabilities Catalog. These flaws come from products like Trellix HX Console, PaperCut, and Broadcom VMware vCenter.",
+        "why_it_matters": "These flaws pose serious risks to federal systems because malicious actors actively use them for cyber attacks. Federal agencies must quickly fix these high-risk security issues.",
+        "how_it_works": "A vulnerability is a weakness in software that an attacker can exploit to bypass security controls or run unauthorized commands. Under Binding Operational Directive 26-04, agencies must prioritize fixing vulnerabilities that give attackers total control of publicly exposed assets.",
+        "real_use": "Organizations use this catalog to identify high-risk security flaws and prioritize their software patching schedules.",
+        "industry_impact": "The catalog guides organizations to adopt risk-based vulnerability management and focus on fixing actively exploited flaws first.",
+        "for_you": "You can study these specific CVE entries to learn how real-world software flaws like server-side request forgery and command injection occur and how to prevent them in your code.",
+        "organisation": "CISA",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Vulnerability",
+            "meaning": "A weakness in a computer system that allows an attacker to compromise security."
+          },
+          {
+            "term": "Exploitation",
+            "meaning": "The act of taking advantage of a software weakness to gain unauthorized access."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "cisa",
+          "source_name": "CISA Advisories",
+          "trust": "official",
+          "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+          "url": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+          "date": "2026-12-30T12:00:00+00:00",
+          "date_kind": "published",
+          "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CVE-2026-107101 Trellix HX Console Authentication Bypass by Spoofing Vulnerability CVE-2026-107105 Trellix HX Console Authentication Bypass Using an Alternate Path or Channel Vulnerability CVE-2026-149566 Broadcom VMware vCenter OS Command Injection Vulnerability CVE-2026-160616 PaperCut NG/MF Insufficient Granularity…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "7607bfc0854f",
+      "first_seen": "2026-12-30T18:07:55.510288+00:00",
+      "headline": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
+      "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
+      "date": "2026-12-30T10:54:46+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "business",
+      "importance": 6,
+      "relevance": 8,
+      "score": 6.8,
+      "explanation": {
+        "headline": "Indian startup funding reached $11.1 billion in 2026, driven by artificial intelligence",
+        "what_happened": "Indian startup funding reached a four-year high of $11.1 billion in 2026, which is an 8% increase from 2025. Startups closed 1,058 equity deals, while growth-stage funding overtook late-stage funding for the first time.",
+        "why_it_matters": "This trend shows that startup growth is now spread across more companies with stronger fundamentals instead of relying on a few massive cheques. For computer engineering students, it highlights which technical sectors are attracting strong investments and hiring interest.",
+        "how_it_works": "",
+        "real_use": "Artificial intelligence and advanced hardware startups are seeing increased real-world deployment in enterprise systems.",
+        "industry_impact": "Artificial intelligence funding nearly quadrupled, while cleantech and advanced hardware also saw significant growth.",
+        "for_you": "As an engineering student, you can focus on building skills in artificial intelligence, deeptech, or advanced hardware to match the areas where investors are actively deploying capital.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "equity deals",
+            "meaning": "Investment transactions where investors provide capital to a company in exchange for shares of ownership."
+          },
+          {
+            "term": "unicorn",
+            "meaning": "A private startup company that has reached a valuation of $1 billion or more."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "inc42",
+          "source_name": "Inc42",
+          "trust": "media",
+          "title": "Indian Startup Funding Climbs To Four-Year High Of $11.1 Bn In 2026",
+          "url": "https://inc42.com/buzz/indian-startup-funding-climbs-to-four-year-high-of-11-1-bn-in-2026/",
+          "date": "2026-12-30T10:54:46+00:00",
+          "date_kind": "published",
+          "summary": "Indian startup funding reached a four-year high of $11.1 Bn in 2026, rising 8% from $10.2 Bn in 2025, according…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "e28f322b229d",
+      "first_seen": "2026-12-31T00:08:31.953556+00:00",
+      "headline": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+      "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+      "date": "2026-12-30T22:47:28+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "security",
+      "importance": 7,
+      "relevance": 6,
+      "score": 6.6,
+      "explanation": {
+        "headline": "NSA confirms that AI discoveries put cryptographic algorithms at risk",
+        "what_happened": "Five US federal agencies issued a warning that mathematical discoveries by AI labs put some encryption algorithms at risk. They called for an accelerated transition to new cryptography standards.",
+        "why_it_matters": "The affected algorithms secure web traffic, software, and remote logins. If attackers exploit these weaknesses, they could decrypt private communications or forge digital signatures.",
+        "how_it_works": "Public-key cryptography uses mathematically related public and private keys that are hard to reverse without the private key. New mathematical findings make it easier to reverse this process and recover private keys.",
+        "real_use": "This technology is used to secure web traffic and remote logins.",
+        "industry_impact": "Organizations must move quickly to replace vulnerable encryption algorithms with post-quantum cryptography.",
+        "for_you": "As a computer engineering student, you should learn about post-quantum cryptography and how public-key algorithms work.",
+        "organisation": "NSA",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "public-key cryptography",
+            "meaning": "A cryptographic system that uses pairs of keys: public keys which may be widely distributed, and private keys which are kept secret."
+          },
+          {
+            "term": "post-quantum cryptography",
+            "meaning": "Cryptographic algorithms that are secure against attack by a quantum computer."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "bleeping-computer",
+          "source_name": "BleepingComputer",
+          "trust": "media",
+          "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
+          "url": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+          "date": "2026-12-30T22:47:28+00:00",
+          "date_kind": "published",
+          "summary": "The US government is warning that mathematical discoveries made by AI labs put some widely used encryption algorithms at risk, including elliptic curve cryptography that helps secure web traffic, software, and remote logins. [...]",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "c0fcd7263519",
+      "first_seen": "2026-12-30T18:07:55.510288+00:00",
+      "headline": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "date": "2026-12-30T07:55:12+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 204,
+      "section": "developer",
+      "importance": 5,
+      "relevance": 8,
+      "score": 6.2,
+      "explanation": {
+        "headline": "Researchers built Unute, a fast and formally verified Wasm compiler",
+        "what_happened": "Researchers introduced Unute, which is described as the first formally verified WebAssembly compiler. The team implemented it in Rocq and used AI agents to develop its proof while writing the specifications themselves.",
+        "why_it_matters": "Traditional Wasm toolchains face frequent security patches and vulnerabilities. Unute addresses correctness at the source to provide much stronger guarantees.",
+        "how_it_works": "A compiler translates source code into machine code that a computer can run. Formal verification uses mathematical logic to prove that a system behaves correctly according to its specification. Unute builds on trustworthy semantics from WasmCert-Coq and CompCert to simplify its proof and let agents optimize the compiler without breaking correctness.",
+        "real_use": "It implements Wasm 1.0 to spec and matches production wasm2c in speed on SPEC 2006.",
+        "industry_impact": "This project offers a way to build trustworthy compilers that are both fast and mathematically proven correct.",
+        "for_you": "You can read the research paper on arXiv to learn how formal verification and AI agents can be combined for compiler development.",
+        "organisation": "",
+        "event_date": "2026-12-26",
+        "terms": [
+          {
+            "term": "WebAssembly",
+            "meaning": "An intermediate language used to run code safely and with isolation in various systems."
+          },
+          {
+            "term": "Formal verification",
+            "meaning": "The act of proving or disproving the correctness of a system with respect to a formal specification using math."
+          }
+        ],
+        "resources": [
+          "https://arxiv.org/abs/2612.42643",
+          "https://arxiv.org/abs/2612.42643v1"
+        ]
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "A fast, formally verified, and trustworthy Wasm compiler",
+          "url": "https://arxiv.org/abs/2612.42643",
+          "date": "2026-12-30T07:55:12+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 204
+        }
+      ]
+    },
+    {
+      "id": "5e0fe9018121",
+      "first_seen": "2026-12-31T00:08:31.953556+00:00",
+      "headline": "11 Engineering Milestones to Expect in 2027",
+      "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "date": "2026-12-30T15:00:03+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "inventions",
+      "importance": 7,
+      "relevance": 5,
+      "score": 6.2,
+      "explanation": {
+        "headline": "Engineering Milestones planned for 2027 include fusion reactors and chip manufacturing",
+        "what_happened": "IEEE Spectrum published an outlook detailing 11 engineering milestones expected in 2027. These include new fusion reactors, spacecraft missions, and cooling technologies.",
+        "why_it_matters": "These upcoming engineering projects represent major advances in energy, computing, and space exploration that will shape global technology infrastructure.",
+        "how_it_works": "Tokamak reactors use powerful magnets to confine plasma in a doughnut shape to mimic solar nuclear fusion. Piezoelectric materials change shape when an electrical charge is applied, which allows solid-state chips to move air and cool electronic devices.",
+        "real_use": "These technologies will be applied in clean energy generation, electric vehicles, smartphone cooling, and space missions.",
+        "industry_impact": "Several new entities and startups are entering traditional heavy industries like semiconductor manufacturing and automotive production.",
+        "for_you": "You can follow these industry roadmaps to identify emerging skill demands in areas like fusion energy, robotics, and advanced semiconductor packaging.",
+        "organisation": "IEEE Spectrum",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Tokamak",
+            "meaning": "A doughnut-shaped reactor that uses powerful magnets to confine plasma for nuclear fusion."
+          },
+          {
+            "term": "Piezoelectric",
+            "meaning": "A material that changes shape when an electrical charge is applied to it."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.6-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "ieee-spectrum",
+          "source_name": "IEEE Spectrum",
+          "trust": "media",
+          "title": "11 Engineering Milestones to Expect in 2027",
+          "url": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+          "date": "2026-12-30T15:00:03+00:00",
+          "date_kind": "published",
+          "summary": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demonstrate net energy generation. In Devens, Mass., Commonwealth Fusion Systems plans to switch on its Sparc test reactor. If successful, it will be the first fusion reactor from a commercial company to reach this milestone. Meanwhile, the Chinese Academy of Sciences expects to go one step further and record the first self-sustaining ignition of its Experimental Advanced Superconducting Tokamak (EAST). Both Sparc and EAST are examples of tokamaks, a class of…",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "2e63cefffa7f",
+      "first_seen": "2026-12-30T18:07:55.510288+00:00",
+      "headline": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
+      "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
+      "date": "2026-12-30T13:07:30+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "ai",
+      "importance": 5,
+      "relevance": 8,
+      "score": 6.2,
+      "explanation": {
+        "headline": "Leaders from Hexalog and Xane AI discuss guardrails for agentic AI",
+        "what_happened": "Leaders from Hexalog and Xane AI spoke at an event about building guardrails for autonomous systems. They discussed how to balance AI automation with human checkpoints when systems handle real-world tasks.",
+        "why_it_matters": "As AI systems move from simply answering questions to taking real-world actions, proper guardrails and human oversight are needed to prevent costly mistakes.",
+        "how_it_works": "Agentic AI combines large language models with hard-coded rules, standard operating procedures, and monitoring tools to execute multi-step workflows. Observability tools track system behavior, while human checkpoints allow users to override decisions when data conflicts with reality.",
+        "real_use": "Hexalog uses AI to automate customs filing for cross-border logistics, while Xane AI builds diagnostic systems for vehicles.",
+        "industry_impact": "Companies are combining deterministic code and AI agents to achieve high levels of workflow automation while keeping critical financial and safety decisions under human control.",
+        "for_you": "As a student, you can focus on building skills in system design, edge-case analysis, and critical thinking rather than just writing basic code, since AI can handle routine development.",
+        "organisation": "Hexalog",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Agentic AI",
+            "meaning": "An artificial intelligence system that can autonomously plan and execute multi-step workflows to achieve specific goals."
+          },
+          {
+            "term": "Observability",
+            "meaning": "The ability to measure the internal states of a software system by examining its outputs."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "yourstory",
+          "source_name": "YourStory",
+          "trust": "media",
+          "title": "Before agents act, build the guardrails: Lessons from Hexalog and Xane AI",
+          "url": "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
+          "date": "2026-12-30T13:07:30+00:00",
+          "date_kind": "published",
+          "summary": "At DevSparks Delhi, leaders from Hexalog and Xane AI explained how data, rules, and human checkpoints decide whether autonomous systems can be trusted with real-world consequences.",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "43b9adbb118a",
+      "first_seen": "2026-12-30T18:07:55.510288+00:00",
+      "headline": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "date": "2026-12-30T16:00:00+00:00",
+      "date_kind": "published",
+      "support": "official",
+      "popularity": 0,
+      "section": "developer",
+      "importance": 4,
+      "relevance": 7,
+      "score": 5.7,
+      "explanation": {
+        "headline": "GitHub Blog reviews top AI coding agents and Git stories",
+        "what_happened": "The GitHub Blog shared a list of its most-read stories from 2026. The posts focus on coding agents, task automation, and Git architecture.",
+        "why_it_matters": "It shows how developers use AI tools and manage large codebases when many agents push changes at the same time.",
+        "how_it_works": "Coding agents use large language models to plan tasks, call tools, and edit files inside a repository. Multiple models can work together by sharing memory or having one model review the code produced by another model.",
+        "real_use": "Developers use these tools to automate recurring jobs like sorting incoming issues, keeping documentation up to date, and handling meeting prep.",
+        "industry_impact": "Software teams are increasingly adopting automated agents and new Git storage architectures to handle large-scale code pushes.",
+        "for_you": "You can read the featured blog posts to learn how to build tools with the GitHub Copilot SDK or try Git worktrees for your college projects.",
+        "organisation": "GitHub",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Coding agent",
+            "meaning": "An artificial intelligence tool that can write, edit, and review code autonomously."
+          },
+          {
+            "term": "Git",
+            "meaning": "A version control system used to track changes in source code during software development."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "github-blog",
+          "source_name": "GitHub Blog",
+          "trust": "official",
+          "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+          "date": "2026-12-30T16:00:00+00:00",
+          "date_kind": "published",
+          "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+          "popularity": 0
+        }
+      ]
+    },
+    {
+      "id": "2fb9a93658d9",
+      "first_seen": "2026-12-30T18:07:55.510288+00:00",
+      "headline": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "date": "2026-12-30T16:38:29+00:00",
+      "date_kind": "listed",
+      "support": "single",
+      "popularity": 1097,
+      "section": "ai",
+      "importance": 4,
+      "relevance": 8,
+      "score": 5.6,
+      "explanation": {
+        "headline": "A visual guide explains how bigram language models and transformer-based LLMs work",
+        "what_happened": "An online guide explains how large language models predict the next word in a sentence. It starts with simple bigram language models and shows how they use probability tables.",
+        "why_it_matters": "Understanding these basic text prediction models helps build a clear foundation for learning advanced artificial intelligence systems.",
+        "how_it_works": "A bigram language model counts consecutive pairs of tokens to create a probability table for the next word. A token is a basic element like a word or punctuation mark. The model uses this table to choose the most likely next token in an autoregressive way, meaning it feeds each new choice back into the next prediction. Bigram models fail when they lack context or encounter unseen word sequences.",
+        "real_use": "This method is used in text generation applications to predict and write text one token at a time.",
+        "industry_impact": "This guide breaks down core machine learning concepts that power modern natural language processing tools.",
+        "for_you": "You can read the guide online to build your intuition for how token probabilities and transformer models function.",
+        "organisation": "",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "Bigram language model",
+            "meaning": "A simple model that predicts the next word using a table of probabilities based only on the current single word."
+          },
+          {
+            "term": "Token",
+            "meaning": "A single element in the model vocabulary, such as a word, part of a word, punctuation mark, or end marker."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "hacker-news",
+          "source_name": "Hacker News",
+          "trust": "signal",
+          "title": "How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms/",
+          "date": "2026-12-30T16:38:29+00:00",
+          "date_kind": "listed",
+          "summary": "",
+          "popularity": 1097
+        }
+      ]
+    },
+    {
+      "id": "9b2beba68ea0",
+      "first_seen": "2026-12-30T18:07:55.510288+00:00",
+      "headline": "Job titles of the future: Neural implant trainer",
+      "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+      "date": "2026-12-30T10:00:00+00:00",
+      "date_kind": "published",
+      "support": "single",
+      "popularity": 0,
+      "section": "inventions",
+      "importance": 6,
+      "relevance": 5,
+      "score": 5.6,
+      "explanation": {
+        "headline": "Neural implant trainer Nicholas Card teaches algorithms to translate brain signals into speech",
+        "what_happened": "Nicholas Card spent 84 sessions teaching an algorithm to translate brain signals from Casey Harrell into speech. Harrell has ALS, a condition that greatly impairs speech, and had microelectrode arrays implanted in his speech motor cortex. The system translates his attempted speech into words on a computer display.",
+        "why_it_matters": "This work helps restore communication for people with severe speech impairments and advances brain-computer interface technology.",
+        "how_it_works": "Surgeons place microelectrode arrays in the brain motor cortex to record electrical signals when a person tries to move or speak. Algorithms then decode these neural signals and translate them into computer commands or displayed words.",
+        "real_use": "This technology is used with human volunteers to help decode attempted speech and operate computers using brain signals.",
+        "industry_impact": "The ultimate goal is to build out-of-the-box neural devices that do not require a large team of engineers and researchers to operate.",
+        "for_you": "As a computer engineering student, you can study how neural data is recorded, processed, and decoded using machine learning algorithms.",
+        "organisation": "University of California, Davis",
+        "event_date": "",
+        "terms": [
+          {
+            "term": "microelectrode array",
+            "meaning": "A small device with multiple tiny electrodes used to record electrical activity from groups of neurons in the brain."
+          },
+          {
+            "term": "motor cortex",
+            "meaning": "The region of the cerebral cortex involved in planning, control, and execution of voluntary movements."
+          }
+        ],
+        "resources": []
+      },
+      "basis": "article",
+      "checked_by": "gemini-3.5-flash",
+      "corrections": 0,
+      "articles": [
+        {
+          "source_id": "mit-tech-review",
+          "source_name": "MIT Technology Review",
+          "trust": "media",
+          "title": "Job titles of the future: Neural implant trainer",
+          "url": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
+          "date": "2026-12-30T10:00:00+00:00",
+          "date_kind": "published",
+          "summary": "One morning in the summer of 2023, Nicholas Card sat down for the first of 84 training sessions with Casey Harrell, a climate activist whose speech was greatly impaired by amyotrophic lateral sclerosis (ALS). Days earlier, surgeons had implanted four microelectrode arrays in Harrell’s speech motor cortex, positioned to record commands his body could no…",
+          "popularity": 0
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "everettjf/PocketNT",
+      "url": "https://github.com/everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "language": "C++",
+      "license": "GPL-3.0",
+      "stars": 3628,
+      "stars_per_day": 689,
+      "created": "2026-12-26T01:02:34Z",
+      "last_push": "2026-12-31T05:27:15Z",
+      "what_it_does": "PocketNT is a user-mode NT kernel that runs unmodified Windows programs and Microsoft's own DLLs on Android, Linux, and macOS without a virtual machine. ARM64 code runs directly on the device CPU, while x64 and 32-bit x86 programs run using Windows' own translator.",
+      "stack": "C++",
+      "why_interesting": "It demonstrates how to implement a user-mode NT kernel to execute native and translated binaries across different operating systems without full hardware virtualization.",
+      "how_to_try": "Download the APK for Android or follow the documentation to run the beta versions on Linux or macOS."
+    },
+    {
+      "name": "saadkamal/opensky",
+      "url": "https://github.com/saadkamal/opensky",
+      "description": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 10017,
+      "stars_per_day": 612,
+      "created": "2026-12-14T22:23:08Z",
+      "last_push": "2026-12-31T00:48:45Z",
+      "what_it_does": "Opensky is an open-source AI desktop agent for macOS, Windows, and Linux that lets users control their desktop via voice or text. It can interact with the operating system by opening applications, clicking, scrolling, and typing across windows using various AI backends.",
+      "stack": "JavaScript",
+      "why_interesting": "It provides a cross-platform reference for building desktop automation agents that integrate local or cloud-based large language models.",
+      "how_to_try": "Download the latest release and use voice or text to issue desktop commands."
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "url": "https://github.com/51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
+      "language": "Python",
+      "license": "MIT",
+      "stars": 9926,
+      "stars_per_day": 481,
+      "created": "2026-12-10T16:25:28Z",
+      "last_push": "2026-12-28T07:22:11Z",
+      "what_it_does": "This tool checks your device's GPU, RAM, and disk space to automatically select, install, and configure the strongest uncensored AI model that fits your hardware. It sets up Ollama and adjusts context sizes based on your available memory.",
+      "stack": "Python",
+      "why_interesting": "It automates the complex process of hardware profiling and model quantization matching for local large language model deployments.",
+      "how_to_try": "Run the setup command in your terminal to analyze your device and install a compatible local AI model."
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "license": "MIT",
+      "stars": 10140,
+      "stars_per_day": 404,
+      "created": "2026-12-06T05:12:35Z",
+      "last_push": "2026-12-30T18:24:24Z",
+      "what_it_does": "Game-Anything transforms any educational topic you want to learn into an interactive game using AI. It serves as an agent-native gaming platform for learning.",
+      "stack": "JavaScript, Node.js, Python",
+      "why_interesting": "It merges procedural content generation with artificial intelligence to create personalized educational experiences through gaming.",
+      "how_to_try": "Run `npx --yes game-anything@latest init` in your terminal to get started."
+    }
+  ],
+  "window_start": "2026-12-30T09:56:07.468753+00:00",
+  "window_end": "2026-12-31T07:27:36.266704+00:00",
+  "sections": {
+    "ai": [
+      {
+        "id": "e4943bd0fd51",
+        "first_seen": "2026-12-30T18:07:55.510288+00:00",
+        "headline": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+        "url": "https://arxiv.org/abs/2612.46239",
+        "date": "2026-12-30T00:00:00+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 11,
+        "section": "ai",
+        "importance": 4,
+        "relevance": 7,
+        "score": 5.2,
+        "explanation": {
+          "headline": "Cast improves multi-agent LLM serving efficiency using locality-aware co-location",
+          "what_happened": "Researchers introduced Cast, a system for efficient multi-agent LLM serving. It uses a cost model to group agents and adapts placement at runtime.",
+          "why_it_matters": "Proper agent placement reduces work and execution cost for serving systems. Across four workflows, Cast reduces mean call latency by up to 44 percent and job completion time by up to 42 percent relative to Agentix.",
+          "how_it_works": "Cast determines agent placement using a cost model that predicts prefix retention, missed-prefill demand, and shared step time from reusable agent profiles. It groups agents to improve prefix KV reuse and expert-weight sharing on Mixture-of-Experts models. Its runtime adapts placement as workloads change while keeping reusable KV.",
+          "real_use": "This can be used in multi-agent workflows running large language models to decrease latency and job completion time.",
+          "industry_impact": "Cast offers a way to optimize multi-agent LLM serving and reduce execution costs compared to existing methods like Agentix.",
+          "for_you": "You can read the research paper to understand how locality-aware co-location and cost models manage prefix KV reuse in distributed systems.",
+          "organisation": "",
+          "event_date": "2026-12-29",
+          "terms": [
+            {
+              "term": "KV cache",
+              "meaning": "A memory cache used in transformer models to store key and value states of previous tokens to speed up text generation."
+            },
+            {
+              "term": "Mixture-of-Experts",
+              "meaning": "A machine learning architecture where different sub-networks or experts handle different parts of the input data."
+            }
+          ],
+          "resources": [
+            "https://arxiv.org/abs/2612.46239",
+            "https://arxiv.org/abs/2612.46239v1"
+          ]
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hf-papers",
+            "source_name": "Hugging Face Daily Papers",
+            "trust": "signal",
+            "title": "Cast: Locality-Aware Co-location for Efficient Multi-Agent LLM Serving",
+            "url": "https://arxiv.org/abs/2612.46239",
+            "date": "2026-12-30T00:00:00+00:00",
+            "date_kind": "listed",
+            "summary": "Multi-agent systems repeatedly invoke identifiable agents over growing contexts, creating substantial opportunities for prefix KV reuse. Whether these opportunities become cache hits depends on which agents share a serving instance: their KV traffic determines prefix survival, and missed prefixes introduce prefill that delays co-located decoding. On Mixture-of-Experts models, the same grouping also determines expert-weight sharing. Therefore, agent placement changes both the work that the serving system must perform and its execution cost. We present Cast, which determines which agents to…",
+            "popularity": 11
+          }
+        ]
+      }
+    ],
+    "inventions": [
+      {
+        "id": "9cf0886d4810",
+        "first_seen": "2026-12-30T18:07:55.510288+00:00",
+        "headline": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+        "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+        "date": "2026-12-30T10:00:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "inventions",
+        "importance": 5,
+        "relevance": 6,
+        "score": 5.4,
+        "explanation": {
+          "headline": "MIT Technology Review announces 10 breakthrough technologies for 2027",
+          "what_happened": "MIT Technology Review announced an upcoming subscriber-only event on January 12, 2027, to unveil its top 10 breakthrough technologies for 2027.",
+          "why_it_matters": "It points out major technological advances that will drive progress or cause change in the coming years. This helps engineers understand future industry directions.",
+          "how_it_works": "",
+          "real_use": "",
+          "industry_impact": "These technologies influence fields like biotechnology, drug development, and healthcare.",
+          "for_you": "You can follow MIT Technology Review to read about these breakthrough technologies and understand upcoming trends in engineering and healthcare.",
+          "organisation": "MIT Technology Review",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "machine perfusion",
+              "meaning": "A technology used to keep organs alive outside the body by pumping blood or fluid through them."
+            },
+            {
+              "term": "prosthetic hand",
+              "meaning": "An artificial hand used to replace a missing limb, sometimes equipped with sensors to provide a sense of touch."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 2,
+        "articles": [
+          {
+            "source_id": "mit-tech-review",
+            "source_name": "MIT Technology Review",
+            "trust": "media",
+            "title": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
+            "url": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
+            "date": "2026-12-30T10:00:00+00:00",
+            "date_kind": "published",
+            "summary": "Tuesday, January 12, 2027 Each year, MIT Technology Review publishes an annual list of the top ten breakthrough technologies that will have the greatest impact on how we live and work in the future. Join editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio for a first look at…",
+            "popularity": 0
+          }
+        ]
+      }
+    ],
+    "developer": [],
+    "security": [
+      {
+        "id": "9cd432935d36",
+        "first_seen": "2026-12-30T18:07:55.510288+00:00",
+        "headline": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
+        "url": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company",
+        "date": "2026-12-30T10:47:30+00:00",
+        "date_kind": "published",
+        "support": "multiple",
+        "popularity": 0,
+        "section": "security",
+        "importance": 5,
+        "relevance": 7,
+        "score": 6.3,
+        "explanation": {
+          "headline": "Jio Payments Bank faces cyber incident in vendor system with no major impact",
+          "what_happened": "Jio Payments Bank reported a cyber incident that involved one of its vendor systems. The affected system was shut down within 32 minutes, and the bank completed corrective measures including a forensic investigation.",
+          "why_it_matters": "It shows how third-party vendor systems can become security weak points for large financial institutions. It also highlights recent cyberattacks hitting Indian banks.",
+          "how_it_works": "A cyber incident in a vendor system means an unauthorized party gained access to a software or hardware platform managed by an external partner. Companies use network segmentation to shut down compromised components quickly and prevent the breach from spreading to core banking databases.",
+          "real_use": "This security response is used by financial institutions to contain breaches in business correspondent networks and vendor integrations.",
+          "industry_impact": "Several Indian banks and financial firms faced cyber incidents and outages during December 2026.",
+          "for_you": "As a computer engineering student, you can study how network segmentation and rapid incident response help limit damage during a security breach.",
+          "organisation": "Jio Payments Bank",
+          "event_date": "2026-12-19",
+          "terms": [
+            {
+              "term": "Business Correspondent network",
+              "meaning": "A system of intermediaries used by banks to provide financial services in different locations."
+            },
+            {
+              "term": "CERT-In",
+              "meaning": "The national agency in India that deals with cybersecurity threats and computer security incidents."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Jio Payments Bank reports cyber incident involving vendor system; no material impact on company",
+            "url": "https://yourstory.com/2026/12/jio-payments-bank-reports-cyber-incident-involving-vendor-system-no-material-impact-on-company",
+            "date": "2026-12-30T10:47:30+00:00",
+            "date_kind": "published",
+            "summary": "Banks increasingly come under cyber attacks The cyber incident was identified on December 19 and Jio Payments has undertaken all corrective measures Jio Financial Services Ltd (JFSL) on Wednesday said its subsidiary Jio Payments Bank has reported a cyber incident involving one of its vendor syst",
+            "popularity": 0
+          },
+          {
+            "source_id": "inc42",
+            "source_name": "Inc42",
+            "trust": "media",
+            "title": "Bank Of India Reports ₹5.2 Cr Cyber Fraud Involving 67 Customers",
+            "url": "https://inc42.com/buzz/bank-of-india-reports-%e2%82%b95-2-cr-cyber-fraud-involving-67-customers/",
+            "date": "2026-12-30T12:03:24+00:00",
+            "date_kind": "published",
+            "summary": "Bank of India (BoI) has lodged a police complaint alleging that cybercriminals siphoned off over ₹5.2 Cr through 175 unauthorised…",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "1c82633517ee",
+        "first_seen": "2026-12-31T00:08:31.953556+00:00",
+        "headline": "NIST – Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "date": "2026-12-30T22:47:32+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 652,
+        "section": "security",
+        "importance": 6,
+        "relevance": 6,
+        "score": 6.0,
+        "explanation": {
+          "headline": "NIST accelerates transition to post-quantum cryptography standards",
+          "what_happened": "NIST has updated its cryptographic algorithm transition guidelines due to urgent security needs. It is moving away from quantum-vulnerable public-key algorithms to new standards like ML-KEM, ML-DSA, and SLH-DSA.",
+          "why_it_matters": "Progress toward quantum computers and new research make traditional public-key algorithms unsafe. Organizations must migrate to post-quantum cryptography to protect their data.",
+          "how_it_works": "Public-key cryptography uses mathematical problems that are hard for classical computers to solve. Post-quantum cryptography uses new algorithms designed to resist attacks from quantum computers.",
+          "real_use": "Organizations use these guidelines to replace outdated cryptographic algorithms and key sizes with secure standards.",
+          "industry_impact": "The industry must accelerate its migration to new post-quantum cryptography standards to meet updated government and security timelines.",
+          "for_you": "You should learn about post-quantum cryptography and new standards like ML-KEM as part of your computer engineering studies. This skill will be important for securing future software and systems.",
+          "organisation": "NIST",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Post-quantum cryptography",
+              "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
+            },
+            {
+              "term": "Public-key algorithm",
+              "meaning": "A cryptographic system that uses a pair of keys, one public and one private, for encryption and decryption."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "NIST – Cryptographic Algorithm Transitions",
+            "url": "https://csrc.nist.gov/projects/crypto-transitions",
+            "date": "2026-12-30T22:47:32+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 652
+          }
+        ]
+      },
+      {
+        "id": "0359b99218ff",
+        "first_seen": "2026-12-31T00:08:31.953556+00:00",
+        "headline": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+        "date": "2026-12-30T22:10:02+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 219,
+        "section": "security",
+        "importance": 6,
+        "relevance": 6,
+        "score": 6.0,
+        "explanation": {
+          "headline": "US government urges accelerated migration to Post-quantum cryptography standards",
+          "what_happened": "The US Government issued a follow-up joint statement calling for an accelerated migration to Post-Quantum Cryptography standards. The statement provides the private sector with detailed guidance on specific cryptographic algorithms that must be prioritized.",
+          "why_it_matters": "New mathematical discoveries by frontier labs pose a risk to traditional public-key cryptography algorithms. Systems need updates to protect sensitive information from future quantum computer attacks.",
+          "how_it_works": "Public-key cryptography uses complex mathematical problems that are hard for normal computers to solve. Quantum computers use quantum mechanics principles to solve these problems much faster, which breaks traditional encryption methods.",
+          "real_use": "Organizations use post-quantum cryptography standards to secure sensitive information, high-value assets, and national security systems. It is applied when replacing vulnerable algorithms like DSA and deprecated Diffie-Hellman groups.",
+          "industry_impact": "The private sector must quickly transition their cryptographic algorithms and prioritize high-value assets according to updated guidelines.",
+          "for_you": "You can study these new post-quantum cryptographic standards and guidelines to understand how to secure modern systems against future threats.",
+          "organisation": "National Security Agency",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Post-Quantum Cryptography",
+              "meaning": "Cryptographic algorithms designed to be secure against attacks by quantum computers."
+            },
+            {
+              "term": "Public-key cryptography",
+              "meaning": "A cryptographic system that uses pairs of keys: public keys which may be disseminated widely, and private keys which are known only to the owner."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+            "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+            "date": "2026-12-30T22:10:02+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 219
+          }
+        ]
+      }
+    ],
+    "business": [
+      {
+        "id": "e0005e6fa1ea",
+        "first_seen": "2026-12-30T18:07:55.510288+00:00",
+        "headline": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+        "date": "2026-12-30T13:00:00+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 7,
+        "relevance": 6,
+        "score": 6.6,
+        "explanation": {
+          "headline": "Nvidia shifts from backing neoclouds to renting compute directly to customers",
+          "what_happened": "Nvidia heavily funded and supported neoclouds, which are companies that buy Nvidia chips to rent out compute. Now, Nvidia plans to rent chips directly to customers instead of selling them, making Nvidia a direct competitor to these neoclouds. At the same time, neoclouds face heavy debt, rising interest rates, and stricter US government rules.",
+          "why_it_matters": "Neoclouds depend entirely on Nvidia for chips, financing, and demand backing, so this strategy shift threatens their core business model. Without Nvidia's financial rescues and with big tech companies building their own data centers, these smaller cloud providers face a difficult future.",
+          "how_it_works": "Neoclouds take on large loans backed by the hardware they purchase to build data centers and buy GPUs. A GPU is a specialized electronic circuit designed to rapidly manipulate memory to accelerate the creation of images in a frame buffer intended for an output device, and it is widely used for training AI models. They use these systems to rent compute power to third-party developers.",
+          "real_use": "This technology infrastructure is used by artificial intelligence companies to train and run large machine learning models.",
+          "industry_impact": "The shift by Nvidia and stricter regulations could cause a major market correction for specialized cloud providers and change how AI hardware is distributed globally.",
+          "for_you": "As a computer engineering student, you can watch how hardware financing and cloud infrastructure business models evolve alongside major chip suppliers like Nvidia. It also highlights the engineering challenges of managing massive data center costs and hardware depreciation.",
+          "organisation": "Nvidia",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Neocloud",
+              "meaning": "A specialized cloud computing provider that purchases AI chips to rent out compute power to other businesses."
+            },
+            {
+              "term": "Compute",
+              "meaning": "The processing power required to run calculations and execute programs, especially for artificial intelligence workloads."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "the-verge",
+            "source_name": "The Verge",
+            "trust": "media",
+            "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+            "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+            "date": "2026-12-30T13:00:00+00:00",
+            "date_kind": "published",
+            "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta, and IREN, among […]",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "243f2c702254",
+        "first_seen": "2026-12-30T18:07:55.510288+00:00",
+        "headline": "Dixon Technologies scraps JV with Chinese firm, to go solo in display manufacturing",
+        "url": "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm",
+        "date": "2026-12-30T10:45:25+00:00",
+        "date_kind": "published",
+        "support": "single",
+        "popularity": 0,
+        "section": "business",
+        "importance": 6,
+        "relevance": 6,
+        "score": 6.0,
+        "explanation": {
+          "headline": "Dixon Technologies ends joint venture with HKC Overseas to manufacture independently",
+          "what_happened": "Dixon Technologies called off its proposed joint venture with China's HKC Overseas. The company will now pursue its display module manufacturing business independently through its subsidiary, Dixon Display Technologies Private Limited. The two firms terminated their agreement because outstanding conditions were unlikely to be met by the December 31, 2026 deadline.",
+          "why_it_matters": "Dixon will now bear the entire capital expenditure for the business on its own. However, the revised ownership structure gives the company greater flexibility to work with global brands.",
+          "how_it_works": "Display module manufacturing involves producing components like liquid crystal modules and thin-film transistor liquid crystal display modules for electronic devices. Backward integration allows a manufacturing company to expand its operations into producing its own components rather than relying solely on assembly.",
+          "real_use": "This manufacturing setup is used to assemble end products such as smartphones, televisions, monitors, and automotive displays.",
+          "industry_impact": "The termination marks a shift in how Dixon expands beyond electronics assembly into component manufacturing.",
+          "for_you": "As a computer engineering student, you can watch how Indian electronics manufacturing firms build local component supply chains and handle regulatory approvals.",
+          "organisation": "Dixon Technologies",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "Joint venture",
+              "meaning": "A business arrangement where two or more parties agree to pool their resources for the purpose of accomplishing a specific task."
+            },
+            {
+              "term": "Backward integration",
+              "meaning": "A business strategy where a company expands its role to fulfill tasks previously completed by businesses up the supply chain."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.6-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "yourstory",
+            "source_name": "YourStory",
+            "trust": "media",
+            "title": "Dixon Technologies scraps JV with Chinese firm, to go solo in display manufacturing",
+            "url": "https://yourstory.com/2026/12/dixon-technologies-share-price-declines-following-jv-termination-with-chinese-firm",
+            "date": "2026-12-30T10:45:25+00:00",
+            "date_kind": "published",
+            "summary": "Dixon Technologies is an EMS company Dixon Technologies intends to go solo with display module manufacturing and is looking at partnering with other brands The share price of Dixon Technologies fell sharply in Wednesday morning trading on the stock markets and made a certain recovery in the afte",
+            "popularity": 0
+          }
+        ]
+      },
+      {
+        "id": "81acb73efc3e",
+        "first_seen": "2026-12-31T00:08:31.953556+00:00",
+        "headline": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+        "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+        "date": "2026-12-30T17:52:33+00:00",
+        "date_kind": "listed",
+        "support": "single",
+        "popularity": 353,
+        "section": "business",
+        "importance": 5,
+        "relevance": 7,
+        "score": 5.8,
+        "explanation": {
+          "headline": "IBM ends visa sponsorship for most consulting division positions",
+          "what_happened": "IBM decided to end U.S. visa and green card sponsorship for most sponsored positions in its consulting division. Affected employees were given until December 31, 2026, to relocate abroad or leave the company.",
+          "why_it_matters": "This policy change puts foreign tech workers relying on employer sponsorship at risk of losing their jobs and legal status to remain in the United States.",
+          "how_it_works": "",
+          "real_use": "This policy applies to roles within IBM Consulting in the United States.",
+          "industry_impact": "This move reflects broader changes in employer-sponsored immigration across the technology sector.",
+          "for_you": "As a student planning your career, this news highlights how immigration policies can impact job opportunities and visa sponsorships at large multinational tech firms.",
+          "organisation": "IBM",
+          "event_date": "",
+          "terms": [
+            {
+              "term": "H-1B Visa",
+              "meaning": "A United States nonimmigrant visa that permits eligible foreign nationals to perform temporary services in specialty occupations through an employer petition."
+            },
+            {
+              "term": "Lawful Permanent Resident",
+              "meaning": "A noncitizen who has been lawfully granted the privilege of residing permanently in the United States under immigration law."
+            }
+          ],
+          "resources": []
+        },
+        "basis": "article",
+        "checked_by": "gemini-3.5-flash",
+        "corrections": 0,
+        "articles": [
+          {
+            "source_id": "hacker-news",
+            "source_name": "Hacker News",
+            "trust": "signal",
+            "title": "IBM ends U.S. visa sponsorship for most positions in its consulting division",
+            "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
+            "date": "2026-12-30T17:52:33+00:00",
+            "date_kind": "listed",
+            "summary": "",
+            "popularity": 353
+          }
+        ]
+      }
+    ]
+  },
+  "links_only": [
+    {
+      "headline": "SpaceX used Anthropic AI to train Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "Hacker News"
+    }
+  ]
+}
